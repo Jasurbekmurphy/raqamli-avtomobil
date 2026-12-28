@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from "react";
-import { TOPICS, TAQVIM, READY, loadLesson, YHQ_CHAPTERS, LEX_YHQ } from "../data/content.js";
+import { TOPICS, READY, loadLesson, YHQ_CHAPTERS, LEX_YHQ } from "../data/content.js";
 import { LEVELS, levelById } from "../game/levels.js";
 import GameView, { progress } from "../game/GameView.jsx";
 import { FINES, BHM, BHM_DATE, som, DISCOUNT, POINTS } from "../data/fines.js";
@@ -21,29 +21,6 @@ export function Title({ kicker, children, sub }) {
 }
 const Stars = ({ n = 0 }) => <span className="tracking-tight">{[1, 2, 3].map(i => <span key={i} className={i <= n ? "text-amber-400" : "text-fg3/30"}>★</span>)}</span>;
 export const TurBadge = ({ tur }) => <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider ${tur === "Amaliy" ? "bg-green-500/15 text-green-500" : "bg-sky-500/15 text-sky-500"}`}>{tur}</span>;
-
-/* ========== Mavzular ========== */
-export function Lessons() {
-  const pr = progress.get();
-  return (
-    <Page wide>
-      <Title kicker="KM.17 · 24 mavzu" sub="Har bir mavzu: maʼruza matni, hayotiy vaziyatlar, nazorat testi va 3D missiya. Mavzular OʻMT (oʻqitish materiallari toʻplami) asosida.">Mavzular</Title>
-      <div className="grid gap-3 md:grid-cols-2">
-        {TOPICS.map(t => (
-          <a key={t.n} href={`#/mavzu/${t.n}`} className="card group flex gap-4 p-4 transition hover:-translate-y-0.5">
-            <div className="grid h-14 w-14 flex-none place-items-center rounded-2xl bg-soft2 font-display text-2xl font-extrabold text-acc">{t.n}</div>
-            <div className="min-w-0 flex-1">
-              <div className="mb-1 flex items-center gap-2"><TurBadge tur={t.tur} /><span className="text-xs text-fg3">2 soat</span><span className="ml-auto text-sm"><Stars n={pr[t.n]} /></span></div>
-              <div className="font-bold leading-snug group-hover:text-acc">{t.t}</div>
-              <div className="mt-1 text-xs text-fg3">🎮 {levelById(t.n)?.name}</div>
-            </div>
-          </a>
-        ))}
-      </div>
-      <p className="mt-8 text-sm text-fg3">Taqvim-mavzu rejasida jami {TAQVIM.length} ta mavzu bor. Qolgan {TAQVIM.length - READY} tasi tayyorlanmoqda — <a className="text-acc underline" href="#/taqvim">taqvim rejani koʻring</a>.</p>
-    </Page>
-  );
-}
 
 export function md(s) {
   return s.split(/(\*\*[^*]+\*\*)/g).map((x, i) => x.startsWith("**") ? <strong key={i}>{x.slice(2, -2)}</strong> : x);
@@ -172,7 +149,7 @@ export function MissionPage({ id }) {
       <div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-fg3"><a href="#/missiyalar" className="hover:text-acc">Missiyalar</a> / {id}-missiya · <a href={`#/mavzu/${id}/maruza`} className="text-acc">{lv.tag}</a></div>
       <GameView key={id} level={lv} onExit={() => { location.hash = "#/missiyalar"; }} lessonHref={`#/mavzu/${id}/maruza`} onNext={id < LEVELS.length ? () => { location.hash = `#/missiya/${id + 1}`; } : null} />
       <div className="mt-4 grid gap-3 text-sm text-fg2 md:grid-cols-3">
-        <div className="card p-4"><b>Klaviatura:</b> ↑/W — gaz, ↓/S/Probel — tormoz, ←/→ — qator oʻzgartirish, Q/E — burilish chirogʻi, B — kamar, C — kamera.</div>
+        <div className="card p-4"><b>Klaviatura:</b> W — gaz, S yoki Probel — tormoz, A/D — rul (bosib turing), ←/→ — burilish chirogʻi, B — kamar, C — kamera.</div>
         <div className="card p-4"><b>Telefon:</b> pastdagi «Gaz» va «Tormoz» pedallarini bosib turing, ◀ ▶ bilan qator oʻzgartiring.</div>
         <div className="card p-4"><b>Maslahat:</b> qator oʻzgartirishdan oldin burilish chirogʻini yoqing — aks holda ball kamayadi.</div>
       </div>
@@ -248,33 +225,6 @@ export function Fines() {
           <div className="card p-4 text-sm text-fg2"><b className="text-fg">Jarima ballari.</b> {POINTS}</div>
           <div className="card p-4 text-xs text-fg3">Manbalar: uz.kursiv.media (2026-06-25), osonprava.uz «Jarimalar jadvali 2026». Rasmiy matn va oʻzgarishlar: <a className="text-acc underline" href="https://lex.uz" target="_blank" rel="noreferrer">lex.uz</a>.</div>
         </aside>
-      </div>
-    </Page>
-  );
-}
-
-/* ========== Taqvim ========== */
-export function Taqvim() {
-  const nz = TAQVIM.filter(t => t.tur === "Nazariy").length;
-  return (
-    <Page wide>
-      <Title kicker="2026–2027 oʻquv yili · TD 30711605 Avtomobillar servisi" sub={`Jami 284 soat: auditoriyada 210 soat (nazariy 156, amaliy 54), mustaqil taʼlim 74 soat. ${TAQVIM.length} ta mavzu: ${nz} nazariy, ${TAQVIM.length - nz} amaliy.`}>Taqvim-mavzu reja</Title>
-      <div className="card overflow-x-auto">
-        <table className="w-full text-sm">
-          <thead><tr className="border-b border-line text-left text-fg3"><th className="p-3">№</th><th className="p-3">Mavzu</th><th className="p-3">Shakli</th><th className="p-3">Soat</th><th className="p-3">MT</th><th className="p-3">Resurs</th></tr></thead>
-          <tbody>
-            {TAQVIM.map(t => (
-              <tr key={t.n} className="border-b border-line last:border-0 hover:bg-soft">
-                <td className="p-3 font-bold text-fg3">{t.n}</td>
-                <td className="p-3 font-semibold">{t.n <= READY ? <a className="hover:text-acc" href={`#/mavzu/${t.n}`}>{t.t}</a> : t.t}</td>
-                <td className="p-3"><TurBadge tur={t.tur} /></td>
-                <td className="p-3">2</td>
-                <td className="p-3">{t.mt ? 2 : ""}</td>
-                <td className="p-3">{t.n <= READY ? <a href={`#/mavzu/${t.n}`} className="font-bold text-green-500">Tayyor ✓</a> : <span className="text-fg3">Tayyorlanmoqda</span>}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
       </div>
     </Page>
   );

@@ -1,14 +1,40 @@
 // Avtotest: savollar bazasi va natijalarni saqlash (localStorage, serversiz)
 let bankP = null;
 const json = f => fetch(`${import.meta.env.BASE_URL}avto/${f}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-/* rasmiy.json — imtihon biletlari (id "r…"), bank.json — qoʻshimcha savollar. main/tickets — rasmiy, more — qoʻshimcha biletlar */
-export const loadBank = () => bankP ||= Promise.all([json("rasmiy"), json("bank")]).then(([r, b]) => {
-  const q = [...r.q, ...b.q], c = {}; for (const x of q) c[x.t] = (c[x.t] || 0) + 1;
-  const themes = [...b.themes, { k: "texnika", n: "Xavfsiz boshqarish texnikasi" }].map(t => ({ ...t, c: c[t.k] || 0 })).filter(t => t.c);
-  return { q, main: r.q, themes, tickets: r.tickets, more: b.tickets, by: Object.fromEntries(q.map(x => [x.id, x])) };
-}).catch(e => { bankP = null; throw e; });
-let topicP = null;
-export const loadTopics = () => topicP ||= fetch(`${import.meta.env.BASE_URL}avto/mavzu.json`).then(r => r.json()).catch(e => { topicP = null; throw e; });
+const THEMES = [
+  { k: "belgi", n: "Yoʻl belgilari" },
+  { k: "navbat", n: "Chorrahada oʻtish navbati" },
+  { k: "chorraha", n: "Chorraha qoidalari" },
+  { k: "svetofor", n: "Svetofor ishoralari" },
+  { k: "cop", n: "Tartibga soluvchi" },
+  { k: "chiziq", n: "Yoʻl chiziqlari" },
+  { k: "manyovr", n: "Manyovr va tasmalar" },
+  { k: "tezlik", n: "Tezlik va toʻxtash masofasi" },
+  { k: "quvib", n: "Quvib oʻtish" },
+  { k: "toxtash", n: "Toʻxtash va toʻxtab turish" },
+  { k: "piyoda", n: "Piyodalar, yoʻlovchilar, bekatlar" },
+  { k: "temiryol", n: "Temir yoʻl kesishmasi" },
+  { k: "magistral", n: "Avtomagistral, turar joy, qiyalik" },
+  { k: "yoritish", n: "Yoritish asboblari" },
+  { k: "ishora", n: "Ogohlantiruvchi ishoralar" },
+  { k: "shatak", n: "Shatak, yuk va odam tashish, oʻrgatish" },
+  { k: "nosozlik", n: "Nosozliklar va jihozlar" },
+  { k: "velosiped", n: "Velosiped, moped, elektrosamokat" },
+  { k: "haydovchi", n: "Haydovchi vazifalari va hujjatlar" },
+  { k: "yth", n: "YTH va birinchi yordam" },
+  { k: "umumiy", n: "Umumiy qoidalar va atamalar" },
+  { k: "texnika", n: "Xavfsiz boshqarish texnikasi" }
+];
+const withCounts = q => { const c = {}; for (const x of q) c[x.t] = (c[x.t] || 0) + 1; return THEMES.map(t => ({ ...t, c: c[t.k] || 0 })).filter(t => t.c); };
+const index = q => Object.fromEntries(q.map(x => [x.id, x]));
+/* Avtotest: faqat imtihon biletlari (rasmiy.json, id "r…") */
+export const loadBank = () => bankP ||= json("rasmiy").then(r => ({ q: r.q, themes: withCounts(r.q), tickets: r.tickets, by: index(r.q) })).catch(e => { bankP = null; throw e; });
+/* Fan testlari: 105 mavzu testi (mavzu.json) va shu fan uchun tuzilgan umumiy biletlar (bank.json) */
+let fanP = null;
+export const loadFan = () => fanP ||= Promise.all([json("bank"), json("mavzu")]).then(([b, topics]) => {
+  for (const t of topics) for (const q of t.q) { q.t = "m"; q.n = t.n; }
+  return { q: b.q, themes: withCounts(b.q), tickets: b.tickets, topics, by: { ...index(b.q), ...index(topics.flatMap(t => t.q)) } };
+}).catch(e => { fanP = null; throw e; });
 
 const KEY = "yhq_avto1";
 const empty = () => ({ xato: {}, stat: {}, bilet: {}, imt: [], belgi: {} });
@@ -30,5 +56,9 @@ export function answer(q, picked) {
 export const dropMistake = id => { delete get().xato[id]; put(); };
 export function saveTicket(i, right, total) { const m = get(), b = m.bilet[i]; m.bilet[i] = { best: Math.max(b?.best || 0, right), last: right, total, t: Date.now() }; put(); }
 export function saveExam(r) { const m = get(); m.imt = [r, ...m.imt].slice(0, 30); put(); }
-export function reset() { mem = empty(); put(); }
+/* Faqat bitta boʻlim natijalarini tozalaydi: avtotest (id "r…") yoki fan testlari */
+export function reset(avto) {
+  const m = get(), keep = o => Object.fromEntries(Object.entries(o).filter(([k]) => (k[0] === "r") !== avto));
+  mem = { ...m, xato: keep(m.xato), stat: keep(m.stat), bilet: keep(m.bilet), imt: avto ? [] : m.imt }; put();
+}
 export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };

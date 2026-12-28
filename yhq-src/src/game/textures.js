@@ -178,7 +178,7 @@ export function signTexture(type, o = {}) {
   const key = type + JSON.stringify(o);
   if (texCache.has(key)) return texCache.get(key);
   const t = new THREE.CanvasTexture(signCanvas(type, o));
-  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16;
   texCache.set(key, t);
   return t;
 }

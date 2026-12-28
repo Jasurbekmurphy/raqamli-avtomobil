@@ -33,7 +33,7 @@ export async function setupSky(game) {
   sc.background = t; sc.environment = game.envRT.texture; sc.environmentIntensity = rain ? 1.0 : 0.72; sc.backgroundIntensity = rain ? 0.85 : 1; game.skyTex = t; sc.backgroundRotation.y = sc.environmentRotation.y = -TURN;
   sc.fog = new THREE.Fog(new THREE.Color(rain ? "rgb(160,167,175)" : "rgb(214,227,239)"), rain ? 40 : 110, rain ? 260 : 520);
   const sun = game.sun = new THREE.DirectionalLight(0xfff0d8, rain ? 0.7 : 4.3); sun.castShadow = true;
-  const S = MOBILE ? 1024 : 2048; sun.shadow.mapSize.set(S, S); const c = sun.shadow.camera, e = MOBILE ? 32 : 46; c.left = -e; c.right = e; c.top = e; c.bottom = -e; c.near = 1; c.far = 220;
+  const S = MOBILE ? 1536 : 2048; sun.shadow.mapSize.set(S, S); const c = sun.shadow.camera, e = MOBILE ? 32 : 46; c.left = -e; c.right = e; c.top = e; c.bottom = -e; c.near = 1; c.far = 220;
   sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.05; sun.shadow.radius = MOBILE ? 5 : 11;
   game.sunDir = new THREE.Vector3(-0.861 * 0.68, 0.73, 0.509 * 0.68).normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), -TURN); // panoramadagi quyosh bilan bir joyda
   if (eve) game.sunDir.set(0.42, 0.24, -0.91).normalize(); // kechki quyosh yoʻl oxirida, soyalar uzun

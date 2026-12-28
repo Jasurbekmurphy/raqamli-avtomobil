@@ -31,7 +31,7 @@ const texs = new Map();
 export function tex(name, srgb = false) {
   if (!texs.has(name)) {
     const t = texLoader.load(BASE + "tex/" + name + ".webp");
-    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = MOBILE ? 4 : 8;
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = MOBILE ? 8 : 16;
     if (srgb) t.colorSpace = THREE.SRGBColorSpace;
     texs.set(name, t);
   }

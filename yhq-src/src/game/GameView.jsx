@@ -30,17 +30,44 @@ function Stars({ n }) {
   return <div className="flex justify-center gap-1 text-4xl">{[1, 2, 3].map(i => <span key={i} className={i <= n ? "text-yellow-400 drop-shadow" : "text-white/20"}>★</span>)}</div>;
 }
 
+const Ic = ({ d, fill }) => <svg viewBox="0 0 24 24" aria-hidden="true" fill={fill ? "currentColor" : "none"} stroke="currentColor" strokeWidth={fill ? 0 : 2} strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>;
+const IC = {
+  left: "M13 4 4 12l9 8v-5h7V9h-7z", right: "m11 4 9 8-9 8v-5H4V9h7z", cam: "M3 7h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H3zM16 11l5-3v8l-5-3z",
+  belt: "M12 3a2.6 2.6 0 1 1 0 5.2A2.6 2.6 0 0 1 12 3M6 21v-6a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v6M8 11l9 9", full: "M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5",
+  on: "M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12", off: "M4 9v6h4l5 4V5L8 9zM17 9.5l5 5M22 9.5l-5 5"
+};
+
 function Pedal({ label, onDown, onUp, cls }) {
   return (
-    <button className={`select-none touch-none rounded-2xl font-display text-lg font-bold uppercase tracking-wide text-white shadow-lg active:scale-95 ${cls}`}
-      onPointerDown={e => { e.preventDefault(); onDown(); }} onPointerUp={onUp} onPointerLeave={onUp} onPointerCancel={onUp} onContextMenu={e => e.preventDefault()}>
-      {label}
-    </button>
+    <button className={`pedal ${cls}`} onPointerDown={e => { e.preventDefault(); e.currentTarget.setPointerCapture?.(e.pointerId); onDown(); }} onPointerUp={onUp} onPointerCancel={onUp} onLostPointerCapture={onUp} onContextMenu={e => e.preventDefault()}>{label}</button>
   );
 }
 
+/* Rul maydoni: barmoq oʻrtadan qancha uzoq boʻlsa, mashina shuncha koʻp buriladi. Barmoqni koʻtarmasdan chap-oʻngga surish mumkin */
+function SteerPad({ onSteer }) {
+  const [v, setV] = useState(0), id = useRef(null);
+  const put = x => { setV(x); onSteer(x); };
+  const at = e => { const b = e.currentTarget.getBoundingClientRect(), k = (e.clientX - b.left - b.width / 2) / (b.width * 0.36); put(Math.abs(k) < 0.08 ? 0 : Math.sign(k) * Math.min(1, 0.3 + Math.abs(k) * 0.7)); };
+  const end = e => { if (id.current === e.pointerId) { id.current = null; put(0); } };
+  return (
+    <div className="steer-pad" role="slider" aria-label="Rul" aria-valuemin={-1} aria-valuemax={1} aria-valuenow={v}
+      onPointerDown={e => { e.preventDefault(); if (id.current != null) return; id.current = e.pointerId; e.currentTarget.setPointerCapture?.(e.pointerId); at(e); }}
+      onPointerMove={e => { if (id.current === e.pointerId) at(e); }} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={end} onContextMenu={e => e.preventDefault()}>
+      <i className={v < 0 ? "on" : ""}><Ic d="m15 5-8 7 8 7" /></i><b style={{ transform: `translateX(${v * 34}%) rotate(${v * 70}deg)` }}><Ic d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18M12 14v7M10 12H3M14 12h7M12 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4" /></b><i className={v > 0 ? "on" : ""}><Ic d="m9 5 8 7-8 7" /></i>
+    </div>
+  );
+}
+
+const TOUCH = typeof matchMedia !== "undefined" && matchMedia("(pointer: coarse)").matches;
+
+const SignCard = ({ s }) => {
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const src = useMemo(() => signDataURL(s.type, s.o), [s.id]);
+  return <div className="hud-sign"><img src={src} alt="Oldindagi yoʻl belgisi" /><b>{s.dist} m</b></div>;
+};
+
 export default function GameView({ level, onExit, onNext, lessonHref }) {
-  const cv = useRef(null), game = useRef(null), wrap = useRef(null);
+  const cv = useRef(null), game = useRef(null), wrap = useRef(null), rulKeys = useRef(new Set());
   const [load, setLoad] = useState(0);
   const [phase, setPhase] = useState("loading"); // loading | brief | play | end
   const [hud, setHud] = useState(null);
@@ -74,21 +101,26 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
 
   // klaviatura
   useEffect(() => {
-    const map = { ArrowUp: "gas", KeyW: "gas", ArrowDown: "brake", KeyS: "brake", Space: "brake" };
+    const map = { KeyW: "gas", KeyS: "brake", Space: "brake" };
+    const rul = { KeyA: -1, KeyD: 1 }, sig = { ArrowLeft: -1, ArrowRight: 1, KeyQ: -1, KeyE: 1 }, held = rulKeys.current;
     const down = e => {
       const g = game.current; if (!g) return;
       if (map[e.code]) { g.setKey(map[e.code], 1); e.preventDefault(); }
-      else if (e.code === "ArrowLeft" || e.code === "KeyA") { g.steer(-1); e.preventDefault(); }
-      else if (e.code === "ArrowRight" || e.code === "KeyD") { g.steer(1); e.preventDefault(); }
-      else if (e.code === "KeyQ") g.toggleSignal(-1);
-      else if (e.code === "KeyE") g.toggleSignal(1);
+      else if (rul[e.code]) { held.add(e.code); g.steer(rul[e.code]); e.preventDefault(); }
+      else if (sig[e.code]) { if (!e.repeat) g.toggleSignal(sig[e.code]); e.preventDefault(); }
+      else if (e.code === "ArrowUp" || e.code === "ArrowDown") e.preventDefault(); // sahifa surilib ketmasin
       else if (e.code === "KeyB") g.toggleBelt();
       else if (e.code === "KeyC") g.view = ((g.view || 0) + 1) % 3;
       else if (e.code === "Enter" && phase === "brief") begin();
     };
-    const up = e => { const g = game.current; if (g && map[e.code]) g.setKey(map[e.code], 0); };
-    window.addEventListener("keydown", down); window.addEventListener("keyup", up);
-    return () => { window.removeEventListener("keydown", down); window.removeEventListener("keyup", up); };
+    const up = e => {
+      const g = game.current; if (!g) return;
+      if (map[e.code]) g.setKey(map[e.code], 0);
+      else if (held.delete(e.code)) { const k = [...held].pop(); g.steer(k ? rul[k] : 0); }
+    };
+    const blur = () => { held.clear(); const g = game.current; if (g) { g.steer(0); g.setKey("gas", 0); g.setKey("brake", 0); } };
+    window.addEventListener("keydown", down); window.addEventListener("keyup", up); window.addEventListener("blur", blur);
+    return () => { window.removeEventListener("blur", blur); window.removeEventListener("keydown", down); window.removeEventListener("keyup", up); };
   });
 
   const begin = useCallback((miss) => {
@@ -96,23 +128,25 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
     if (level.task && typeof miss !== "number") { setPhase("task"); return; }
     if (miss > 0) g.score -= Math.min(30, miss * 5);
     if (level.docs) g.opts.docs = docs;
+    if (TOUCH) enterFull();
     setPhase("play"); g.start();
     setTimeout(() => wrap.current && wrap.current.focus(), 50);
   }, [docs, level.docs, level.task]);
 
   const restart = () => setRun(r => r + 1);
-  const goFull = () => {
-    const el = wrap.current; if (!el) return;
-    if (!document.fullscreenElement) { (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el); setFull(true); }
-    else { document.exitFullscreen?.(); setFull(false); }
+  const enterFull = async () => {
+    const el = wrap.current; if (!el || document.fullscreenElement) return;
+    if (!el.requestFullscreen && !el.webkitRequestFullscreen) { setFull(true); return; } // iPhone: sahifa ustiga yoyiladi
+    try { await (el.requestFullscreen || el.webkitRequestFullscreen).call(el, { navigationUI: "hide" }); if (TOUCH) await screen.orientation?.lock?.("landscape"); } catch { /* brauzer ruxsat bermasa, sahifa ichida davom etadi */ }
   };
+  const goFull = () => { if (document.fullscreenElement) document.exitFullscreen?.(); else if (full) setFull(false); else enterFull(); };
 
   const g = game.current;
   const v = end && !end.ok ? VIOL[end.key] || VIOL.crash : null;
   const speedCol = hud && hud.speed > hud.limit ? "text-red-400" : "text-white";
 
   return (
-    <div ref={wrap} tabIndex={-1} className={`game-wrap relative w-full overflow-hidden bg-black outline-none ${full ? "h-screen" : "h-[78vh] min-h-[460px] rounded-2xl"}`}>
+    <div ref={wrap} tabIndex={-1} className={`game-wrap relative w-full overflow-hidden bg-black outline-none ${full ? "full" : "rounded-2xl"}`}>
       <canvas ref={cv} className="absolute inset-0 h-full w-full" />
 
       {/* chaqnash (kamera / urilish) */}
@@ -150,8 +184,8 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
               </div>
             )}
             <div className="mb-4 grid grid-cols-2 gap-2 text-xs text-white/70 sm:grid-cols-4">
-              <div className="kbd-box"><b>↑ / W</b>Gaz</div><div className="kbd-box"><b>↓ / S</b>Tormoz</div>
-              <div className="kbd-box"><b>← →</b>Qator</div><div className="kbd-box"><b>Q / E</b>Burilish chirogʻi</div>
+              <div className="kbd-box"><b>W</b>Gaz</div><div className="kbd-box"><b>S</b>Tormoz</div>
+              <div className="kbd-box"><b>A / D</b>Rul (bosib turing)</div><div className="kbd-box"><b>← / →</b>Burilish chirogʻi</div>
               {level.world.belt && <div className="kbd-box"><b>B</b>Kamar</div>}<div className="kbd-box"><b>C</b>Kamera</div>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -176,49 +210,40 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
       {/* HUD */}
       {phase === "play" && hud && (
         <>
-          <div className="pointer-events-none absolute left-3 top-3 flex items-start gap-2">
-            <div className="hud-speed"><div className={`font-display text-4xl font-extrabold leading-none ${speedCol}`}>{hud.speed}</div><div className="text-[10px] uppercase tracking-widest text-white/60">km/soat</div></div>
-            <img src={signDataURL("speed", { n: hud.limit })} className="h-12 w-12 drop-shadow" alt={`Cheklov ${hud.limit}`} />
-            {hud.needBelt && <div className={`grid h-12 w-12 place-items-center rounded-full text-xl ${hud.belt ? "bg-green-600/80" : "animate-pulse bg-red-600/90"}`} title="Xavfsizlik kamari">{hud.belt ? "🔒" : "⚠"}</div>}
-          </div>
-          <div className="pointer-events-none absolute right-3 top-3 text-right">
-            <div className="hud-pill">Ball: <b>{Math.max(0, hud.score)}</b>{hud.fines > 0 && <span className="ml-2 text-red-300">Jarima: {hud.fines}</span>}</div>
-            {hud.next && hud.next.dist < 220 && <div className="hud-pill mt-1">{hud.next.t}: <b>{Math.max(0, hud.next.dist)} m</b></div>}
-            {hud.lead && <div className={`hud-pill mt-1 ${hud.lead.sec < 1.2 ? "!bg-red-600/80" : hud.lead.sec < 2 ? "!bg-amber-600/80" : ""}`}>Masofa: <b>{Math.max(0, Math.round(hud.lead.gap))} m</b> · {hud.lead.sec > 8 ? "—" : hud.lead.sec.toFixed(1) + " s"}</div>}
-          </div>
-          <div className="pointer-events-none absolute inset-x-0 top-[72px] flex flex-col items-center gap-1 px-3">
-            {hud.msgs.slice(-3).map((m, i) => <div key={i + m.t} className={`hud-msg ${m.kind}`}>{m.t}</div>)}
-          </div>
-          <div className="pointer-events-none absolute inset-x-6 bottom-2 h-1.5 overflow-hidden rounded-full bg-white/15 sm:inset-x-1/4"><div className="h-full bg-green-400" style={{ width: `${Math.min(100, hud.d / hud.len * 100)}%` }} /></div>
-          {/* signal indikatorlari */}
-          <div className="pointer-events-none absolute left-1/2 top-3 flex -translate-x-1/2 gap-6 text-3xl">
-            <span className={hud.signal === -1 ? "text-amber-400 drop-shadow-[0_0_8px_#f59e0b]" : "text-white/15"}>◀</span>
-            <span className={hud.signal === 1 ? "text-amber-400 drop-shadow-[0_0_8px_#f59e0b]" : "text-white/15"}>▶</span>
-          </div>
-          {/* boshqaruv tugmalari */}
-          <div className="absolute bottom-5 left-3 flex gap-2">
-            <Pedal label="◀" cls="h-16 w-16 bg-white/15 backdrop-blur" onDown={() => game.current.steer(-1)} onUp={() => { }} />
-            <Pedal label="▶" cls="h-16 w-16 bg-white/15 backdrop-blur" onDown={() => game.current.steer(1)} onUp={() => { }} />
-          </div>
-          <div className="absolute bottom-5 right-3 flex items-end gap-2">
-            <div className="flex flex-col gap-2">
-              <div className="flex gap-1">
-                <button className="hud-btn" onClick={() => game.current.toggleSignal(-1)} title="Chap burilish chirogʻi (Q)">⇦</button>
-                <button className="hud-btn" onClick={() => game.current.toggleSignal(1)} title="Oʻng burilish chirogʻi (E)">⇨</button>
-              </div>
-              <div className="flex gap-1">
-                {hud.needBelt && <button className="hud-btn" onClick={() => game.current.toggleBelt()} title="Kamar (B)">🔒</button>}
-                <button className="hud-btn" onClick={() => { game.current.view = ((game.current.view || 0) + 1) % 3; }} title="Kamera (C)">🎥</button>
-              </div>
+          <div className="hud-top">
+            <div className="hud-speed"><div className={`font-display text-4xl font-extrabold leading-none ${speedCol}`}>{hud.speed}</div><div className="text-[10px] uppercase tracking-widest text-white/70">km/soat</div></div>
+            <img src={signDataURL("speed", { n: hud.limit })} className="hud-limit" alt={`Cheklov ${hud.limit}`} />
+            <div className="hud-info">
+              <div className="hud-pill">Ball: <b>{Math.max(0, hud.score)}</b>{hud.fines > 0 && <span className="ml-2 text-red-300">Jarima: {hud.fines}</span>}</div>
+              {hud.next && hud.next.dist < 220 && <div className="hud-pill">{hud.next.t}: <b>{Math.max(0, hud.next.dist)} m</b></div>}
+              {hud.lead && <div className={`hud-pill ${hud.lead.sec < 1.2 ? "!bg-red-600/85" : hud.lead.sec < 2 ? "!bg-amber-600/85" : ""}`}>Masofa: <b>{Math.max(0, Math.round(hud.lead.gap))} m</b> · {hud.lead.sec > 8 ? "—" : hud.lead.sec.toFixed(1) + " s"}</div>}
             </div>
-            <Pedal label="Tormoz" cls="h-20 w-20 bg-red-600/85" onDown={() => game.current.setKey("brake", 1)} onUp={() => game.current.setKey("brake", 0)} />
-            <Pedal label="Gaz" cls="h-24 w-20 bg-green-600/85" onDown={() => game.current.setKey("gas", 1)} onUp={() => game.current.setKey("gas", 0)} />
           </div>
-          <div className="absolute left-3 top-[76px] flex flex-col gap-1">
-            <button className="hud-btn !h-9 !w-9 text-base" onClick={() => { const m = !muted; setMuted(m); setMute(m); }} title="Ovoz">{muted ? "🔇" : "🔊"}</button>
-            <button className="hud-btn !h-9 !w-9 text-base" onClick={goFull} title="Toʻliq ekran">⛶</button>
-            <button className="hud-btn !h-9 !w-9 text-[10px] font-bold" onClick={() => { const Q = ["auto", "2", "1", "0"], v = Q[(Q.indexOf(quality.get()) + 1) % 4], g = game.current; quality.set(v); g.setQuality(v); g.resize(); g.msg("Grafika sifati: " + { auto: "avtomatik", 2: "yuqori", 1: "oʻrta", 0: "past (tez)" }[v], "info", 3); }} title="Grafika sifati (avto, yuqori, oʻrta, past)">HD</button>
+          {/* oldindagi yoʻl belgisi yirik koʻrinishda */}
+          {hud.sign && hud.state === "drive" && <SignCard s={hud.sign} />}
+          <div className="hud-msgs">{hud.msgs.slice(-2).map((m, i) => <div key={i + m.t} className={`hud-msg ${m.kind}`}>{m.t}</div>)}</div>
+          <div className="hud-tools">
+            <button className="hud-btn" onClick={() => { const m = !muted; setMuted(m); setMute(m); }} title="Ovoz" aria-label="Ovoz"><Ic d={muted ? IC.off : IC.on} /></button>
+            <button className="hud-btn" onClick={goFull} title="Toʻliq ekran" aria-label="Toʻliq ekran"><Ic d={IC.full} /></button>
+            <button className="hud-btn" onClick={() => { game.current.view = ((game.current.view || 0) + 1) % 3; }} title="Kamera (C)" aria-label="Kamera"><Ic d={IC.cam} /></button>
+            <button className="hud-btn text-xs font-extrabold" onClick={() => { const Q = ["auto", "2", "1", "0"], v = Q[(Q.indexOf(quality.get()) + 1) % 4], g = game.current; quality.set(v); g.setQuality(v); g.resize(); g.msg("Grafika sifati: " + { auto: "avtomatik", 2: "yuqori", 1: "oʻrta", 0: "past (tez)" }[v], "info", 3); }} title="Grafika sifati (avto, yuqori, oʻrta, past)">HD</button>
           </div>
+          {/* boshqaruv */}
+          <div className="hud-left">
+            <div className="flex justify-between gap-2">
+              <button className={`hud-sig ${hud.signal === -1 ? "on" : ""}`} onClick={() => game.current.toggleSignal(-1)} title="Chap burilish chirogʻi (←)" aria-label="Chap burilish chirogʻi"><Ic fill d={IC.left} /></button>
+              <button className={`hud-sig ${hud.signal === 1 ? "on" : ""}`} onClick={() => game.current.toggleSignal(1)} title="Oʻng burilish chirogʻi (→)" aria-label="Oʻng burilish chirogʻi"><Ic fill d={IC.right} /></button>
+            </div>
+            <SteerPad onSteer={x => game.current.steer(x)} />
+          </div>
+          <div className="hud-right">
+            {hud.needBelt && <button className={`hud-belt ${hud.belt ? "on" : ""}`} onClick={() => game.current.toggleBelt()} title="Xavfsizlik kamari (B)"><Ic d={IC.belt} />{hud.belt ? "Kamar ✓" : "Kamar"}</button>}
+            <div className="flex items-end gap-2">
+              <Pedal label="Tormoz" cls="brake" onDown={() => game.current.setKey("brake", 1)} onUp={() => game.current.setKey("brake", 0)} />
+              <Pedal label="Gaz" cls="gas" onDown={() => game.current.setKey("gas", 1)} onUp={() => game.current.setKey("gas", 0)} />
+            </div>
+          </div>
+          <div className="hud-bar"><div style={{ width: `${Math.min(100, hud.d / hud.len * 100)}%` }} /></div>
         </>
       )}
 
@@ -245,7 +270,7 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
 
       {/* vaziyatli savol */}
       {decision && (
-        <div className="absolute inset-0 grid place-items-center bg-black/45 p-3">
+        <div className="absolute inset-0 z-10 grid place-items-center overflow-auto bg-black/45 p-3">
           <div className="game-card max-w-lg">
             <div className="mb-1 text-xs font-bold uppercase tracking-[.2em] text-amber-400">Vaziyat · qaror qabul qiling</div>
             {decision.sign && <img src={signDataURL(decision.sign.type, decision.sign.o || {})} className="mx-auto my-2 h-24 w-24" alt="" />}

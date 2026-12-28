@@ -62,9 +62,9 @@ export class Game {
   /* ---------- tayyorlash ---------- */
   async init(onProgress) {
     const r = this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: "high-performance" });
-    r.setPixelRatio(Math.min(window.devicePixelRatio, this.demo || MOBILE ? 1.25 : 1.5));
+    this.setDpr(this.demo ? 1.5 : 2);
     r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap;
-    r.toneMapping = THREE.AgXToneMapping;
+    r.toneMapping = THREE.CustomToneMapping;
     r.outputColorSpace = THREE.SRGBColorSpace;
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(55, 1, 0.15, 1600);
@@ -75,13 +75,15 @@ export class Game {
     await this.buildWorld();
     applyMood(this, this.L.weather); this.setQuality(quality.get());
     await this.buildFeatures();
+    this.signs = []; this.scene.children.forEach(o => { const q = o.userData.sign; if (q && o.position.x > 0 && Math.abs(o.rotation.y) < 0.1) this.signs.push({ ...q, id: q.type + (q.o.n || ""), z: o.position.z }); });
     this.player = await this.makePlayer();
     this.resize();
     this._onResize = () => this.resize();
-    window.addEventListener("resize", this._onResize);
+    window.addEventListener("resize", this._onResize); this._ro = new ResizeObserver(this._onResize); this._ro.observe(this.canvas);
     this.state = this.demo ? "drive" : "ready";
     moveSun(this, this.player.x, 0);
     await this.ambientPeds(); if (this.disposed) return;
+    if (this.steps()[this.step].few) this.peds.forEach(p => { if (p.ambient) p.obj.visible = false; });
     this.captureEnv();
     this.updateCamera(1, true);
     this.render();
@@ -89,14 +91,44 @@ export class Game {
   }
 
   resize() {
-    const c = this.canvas; const w = c.clientWidth || 800, h = c.clientHeight || 450;
+    const c = this.canvas; const w = c.clientWidth || 800, h = c.clientHeight || 450; if (this.disposed) return;
     this.renderer.setSize(w, h, false); this.camera.aspect = w / h;
-    this.camera.fov = w / h < 1 ? 70 : this._in ? 66 : 54; this.camera.updateProjectionMatrix();
+    const k = w / h; // tik ekranda yoʻl cheti va belgilar ham koʻrinishi uchun koʻrish burchagi kengayadi
+    this.camera.fov = k < 1 ? clamp(2 * Math.atan(Math.tan(0.42) / k) * 57.3, 54, 82) : this._in ? 66 : 54; this.camera.updateProjectionMatrix();
   }
 
+  setDpr(k) { this.dpr = k; this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, k)); }
+  /* Sifat pogʻonalari: avval koʻrinmaydigan ishlar qisqaradi, tiniqlik (dpr) eng oxirida pasayadi.
+     lv — kadr ishlovi, dpr — piksel zichligi, sh — soya necha kadrda bir yangilanadi, peds — manzaradagi odamlar */
+  steps() {
+    return MOBILE
+      ? [{ lv: 1, dpr: 2, sh: 1 }, { lv: 1, dpr: 2, sh: 2 }, { lv: 0, dpr: 2, sh: 2 }, { lv: 0, dpr: 1.75, sh: 2 }, { lv: 0, dpr: 1.5, sh: 3, few: 1 }, { lv: 0, dpr: 1.3, sh: 4, few: 1 }]
+      : [{ lv: 2, dpr: 2, sh: 1 }, { lv: 2, dpr: 1.5, sh: 2 }, { lv: 1, dpr: 1.5, sh: 2 }, { lv: 1, dpr: 1.25, sh: 2 }, { lv: 0, dpr: 1.25, sh: 2 }, { lv: 0, dpr: 1, sh: 3, few: 1 }];
+  }
   setQuality(q) {
-    const auto = q === "auto"; let v = +q; if (auto) { v = this.demo ? 1 : MOBILE ? 1 : 2; try { const a = localStorage.getItem("yhq_sifat_a"); if (a !== null) v = Math.min(v, +a); } catch { /* xotira yopiq */ } }
-    this.autoQ = auto; this.lv = v; this._q = 0; if (v > 0) { this.post = this.post || new Post(this, v); this.post.lv = v; this.post.wet = this.L.weather === "rain"; if (this.scene.fog) this.post.u.uSky.value.copy(this.scene.fog.color); this.post.u.uBloom.value = ["night", "dusk"].includes(this.L.weather) ? 0.075 : 0.035; } else if (this.post) { this.post.dispose(); this.post = null; }
+    this.autoQ = q === "auto"; const S = this.steps(); let i = 0;
+    if (this.autoQ) { try { i = Math.min(S.length - 2, +(localStorage.getItem("yhq_pogona") || 0)); } catch { /* xotira yopiq */ } if (this.demo) i = Math.max(i, S.findIndex(x => x.lv < 2)); }
+    else i = q === "2" ? 0 : q === "1" ? S.findIndex(x => x.lv < 2) : S.length - 1;
+    this.applyStep(i);
+  }
+  applyStep(i) {
+    const x = this.steps()[i]; this.step = i; this.lv = x.lv; this.shEvery = x.sh; this.setDpr(this.demo ? Math.min(1.5, x.dpr) : x.dpr);
+    if (x.lv > 0) {
+      this.post = this.post || new Post(this, x.lv); this.post.lv = x.lv; this.post.wet = this.L.weather === "rain";
+      if (this.scene.fog) this.post.u.uSky.value.copy(this.scene.fog.color); this.post.u.uBloom.value = ["night", "dusk"].includes(this.L.weather) ? 0.075 : 0.035;
+    } else if (this.post) { this.post.dispose(); this.post = null; }
+    this.peds.forEach(p => { if (p.ambient) p.obj.visible = !x.few; });
+    this._ts = []; this._wait = performance.now() + 2500; // oʻzgarishdan keyin shader tayyorlanishi oʻlchovga kirmaydi
+  }
+  /* Kadr vaqtining medianasi boʻyicha pogʻonani tanlaydi: bir martalik tiqilishlar sifatni tushirmaydi */
+  adapt(now) {
+    const T = this._ts, d = now - (this._fp || now); this._fp = now;
+    if (!this.autoQ || document.hidden || now < this._wait || !d || d > 400 || (this.state !== "drive" && !this.demo)) return;
+    if (T.push(d) < 90) return;
+    const m = T.sort((a, b) => a - b)[45]; this._ts = [];
+    const last = this.steps().length - 1, save = () => { if (!this.demo) try { localStorage.setItem("yhq_pogona", this.step); } catch { /* xotira yopiq */ } };
+    if (m > 36 && this.step < last) { this._cap = this.step + 1; this.applyStep(m > 70 ? Math.min(last, this.step + 2) : this.step + 1); this.resize(); save(); this._ok = 0; }
+    else if (m < 19 && this.step > (this._cap ?? 0)) { if (++this._ok >= 3) { this._ok = 0; this.applyStep(this.step - 1); this.resize(); save(); } }
   }
   /* Kuzov va oynalarda haqiqiy koʻcha aks etishi uchun shaharning 360° surati bir marta olinadi */
   captureEnv() {
@@ -116,7 +148,7 @@ export class Game {
   dispose() {
     this.disposed = true; cancelAnimationFrame(this.raf);
     engineSound(false);
-    window.removeEventListener("resize", this._onResize);
+    window.removeEventListener("resize", this._onResize); this._ro?.disconnect();
     if (this.renderer) {
       this.scene.traverse(o => { if (o.geometry) o.geometry.dispose(); });
       this.envRT && this.envRT.dispose(); this.skyTex && this.skyTex.dispose();
@@ -243,25 +275,49 @@ export class Game {
       b.position.set(sx * dims.x * 0.40, dims.y * 0.43, sz * dims.z * 0.487); o.add(b); sig.push({ sx, m: b.material, b });
     }
     if (!dims.z || dims.z < 6) { this.salon = makeSalon(o.userData.paint); this.salon.group.visible = false; o.add(this.salon.group); }
-    const p = { obj: o, x: this.laneX(0), z: 0, v: (this.L.startSpeed || 0) / KMH, lane: 0, len: dims.z, wid: dims.x, dir: "N", sig, yaw: 0, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, player: true, signalUsed: 0, laneTimer: 0 };
+    const front = o.userData.wheels.filter(w => { let z = 0; for (let q = w; q && q !== o; q = q.parent) z += q.position.z; return z < 0; });
+    front.forEach(w => { w.rotation.order = "YXZ"; });
+    const p = { front, vx: 0, rul: 0, obj: o, x: this.laneX(0), z: 0, v: (this.L.startSpeed || 0) / KMH, lane: 0, len: dims.z, wid: dims.x, dir: "N", sig, yaw: 0, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, player: true, signalUsed: 0, laneTimer: 0 };
     return p;
   }
 
   setKey(k, v) { this.keys[k] = v ? 1 : 0; }
-  steer(dir) {
-    if (this.state !== "drive" || this.auto) return;
-    const p = this.player;
-    const nl = clamp(p.lane + dir, -this.nL, this.nL - 1);
-    if (nl === p.lane) return;
-    if (p.v < 0.5) { this.msg("Joyidan qoʻzgʻalmay turib qator oʻzgartirib boʻlmaydi", "info", 2); return; }
+  /* Rul: tugma bosib turilganda mashina ravon buriladi (dir: -1 chapga, 1 oʻngga, 0 qoʻyib yuborildi) */
+  steer(dir) { this.rul = dir; }
+  /* Mashina markazi boʻlak chizigʻini kesganda: ishora va chiziq qoidalari tekshiriladi */
+  crossLane(nl) {
+    const p = this.player, from = p.lane, dir = Math.sign(nl - from);
+    p.lane = nl; this._chg = true;
     const signaled = this.signal === dir || (this.t - p.signalUsed < 4 && p.lastSignal === dir);
-    if (!signaled && !this.demo) this.warn("noSignal");
-    const from = p.lane;
-    p.lane = nl;
+    if (!signaled) this.warn("noSignal");
     // markaz chizigʻini kesib oʻtish
     if ((from >= 0) !== (nl >= 0)) this.onCenterCross(from >= 0 && nl < 0);
     // bir xil yoʻnalishdagi boʻlaklar orasidagi uzluksiz chiziq
     if (this.L.laneSolid && from >= 0 && nl >= 0) this.addFine("oncomingFine", "marking");
+  }
+  /* Yon harakat: tezlik va rulga qarab silliq burilish. Avtopilotda mashina oʻz boʻlagi oʻrtasini ushlaydi */
+  sideways(dt) {
+    const p = this.player, free = this.state === "drive" && !this.auto && !this.demo, r = free ? this.rul || 0 : 0;
+    const max = Math.min(p.v * 0.34, 3.6);              // yon tezlik chegarasi, m/s
+    const mid = this.laneX(p.lane) - p.x;
+    let want = r * max;
+    if (r) this._idle = 0; else {
+      this._idle = (this._idle || 0) + dt;
+      if (!free) want = clamp(mid * 1.6, -max, max);
+      else if (this._idle > 0.5) want = clamp(mid * 0.7, -0.55, 0.55) * Math.min(1, p.v / 6); // rul qoʻyilsa, asta boʻlak oʻrtasiga
+    }
+    const edge = this.nL * W - p.wid / 2 - 0.12, room = want > 0 ? edge - p.x : edge + p.x;
+    if (want) want = Math.sign(want) * Math.min(Math.abs(want), Math.max(0, room) * 2.4); // yoʻl chetida yumshoq toʻxtaydi
+    p.vx = (p.vx || 0) + (want - (p.vx || 0)) * (1 - Math.exp(-dt * (r ? 4.2 : 5.5)));
+    if (Math.abs(p.vx) > max) p.vx = Math.sign(p.vx) * max;
+    p.x = clamp(p.x + p.vx * dt, -edge, edge);
+    p.yaw += (-Math.atan2(p.vx, Math.max(p.v, 1.5)) - p.yaw) * (1 - Math.exp(-dt * 9));
+    p.rul = (p.rul || 0) + ((r ? -r * 0.42 / (1 + p.v * 0.045) : p.yaw * 0.9) - (p.rul || 0)) * (1 - Math.exp(-dt * 8));
+    if (free) {
+      const at = clamp(Math.floor(p.x / W), -this.nL, this.nL - 1), line = W * Math.max(at, p.lane);
+      if (at !== p.lane && Math.abs(p.x - line) > 0.12) this.crossLane(p.lane + Math.sign(at - p.lane));
+    }
+    if (this._chg && this.signal && Math.abs(this.laneX(p.lane) - p.x) < 0.6 && Math.abs(p.vx) < 0.6) { this.signal = 0; this._chg = false; }
   }
   toggleSignal(dir) {
     if (this.state !== "drive" && this.state !== "ready") return;
@@ -505,24 +561,14 @@ export class Game {
     else if (this.state === "ready") { this.peds.forEach(p => p.ud.mixer.update(dt)); }
     this.updateCamera(Math.min(0.05, (now - (this.lastC || now)) / 1000)); this.lastC = now;
     this.render(Math.min(0.05, (now - (this.lastR || now)) / 1000)); this.lastR = now;
-    // sust qurilmada sifatni bosqichma-bosqich pasaytirish
-    if (document.hidden) { this._fn = 0; return; }
-    this._ft = (this._ft || 0) + Math.min(0.2, (now - (this._fp || now)) / 1000); this._fp = now;
-    if (++this._fn >= 60) {
-      const avg = this._ft / this._fn; this._fn = 0; this._ft = 0; this._q = this._q || 0;
-      if (avg > 1 / 34 && this.autoQ !== false && this._q < 5) {
-        const r = this.renderer, q = ++this._q, keep = (v) => { try { localStorage.setItem("yhq_sifat_a", v); } catch { /* xotira yopiq */ } };
-        if (q === 1) r.setPixelRatio(Math.min(1, window.devicePixelRatio));
-        else if (q === 2 && this.lv > 1) { this.lv = 1; this.post.lv = 1; keep(1); }
-        else if (q <= 3 && this.lv > 0) { this.lv = 0; this.post.dispose(); this.post = null; this._q = 3; keep(0); }
-        else if (q === 4) { r.setPixelRatio(0.75); this.peds.forEach(p => { if (p.ambient) p.obj.visible = false; }); }
-        else if (q === 5) { this.sun.castShadow = false; this.scene.fog.far = Math.min(this.scene.fog.far, 260); }
-        this.resize();
-      }
-    } else this._fn = this._fn || 1;
+    this.adapt(now);
   };
 
-  render(dt) { if (this.post) this.post.render(dt); else { this.renderer.setRenderTarget(null); this.renderer.render(this.scene, this.camera); } }
+  render(dt) {
+    const sm = this.renderer.shadowMap, n = this.shEvery || 1; this._sf = (this._sf || 0) + 1;
+    sm.autoUpdate = n < 2; if (n > 1 && (this._sf < 3 || this._sf % n === 0)) sm.needsUpdate = true;
+    if (this.post) this.post.render(dt); else { this.renderer.setRenderTarget(null); this.renderer.render(this.scene, this.camera); }
+  }
 
   update(dt) {
     this.t += dt;
@@ -544,14 +590,8 @@ export class Game {
       if (brk > 0.5 && p.v > 12 && !p._sk) { p._sk = true; sfx.brakes(); } if (brk < 0.1) p._sk = false;
       if (thr || p.v > 0.3) { if (!this.belt && this.L.belt && !this._beltWarned && p.v > 1) { this._beltWarned = true; this.msg("🔔 Kamar taqilmagan! (B)", "warn", 4); sfx.bell(); } }
       if (!this.belt && this.L.belt && p.v > 1) this.unbelted = true;
-      // yon harakat
-      const tx = this.laneX(p.lane);
-      const ls = clamp(p.v * 0.2, 0, 3.2);
-      const dx = clamp(tx - p.x, -ls * dt, ls * dt);
-      p.x += dx; p.yaw = THREE.MathUtils.lerp(p.yaw, -Math.atan2(dx / Math.max(dt, 1e-4), Math.max(p.v, 1)) , 0.15);
+      this.sideways(dt);
       p.z -= p.v * dt;
-      if (Math.abs(tx - p.x) < 0.05 && this.signal && Math.abs(dx) < 1e-4 && this._chg) { this.signal = 0; this._chg = false; }
-      if (Math.abs(dx) > 1e-4) this._chg = true;
       engineUpdate(p.v, thr);
     } else {
       p.x += p.cvx * dt; p.z += p.cvz * dt; p.obj.rotation.y += p.spin * dt;
@@ -559,10 +599,10 @@ export class Game {
       if (p.lift) { p.liftv = (p.liftv ?? p.lift) - 9.8 * dt; p.lifty = Math.max(0, (p.lifty || 0) + p.liftv * dt); p.obj.position.y = p.lifty; if (p.lifty > 0) p.obj.rotation.z += p.roll * dt; }
     }
     p.obj.position.x = p.x; p.obj.position.z = p.z;
-    if (!p.crashed) p.obj.rotation.y = p.yaw;
+    if (!p.crashed) { p.obj.rotation.y = p.yaw; p.obj.rotation.z = clamp((p.vx || 0) * p.v * 0.0004, -0.02, 0.02); p.front.forEach(w => { w.rotation.y = p.rul || 0; }); }
     p.wheels.forEach(w => { w.rotation.x -= p.v * dt / 0.33; });
     p.brakeMat.emissiveIntensity = p.braking ? 5 : dark ? 1.1 : 0.22;
-    if (this.salon) { const on = this.view === 2 && this.state !== "crash" && !p.crashed && !this.demo && this.state !== "decision"; this.salon.group.visible = on; p.obj.userData.pivot.visible = !on; p.obj.userData.beams?.forEach(b => { b.visible = !on; }); if (on !== this._in) { this._in = on; this.resize(); } if (on) this.salon.tick(p.v * KMH, this.limit, this.signal && Math.floor(this.t * 3) % 2 === 0 ? this.signal : 0, clamp(p.yaw * 5, -1.4, 1.4)); }
+    if (this.salon) { const on = this.view === 2 && this.state !== "crash" && !p.crashed && !this.demo && this.state !== "decision"; this.salon.group.visible = on; p.obj.userData.pivot.visible = !on; p.obj.userData.beams?.forEach(b => { b.visible = !on; }); if (on !== this._in) { this._in = on; this.resize(); } if (on) this.salon.tick(p.v * KMH, this.limit, this.signal && Math.floor(this.t * 3) % 2 === 0 ? this.signal : 0, clamp((p.rul || 0) * 4, -1.6, 1.6)); }
     const blink = Math.floor(this.t * 3) % 2 === 0;
     p.sig.forEach(s => { s.m.emissiveIntensity = this.signal && Math.sign(s.sx) === this.signal && blink ? 3 : 0; s.b.visible = s.m.emissiveIntensity > 0; });
     if (this.signal && blink !== this._blk) { this._blk = blink; if (blink) sfx.tick(); }
@@ -691,13 +731,19 @@ export class Game {
       const v = this.view || 0;
       if (v === 1) { pos = new THREE.Vector3(p.x, 26, p.z + 14); look = new THREE.Vector3(p.x, 0, p.z - 14); }
       else if (v === 2) { pos = new THREE.Vector3(p.x - 0.36, 1.19, p.z - 0.02); look = new THREE.Vector3(p.x - 0.36 - Math.sin(p.yaw) * 12, 0.62, p.z - 20); }
-      else { pos = new THREE.Vector3(p.x * 0.85, 2.75, p.z + 7.4); look = new THREE.Vector3(p.x * 0.88, 1.35, p.z - 14); }
+      else { pos = new THREE.Vector3(p.x * 0.85, 2.75, p.z + 7.4); look = new THREE.Vector3(p.x * 0.88 - Math.sin(p.yaw) * 5, 1.35, p.z - 14); }
     }
     const k = snap ? 1 : 1 - Math.pow(0.0015, dt);
     cam.position.lerp(pos, (this.view === 2 && this.state === "drive") ? 1 : k);
     if (this.shake > 0) cam.position.add(new THREE.Vector3((Math.random() - 0.5) * this.shake * 0.6, (Math.random() - 0.5) * this.shake * 0.6, 0));
     this._look = this._look ? this._look.lerp(look, (this.view === 2 && this.state === "drive") ? 1 : k) : look;
     cam.lookAt(this._look);
+  }
+
+  /* Oldindagi eng yaqin belgi: ekranda kattalashtirib koʻrsatiladi */
+  nearSign() {
+    let b = null, m = 90; for (const q of this.signs || []) { const d = this.player.z - q.z; if (d > 2 && d < m) { m = d; b = q; } }
+    return b && { id: b.id, type: b.type, o: b.o, dist: Math.round(m) };
   }
 
   hud(force) {
@@ -712,7 +758,7 @@ export class Game {
     this.hooks.onHud({
       speed: Math.round(p.v * KMH), limit: this.limit, d: Math.round(d), len: this.length, belt: this.belt, needBelt: !!this.L.belt,
       signal: this.signal, msgs: this.msgs.map(m => ({ t: m.t, kind: m.kind })), fines: this.fines.length, score: this.score, state: this.state,
-      next: next ? { t: next.hint, dist: Math.round(next.d - d) } : null, lead, flash: this.flash, lane: p.lane, auto: !!this.auto && !this.demo
+      next: next ? { t: next.hint, dist: Math.round(next.d - d) } : null, lead, flash: this.flash, sign: this.nearSign(), lane: p.lane, auto: !!this.auto && !this.demo
     });
   }
 }
@@ -735,8 +781,8 @@ function trafficLightHead(states = 3) {
 }
 function poleWith(h = 3) { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, h, 10), poleM()); p.position.y = h / 2; p.castShadow = true; return p; }
 
-function signPost(type, o = {}, h = 2.8, size = 1.05) {
-  const g = new THREE.Group();
+function signPost(type, o = {}, h = 3, size = MOBILE ? 1.5 : 1.3) {
+  const g = new THREE.Group(); g.userData.sign = { type, o };
   g.add(poleWith(h));
   const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshStandardMaterial({ map: signTexture(type, o), transparent: true, alphaTest: 0.3, roughness: 0.5, side: THREE.FrontSide }));
   m.position.set(0, h - size / 2 + 0.15, 0.1); g.add(m);
