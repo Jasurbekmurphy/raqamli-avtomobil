@@ -62,7 +62,7 @@ export default function Home() {
 
       <section className="mx-auto -mt-12 max-w-7xl px-4">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {[["105", "Mavzu", "#/mavzular"], ["24", "3D oʻyin-missiya", "#/missiyalar"], ["178", "Test savoli", "#/avtotest"], ["1 BHM", som(BHM), "#/jarimalar"]].map(([a, b, h]) => (
+          {[["105", "Mavzu", "#/mavzular"], ["24", "3D oʻyin-missiya", "#/missiyalar"], ["1550", "Avtotest savoli", "#/avtotest"], ["1 BHM", som(BHM), "#/jarimalar"]].map(([a, b, h]) => (
             <a key={b} href={h} className="card relative p-5 transition hover:-translate-y-0.5">
               <div className="font-display text-4xl font-extrabold text-acc">{a}</div>
               <div className="text-sm font-semibold text-fg2">{b}</div>

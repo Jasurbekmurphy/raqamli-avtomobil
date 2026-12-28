@@ -1,7 +1,9 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import Home from "./pages/Home.jsx";
-import { Missions, MissionPage, Avtotest, Rules, Fines, Taqvim } from "./pages/Pages.jsx";
+import { Missions, MissionPage, Rules, Page, Loading, Fines, Taqvim } from "./pages/Pages.jsx";
 import { Contents, TopicMenu, SectionPage, GlossaryAll } from "./pages/Resource.jsx";
+
+const Avto = lazy(() => import("./avto/Avto.jsx"));
 
 export function useHash() {
   const [h, setH] = useState(() => location.hash.replace(/^#\/?/, ""));
@@ -14,10 +16,10 @@ export function useHash() {
 }
 
 const MENU = [
+  ["Avtotest", "#/avtotest", /^avtotest$/],
   ["Fanlar", "../", /^fanlar$/],
   ["Mundarija", "#/mavzular", /^(mavzular|mavzu)$/],
   ["3D missiyalar", "#/missiyalar", /^(missiyalar|missiya)$/],
-  ["Avtotest", "#/avtotest", /^avtotest$/],
   ["Glossariy", "#/glossariy", /^glossariy$/],
   ["Yoʻl belgilari va YHQ", "#/qoidalar", /^qoidalar$/],
   ["Jarimalar", "#/jarimalar", /^jarimalar$/],
@@ -72,7 +74,7 @@ function Footer() {
         </div>
         <div>
           <div className="mb-2 font-bold text-fg">3D modellar</div>
-          <p>Avtomobillar, binolar, odamlar: Kenney (Car Kit, City Kit, Mini Characters, Nature Kit) va Quaternius — CC0 litsenziya.</p>
+          <p>Avtomobil, bino va daraxt modellari shu loyiha uchun Blenderda yasalgan. Odamlar tanasi MakeHuman (CC0) asosida.</p>
           <a href="../" className="mt-2 inline-block hover:text-acc">← Barcha fanlar</a>
         </div>
       </div>
@@ -92,7 +94,7 @@ export default function App() {
   else if (head === "glossariy") page = <GlossaryAll />;
   else if (head === "missiyalar") page = <Missions />;
   else if (head === "missiya") page = <MissionPage id={+a || 1} />;
-  else if (head === "avtotest") page = <Avtotest />;
+  else if (head === "avtotest") page = <Avto route={route} />;
   else if (head === "qoidalar") page = <Rules />;
   else if (head === "jarimalar") page = <Fines />;
   else if (head === "taqvim") page = <Taqvim />;
@@ -101,7 +103,7 @@ export default function App() {
     <>
       <div className="asphalt-bg" />
       <Nav route={route} dark={dark} setDark={setDark} />
-      <div className="min-h-screen">{page}</div>
+      <div className="min-h-screen"><Suspense fallback={<Page><Loading /></Page>}>{page}</Suspense></div>
       <Footer />
     </>
   );

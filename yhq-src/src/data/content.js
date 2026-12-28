@@ -10,11 +10,6 @@ export async function loadLesson(n) {
   if (!cache[n]) cache[n] = fetch(`${import.meta.env.BASE_URL}data/m${String(n).padStart(2, "0")}.json`).then(r => r.json());
   return cache[n];
 }
-export async function loadAllTests() {
-  const all = await Promise.all(TOPICS.map(t => loadLesson(t.n)));
-  return all.flatMap(l => l.tests.filter(q => q.a != null).map(q => ({ ...q, n: l.n })));
-}
-
 export const LEX_YHQ = "https://lex.uz/docs/-5953883";
 
 // YHQ (VM 2022-yil 12-apreldagi 172-son qarori, 1-ilova) boblari

@@ -1,9 +1,8 @@
-import { useEffect, useMemo, useState } from "react";
-import { TOPICS, TAQVIM, READY, loadLesson, loadAllTests, YHQ_CHAPTERS, LEX_YHQ } from "../data/content.js";
+import { lazy, Suspense, useEffect, useState } from "react";
+import { TOPICS, TAQVIM, READY, loadLesson, YHQ_CHAPTERS, LEX_YHQ } from "../data/content.js";
 import { LEVELS, levelById } from "../game/levels.js";
 import GameView, { progress } from "../game/GameView.jsx";
 import { FINES, BHM, BHM_DATE, som, DISCOUNT, POINTS } from "../data/fines.js";
-import { signDataURL, SIGN_NAMES, SIGN_GROUP } from "../game/textures.js";
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -141,63 +140,6 @@ export function Quiz({ qs, title, exam }) {
   );
 }
 
-export function Avtotest() {
-  const [bank, setBank] = useState(null);
-  const [run, setRun] = useState(0);
-  const [mode, setMode] = useState(null);
-  const [t0, setT0] = useState(0);
-  const [now, setNow] = useState(Date.now());
-  const [ans, setAns] = useState({});
-  const [done, setDone] = useState(false);
-  useEffect(() => { loadAllTests().then(setBank); }, []);
-  const qs = useMemo(() => {
-    if (!bank || !mode) return [];
-    const a = [...bank].sort(() => Math.random() - 0.5);
-    return mode === "exam" ? a.slice(0, 20) : a;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [bank, run, mode]);
-  useEffect(() => { if (mode !== "exam" || done) return; const i = setInterval(() => setNow(Date.now()), 500); return () => clearInterval(i); }, [mode, done]);
-  const left = Math.max(0, 25 * 60 - Math.floor((now - t0) / 1000));
-  const wrong = qs.filter((q, i) => ans[i] != null && ans[i] !== q.a).length;
-  useEffect(() => { if (mode === "exam" && !done && (left === 0 || wrong > 2 || (qs.length && Object.keys(ans).length === qs.length))) setDone(true); }, [left, wrong, ans, qs.length, mode, done]);
-  const start = m => { setMode(m); setRun(r => r + 1); setAns({}); setDone(false); setT0(Date.now()); setNow(Date.now()); };
-
-  if (!bank) return <Page><Title kicker="Avtotest">Avtotest</Title><Loading /></Page>;
-  if (!mode) return (
-    <Page>
-      <Title kicker={`${bank.length} ta savol · 24 mavzu`} sub="Savollar 24 ta mavzuning nazorat testlaridan olingan. Imtihon rejimi: 20 ta tasodifiy savol, 25 daqiqa, 2 tadan ortiq xato — imtihondan oʻtmadingiz.">Avtotest</Title>
-      <div className="grid gap-4 md:grid-cols-2">
-        <button onClick={() => start("exam")} className="card p-6 text-left transition hover:-translate-y-0.5"><div className="text-3xl">⏱</div><div className="mt-2 text-xl font-bold">Imtihon rejimi</div><div className="text-sm text-fg3">20 savol · 25 daqiqa · 2 ta xatogacha</div></button>
-        <button onClick={() => start("train")} className="card p-6 text-left transition hover:-translate-y-0.5"><div className="text-3xl">📚</div><div className="mt-2 text-xl font-bold">Mashq rejimi</div><div className="text-sm text-fg3">Barcha {bank.length} savol, javob darhol koʻrsatiladi</div></button>
-      </div>
-    </Page>
-  );
-  if (mode === "train") return <Page><Title kicker="Mashq rejimi">Avtotest</Title><button className="btn-ghost mb-4" onClick={() => setMode(null)}>← Rejim tanlash</button><Quiz key={run} qs={qs} /></Page>;
-  const passed = done && wrong <= 2 && Object.keys(ans).length === qs.length;
-  return (
-    <Page>
-      <div className="sticky top-16 z-20 mb-4 flex items-center gap-3 rounded-2xl border border-line bg-bg/90 p-3 backdrop-blur">
-        <div className="font-display text-2xl font-extrabold">⏱ {String(Math.floor(left / 60)).padStart(2, "0")}:{String(left % 60).padStart(2, "0")}</div>
-        <div className="text-sm">Javob: <b>{Object.keys(ans).length}/20</b></div>
-        <div className="text-sm">Xato: <b className={wrong > 2 ? "text-red-500" : ""}>{wrong}</b> / 2</div>
-        <button className="btn-ghost ml-auto !py-1.5" onClick={() => setMode(null)}>Chiqish</button>
-      </div>
-      {done && <div className={`card mb-4 p-5 ${passed ? "border-green-500" : "border-red-500"}`}><div className="text-2xl font-extrabold">{passed ? "✅ Imtihondan oʻtdingiz!" : "❌ Imtihondan oʻtmadingiz"}</div><div className="text-fg2">Toʻgʻri javoblar: {qs.filter((q, i) => ans[i] === q.a).length} / 20. Xatolar: {wrong}.</div><button className="btn-main mt-3" onClick={() => start("exam")}>Yangi bilet</button></div>}
-      <div className="space-y-3">
-        {qs.map((q, i) => (
-          <div key={i} className="card p-4">
-            <div className="mb-2 font-bold"><span className="mr-2 text-fg3">{i + 1}.</span>{q.q} <span className="text-xs font-normal text-fg3">({q.n}-mavzu)</span></div>
-            <div className="grid gap-1.5">{q.o.map((o, j) => {
-              const has = ans[i] != null; const cls = has ? (j === q.a ? "border-green-500 bg-green-500/10" : ans[i] === j ? "border-red-500 bg-red-500/10" : "border-line opacity-70") : "border-line hover:border-acc";
-              return <button key={j} disabled={has || done} onClick={() => setAns(a => ({ ...a, [i]: j }))} className={`rounded-xl border px-3 py-2 text-left ${cls}`}><b className="mr-2 text-acc">{"ABCD"[j]})</b>{o}</button>;
-            })}</div>
-          </div>
-        ))}
-      </div>
-    </Page>
-  );
-}
-
 /* ========== Missiyalar ========== */
 export function Missions() {
   const pr = progress.get();
@@ -239,25 +181,14 @@ export function MissionPage({ id }) {
 }
 
 /* ========== Qoidalar va belgilar ========== */
-const SIGN_LIST = [["stop"], ["yield"], ["main"], ["children"], ["pedestrians"], ["slippery"], ["railBarrier"], ["railNoBarrier"], ["roadworks"], ["crossbuck"], ["noEntry"], ["noOvertake"], ["noOvertakeEnd"], ["speed", { n: 40 }], ["speedEnd", { n: 40 }], ["noStopping"], ["noParking"], ["straight"], ["crosswalk"], ["oneWay"], ["busLane"], ["residential"], ["camera"], ["fuel"], ["service"]];
-const GROUPS = ["Ogohlantiruvchi", "Imtiyoz", "Taqiqlovchi", "Buyuruvchi", "Axborot-koʻrsatkich", "Servis"];
+const SignCatalog = lazy(() => import("../avto/Avto.jsx").then(m => ({ default: m.SignCatalog })));
 
 export function Rules() {
-  const [g, setG] = useState("Barchasi");
   return (
     <Page wide>
       <Title kicker="VM 2022-yil 12-apreldagi 172-son qarori" sub="Yoʻl harakati qoidalari 29 bob va ilovalardan iborat: yoʻl belgilari, yoʻl chiziqlari, transportdan foydalanish taqiqlanadigan holatlar. Toʻliq rasmiy matn — lex.uz.">Yoʻl harakati qoidalari</Title>
       <h2 className="mb-3 text-2xl font-extrabold uppercase">Yoʻl belgilari</h2>
-      <div className="mb-4 flex flex-wrap gap-2">{["Barchasi", ...GROUPS].map(x => <button key={x} onClick={() => setG(x)} className={`tab ${g === x ? "on" : ""}`}>{x}</button>)}</div>
-      <div className="mb-12 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-        {SIGN_LIST.filter(([s]) => g === "Barchasi" || SIGN_GROUP[s] === g).map(([s, o]) => (
-          <div key={s} className="card flex flex-col items-center p-4 text-center">
-            <img src={signDataURL(s, o || {})} className="mb-2 h-20 w-20" alt={SIGN_NAMES[s]} />
-            <div className="text-sm font-bold leading-tight">{SIGN_NAMES[s]}</div>
-            <div className="mt-1 text-xs text-acc">{SIGN_GROUP[s]}</div>
-          </div>
-        ))}
-      </div>
+      <div className="mb-12"><Suspense fallback={<Loading />}><SignCatalog bare /></Suspense></div>
       <h2 className="mb-3 text-2xl font-extrabold uppercase">YHQ boblari</h2>
       <div className="grid gap-2 md:grid-cols-2">
         {YHQ_CHAPTERS.map(([t, d], i) => (
