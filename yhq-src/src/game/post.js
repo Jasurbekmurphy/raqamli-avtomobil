@@ -67,6 +67,10 @@ const UP = /* glsl */`precision highp float; varying vec2 vUv; uniform sampler2D
 void main(){ vec3 s = vec3(0.); for (int i = 0; i < 8; i++) { float a = float(i) * .7854; s += texture2D(tC, vUv + vec2(cos(a), sin(a)) * uTx * 1.5).rgb; } gl_FragColor = vec4(s / 8. * .85 + texture2D(tB, vUv).rgb, 1.); }`;
 
 export const AGX = THREE.ShaderChunk.tonemapping_pars_fragment.match(/const mat3 LINEAR_REC2020_TO_LINEAR_SRGB[\s\S]*?vec3 AgXToneMapping[\s\S]*?\n\s*return color;\s*\}/)[0].replace("toneMappingExposure", "uExp");
+/* Kadr ishlovi oʻchiq (past sifat) boʻlganda ham rang va kontrast bir xil koʻrinsin */
+THREE.ShaderChunk.tonemapping_pars_fragment = THREE.ShaderChunk.tonemapping_pars_fragment.replace("vec3 CustomToneMapping( vec3 color ) { return color; }", `vec3 CustomToneMapping( vec3 color ) {
+  vec3 c = pow(AgXToneMapping(color), vec3(1. / 2.2)); c = mix(c, c * c * (3. - 2. * c), .52); float y = dot(c, vec3(.2126, .7152, .0722)); c = mix(vec3(y), c, 1.26);
+  c *= mix(vec3(.93, .985, 1.07), vec3(1.022, 1., .965), smoothstep(.08, .8, y)); return pow(clamp(c, 0., 1.), vec3(2.2)); }`);
 const FINAL = COMMON + /* glsl */`
 uniform sampler2D tC, tAO, tS, tBl; uniform mat4 uPrev; uniform float uExp, uAO, uSSR, uBloom, uMB, uVig, uFlash; uniform vec3 uCar, uCarS, uSh, uHi; uniform vec2 uCarR; uniform float uSat, uCon;
 ${AGX}
@@ -76,6 +80,8 @@ void main(){
   vec3 c = shade(vUv);
   if (uMB > 0.) { float d = texture2D(tDepth, vUv).x; vec3 P = wpos(vUv, d); if (!inCar(P) && lin(d) > 1.6) { vec4 q = uPrev * vec4(P, 1.); vec2 v = (vUv - (q.xy / q.w * .5 + .5)) * uMB; float l = length(v); v *= min(1., .035 / max(l, 1e-5));
     if (l > .0008) { float w = 1., j = ign(gl_FragCoord.xy) - .5; for (int i = 1; i <= 7; i++) { vec2 u = vUv + v * ((float(i) + j) / 7. - .5); if (u.x < 0. || u.x > 1. || u.y < 0. || u.y > 1.) continue; float e = texture2D(tDepth, u).x; if (inCar(wpos(u, e))) continue; c += shade(u); w += 1.; } c /= w; } } }
+  { vec2 e = 1. / uRes; vec3 a = texture2D(tC, vUv + vec2(e.x, 0.)).rgb, b = texture2D(tC, vUv - vec2(e.x, 0.)).rgb, f = texture2D(tC, vUv + vec2(0., e.y)).rgb, h = texture2D(tC, vUv - vec2(0., e.y)).rgb; const vec3 L = vec3(.2126, .7152, .0722);
+    float o = sqrt(dot(min(texture2D(tC, vUv).rgb, vec3(8.)), L)), m = .25 * (sqrt(dot(min(a, vec3(8.)), L)) + sqrt(dot(min(b, vec3(8.)), L)) + sqrt(dot(min(f, vec3(8.)), L)) + sqrt(dot(min(h, vec3(8.)), L))); c *= clamp(1. + 1.1 * (o - m) / (m + .08), .75, 1.3); } // tiniqlik
   if (uBloom > 0.) c += texture2D(tBl, vUv).rgb * uBloom;
   c = AgXToneMapping(c);
   // AgX "oʻrta-yuqori kontrast" koʻrinishi, soyalar sovuq, yorugʻ joylar iliq
