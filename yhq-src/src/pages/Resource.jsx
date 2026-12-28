@@ -293,12 +293,14 @@ function Video({ T }) {
   const v = T.video || {};
   const [miss, setMiss] = useState(false);
   const file = v.file || `rtr/video/KM17_${pad(T.n)}_video.mp4`;
+  const yt = window.YTV?.[`KM17_${pad(T.n)}`];
   const lv = levelById(T.n);
   return (
     <div className="space-y-6">
       <div className="card p-5 sm:p-8">
         <h2 className="mb-4 text-xl font-bold">{T.n}-mavzu videodarsi</h2>
-        {miss ? <div className="rounded-2xl border-2 border-dashed border-line p-8 text-center text-fg3">Videodars tayyorlanmoqda. Hozircha <a className="text-acc underline" href={`#/mavzu/${T.n}/taqdimot`}>taqdimot</a>{lv && <> va <a className="text-acc underline" href={`#/mavzu/${T.n}/missiya`}>3D missiya</a></>}dan foydalaning.</div>
+        {yt ? <iframe src={`https://www.youtube-nocookie.com/embed/${yt}?rel=0&hl=uz`} title={`${T.n}-mavzu videodarsi`} allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" className="aspect-video w-full rounded-2xl bg-black" />
+          : miss ? <div className="rounded-2xl border-2 border-dashed border-line p-8 text-center text-fg3">Videodars tayyorlanmoqda. Hozircha <a className="text-acc underline" href={`#/mavzu/${T.n}/taqdimot`}>taqdimot</a>{lv && <> va <a className="text-acc underline" href={`#/mavzu/${T.n}/missiya`}>3D missiya</a></>}dan foydalaning.</div>
           : <video controls preload="metadata" src={BASE + file} onError={() => setMiss(true)} className="w-full rounded-2xl bg-black">
               <track kind="subtitles" srcLang="uz" label="Oʻzbekcha" src={(BASE + file).replace(/mp4$/, "vtt")} />
             </video>}
