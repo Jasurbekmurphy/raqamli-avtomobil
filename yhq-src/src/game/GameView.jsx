@@ -40,7 +40,7 @@ function Pedal({ label, onDown, onUp, cls }) {
 }
 
 export default function GameView({ level, onExit, onNext, lessonHref }) {
-  const cv = useRef(null), game = useRef(null), wrap = useRef(null);
+  const cv = useRef(null), game = useRef(null), wrap = useRef(null), rulKeys = useRef(new Set());
   const [load, setLoad] = useState(0);
   const [phase, setPhase] = useState("loading"); // loading | brief | play | end
   const [hud, setHud] = useState(null);
@@ -74,21 +74,26 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
 
   // klaviatura
   useEffect(() => {
-    const map = { ArrowUp: "gas", KeyW: "gas", ArrowDown: "brake", KeyS: "brake", Space: "brake" };
+    const map = { KeyW: "gas", KeyS: "brake", Space: "brake" };
+    const rul = { KeyA: -1, KeyD: 1 }, sig = { ArrowLeft: -1, ArrowRight: 1, KeyQ: -1, KeyE: 1 }, held = rulKeys.current;
     const down = e => {
       const g = game.current; if (!g) return;
       if (map[e.code]) { g.setKey(map[e.code], 1); e.preventDefault(); }
-      else if (e.code === "ArrowLeft" || e.code === "KeyA") { g.steer(-1); e.preventDefault(); }
-      else if (e.code === "ArrowRight" || e.code === "KeyD") { g.steer(1); e.preventDefault(); }
-      else if (e.code === "KeyQ") g.toggleSignal(-1);
-      else if (e.code === "KeyE") g.toggleSignal(1);
+      else if (rul[e.code]) { held.add(e.code); g.steer(rul[e.code]); e.preventDefault(); }
+      else if (sig[e.code]) { if (!e.repeat) g.toggleSignal(sig[e.code]); e.preventDefault(); }
+      else if (e.code === "ArrowUp" || e.code === "ArrowDown") e.preventDefault(); // sahifa surilib ketmasin
       else if (e.code === "KeyB") g.toggleBelt();
       else if (e.code === "KeyC") g.view = ((g.view || 0) + 1) % 3;
       else if (e.code === "Enter" && phase === "brief") begin();
     };
-    const up = e => { const g = game.current; if (g && map[e.code]) g.setKey(map[e.code], 0); };
-    window.addEventListener("keydown", down); window.addEventListener("keyup", up);
-    return () => { window.removeEventListener("keydown", down); window.removeEventListener("keyup", up); };
+    const up = e => {
+      const g = game.current; if (!g) return;
+      if (map[e.code]) g.setKey(map[e.code], 0);
+      else if (held.delete(e.code)) { const k = [...held].pop(); g.steer(k ? rul[k] : 0); }
+    };
+    const blur = () => { held.clear(); const g = game.current; if (g) { g.steer(0); g.setKey("gas", 0); g.setKey("brake", 0); } };
+    window.addEventListener("keydown", down); window.addEventListener("keyup", up); window.addEventListener("blur", blur);
+    return () => { window.removeEventListener("blur", blur); window.removeEventListener("keydown", down); window.removeEventListener("keyup", up); };
   });
 
   const begin = useCallback((miss) => {
@@ -150,8 +155,8 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
               </div>
             )}
             <div className="mb-4 grid grid-cols-2 gap-2 text-xs text-white/70 sm:grid-cols-4">
-              <div className="kbd-box"><b>↑ / W</b>Gaz</div><div className="kbd-box"><b>↓ / S</b>Tormoz</div>
-              <div className="kbd-box"><b>← →</b>Qator</div><div className="kbd-box"><b>Q / E</b>Burilish chirogʻi</div>
+              <div className="kbd-box"><b>W</b>Gaz</div><div className="kbd-box"><b>S</b>Tormoz</div>
+              <div className="kbd-box"><b>A / D</b>Rul (bosib turing)</div><div className="kbd-box"><b>← / →</b>Burilish chirogʻi</div>
               {level.world.belt && <div className="kbd-box"><b>B</b>Kamar</div>}<div className="kbd-box"><b>C</b>Kamera</div>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -197,14 +202,14 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
           </div>
           {/* boshqaruv tugmalari */}
           <div className="absolute bottom-5 left-3 flex gap-2">
-            <Pedal label="◀" cls="h-16 w-16 bg-white/15 backdrop-blur" onDown={() => game.current.steer(-1)} onUp={() => { }} />
-            <Pedal label="▶" cls="h-16 w-16 bg-white/15 backdrop-blur" onDown={() => game.current.steer(1)} onUp={() => { }} />
+            <Pedal label="◀" cls="h-16 w-16 bg-white/15 backdrop-blur" onDown={() => game.current.steer(-1)} onUp={() => game.current.steer(0)} />
+            <Pedal label="▶" cls="h-16 w-16 bg-white/15 backdrop-blur" onDown={() => game.current.steer(1)} onUp={() => game.current.steer(0)} />
           </div>
           <div className="absolute bottom-5 right-3 flex items-end gap-2">
             <div className="flex flex-col gap-2">
               <div className="flex gap-1">
-                <button className="hud-btn" onClick={() => game.current.toggleSignal(-1)} title="Chap burilish chirogʻi (Q)">⇦</button>
-                <button className="hud-btn" onClick={() => game.current.toggleSignal(1)} title="Oʻng burilish chirogʻi (E)">⇨</button>
+                <button className="hud-btn" onClick={() => game.current.toggleSignal(-1)} title="Chap burilish chirogʻi (←)">⇦</button>
+                <button className="hud-btn" onClick={() => game.current.toggleSignal(1)} title="Oʻng burilish chirogʻi (→)">⇨</button>
               </div>
               <div className="flex gap-1">
                 {hud.needBelt && <button className="hud-btn" onClick={() => game.current.toggleBelt()} title="Kamar (B)">🔒</button>}

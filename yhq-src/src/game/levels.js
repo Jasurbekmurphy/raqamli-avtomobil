@@ -165,7 +165,7 @@ const LEVELS1 = [
   {
     id: 17, name: "Chiziqlarni oʻqing", tag: "17-mavzu · Yoʻl chiziqlari",
     brief: "Oldinda sekin yuk mashinasi. Uzlukli chiziqda va qarshi tomon boʻsh boʻlganda quvib oʻtish mumkin. Uzluksiz chiziqni kesib oʻtish — qarshi oqimga chiqish!",
-    goals: ["Yuk mashinasini faqat uzlukli chiziqda quvib oʻtish", "Burilish chirogʻini yoqish (Q/E)"],
+    goals: ["Yuk mashinasini faqat uzlukli chiziqda quvib oʻtish", "Burilish chirogʻini yoqish (← →)"],
     world: { length: 620, belt: true, seed: 61, center: [{ from: 120, to: 330, type: "solid" }], features: [ON(0, 620, 5), { type: "truck", start: 45, v: 8 }] }
   },
   {

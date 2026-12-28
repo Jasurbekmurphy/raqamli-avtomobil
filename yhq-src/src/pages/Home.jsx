@@ -54,7 +54,7 @@ export default function Home() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#/missiya/1" className="btn-main">▶ Birinchi missiya</a>
               <a href="#/mavzular" className="btn-ghost !border-white/25 !bg-white/10 !text-white">Mavzular</a>
-              <a href="#/avtotest" className="btn-ghost !border-white/25 !bg-white/10 !text-white">Avtotest</a>
+              <a href="#/testlar" className="btn-ghost !border-white/25 !bg-white/10 !text-white">Testlar</a>
             </div>
           </div>
         </div>
@@ -62,7 +62,7 @@ export default function Home() {
 
       <section className="mx-auto -mt-12 max-w-7xl px-4">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {[["105", "Mavzu", "#/mavzular"], ["105", "3D amaliy topshiriq", "#/missiyalar"], ["1383", "Avtotest savoli", "#/avtotest"], ["1 BHM", som(BHM), "#/jarimalar"]].map(([a, b, h]) => (
+          {[["105", "Mavzu", "#/mavzular"], ["105", "3D amaliy topshiriq", "#/missiyalar"], ["2602", "Test savoli", "#/testlar"], ["1 BHM", som(BHM), "#/jarimalar"]].map(([a, b, h]) => (
             <a key={b} href={h} className="card relative p-5 transition hover:-translate-y-0.5">
               <div className="font-display text-4xl font-extrabold text-acc">{a}</div>
               <div className="text-sm font-semibold text-fg2">{b}</div>
@@ -74,7 +74,7 @@ export default function Home() {
       <section className="mx-auto max-w-7xl px-4 py-20">
         <span className="lane-stripe" />
         <h2 className="mb-2 text-4xl font-extrabold uppercase">Xato — oqibat — tushuncha</h2>
-        <p className="mb-8 max-w-2xl text-fg2">Avtotestdagi kabi: notoʻgʻri harakat qilsangiz, sahna toʻxtaydi va nima boʻlganini, qaysi qoida buzilganini va 2026-yilgi jarima miqdorini koʻrsatadi.</p>
+        <p className="mb-8 max-w-2xl text-fg2">Notoʻgʻri harakat qilsangiz, sahna toʻxtaydi va nima boʻlganini, qaysi qoida buzilganini va 2026-yilgi jarima miqdorini koʻrsatadi.</p>
         <div className="grid gap-4 md:grid-cols-3">
           {[
             ["🚦", "Qizil chiroqqa oʻtdingiz", "Koʻndalang yoʻldan kelgan avtomobil yon tomondan uradi. Jarima: 2 BHM."],
