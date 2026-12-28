@@ -1,4 +1,4 @@
-96.1 | shahar uy=orta r=7 | salon 1.75 -14.5 0 58 R toqsariq | y 8 -130,0 130,0 ; y 8 0,-130 0,0 ; car bortli -9.5 1.9 90 havorang ; b 5.7.1+2.4 5.9 -7 0 k1.2 ; dr -9 9 ; dr -4 9 ; dr 1 9.4 ; dr 6 9 ; dr 11 9.4
+96.1 | shahar uy=orta r=7 | salon 1.75 -14.5 0 58 R toqsariq | y 8 -130,0 130,0 ; y 8 0,-130 0,0 ; car bortli -9.5 1.9 90 havorang ; b 5.7.1+2.4 5.9 -7 0 k1.2 ; dr chinor -9 9 ; dr tut -4 9 ; dr chinor 1 9.4 ; dr tut 6 9 ; dr chinor 11 9.4
 96.2 | shahar uy=orta | salon 4.4 -16 0 58 toqsariq | y 18 0,-130 0,150 m=e/5.4d/-5.4d ; y 10 -130,0 130,0 ; or 2.4 0,-130 0,-8 ; or 2.4 0,8 0,130 ; izlar -130,1.4 130,1.4 ; izlar -130,-1.4 130,-1.4 ; car tramvay 15 1.4 270 qizil hl
 96.3 | shahar uy=orta | salon 1.75 -13 0 58 H L kok | chor 8 8 ; arr w 1.9,-8.4 1.7,-3 -0.6,-1.9 -9,-1.9 ; arr w 2.3,-8.4 2.3,-0.6 0,1.9 -9.6,1.9 ; tx А -7 -3.9 0.4 1.1 ; tx Б -6 3.6 0.5 1.1
 96.4 | shahar uy=baland | salon 1.75 -18 0 54 H binafsha | y 14 0,-130 0,150 ; y 10 -130,8 130,8 ; z 0 1 14 0 3.4 ; b 4.1.6 8 -2 0 k1.3

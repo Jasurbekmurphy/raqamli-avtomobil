@@ -305,7 +305,8 @@ def run(line,out):
         if a[0]=="or": ISL.append(Polygon([xy(q) for q in a[1:]]).buffer(.6).buffer(-.6) if len(a)>4 else LineString([xy(q) for q in a[2:]]).buffer(float(a[1])/2))
         if a[0]=="ork": ISL.append(Point(float(a[1]),float(a[2])).buffer(float(a[3]),32))
         if a[0]=="halqa": ls=Point(float(a[1]),float(a[2])).buffer(float(a[3]),48).exterior; ROAD.append((LineString(ls.coords),float(a[4]),dict(m=a[5][2:] if len(a)>5 else "-",dirt=False)))
-        if a[0]=="may": ROAD.append((None,Polygon([xy(q) for q in a[1:]]),dict(m="-",dirt=False)))
+        if a[0]=="may" and "," not in a[1]: ROAD.append((None,LineString([xy(q) for q in a[2:]]).buffer(float(a[1])/2,cap_style="flat"),dict(m="-",dirt=False)))
+        elif a[0]=="may": ROAD.append((None,Polygon([xy(q) for q in a[1:]]),dict(m="-",dirt=False)))
     rp=[(r[0].buffer(r[1]/2,cap_style="flat") if r[0] is not None else r[1]) for r in ROAD]; rad=float(opt.get("r",6)); U=unary_union([p for p,r in zip(rp,ROAD) if not r[2]["dirt"]] or [Polygon()]); UD=unary_union([p for p,r in zip(rp,ROAD) if r[2]["dirt"]] or [Polygon()]); far=box(-140,-140,140,140); ALLR=unary_union([U,UD]).buffer(rad).buffer(-rad); U0=U
     if UD.is_empty: U=ALLR
     else:
@@ -355,6 +356,7 @@ def run(line,out):
         if a[0]=="z":   # z x y yo'l_eni  yurish_yo'nalishi(yo'l) uzunlik
             x,y,w,h=map(float,a[1:5]); ln=float(a[5]) if len(a)>5 else 4; s=-w/2+.35
             while s<w/2-.3: c=box(s,-ln/2,s+.45,ln/2); MK.append(aff.translate(aff.rotate(c,-h,origin=(0,0)),x,y)); s+=.95
+        if a[0]=="st" and len(a)==5: a[1:]=[a[1]+","+a[2],a[3]+","+a[4]]
         if a[0]=="st": p,q=xy(a[1]),xy(a[2]); MK.append(LineString([p,q]).buffer(.2,cap_style="flat"))
         if a[0]=="ch": mark(LineString(smooth([xy(q) for q in a[2:]])) if a[1]!="D" else LineString(smooth([xy(q) for q in a[2:]])).offset_curve(.13),a[1] if a[1]!="D" else "s"); a[1]=="D" and mark(LineString(smooth([xy(q) for q in a[2:]])).offset_curve(-.13),"s")
         if a[0]=="shtr":  # orol shtrixi
@@ -434,16 +436,20 @@ def run(line,out):
             for (p0,p1,w,mt) in ((P[0],P[1],.055,newmat("yeng",(.9,.9,.92),.8)),(P[1],P[2],.048,newmat("yeng",(.9,.9,.92),.8)),(P[2],P[2]+(P[2]-P[1]).normalized()*.17,.05,newmat("teri",(.62,.38,.25),.6))):
                 d=p1-p0; bpy.ops.mesh.primitive_cylinder_add(radius=w,depth=d.length+.05,vertices=14,location=(p0+p1)/2); o=bpy.context.object; o.rotation_mode="QUATERNION"; o.rotation_quaternion=d.to_track_quat("Z","Y"); o.data.materials.append(mt); bpy.ops.object.shade_smooth()
         elif k=="reling":   # metall yo'l to'sig'i (qora chiziqli): reling x,y x,y ...
-            ls=LineString(smooth([xy(p) for p in q],10) if len(q)>2 else [xy(p) for p in q]); mt=newmat("relm",(.62,.64,.66),.38,.7); mk=newmat("relk",(.02,.02,.02),.5)
-            for (z0,z1,dd,mm) in ((.42,.56,.05,mt),(.56,.66,.02,mk),(.66,.80,.05,mt)):
+            ls=LineString(smooth([xy(p) for p in q],10) if len(q)>2 else [xy(p) for p in q]); rmt=newmat("relm",(.62,.64,.66),.38,.7); rmk=newmat("relk",(.02,.02,.02),.5)
+            for (z0,z1,dd,mm) in ((.42,.56,.05,rmt),(.56,.66,.02,rmk),(.66,.80,.05,rmt)):
                 N=max(2,int(ls.length/1.2)); vs=[];fs=[]
                 for i in range(N+1):
-                    px,py,h=along(ls,ls.length*i/N); n=d2(h+90)
-                    for (o1,zz) in ((-dd,z0),(dd,z0),(dd,z1),(-dd,z1)): vs.append((px+n.x*o1,py+n.y*o1,zz))
+                    px,py,h=along(ls,ls.length*i/N); nv=d2(h+90)
+                    for (o1,zz) in ((-dd,z0),(dd,z0),(dd,z1),(-dd,z1)): vs.append((px+nv.x*o1,py+nv.y*o1,zz))
                     if i: b0=(i-1)*4; fs+=[(b0+j,b0+(j+1)%4,b0+4+(j+1)%4,b0+4+j) for j in range(4)]
                 me=bpy.data.meshes.new("rel"); me.from_pydata(vs,[],fs); me.materials.append(mm); link(bpy.data.objects.new("rel",me))
             s0=0
-            while s0<ls.length: px,py,h=along(ls,s0); n=d2(h+90); cub("relu",(.07,.05,.8),(px+n.x*.1,py+n.y*.1,.4),mt); s0+=2.4
+            while s0<ls.length: px,py,h=along(ls,s0); nv=d2(h+90); cub("relu",(.07,.05,.8),(px+nv.x*.1,py+nv.y*.1,.4),rmt); s0+=2.4
+        elif k=="taxta":   # tomdagi yuk: taxta x y h eni
+            x,y,h,w0=map(float,q[:4]); wd=newmat("yogoch",(.45,.24,.09),.7); r=(0,0,math.radians(-h))
+            for i in range(3): cub("tx%d"%i,(w0,.5,.07),(x+d2(h).x*(-.62+i*.55),y+d2(h).y*(-.62+i*.55),1.66),wd,rot=r)
+            for i in (-.3,.4): cub("tr",(1.25,.05,.1),(x+d2(h).x*i,y+d2(h).y*i,1.57),newmat("relk",(.02,.02,.02),.5),rot=r)
         elif k=="shat":    # shatak arqoni + bayroqchalar: shat x,y x,y ; "shat q …" qattiq ulagich
             q=list(q); hd=q[0]=="q"; hd and q.pop(0); (x0,y0),(x1,y1)=xy(q[0]),xy(q[1]); LL=math.hypot(x1-x0,y1-y0); ux,uy=(x1-x0)/LL,(y1-y0)/LL; rm=newmat("arq",(.05,.05,.05) if not hd else (.85,.6,.02),.8); rd=newmat("bayq",(.8,.02,.02),.7); wh=newmat("bayo",(.9,.9,.9),.7); N=2 if hd else 10; w=.05 if hd else .025
             P=[(x0+(x1-x0)*i/N,y0+(y1-y0)*i/N,.55-(0 if hd else .16*math.sin(math.pi*i/N))) for i in range(N+1)]; V=[]; F=[]
@@ -472,8 +478,10 @@ def run(line,out):
                 ob+=[cub("us",(.35,.35,4.7),(sx,0,2.35),oq_,.02),cub("or",(1.2,3.6,.18),(sx,0,.09),oq_,.03)]
                 for sy in(-1.1,1.1): ob+=[cub("kl",(.75,.5,1.7),(sx,sy,1.0),kk_,.05),cub("kl2",(.77,.35,.4),(sx,sy,1.45),newmat("azs_o",(.03,.05,.06),.05),.01)]
             for o in ob: o.matrix_world=M@o.matrix_basis
-        elif k=="suv": x,y,a_,b_=map(float,q); flat("suv",box(x,y-b_/2,x+a_,y+b_/2).difference(ALLR),-.0,newmat("daryo",(.05,.16,.22),.08))
+        elif k=="suv": x,y,a_,b_=map(float,q) if "," not in q[0] else (xy(q[0])[0],xy(q[0])[1],xy(q[1])[0]-xy(q[0])[0],12); flat("suv",box(x,y-b_/2,x+a_,y+b_/2).difference(ALLR),-.0,newmat("daryo",(.05,.16,.22),.08))
         elif k=="devor": cub("devor",(float(q[2]),float(q[3]),float(q[4])),(float(q[0]),float(q[1]),float(q[4])/2),newmat("devor",(.5,.48,.44),.8),.02)
+        elif k=="quti":   # rangli quti: quti x y z(tagi) sx sy sz rang [yo'nalish]
+            c_=q[6]; cub("quti",(float(q[3]),float(q[4]),float(q[5])),(float(q[0]),float(q[1]),float(q[2])+float(q[5])/2),newmat("quti_"+c_,CAR[c_],.5),.02,rot=(0,0,-math.radians(float(q[7]))) if len(q)>7 else (0,0,0))
         elif k in("kopr","tunel"):   # kopr x y en uzunlik balandlik ; tunel — devorlari bilan
             x,y,w_,l_,h_=map(float,q[:5]); bm_=newmat("beton",(.42,.41,.39),.85); cub("kp",(w_+3,l_,.9),(x,y+(l_/2 if k=="tunel" else 0),h_+.45),bm_,.04)
             if k=="tunel":
@@ -483,6 +491,7 @@ def run(line,out):
             else:
                 for s in(-1,1): cub("pn",(w_+3,.18,.9),(x,y+s*l_/2,h_+1.2),bm_,.02)
         elif k=="uy": lib(L+"b_"+q[0]+".glb"); place(L+"b_"+q[0]+".glb",float(q[1]),float(q[2]),float(q[3]),.05)
+        elif k=="dr" and re.match(r"^-?[\d.]+$",q[0]): place(L+"d_"+RN.choice(["chinor","tut"])+".glb",float(q[0]),float(q[1]),RN.random()*360,.05,1)
         elif k=="dr": place(L+"d_"+q[0]+".glb",float(q[1]),float(q[2]),RN.random()*360,.05,float(q[3]) if len(q)>3 else 1)
         elif k=="ustun2": cyl("k",.09,.09,1,(float(q[0]),float(q[1]),.5),newmat("sv_oq",(.85,.85,.83),.5)); cyl("k",.092,.092,.2,(float(q[0]),float(q[1]),.75),newmat("c_black",(.012,.012,.013),.5))
         elif k=="panjara":
@@ -495,11 +504,11 @@ def run(line,out):
     cd=bpy.data.cameras.new("c"); co=link(bpy.data.objects.new("c",cd)); co.location=eye; co.rotation_euler=(tgt-eye).to_track_quat("-Z","Y").to_euler(); cd.sensor_fit="VERTICAL"; cd.angle=math.radians(kfov); cd.clip_start=.04; cd.clip_end=1500; sc.camera=co; bpy.context.view_layer.update()
     if drv: kabina(co,kfov,cm)
     for q in BT:   # bt kodlar x y z balandlik [burilish] : kameraga qaragan belgi taxtachasi
-        x,y,z,hh=map(float,q[1:5]); cs=q[0].split("+"); qq=co.rotation_euler.to_quaternion()@Quaternion((0,0,1),math.radians(float(q[5])) if len(q)>5 else 0); X0=-(len(cs)-1)/2*hh*1.08
+        q=list(q)+["1.3"]*(len(q)==4); x,y,z,hh=map(float,q[1:5]); z=max(z,hh*.75); cs=q[0].split("+"); qq=co.rotation_euler.to_quaternion()@Quaternion((0,0,1),math.radians(float(q[5])) if len(q)>5 else 0); X0=-(len(cs)-1)/2*hh*1.08
         for i,c_ in enumerate(cs):
             p="/tmp/w/belgi/"+c_.replace(":","_")+".png"; w_,h_=img(p).size; W=hh*w_/h_; o=mk("bt",[(-W/2,-hh/2,0),(W/2,-hh/2,0),(W/2,hh/2,0),(-W/2,hh/2,0)],[(0,1,2,3)],texmat("bt_"+c_,p,.55,.6),uv=[(0,0),(1,0),(1,1),(0,1)]); o.rotation_mode="QUATERNION"; o.rotation_quaternion=qq; o.location=Vector((x,y,z))+qq@Vector((X0+i*hh*1.08,0,0)); o.visible_shadow=False
     for t,x,y,z,s,c in LBL:
-        cu=bpy.data.curves.new("t","FONT"); cu.body=t; cu.size=s*1.4; cu.align_x="CENTER"; cu.align_y="CENTER"; cu.font=bpy.data.fonts.load("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",check_existing=True); o=link(bpy.data.objects.new("t",cu)); o.location=(x,y,z); o.rotation_euler=co.rotation_euler; col=dict(w=(1,1,1),k=(.01,.01,.01),r=(.85,.01,.01),y=(1,.6,0))[c]; cu.materials.append(newmat("tx_"+c,col,.8,0,.9)); 
+        cu=bpy.data.curves.new("t","FONT"); cu.body=t; cu.size=s*1.4; cu.align_x="CENTER"; cu.align_y="CENTER"; cu.font=bpy.data.fonts.load("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",check_existing=True); o=link(bpy.data.objects.new("t",cu)); o.location=(x,y,z); o.rotation_euler=co.rotation_euler; col=dict(g=(.02,.75,.12),b=(.05,.25,1),w=(1,1,1),k=(.01,.01,.01),r=(.85,.01,.01),y=(1,.6,0))[c]; cu.materials.append(newmat("tx_"+c,col,.8,0,.9)); 
         ol=cu.copy(); ol.offset=.05*s; ol.materials.clear(); ol.materials.append(newmat("tx_"+("k" if c!="k" else "w"),(.01,.01,.01) if c!="k" else (1,1,1),.8,0,.9)); o2=link(bpy.data.objects.new("t2",ol)); o2.rotation_euler=o.rotation_euler; o2.location=o.location+(o.location-eye).normalized()*.04
     # yorug'lik
     c=sc.cycles; sc.render.engine="CYCLES"; c.samples=SPP; c.use_adaptive_sampling=True; c.adaptive_threshold=.1; c.use_denoising=True; c.max_bounces=3; c.diffuse_bounces=1; c.glossy_bounces=2; c.transparent_max_bounces=6; c.caustics_reflective=c.caustics_refractive=False; sc.render.use_persistent_data=False

@@ -1,4 +1,4 @@
-106.1 | shahar uy=orta r=8 | salon 1.75 -18 0 58 H binafsha | chor 8 9 ; b 3.2+7.4.2 5.8 7.8 0 k1.4
+106.1 | shahar uy=orta r=8 | salon 1.75 -18 0 58 H binafsha | chor 8 9 ; b 3.2+7.5.2 5.8 7.8 0 k1.4
 106.3 | shahar uy=orta | salon 5.2 -18 0 60 H toqsariq | y 15 0,-130 0,150 m=e/0D/3.6s/-3.6d ; y 11 -130,0 130,0 ; ys TR 1.8 -11 0 ; ys R 5.4 -11 0 ; ped ypx 0 0 90 idle .2 r=0,88 tayoq ; car sedan 1.8 26 0 yashil
 106.4.a | orm | 3 -16 2.4 1 0 1 52 | y 7.4 1,-130 1,-12 2,0 10,18 40,34 ; y 6 1,2 -40,5 -130,8
 106.4.b | shahar uy=orta | 1.75 -14 1.7 1.2 10 1.6 56 | y 11 0,-130 0,150 m=e/0d
@@ -9,6 +9,6 @@
 107.4 | shahar uy=orta | 0.4 -16 3.4 1.4 4 1 50 | y 8 0,-130 0,150 m=e/0s ; car sedan 2.3 4 0 kulrang ; car motos 2.6 -1.4 0 qizil ; ped ypx 5.2 1.4 200 ; b 4.1.1 5.7 -2 0 k1.35 ; arr k 2.4,-8.6 0.3,-8.6 ; arr k 1.6,-8.6 3.8,-8.6 ; tx 3м 2 -8 0.7 0.9
 107.5 | shahar uy=orta | 3.6 -21 4.6 3.6 0 1.2 50 | y 15 0,-130 0,150 m=e/0D/3.6s/-3.6d ; y 10 -130,0 130,0 ; car motoBR 1.9 -10 0 yashil ; car motoR 5.4 -10 0 kok ; bt dTR-R 3.6 -4 5.6 1.7
 107.6 | shahar uy=orta | salon 1.75 -13 0 60 L toqsariq | y 7 0,-130 0,-6 ; y 11 -130,0 130,0 ; car bortli 3 2.6 270 kok ; car sedan 12 2.4 270 kok R ; car hatch -13 -2.6 90 oq
-107.7 | shahar uy=orta | 1.9 -20 7.5 2.6 0 0 50 | y 8 0,-130 0,0 ; y 12 -130,3 130,3 m=e/2q/-2q ; car sedan 1.9 -12.4 0 toqsariq R ; b 5.37 6 -5.4 0 k1.4 ; arr w 2,-8.6 3.4,-3 6,-1.3 14,-1.1 ; arr w 1.7,-8.6 2.6,-0.6 5.4,2.6 14,3 ; tx Б 11 -2.8 0.5 1.2 ; tx А 11 4.4 0.6 1.2
+107.7 | shahar uy=orta | 1.9 -20 7.5 2.6 0 0 50 | y 8 0,-130 0,0 ; y 12 -130,3 130,3 m=e/2q/-2q ; car sedan 1.9 -12.4 0 toqsariq R ; b rev1 6 -5.4 0 k1.4 ; arr w 2,-8.6 3.4,-3 6,-1.3 14,-1.1 ; arr w 1.7,-8.6 2.6,-0.6 5.4,2.6 14,3 ; tx Б 11 -2.8 0.5 1.2 ; tx А 11 4.4 0.6 1.2
 107.8 | shahar uy=orta | salon 1.75 -18 0 58 H binafsha | y 15 0,-130 0,150 m=e/0D/3.6s/-3.6d ; y 11 -130,1 130,1 ; bt 4.1.6 1.8 -4 1.7 1.7
-107.10 | shahar uy=orta | salon 1.75 -15 0 60 H toqsariq | y 8 0,-130 0,150 ; y 12 -130,2 130,2 m=e/2q/-2q ; car sedan -9.4 0 90 kumush ; car sedan 8 6 270 yashil ; b 5.37 5.9 -6.4 0 k1.5
+107.10 | shahar uy=orta | salon 1.75 -15 0 60 H toqsariq | y 8 0,-130 0,150 ; y 12 -130,2 130,2 m=e/2q/-2q ; car sedan -9.4 0 90 kumush ; car sedan 8 6 270 yashil ; b rev1 5.9 -6.4 0 k1.5
