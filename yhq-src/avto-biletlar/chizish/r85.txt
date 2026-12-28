@@ -1,0 +1,10 @@
+85.1 | shahar uy=past piy=3 | -7 -13 3 2.5 3 0.6 48 | y 7 0,-130 0,150 ; may 3.4,-1 8.6,-1 8.6,16 3.4,16 ; car hatch 6 1.6 45 sariq ; car sedan 6 7 0 kok ; car sedan 6 13 45 oq ; b 5.15+7.4.3 9.4 -2.4 0 k1.4
+85.2 | orm | salon 1.75 -14 0 50 qora | y 7 0,-130 0,3 ; y 4.4 0,2.8 0,18 m=- ; y 7 0,17.8 0,150 ; car bortli -1.75 27 180 kok hl ; panjara -2.5,3 -2.5,18 ; panjara 2.5,3 2.5,18 ; b 2.7 5.4 -3 0 k1.4
+85.3 | dala daraxtsiz | salon 1.75 -12 0 54 qora | y 14 0,-130 0,150 m=e/0D/3.5d/-3.5d ; may 6.9,-60 10.4,-60 10.4,8 6.9,34 ; car moto 6.6 2 -6 qizil L ; b 5.1 11.4 9 0 k1.4 ; ys T 1.75 6 0
+85.4 | dala daraxtsiz | 4 -19 4.5 -1 4 1.5 44 | y 7 -130,0 130,0 m=0d ; yt 8 0,-130 0,150 ; car sedan -2 9 180 kok ; car sedan -11 -1.75 90 qizil ; b 1.6 6.4 -10 0 k1.7
+85.5 | dala piy=2.5 r=8 | 3 -29 12 -1 -3 0 44 | halqa 0 0 9.5 9 ; y 8 0,-130 0,-12 ; y 8 0,12 0,130 ; y 8 -130,0 -12,0 ; y 8 12,0 130,0 ; ork 0 0 5 ; ch d 9.5,0 6.7,6.7 0,9.5 -6.7,6.7 -9.5,0 -6.7,-6.7 0,-9.5 6.7,-6.7 9.5,0 ; car hatch -11.8 1 178 sariq L ; car hatch -7.3 -1.6 168 qizil ; arr y -11.4,-2 -9.5,-7.5 -4,-11.5 -2,-20 ; arr y -6.4,-4.4 -4.2,-8.4 -2,-13 -2,-20 ; b 2.4+4.3 6.4 -15.5 0
+85.6 | orm | salon 1.75 -8 0 50 L qora | y 7.4 0,-130 0,150 m=e/0x ; car traktor 1.75 5 0 toqsariq
+85.7 | shahar uy=past r=7 | salon 1.75 -16.5 0 54 qora | chor 8 8 ; b 2.1 6.2 -8 0 ; car sedan 9 1.9 270 oq ; b 2.4 7.8 6 270
+85.8 | dala | salon 1.75 -11 0 50 L qora | y 7.4 0,-130 0,150 ; car bus 1.75 7 0 yashil ; b 3.20 5.6 -1 0 k1.4
+85.9 | shahar uy=past r=7 | 1.9 -20 5.6 0.4 0 0.3 48 | chor 8 8 ; car sedan 1.9 -10 0 toqsariq ; b 4.1.1 6.4 -7.6 0 k1.4 ; arr y 1.7,-6.6 0.8,-0.4 -3,1.9 -9,1.9 ; arr w 1.9,-6.4 1.9,9.5 ; arr y 2.2,-6.6 3,-3 5,-1.9 9.5,-1.9 ; tx А -10.6 1.9 0.8 1.1 ; tx Б 1.9 11.4 0.9 1.1 ; tx В 11 -1.9 0.8 1.1
+85.10 | dala piy=2 r=7 | 11 -15 8 0.6 0.4 0.3 46 | chor 8 8 ; car sedan 9 1.9 270 qizil ; car hatch 1.9 -9 0 yashil ; b 2.1 7.6 6 270 ; b 2.4 6.2 -7.4 0

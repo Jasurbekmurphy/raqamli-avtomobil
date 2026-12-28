@@ -6,6 +6,7 @@ import * as S from "./store.js";
 
 const go = h => { location.hash = "#/avtotest" + (h ? "/" + h : ""); };
 const EXAM = { n: 20, min: 25, max: 2 };
+const passed = (right, n) => n - right <= (n > 10 ? EXAM.max : 1);
 const byName = Object.fromEntries(SIGN_LIST.map(c => [SIGNS[c].n, c]));
 const byDesc = Object.fromEntries(SIGN_LIST.map(c => [SIGNS[c].d, c]));
 const Svg = ({ html, className = "" }) => <div className={`avto-svg ${className}`} dangerouslySetInnerHTML={{ __html: html }} />;
@@ -37,6 +38,7 @@ function Why({ q, picked }) {
       <div className="text-lg font-bold">{ok ? "Toʻgʻri!" : picked == null ? "Javob berilmadi" : "Notoʻgʻri"}</div>
       {sel && <p>Siz tanladingiz: <s className="opacity-80">{optText(q, picked)}</s></p>}
       {!ok && <p>Toʻgʻri javob: <b>{optText(q, q.a)}</b></p>}
+      {q.w && <p className="mt-2 font-bold">Diqqat: bu savolning javobi eskirgan yoki bahsli boʻlishi mumkin.</p>}
       <p className="mt-2"><b>Nima uchun: </b>{q.e || "bu savolning izohi mavzu maʼruzasida berilgan."}</p>
       {other && <div className="mt-3 flex items-center gap-3 rounded-xl bg-soft p-2 text-[.95rem]"><Sign c={other} className="w-14 flex-none" /><span>Siz tanlagan javob mana bu belgiga tegishli: <b>{other} “{SIGNS[other].n}”</b>. {SIGNS[other].d}</span></div>}
       <p className="mt-2 text-sm">{q.b ? <a className="underline hover:text-acc" href="https://lex.uz/docs/-5953883" target="_blank" rel="noreferrer">YHQ, {q.b}</a> : q.n ? <a className="underline hover:text-acc" href={`#/mavzu/${q.n}/maruza`}>{q.n}-mavzu maʼruzasini ochish</a> : null}</p>
@@ -46,6 +48,7 @@ function Why({ q, picked }) {
 
 function Picture({ q }) {
   const html = useMemo(() => q.s ? draw(q.s) : "", [q]);
+  if (q.p) return <img className="avto-pic avto-photo" src={`${import.meta.env.BASE_URL}avto/img/${q.p}.webp`} width={q.r[0]} height={q.r[1]} alt="Savolga oid yoʻl vaziyati rasmi" />;
   return html ? <Svg html={html} className={`avto-pic ${q.s.k === "sign" || q.s.k === "x" || q.s.k === "lanes" ? "sq" : ""}`} /> : null;
 }
 
@@ -100,7 +103,7 @@ function Run({ qs, title, back, exam, onDone, again }) {
   }, [q, pick, qs.length, exam, picked, end, all, next, finish, ans]);
   useEffect(() => { const el = strip.current?.children[cur]; if (el) strip.current.scrollTo({ left: el.offsetLeft - strip.current.clientWidth / 2 + 20, behavior: "smooth" }); if (top.current && top.current.getBoundingClientRect().top < 60) top.current.scrollIntoView(); }, [cur]);
 
-  const pass = qs.length - right <= EXAM.max, bad = qs.map((x, i) => i).filter(i => ans[i] !== qs[i].a);
+  const pass = passed(right, qs.length), bad = qs.map((x, i) => i).filter(i => ans[i] !== qs[i].a);
   return (
     <Page>
       <div className="mb-4 flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -126,7 +129,7 @@ function Run({ qs, title, back, exam, onDone, again }) {
         {qs.map((x, i) => <button key={i} onClick={() => setCur(i)} aria-label={`${i + 1}-savol`} className={`${i === cur ? "cur" : ""} ${ans[i] == null ? "" : exam && !end ? "sel" : ans[i] === x.a ? "right" : "wrong"}`}>{i + 1}</button>)}
       </div>
       <div ref={top} className="scroll-mt-20" />
-      {!end && <div className={`card overflow-hidden p-4 sm:p-6 ${q.s ? "avto-two" : ""}`}>
+      {!end && <div className={`card overflow-hidden p-4 sm:p-6 ${q.s || q.p ? "avto-two" : ""}`}>
         <Picture q={q} />
         <div>
           <h2 className="!font-sans mb-4 text-xl font-bold leading-snug">{cur + 1}. {q.q}</h2>
@@ -141,7 +144,7 @@ function Run({ qs, title, back, exam, onDone, again }) {
         </div>
       </div>}
       {end && <div className="space-y-4">{(bad.length ? bad.filter(i => exam || ans[i] != null) : qs.map((_, i) => i)).map(i => (
-        <div key={i} className={`card overflow-hidden p-4 sm:p-6 ${qs[i].s ? "avto-two" : ""}`}><Picture q={qs[i]} /><div><h3 className="mb-3 text-lg font-bold">{i + 1}. {qs[i].q}</h3><Options q={qs[i]} picked={ans[i]} show onPick={() => { }} /><Why q={qs[i]} picked={ans[i]} /></div></div>
+        <div key={i} className={`card overflow-hidden p-4 sm:p-6 ${qs[i].s || qs[i].p ? "avto-two" : ""}`}><Picture q={qs[i]} /><div><h3 className="mb-3 text-lg font-bold">{i + 1}. {qs[i].q}</h3><Options q={qs[i]} picked={ans[i]} show onPick={() => { }} /><Why q={qs[i]} picked={ans[i]} /></div></div>
       ))}</div>}
     </Page>
   );
@@ -159,22 +162,22 @@ function Session({ make, ...p }) {
 /* ---------- Bosh sahifa ---------- */
 function Hub({ bank }) {
   const m = S.get(), ids = bank.q.map(q => q.id), seen = ids.filter(i => m.stat[i]).length, x = Object.keys(m.xato).length;
-  const ex = m.imt.length, okEx = m.imt.filter(r => r.n - r.r <= EXAM.max).length, tk = Object.values(m.bilet).filter(b => b.total - b.best <= EXAM.max).length;
+  const ex = m.imt.length, okEx = m.imt.filter(r => r.n - r.r <= EXAM.max).length, tk = bank.tickets.filter((_, i) => { const b = m.bilet["r" + (i + 1)]; return b && passed(b.best, b.total); }).length;
   const weak = bank.themes.map(t => { let a = 0, b = 0; for (const q of bank.q) if (q.t === t.k && m.stat[q.id]) { a += m.stat[q.id][0]; b += m.stat[q.id][1]; } return { ...t, a, b, p: pct(a, a + b) }; }).filter(t => t.a + t.b >= 5 && t.p < 80).sort((a, b) => a.p - b.p).slice(0, 3);
-  const demo = useMemo(() => draw(bank.q.find(q => q.t === "navbat" && q.s.v.signs && q.s.v.cars.length === 3 && q.s.v.out).s), [bank]);
+  const demo = bank.by["r12.5"];
   return (
     <Page wide>
       <section className="avto-hero card">
         <div className="p-6 sm:p-10">
           <h1 className="text-5xl font-extrabold leading-none sm:text-6xl">Avtotest</h1>
-          <p className="mt-4 max-w-xl text-lg text-fg2">Haydovchilik guvohnomasi imtihoniga tayyorlaning: {bank.q.length} ta savol, {bank.tickets.length} ta bilet. Xato qilsangiz, toʻgʻri javob va uning sababi darhol chiqadi.</p>
+          <p className="mt-4 max-w-xl text-lg text-fg2">Haydovchilik guvohnomasi imtihoniga tayyorlaning: {bank.tickets.length} ta biletda rasmli {bank.main.length} ta savol va yana {bank.q.length - bank.main.length} ta qoʻshimcha savol. Xato qilsangiz, toʻgʻri javob va uning sababi darhol chiqadi.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href="#/avtotest/imtihon" className="btn-main !text-lg">Imtihonni boshlash</a>
             <a href="#/avtotest/biletlar" className="btn-ghost">Biletlar</a>
           </div>
           <p className="mt-3 text-fg3">Imtihon: {EXAM.n} savol, {EXAM.min} daqiqa, {EXAM.max} tagacha xato.</p>
         </div>
-        <Svg html={demo} className="avto-hero-pic" />
+        <img src={`${import.meta.env.BASE_URL}avto/img/${demo.p}.webp`} width={demo.r[0]} height={demo.r[1]} alt="Toʻrtta avtomobil turgan chorraha" className="avto-hero-pic" />
       </section>
 
       <a href="#/avtotest/xatolar" className={`card mt-4 flex flex-wrap items-center gap-x-6 gap-y-3 p-5 sm:px-8 ${x ? "!border-red-500/60" : ""}`}>
@@ -183,8 +186,8 @@ function Hub({ bank }) {
         {x > 0 && <span className="btn-main">Koʻrish</span>}
       </a>
 
-      <div className="mt-4 grid gap-4 md:grid-cols-3">
-        {[["#/avtotest/mavzular", "Mavzular boʻyicha mashq", `Belgilar, chorraha, svetofor, tezlik va boshqalar: ${bank.themes.length} ta mavzu.`], ["#/avtotest/belgilar", "Yoʻl belgilari katalogi", `${SIGN_LIST.length} ta belgi, har birining maʼnosi bilan.`], ["#/avtotest/km17", "KM.17 nazorat testlari", "Texnikum oʻquvchilari uchun: 105 ta dars mavzusi boʻyicha 1052 savol."]].map(([h, t, d]) => <a key={h} href={h} className="card p-6 transition hover:!border-[var(--acc)]"><b className="text-xl">{t}</b><p className="mt-1 text-fg2">{d}</p></a>)}
+      <div className="mt-4 grid gap-4 md:grid-cols-2">
+        {[["#/avtotest/mavzular", "Mavzular boʻyicha mashq", `Belgilar, chorraha, svetofor, tezlik va boshqalar: ${bank.themes.length} ta mavzu.`], ["#/avtotest/belgilar", "Yoʻl belgilari katalogi", `${SIGN_LIST.length} ta belgi, har birining maʼnosi bilan.`], ["#/avtotest/km17", "KM.17 nazorat testlari", "Texnikum oʻquvchilari uchun: 105 ta dars mavzusi boʻyicha 1052 savol."], ["#/avtotest/qoshimcha", "Qoʻshimcha biletlar", `Shu sayt uchun tuzilgan ${bank.more.length} ta bilet, har birida 20 ta savol.`]].map(([h, t, d]) => <a key={h} href={h} className="card p-6 transition hover:!border-[var(--acc)]"><b className="text-xl">{t}</b><p className="mt-1 text-fg2">{d}</p></a>)}
       </div>
 
       <h2 className="mb-3 mt-12 text-3xl font-extrabold">Natijalaringiz</h2>
@@ -196,16 +199,16 @@ function Hub({ bank }) {
         <div className="mt-4 flex flex-wrap gap-2"><a className="btn-ghost" href="#/avtotest/yangi">Yangi savollarni yechish</a>{seen > 0 && <button className="btn-ghost" onClick={() => { if (confirm("Barcha natija va saqlangan xatolar oʻchirilsinmi?")) { S.reset(); location.reload(); } }}>Natijalarni tozalash</button>}</div>
         <p className="mt-3 text-sm text-fg3">Natijalar shu qurilmaning brauzerida saqlanadi.</p>
       </div>
-      <p className="mt-8 max-w-3xl text-sm text-fg3">Savollar Oʻzbekiston Yoʻl harakati qoidalarining rasmiy matni (lex.uz, VMQ-172) asosida shu sayt uchun tuzilgan. Davlat imtihonidagi savollarning soʻzma-soʻz nusxasi emas. Ayrim belgilardagi piktogrammalar: Material Design Icons (Pictogrammers, Apache 2.0).</p>
+      <p className="mt-8 max-w-3xl text-sm text-fg3">Biletlardagi savol va javoblar complexprogrammer.uz saytidagi ochiq “Avtotest savol-javoblar” toʻplamidan matni oʻzgartirilmay olingan, izohlar shu sayt uchun yozilgan. Ayrim rasmlar sunʼiy intellekt (Google Flow) yordamida yaratilgan. Qoʻshimcha savollar Yoʻl harakati qoidalarining rasmiy matni (lex.uz, VMQ-172) asosida tuzilgan. Ayrim belgilardagi piktogrammalar: Material Design Icons (Pictogrammers, Apache 2.0).</p>
     </Page>
   );
 }
 
-function Tickets({ bank }) {
-  const m = S.get();
+function Tickets({ bank, more }) {
+  const m = S.get(), L = more ? bank.more : bank.tickets, n = L[0].length;
   return (
-    <Page wide><Title sub={`Har bir biletda 20 ta savol. Rang natijani koʻrsatadi: yashil — ${EXAM.max} tagacha xato, qizil — koʻproq.`}>Biletlar</Title>
-      <div className="grid grid-cols-3 gap-2 sm:grid-cols-5 lg:grid-cols-8">{bank.tickets.map((_, i) => { const b = m.bilet[i + 1], ok = b && b.total - b.best <= EXAM.max; return <a key={i} href={`#/avtotest/bilet/${i + 1}`} className={`avto-ticket ${b ? (ok ? "right" : "wrong") : ""}`}><b>{i + 1}</b><span>{b ? `${b.best}/${b.total}` : "yechilmagan"}</span></a>; })}</div>
+    <Page wide><Title sub={`Har bir biletda ${n} ta savol. Rang natijani koʻrsatadi: yashil — ${n > 10 ? EXAM.max : 1} tagacha xato, qizil — koʻproq.`}>{more ? "Qoʻshimcha biletlar" : "Biletlar"}</Title>
+      <div className="grid grid-cols-3 gap-2 sm:grid-cols-5 lg:grid-cols-8">{L.map((_, i) => { const b = m.bilet[(more ? "" : "r") + (i + 1)], ok = b && passed(b.best, b.total); return <a key={i} href={`#/avtotest/${more ? "qoshimcha" : "bilet"}/${i + 1}`} className={`avto-ticket ${b ? (ok ? "right" : "wrong") : ""}`}><b>{i + 1}</b><span>{b ? `${b.best}/${b.total}` : "yechilmagan"}</span></a>; })}</div>
     </Page>
   );
 }
@@ -230,7 +233,7 @@ function Mistakes({ bank }) {
       <div className="mb-6 flex flex-wrap items-center gap-3"><a href="#/avtotest/xato" className="btn-main !text-lg">Xatolarni qayta yechish</a></div>
       <p className="mb-6 text-fg2">{Object.entries(g).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k}: ${n}`).join(" · ")}</p>
       <div className="space-y-4">{L.slice(0, lim).map(([id, x]) => { const q = bank.by[id]; return (
-        <div key={id} className={`card overflow-hidden p-4 sm:p-6 ${q.s ? "avto-two" : ""}`}><Picture q={q} /><div>
+        <div key={id} className={`card overflow-hidden p-4 sm:p-6 ${q.s || q.p ? "avto-two" : ""}`}><Picture q={q} /><div>
           <h3 className="text-lg font-bold">{q.q}</h3><p className="mb-1 text-sm text-fg3">{x.n} marta xato qilingan{x.k ? `, keyin ${x.k} marta toʻgʻri` : ""}</p>
           <Why q={q} picked={x.j} />
           <button className="mt-3 text-sm underline hover:text-acc" onClick={() => { S.dropMistake(id); upd(n => n + 1); }}>Tushundim, roʻyxatdan olish</button>
@@ -264,12 +267,14 @@ export default function Avto({ route }) {
   const m = S.get(), fresh = L => { const n = S.shuffle(L.filter(q => !m.stat[q.id])); return [...n, ...S.shuffle(L.filter(q => m.stat[q.id]))]; };
   if (!a) return <Hub bank={bank} />;
   if (a === "biletlar") return <Tickets bank={bank} />;
+  if (a === "qoshimcha" && !b) return <Tickets bank={bank} more />;
+  if (a === "qoshimcha" && bank.more[b - 1]) return <Session key={route} title={`${b}-qoʻshimcha bilet`} back="qoshimcha" make={() => bank.more[b - 1].map(i => bank.by[i])} onDone={(r, n) => S.saveTicket(b, r, n)} />;
   if (a === "mavzular") return <Themes bank={bank} />;
   if (a === "xatolar") return <Mistakes bank={bank} />;
-  if (a === "bilet" && bank.tickets[b - 1]) return <Session key={route} title={`${b}-bilet`} back="biletlar" make={() => bank.tickets[b - 1].map(i => bank.by[i])} onDone={(r, n) => S.saveTicket(b, r, n)} />;
-  if (a === "imtihon") return <Session key={route} exam title="Imtihon" make={() => S.shuffle(bank.tickets[Math.floor(Math.random() * bank.tickets.length)]).map(i => bank.by[i])} onDone={(r, n, s) => S.saveExam({ r, n, s, t: Date.now() })} />;
+  if (a === "bilet" && bank.tickets[b - 1]) return <Session key={route} title={`${b}-bilet`} back="biletlar" make={() => bank.tickets[b - 1].map(i => bank.by[i])} onDone={(r, n) => S.saveTicket("r" + b, r, n)} />;
+  if (a === "imtihon") return <Session key={route} exam title="Imtihon" make={() => S.shuffle(bank.main).slice(0, EXAM.n)} onDone={(r, n, s) => S.saveExam({ r, n, s, t: Date.now() })} />;
   if (a === "mavzu") { const t = bank.themes.find(x => x.k === b); if (t) return <Session key={route} title={t.n} back="mavzular" make={() => fresh(bank.q.filter(q => q.t === b)).slice(0, 30)} />; }
-  if (a === "yangi") return <Session key={route} title="Yangi savollar" make={() => fresh(bank.q).slice(0, 30)} />;
+  if (a === "yangi") return <Session key={route} title="Yangi savollar" make={() => fresh(bank.main).slice(0, 30)} />;
   if (a === "xato") return <Session key={route} title="Xatolar ustida ishlash" back="xatolar" make={() => S.shuffle(Object.keys(S.get().xato).filter(i => bank.by[i])).slice(0, 30).map(i => bank.by[i])} />;
   if (a === "km17" && !b) return <Km17 tp={tp} />;
   if (a === "km17" && tp[b - 1]) return <Session key={route} title={`${b}-mavzu testi`} back="km17" make={() => tp[b - 1].q} />;

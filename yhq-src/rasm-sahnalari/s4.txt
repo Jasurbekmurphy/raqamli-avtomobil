@@ -1,0 +1,62 @@
+40.0 | P2 day | l*1.1 | sign school 6.9 -3 ; sign speed 6.9 3 S 30 ; ped bola 7 0 N walk ; ped qiz 7.6 0.6 N walk 0.6 ; ped ayol2 7.9 -1 N walk ; car sedan 1.75 0 N br
+40.3 | P day | 5.6 0.95 -5 3 0.9 3 50 | car suv 4.75 0.4 N ; ped bola 3.4 2 W sprint 0.15 ; car sedan 1.5 14 S @180 ; box r 1.4 2.6 0.3 0.3 0.3
+40.4 | B day | b*1.1 | car bus 5.4 7 N H ; ped bola 3.4 13 W sprint 0.1 ; ped qiz 8.6 9 W ; car sedan 1.75 -3 N br ; zone r 1.75,0 3.9,13 7,13 3.8,3
+40.5 | P2 day | 1.4 1.8 -9 4 0.9 1 48 | car hatch 4.75 0 N ; car delivery_van 5 7 N @-10 ; ped kampir 3 3 W walk ; ped ishchi 6.9 2 N walk ; ped chol 2 5.5 W walk ; ped ayol3 7.4 -2 S walk
+40.6 | Z2 day | fl*1.1 | ped ayol2 0.6 0 W walk ; ped qiz 1.3 0.2 W walk 0.5 ; car sedan 1.75 -7 N br ; lab g 1 2.5 0 Namuna ; lab y 1.75 2.4 -7 Sekinlaydi
+41.0 | Z3 day | 0 19 -16 0 0 0 44 | car sedan 5.25 -11 N br ; car taxi -1.75 9 S br ; ped erkak2 2 0 W walk ; ped bola -4 0.4 E walk ; dim y 6.6 -8.6 -2 To'xtash yo'li
+41.3 | Z day | r | car hatch 1.75 -12 N br ; ped ayol1 1.4 0 W walk ; dim r 3.2 -9.8 -5 Reaksiya ; dim y 3.2 -5 -2 Tormoz
+41.4 | Z2 day | 1.75 1.5 -12 2.4 1 0 46 | car truck 3 -4 N ; ped bola 1.6 0.3 W sprint 0.15 ; circ r 1.6 0.3 1.1 ; lab r 3 3.6 -4 5 m ichida
+41.5 | Z2 day | -3.6 1.5 -4 0.6 1 0.6 42 | ped yigit 0.8 0.3 W walk ; circ r 0.8 0.3 1.1 ; car sedan 1.75 -6.6 N br ; lab r 0.8 2.5 0.3 Naushnik va telefon
+41.6 | Z dusk | hb | hump -7 ; box g 0 5 1 0.2 4 ; car suv 1.75 -11 N br hl ; ped ayol3 2 0 W walk ; lab y 3.4 1.2 -7 Notekislik ; lab g 0 1.4 5 Orolcha
+42.0 | R day | 8 5 -17 0 1 0 46 | bar 1 ; train 20 ; car sedan 1.75 -11 N br ; car truck 1.75 -19 N br
+42.2 | R2 day | 1.75 1.8 -13 2.4 1.8 -2 48 | car hatch 1.75 -8.4 N br ; sign stop 4.9 -11 ; lab y 1.75 3.2 2 Shlagbaumsiz
+42.5 | R day | -9 2.4 -7 1 1.4 0 50 | train 60 ; car sedan 1.75 0 N H br ; ped erkak1 3.4 -4 180 sprint 0.2 ; lab r 1.75 2.6 0 Relsda o'chib qoldi
+42.6 | R day | h*1.2 | car truck 1.75 1 N ; dim y 4.6 -2 2 4 m ; train 48 ; arr r 14,0 5,0 ; lab r 11 4.6 0 20 m/s
+43.0 | R2 day | b*1.1 | bar 1 ; train -6 ; car sedan 1.75 -10 N br ; car suv 1.75 -17 N br
+43.3 | R day | 0.6 2 -13 3 1.5 -5 44 | bar 1 ; car suv 1.75 -9.6 N br ; car hatch -1.75 10 S br ; lab r 3 3.2 -6 Uch holatda kirmang
+43.6 | R day | h*0.9 | bar 1 ; car sedan -0.6 -6 N L @26 ; arr r 1.75,-14 -1.8,-6 -1.75,0 1.75,8 ; lab r -1.8 1.4 -2 Aylanib o'tish taqiqlangan
+44.0 | R2 day | r*1.1+-4 | car taxi 1.75 -9 N br ; ped erkak1 5 -6 N ; ped yigit 5.6 -5 N ; ped ayol2 5.4 -7.4 N
+44.2 | R day | 0 14 -17 0 0 -2 46 | line y 0.2,-8 4,-8 ; lab y 2 0.8 -8 To'xtash chizig'i ; cone 4.4 -3 ; cone -4.4 -3 ; cone 4.4 3 ; cone -4.4 3 ; ped erkak1 5 -9 W ; ped yigit 2 -11 N ; ped ayol1 1 -11.4 N
+44.3 | R2 day | hb*1.1+-4 | car hatch 1.75 -9 N ; arr g 1.75,-6 1.75,9 ; lab g 1.75 2.4 -9 Sekinla, tingla, qara
+44.4 | R day | 4.4 1.7 -14 1.6 1.2 -5 44 | bar 1 ; car taxi 1.75 -9 N br ; ped ypx 4.6 -7 180 signal 0.4 ; lab r 1.75 2.6 -9 Chiziqda to'xta
+44.5 | R2 day | -7 1.9 -6 1.4 0.9 0 46 | car hatch 1.75 1.4 N H ; ped erkak1 1.2 -1.6 N walk 0.3 ; ped yigit 2.3 -1.6 N walk 0.7 ; ped ayol3 5.4 -7 S ; arr g 1.75,4 1.75,9 ; lab y 1.75 2.5 1.4 Itarib chiqarish
+44.6 | R2 day | h | car sedan 1.75 -9 N ; num g 1.75 2.6 -9 1 ; num g 1.75 1 -3 2 ; num g 1.75 1 0.5 3 ; num g 1.75 1 6 4
+45.0 | A dusk | 2 1.6 -7 2.2 0.8 2 44 | car sedan 1.75 1 N L tl ; car hatch 1.75 14 N br ; car suv -1.75 10 S hl
+45.3 | P day | hb*0.8 | car taxi 4.75 0 N L ; arr y 4.6,3 2.4,8 1.75,16 ; car sedan 1.75 -10 N ; lab y 4.75 2.6 0 Avval ishora
+45.5 | O day | b | car sedan 1.4 0 N L ; car truck 1.75 13 N ; circ b 1.4 2 3 ; circ b 1.4 2 5 ; lab b 1.4 2.5 2 Faqat xavfni oldini olish uchun
+45.6 | OS day | -4.4 1.6 -8 2.4 0.7 1 46 | car suv 2.6 2 N H ; tri 2.4 -4 ; ped erkak2 5 1 S
+46.0 | XL2 dusk | 5.25 1.6 -20 4 1.4 0 44 | tl r ; car sedan 5.25 -10 N R br ; car taxi 1.75 -10 N L br
+46.3 | A3 dusk | 1.75 1.2 -5.4 1.75 0.8 0 42 | car sedan 1.75 0 N br ; lab r 1.75 1.9 0 Stop-chiroqlar
+46.6 | P2 dusk | 6.6 1.7 -6 4.6 0.8 0 44 | car hatch 4.75 0 N br H ; ped erkak1 4.4 -4 0 ; lab g 4.4 2.3 -4 Yordamchi tekshiradi
+47.0 | B day | hb | car sedan 1.75 0 N R ; car suv 5.25 -9 N ; arr y 1.75,3 3,8 5.25,16 ; car truck 1.75 17 N
+47.5 | B2 dusk | 1.75 1.6 12 1.9 0.8 0 44 | car sedan 1.75 0 N hh ; car hatch 5.25 -5 N hl ; lab y 1.75 2.4 0 Qisqa miltillatish
+47.6 | X2 day | -4.4 2.2 9 1.6 0.8 -4 46 | car taxi 1.75 -6 N R ; arr r 1.75,-3 1.75,6 ; car hatch 8 1.75 W ; lab r 1.75 2.5 -6 Ishora bor — burilmadi
+48.0 | X3 day | hl*1.1 | car sedan 1.75 -8 N L ; car hatch -9 -1.75 E R ; car suv -1.75 8 S ; ped yigit 5 -5 N
+48.2 | X day | 0 22 -13 0 0 0 44 | car sedan 1.75 -8 N R ; arr y 1.75,-5 2.4,-2.6 9,-1.75 ; car taxi -1.75 8 S L ; arr y -1.75,5 -1.2,0 3,-1.4 9.4,-1.6 ; num y 1.75 2 -8 1 ; num y -1.75 2 8 2
+48.4 | B2 day | b*1.1 | car hatch 4 2 N R @-14 ; car sedan 5.25 -7 N br ; lab r 4 2.4 2 Ishora kech berildi ; car truck 1.75 13 N
+49.0 | O day | hl*1.1 | car sedan -1.6 2 N R ; car truck 1.75 4 N ; car hatch -1.75 34 S
+49.4 | O day | 1 22 -9 0 0 8 48 | car truck 1.75 6 N ; car sedan 1.75 -7 N L ; arr y 1.75,-4 -0.4,0 -1.75,6 -1.4,14 1.75,20 ; num y 1.75 2 -7 1 ; num y -1.75 1 6 2 ; num y 1.75 1 20 3
+49.6 | OM day | r | car truck 2.2 2 N ; car hatch -1.6 -2 N ; arr g 2.2,7 2.4,13 ; lab g 2.2 3.8 2 Tezlashmaydi, o'ngga yaqin
+50.0 | OS day | b | sign noOvertake 4.9 3 ; car hatch 1.75 0 N ; car truck 1.75 11 N ; car suv -1.75 24 S
+50.3 | OS day | 0.4 1.6 -9 3 1.6 1 46 | sign noOvertake 4.9 1 ; car sedan 1.75 3 N ; line r 0,-6 0,16 ; car bus -1.75 20 S
+50.4 | OS fog | 0.2 1.5 -9 0.4 0.9 8 48 | car sedan -1 1 N L @4 ; car truck 1.75 6 N tl ; car suv -1.75 24 S hl ; lab r -1 2.4 1 Ko'rinmaydi
+50.5 | O rain | 1.4 1.6 -9 1.6 1.2 6 48 | car sedan 1.75 0 N tl ; car truck 1.75 10 N tl ; car bus 1.75 20 N tl ; car hatch -1.75 26 S hl
+50.6 | OS dusk | 4.8 1.8 -8 0 0.7 2 46 | car taxi -1.2 1 N @8 br ; car hatch -1.75 6.4 S br ; lab r -1.2 2.4 1 10 BHM ; arr g -0.6,-3 1.2,-7 1.75,-12
+51.0 | O day | 0 1.7 -11 0 0.9 8 46 | car sedan -1.75 2 N ; car truck -1.75 20 S hh ; car bus 1.75 5 N
+51.4 | O dusk | -5.4 1.5 -3 -0.6 0.6 1.6 46 | car sedan -1 0 N @5 ; car truck -1.4 5.9 S br ; smoke -1.2 0.8 2.4 0.6 ; arr r 2.4,-7 2.4,-1 ; arr r 2.4,11 2.4,5
+51.5 | OS day | b*0.9 | car sedan 2.3 0 N ; arr g 2.3,3 2.4,14 ; car truck -1.75 16 S ; dimx g 1 0 1.4 Zaxira
+52.0 | OM day | r*1.2 | car hatch 0.4 -2 N L @8 ; car truck 1.75 7 N ; car suv -1.75 40 S
+52.3 | O day | hb*1.1 | car sedan 1.6 -2 N L ; car truck_flat 1.75 9 N ; arr g 1.6,1 -1.75,7 -1.75,16 1.75,24 ; lab g -1.75 1.4 16 Yo'l bo'sh
+52.4 | OS day | hb*1.1 | car sedan 1.75 -2 N ; car bus 1.75 9 N ; car truck -1.75 16 S ; line r 0,-10 0,26 ; lab r -1.75 4 16 Qarshidan yaqin
+52.5 | O day | s*1.5 | car sedan -1.75 -4 N ; car truck_flat 1.75 4 N ; dim y 4.4 -4 4 50 m — 9 s
+52.6 | O day | 1.4 9 -14 0 0 3 48 | car sedan -1 1 N br @-6 ; car truck 1.75 8 N ; car suv -1.75 21 S hh ; arr g -1,-2 0.6,-7 1.75,-12 ; lab g 1.75 1 -11 Orqaga qayt
+53.0 | P day | b | car sedan 4.75 0 N ; car taxi 4.4 8 N H ; car hatch 1.75 5 N ; ped ayol2 6.8 8 W
+53.3 | P2 day | -1 1.9 -10 4.4 0.9 3 48 | car taxi 4.6 -1 N H ; car delivery_van 4.9 6 N ; car sedan 4.75 13 N ; ped ishchi 6.9 3 -90 pick-up 0.8 ; ped ayol1 6.8 -1 W ; lab y 4.6 2.5 -1 To'xtash ; lab r 4.75 2.4 13 To'xtab turish
+53.5 | OS dusk | 3.6 1.4 -11 2.6 0.7 0 44 | car hatch 2.7 4 N H ; tri 2.6 -5 ; dim r 4.2 -5 2 30 m ; ped erkak1 5 -1 N walk
+54.0 | P day | hb | car sedan 4.75 -2 N ; car hatch 4.75 9 N ; car suv 3 3 N R @14 ; sign noParking 6.9 14
+54.5 | R day | hb*1.2+-6 | car sedan 3 -6 N H ; dim r 0.6 -20 -3 50 m ; lab r 3 2.5 -6 Mumkin emas
+54.6 | P2 day | fl*0.9 | sign noStopping 6.9 4 ; car sedan 4.75 0 N ; car truck_flat 1.9 -7 N H ; ped ypx 6.8 -3 -60 idle ; lab r 4.75 2.4 0 2 BHM + evakuator
+55.0 | P2 day | r | car hatch 4.75 -1 N ; car sedan 4.75 6 N ; car suv 1.75 0 N R ; ped yigit 6.9 3 S
+55.3 | X day | -1 24 -15 0 0 -1 46 | car sedan 3 -7 N ; car hatch 3 -13 N ; car taxi -3 8 S ; car suv 10 3 W ; car van -9 -3 E ; num r 3 2 -7 1 ; num g 3 2 -13 2 ; num r -3 2 8 3 ; num g 10 2 3 4 ; num g -9 2 -3 5
+55.5 | P day | 1 14 -8 3.6 0 2 44 | car sedan 4.75 -4 N ; car suv 4.75 10 N ; car hatch 2.6 6.6 N br R @24 ; arr g 2.4,3.6 3.6,2 4.75,-0.6
+55.6 | P2 day | 2.4 1.5 -8 4.6 0.7 0 44 | car sedan 4.75 0 N ; ped erkak1 3.2 -2.6 -150 walk ; dimx y -2.7 5.6 6.1 20–30 sm ; ped ayol3 7 -1 S walk

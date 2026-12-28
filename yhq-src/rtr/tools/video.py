@@ -71,18 +71,23 @@ h2{color:#f5b301;font-size:48px;line-height:1.15;font-weight:800;margin-bottom:2
 li{list-style:none;font-size:33px;line-height:1.3;margin:0 0 17px;padding-left:34px;position:relative}li:before{content:"";position:absolute;left:0;top:10px;width:14px;height:14px;background:#f5b301;border-radius:3px}
 .off{visibility:hidden}.fig{background:#fff;border-radius:20px;padding:14px;display:grid;place-items:center;max-height:590px;overflow:hidden}.fig svg,.fig img{width:100%;height:auto;max-height:560px;object-fit:contain}
 .photo{padding:0}.photo img{max-height:590px;object-fit:cover}
+.wide{position:absolute;inset:0 0 10px;background-size:cover;background-position:center}.wide:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,24,39,.94) 0 28%,rgba(17,24,39,.72) 44%,rgba(17,24,39,0) 66%)}.on .top{text-shadow:0 1px 5px #000;color:#e2e8f0}.cv:after{background:linear-gradient(0deg,rgba(17,24,39,.95),rgba(17,24,39,.55) 60%,rgba(17,24,39,.35))}.txt{grid-template-columns:480px;justify-content:start}.txt h2{font-size:40px;margin-bottom:22px}.txt li{font-size:28px;margin-bottom:14px}
 .cover{text-align:center;place-content:center}.cover h1{font-size:56px;line-height:1.15;font-weight:800;max-width:1060px}.cover p{color:#f5b301;font-size:26px;font-weight:700;margin-bottom:26px}.cover small{color:#94a3b8;font-size:22px;margin-top:30px;display:block}"""
 
 def page_html(d, i, n):
     s = d["slides"][i]; e = html.escape
     top = f'<div class="top"><span>KM.17 · Yo‘l harakati qoidalari va harakat xavfsizligi</span><span>{d["n"]}-mavzu</span></div>'
+    on = (s.get("fig") or "").startswith("s") and s["fig"].endswith(".webp") and re.match(r"s\d{3}_", s["fig"])
+    if on:
+        bg = f'<div class="wide {"cv" if i == 0 else ""}" style="background-image:url(data:image/webp;base64,{base64.b64encode(open(f"{PUB}/fig/" + s["fig"], "rb").read()).decode()})"></div>'
+        top = bg + top
     if i == 0:
         body = f'<div class="b cover"><p>{d["n"]}-MAVZU · VIDEODARS</p><h1>{e(d["title"])}</h1><small>{e(d.get("tur") or "")}</small></div>'
     else:
-        fig = fig_html(s["fig"]) if s.get("fig") else ""
+        fig = fig_html(s["fig"]) if s.get("fig") and not on else ""
         li = "".join(f'<li class="off">{e(b)}</li>' for b in s["b"])
-        body = f'<div class="b {"two" if fig else ""}"><div><h2>{e(s["t"])}</h2><ul>{li}</ul></div>{fig}</div>'
-    return f'<!doctype html><meta charset=utf8><style>{CSS}</style>{top}{body}<div class="bar"><i style="width:{(i + 1) / n * 100:.1f}%"></i></div>'
+        body = f'<div class="b {"two" if fig else "txt" if on else ""}"><div><h2>{e(s["t"])}</h2><ul>{li}</ul></div>{fig}</div>'
+    return f'<!doctype html><meta charset=utf8><style>{CSS}</style><body class="{"on" if on else ""}">{top}{body}<div class="bar"><i style="width:{(i + 1) / n * 100:.1f}%"></i></div>'
 
 def ts(x):
     return f"{int(x // 3600):02}:{int(x % 3600 // 60):02}:{x % 60:06.3f}"

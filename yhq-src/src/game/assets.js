@@ -50,8 +50,57 @@ function leafMat(name) {
   m.map.wrapS = m.map.wrapT = THREE.ClampToEdgeWrapping;
   m.onBeforeCompile = (s) => {
     s.fragmentShader = s.fragmentShader.replace("#include <normal_fragment_begin>", THREE.ShaderChunk.normal_fragment_begin.replace("gl_FrontFacing ? 1.0 : - 1.0", "1.0"));
+    // qorda barglar ustini qirov va qor bosadi
+    s.uniforms.uSnow = ROAD.uSnow; s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nuniform float uSnow;").replace("#include <color_fragment>", "#include <color_fragment>\nif (uSnow > 0.0) { float k = dot(diffuseColor.rgb, vec3(0.4)); diffuseColor.rgb = mix(diffuseColor.rgb * 0.7, vec3(0.66, 0.69, 0.73) + k * 0.9, 0.80); }");
   };
   return m;
+}
+
+/* Yoʻl: dogʻ, yoriq, yamoq, gʻildirak izi va hoʻl joylar dunyo koordinatasidan olinadi (takrorlanish koʻrinmaydi) */
+export const ROAD = { uHalf: { value: 7 }, uWet: { value: 0 }, uSnow: { value: 0 }, tYn: { value: null }, tYw: { value: null } };
+function roadMat() {
+  const m = surf("asphalt", { roughnessMap: tex("asphalt_r"), roughness: 1 }); ROAD.tYn.value = tex("yol_n"); ROAD.tYw.value = tex("yol_w");
+  m.onBeforeCompile = (s) => {
+    Object.assign(s.uniforms, ROAD);
+    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvWp = (modelMatrix * vec4(position, 1.0)).xyz;");
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp; uniform float uHalf, uWet, uSnow; uniform sampler2D tYn, tYw; float yPud, yRut, ySm; vec3 yN;")
+      .replace("#include <color_fragment>", `#include <color_fragment>
+        { vec2 w = vWp.xz * vec2(1., -1.); yN = texture2D(tYn, w / 24.0).xyz; vec3 q = texture2D(tYw, w / 48.0).xyz, q2 = texture2D(tYw, w.yx / 131.0).xyz; float fr = (1.0 - smoothstep(0.38, 0.55, length(fwidth(w)) * 1.2));
+          float ln = abs(fract(abs(vWp.x) / 3.5) * 3.5 - 1.75), on = step(abs(vWp.x), uHalf - 0.55); yRut = on * (1.0 - smoothstep(0.1, 0.42, abs(ln - 0.76))); float mid = on * (1.0 - smoothstep(0.0, 0.45, ln));
+          yPud = smoothstep(0.50, 0.62, q.x + 0.35 * (texture2D(tYw, w * 3.7 / 48.0).x - 0.5)); ySm = q.z;
+          float alb = 1.0 + (yN.z - 0.5) * 1.5 + (q2.x - 0.5) * 0.38 - q.y * 0.34 * fr - yRut * 0.13 - mid * 0.10 * (0.5 + q.x) + 0.16 * smoothstep(uHalf - 0.9, uHalf, abs(vWp.x)) * on;
+          diffuseColor.rgb *= max(alb, 0.12) * mix(vec3(1.0), vec3(1.035, 1.0, 0.955), q2.z); diffuseColor.rgb *= mix(1.0, mix(0.62, 0.34, yPud), uWet);
+          if (uSnow > 0.0) { float k = clamp(smoothstep(0.25, 0.75, q.x + 0.5 * (q2.x - 0.4)) + 0.45 - yRut * 1.1 - mid * 0.1, 0.0, 1.0) * uSnow; diffuseColor.rgb = mix(diffuseColor.rgb * 0.8, vec3(0.78, 0.82, 0.88), k); yPud = 1.0 - k; } }`)
+      .replace("#include <roughnessmap_fragment>", `#include <roughnessmap_fragment>
+        roughnessFactor = clamp(roughnessFactor - (ySm - 0.35) * 0.22 - yRut * 0.14 - (yN.z < 0.42 ? 0.08 : 0.0), 0.35, 1.0); roughnessFactor = mix(roughnessFactor, mix(0.34, 0.05, yPud), uWet); if (uSnow > 0.0) roughnessFactor = mix(0.85, 0.22, yPud);`)
+      .replace("#include <normal_fragment_maps>", `#include <normal_fragment_maps>
+        { vec2 k = (yN.xy - 0.5) * 2.2; vec3 W = vec3(k.x, 0.0, -k.y) * mix(1.0, 1.0 - yPud, uWet); normal = normalize(normal + (viewMatrix * vec4(W, 0.0)).xyz * 0.8); if (uWet > 0.0) normal = normalize(mix(normal, normalize((viewMatrix * vec4(0.0, 1.0, 0.0, 0.0)).xyz), mix(0.72, 0.97, yPud) * uWet)); }`);
+  };
+  return m;
+}
+/* Oyna: har bir derazaning oʻz raqami bor (uv.x), tunda tasodifiy yonadi */
+export const LIT = { uLit: { value: 0 } };
+function glassMat(o) {
+  const m = phy(o);
+  m.onBeforeCompile = (s) => {
+    s.uniforms.uLit = LIT.uLit;
+    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec2 vWin;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvWin = uv;").replace("#include <uv_pars_vertex>", "#include <uv_pars_vertex>\n");
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec2 vWin; uniform float uLit;")
+      .replace("#include <emissivemap_fragment>", `#include <emissivemap_fragment>
+        { float r = fract(vWin.x * 7.31), q = fract(vWin.x * 91.7), on = step(r, 0.52); vec3 c = q < 0.72 ? mix(vec3(1.0, 0.60, 0.26), vec3(1.0, 0.76, 0.46), fract(q * 9.0)) : q < 0.9 ? vec3(1.0, 0.88, 0.72) : vec3(0.55, 0.72, 1.0); float g = 0.45 + 0.75 * vWin.y; totalEmissiveRadiance += c * on * uLit * (0.35 + 0.9 * fract(vWin.x * 37.0)) * g; }`);
+  };
+  return m;
+}
+/* Model ichidagi har bir oyna boʻlagini alohida deraza deb belgilash */
+const WIN = new WeakMap();
+function windows(g) {
+  if (WIN.has(g)) return WIN.get(g);
+  const p = g.attributes.position, n = p.count, par = Array.from({ length: n }, (_, i) => i), f = (i) => { while (par[i] !== i) i = par[i] = par[par[i]]; return i; }, I = g.index, key = new Map();
+  for (let i = 0; i < n; i++) { const k = `${Math.round(p.getX(i) * 20)},${Math.round(p.getY(i) * 20)},${Math.round(p.getZ(i) * 20)}`; if (key.has(k)) par[f(i)] = f(key.get(k)); else key.set(k, i); }
+  for (let i = 0; i < I.count; i += 3) { const a = f(I.getX(i)); par[f(I.getX(i + 1))] = a; par[f(I.getX(i + 2))] = f(a); }
+  const lo = new Map(), hi = new Map(), out = new Array(n); for (let i = 0; i < n; i++) { const r = f(i), y = p.getY(i); lo.set(r, Math.min(lo.get(r) ?? 1e9, y)); hi.set(r, Math.max(hi.get(r) ?? -1e9, y)); }
+  for (let i = 0; i < n; i++) { const r = f(i); out[i] = [r, (p.getY(i) - lo.get(r)) / Math.max(0.01, hi.get(r) - lo.get(r))]; }
+  WIN.set(g, out); return out;
 }
 
 /* Bino va koʻcha materiallari (nomlar Blenderdagi bilan bir xil) */
@@ -63,11 +112,11 @@ export function cityMat(name) {
   const make = {
     plaster: () => surf("plaster", { ...v, color: col }, 0.6), plaster_a: () => surf("plaster", { ...v, color: col }, 0.6), plaster_t: () => surf("plaster", { ...v, color: col, roughness: 0.45 }, 0.3),
     brick: () => surf("brick", v), concrete: () => surf("concrete", v), roof: () => surf("roof", { ...v, roughness: 0.6, metalness: 0.25 }), girih: () => surf("girih", { ...v, roughness: 0.35 }),
-    glass: () => phy({ ...v, roughness: 0.04, ior: 2.1, envMapIntensity: 1.25 }), frame: () => std({ ...v, color: 0xe6e6e2, roughness: 0.5 }), dark: () => std({ ...v, color: 0x23272b, roughness: 0.5 }),
+    glass: () => glassMat({ ...v, roughness: 0.04, ior: 2.1, envMapIntensity: 1.25 }), frame: () => std({ ...v, color: 0xe6e6e2, roughness: 0.5 }), dark: () => std({ ...v, color: 0x23272b, roughness: 0.5 }),
     metal: () => std({ ...v, color: 0xb9bcbd, roughness: 0.45, metalness: 0.4 }), awn_r: () => std({ ...v, color: 0xa8322c, roughness: 0.9, side: THREE.DoubleSide }), awn_g: () => std({ ...v, color: 0x2f6b46, roughness: 0.9, side: THREE.DoubleSide }), awn_b: () => std({ ...v, color: 0x2a5688, roughness: 0.9, side: THREE.DoubleSide }),
     lamp: () => std({ ...v, color: 0xfff0d0, roughness: 0.4 }),
     bark: () => std({ ...v, color: 0x6b5a48, roughness: 1 }), leaf: () => leafMat("leaf"), needle: () => leafMat("needle"),
-    asphalt: () => surf("asphalt", { roughnessMap: tex("asphalt_r"), roughness: 1 }), paver: () => surf("paver", { roughness: 0.9 }), curb: () => surf("concrete", { color: 0xd9d6cf }), grass: () => surf("grass", { roughness: 1 }),
+    asphalt: () => roadMat(), paver: () => surf("paver", { roughness: 0.9 }), curb: () => surf("concrete", { color: 0xd9d6cf }), grass: () => surf("grass", { roughness: 1 }),
     signm: () => std({ map: shopAtlas(), roughness: 0.4, emissive: 0xffffff, emissiveMap: shopAtlas(), emissiveIntensity: 0.12 })
   }[kind];
   const m = make ? make() : std({ ...v, color: col || 0xcccccc });
@@ -98,11 +147,11 @@ export class Batch {
   slot(key, mat) { const k = key + "|" + mat; if (!this.b.has(k)) this.b.set(k, { mat, P: [], N: [], U: [], C: [], I: [], n: 0 }); return this.b.get(k); }
   geo(key, mat, g, mx, uvf) {
     const s = this.slot(key, mat), p = g.attributes.position, n = g.attributes.normal, u = g.attributes.uv, c = g.attributes.color, v = this.v;
-    this.nm.getNormalMatrix(mx);
+    this.nm.getNormalMatrix(mx); const win = mat === "glass" && g.index ? windows(g) : null, sd = win ? (Math.abs(mx.elements[12] * 0.137 + mx.elements[14] * 0.731) % 97) + 1 : 0;
     for (let i = 0; i < p.count; i++) {
       v.fromBufferAttribute(p, i).applyMatrix4(mx); s.P.push(v.x, v.y, v.z);
       v.fromBufferAttribute(n, i).applyMatrix3(this.nm).normalize(); s.N.push(v.x, v.y, v.z);
-      let a = u ? u.getX(i) : 0, b = u ? u.getY(i) : 0; if (uvf) [a, b] = uvf(a, b); s.U.push(a, b);
+      let a = u ? u.getX(i) : 0, b = u ? u.getY(i) : 0; if (uvf) [a, b] = uvf(a, b); if (win) { a = (win[i][0] * 0.61803 + sd * 0.317) % 1; b = win[i][1]; } s.U.push(a, b);
       if (c) s.C.push(c.getX(i), c.getY(i), c.getZ(i)); else s.C.push(1, 1, 1);
     }
     if (g.index) for (let i = 0; i < g.index.count; i++) s.I.push(g.index.getX(i) + s.n); else for (let i = 0; i < p.count; i++) s.I.push(i + s.n);
@@ -137,7 +186,7 @@ export class Batch {
       const m = opt.mat ? opt.mat(s.mat) : cityMat(s.mat);
       if (m.vertexColors) g.setAttribute("color", new THREE.Float32BufferAttribute(s.C, 3));
       g.setIndex(s.I); g.computeBoundingSphere();
-      const o = new THREE.Mesh(g, m); o.receiveShadow = true; o.castShadow = !/^ground/.test(k) && !/glass|signm|frame/.test(s.mat); o.matrixAutoUpdate = false; scene.add(o);
+      const o = new THREE.Mesh(g, m); o.receiveShadow = true; o.castShadow = !/^ground/.test(k) && !/glass|signm|frame/.test(s.mat); o.matrixAutoUpdate = false; o.name = k; scene.add(o);
     }
     this.b.clear();
   }
@@ -164,7 +213,7 @@ export async function scatter(scene, name, items, shadow = true) {
 /* ---------- avtomobillar ---------- */
 const PAINTS = [0xf1f1ee, 0xf1f1ee, 0xf1f1ee, 0xe9e9e6, 0xb9bdc0, 0xa2a7ab, 0x15171a, 0x1b1d20, 0x5a5f64, 0x7d1016, 0x1b3a63, 0xb7a98a, 0x23422f];
 const SPEC = {
-  player: { m: "sedan", paint: 0xa10f18 }, sedan: { m: "sedan" }, sedan_sports: { m: "sedan" }, taxi: { m: "sedan", paint: 0xf2b705, taxi: true }, suv: { m: "suv" }, suv_luxury: { m: "suv", paint: 0x101215 },
+  player: { m: "sedan", paint: 0x0d3f8f }, sedan: { m: "sedan" }, sedan_sports: { m: "sedan" }, taxi: { m: "sedan", paint: 0xf2b705, taxi: true }, suv: { m: "suv" }, suv_luxury: { m: "suv", paint: 0x101215 },
   van: { m: "minivan" }, delivery_van: { m: "van", paint: 0xf1f1ee }, hatchback_sports: { m: "hatch" }, hatch: { m: "hatch" }, bus: { m: "bus", paint: 0x1f7a4a }, truck: { m: "truck", paint: 0x1f4f8a }, truck_flat: { m: "truck", paint: 0xb5b8ba },
   garbage_truck: { m: "truck", paint: 0xc4581a }, police_car: { m: "sedan", paint: 0xf3f4f4, stripe: [0.50, 0.70, 0x0c3f9e] }, ambulance: { m: "van", paint: 0xf5f5f3, stripe: [0.85, 1.12, 0xc4161c] }
 };
@@ -183,16 +232,21 @@ const plates = [];
 const getPlate = () => { if (plates.length < 10) { plates.push(plate()); return plates[plates.length - 1]; } return plates[Math.floor(Math.random() * 10)]; };
 
 const CM = {
+  glasst: () => phy({ color: 0x0c1114, roughness: 0.03, ior: 1.9, envMapIntensity: 1.25, transparent: true, opacity: 0.5, side: THREE.DoubleSide }), jacket: () => std({ color: 0x27324a, roughness: 0.9 }), skin: () => std({ color: 0xc08a68, roughness: 0.65 }), hair: () => std({ color: 0x17120f, roughness: 0.85 }),
   glass: () => phy({ color: 0x07090b, roughness: 0.03, ior: 2.0, envMapIntensity: 1.2 }), black: () => std({ color: 0x0d0e10, roughness: 0.55 }), gap: () => std({ color: 0x020202, roughness: 1 }), chrome: () => std({ color: 0xd8dadb, metalness: 1, roughness: 0.16 }),
   lamp: () => phy({ color: 0xdfe5ea, roughness: 0.05, metalness: 0.5, clearcoat: 1, emissive: 0xffffff, emissiveIntensity: 0.12 }), led: () => std({ color: 0xffffff, emissive: 0xffffff, emissiveIntensity: 1.1 }), tailb: () => std({ color: 0xb0161a, roughness: 0.15, emissive: 0xff2018, emissiveIntensity: 0.25 }),
   amber: () => std({ color: 0xc96a06, roughness: 0.25 }), tyre: () => std({ color: 0x17181a, roughness: 0.95 }), rim: () => std({ color: 0xa9adb1, metalness: 0.9, roughness: 0.3 }), disc: () => std({ color: 0x3a3d40, metalness: 0.8, roughness: 0.4 }),
-  under: () => std({ color: 0x0a0a0b, roughness: 1 }), white: () => std({ color: 0xe8e8e6, roughness: 0.4 }), steel: () => std({ color: 0x8d9196, metalness: 0.7, roughness: 0.4 })
+  seat: () => std({ color: 0x3b3733, roughness: 0.8 }), cabin: () => std({ color: 0x1c1d1f, roughness: 0.65 }), under: () => std({ color: 0x0a0a0b, roughness: 1 }), white: () => std({ color: 0xe8e8e6, roughness: 0.4 }), steel: () => std({ color: 0x8d9196, metalness: 0.7, roughness: 0.4 })
 };
-const cmat = (n) => { const k = "car:" + n; if (!lib.has(k)) lib.set(k, (CM[n] || CM.black)()); return lib.get(k); };
+/* Shahar aksi: boʻyoq, oyna, xrom va gʻildirak disklarida koʻrinadi */
+let carEnv = null;
+const withEnv = (m) => { m.envMap = carEnv; m.needsUpdate = true; return m; };
+export function setCarEnv(t) { carEnv = t; for (const [k, m] of lib) if (/^(car|paint):/.test(k)) withEnv(m); }
+const cmat = (n) => { const k = "car:" + n; if (!lib.has(k)) lib.set(k, withEnv(Object.assign((CM[n] || CM.black)(), { name: k }))); return lib.get(k); };
 function paintMat(spec) {
   const color = spec.paint ?? PAINTS[Math.floor(Math.random() * PAINTS.length)], k = "paint:" + color + (spec.stripe ? "s" : "");
   if (lib.has(k)) return lib.get(k);
-  const m = phy({ color, roughness: 0.42, metalness: color === 0xf1f1ee || spec.stripe || spec.taxi ? 0 : 0.35, clearcoat: 1, clearcoatRoughness: 0.04 });
+  const m = phy({ name: "car:paint", color, roughness: 0.42, metalness: color === 0xf1f1ee || spec.stripe || spec.taxi ? 0 : 0.35, clearcoat: 1, clearcoatRoughness: 0.04 });
   if (spec.stripe) {
     const [a, b, c] = spec.stripe, q = new THREE.Color(c);
     m.onBeforeCompile = (s) => {
@@ -201,20 +255,20 @@ function paintMat(spec) {
     };
     m.customProgramCacheKey = () => k;
   }
-  lib.set(k, m); return m;
+  lib.set(k, withEnv(m)); return m;
 }
 let blob = null;
 function blobMat() {
   if (blob) return blob;
   const c = document.createElement("canvas"); c.width = 64; c.height = 128; const g = c.getContext("2d"); g.filter = "blur(9px)"; g.fillStyle = "#000"; g.fillRect(12, 14, 40, 100);
-  blob = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, opacity: 0.62, depthWrite: false }); return blob;
+  blob = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, opacity: 0.86, depthWrite: false }); return blob;
 }
 
 /* Avtomobil: oldi -Z ga qaragan, haqiqiy oʻlchamda (metr) */
 export async function makeVehicle(name) {
   const spec = SPEC[name] || SPEC.sedan;
-  const [hi, lo] = await Promise.all([load("r_" + spec.m), load("r_" + spec.m + "_l")]);
-  const paint = paintMat(spec), brakeMat = std({ color: 0x7a0a0c, roughness: 0.2, emissive: 0xff1a12, emissiveIntensity: 0.15 }), pl = getPlate();
+  const still = import.meta.env.DEV && window.__still, [hi, lo] = still ? await loader.loadAsync(`/stills/q_${spec.m}.glb`).then(q => [q, q]) : await Promise.all([load("r_" + spec.m), load("r_" + spec.m + "_l")]);
+  const paint = paintMat(spec), brakeMat = std({ name: "car:tail", color: 0x8f0a0c, roughness: 0.12, emissive: 0xff1408, emissiveIntensity: 0.22 }), pl = getPlate();
   const wheels = [], lod = new THREE.LOD();
   [hi, lo].forEach((g, i) => {
     const o = g.scene.clone(true);
@@ -222,7 +276,7 @@ export async function makeVehicle(name) {
       if (/^wheel/.test(q.name) && !/^wheel/.test(q.parent?.name || "")) wheels.push(q);
       if (!q.isMesh) return;
       const n = q.material.name; q.castShadow = !/lamp|led|tail|amber|gap/.test(n); q.receiveShadow = true;
-      q.material = /^plate/.test(q.name) || /^plate/.test(q.parent?.name || "") ? pl : n === "paint" ? paint : n === "tail" ? brakeMat : cmat(n);
+      q.material = /^plate/.test(q.name) || /^plate/.test(q.parent?.name || "") ? pl : n === "paint" ? paint : n === "tail" ? brakeMat : cmat(n === "glass" && !i && /sedan|hatch|suv/.test(spec.m) ? "glasst" : n);
     });
     lod.addLevel(o, i ? (MOBILE ? 18 : 38) : 0);
   });
@@ -235,7 +289,7 @@ export async function makeVehicle(name) {
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; const s = std({ color: 0xffd21a, roughness: 0.4 }), f = std({ map: t, roughness: 0.4 });
     const b = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.17, 0.2), [s, s, s, s, f, f]); b.position.set(0, dims.y + 0.07, 0.1); b.castShadow = true; wrap.add(b);
   }
-  wrap.userData = { kind: "vehicle", name, dims, wheels, brakeMat, pivot: lod };
+  wrap.userData = { kind: "vehicle", name, dims, wheels, brakeMat, pivot: lod, paint };
   return wrap;
 }
 

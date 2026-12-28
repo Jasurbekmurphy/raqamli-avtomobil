@@ -1,0 +1,9 @@
+94.1 | shahar r=8 uy=orta | salon 2.2 -23 0 58 qora | halqa 0 0 10 8 ; y 9 0,-130 0,-13 ; y 9 0,13 0,130 ; y 9 -130,0 -13,0 ; y 9 13,0 130,0 ; ork 0 0 5.9 ; b 2.4+4.3 6.6 -15.6 0 ; arr w 2.8,-17 5,-11.6 9,-6 14,-2.4 ; arr w 2.4,-17 6.4,-8.6 9.4,-1 7,6.6 2.6,15 ; arr w 1.6,-17 -1,-12.4 -6,-8.4 -10,-4 ; tx А 13 -5 0.7 1.2 ; tx Б 9.4 5 0.8 1.2 ; tx В -8.4 -9.6 0.7 1.2
+94.2 | dala r=1 sh=0.8 | salon -1.75 -12 0 52 qora | y 7.4 0,-130 0,150 m=e/0d ; y 7.4 -13,-130 -13,150 m=e/0d ; car sedan 1.75 6 0 qora ; car truck -1.75 26 0 oq ; b 4.7:50+7.14 -4.6 1 0 k1.4
+94.3 | shahar uy=orta r=7 | 0 -19 3 0.4 0 1.4 48 | chor 14 14 ; bt dL-LT 1 -1 6.4 1.9 ; sv 8.6 -8 0 r t4 ; z 0 -8.4 14 0 3 ; ys L 1.75 -14 0 ; ys LT 5.25 -14 0 ; car sedan 5.25 -13.6 0 binafsha
+94.4 | orm yomgir | salon 1.75 -9 0 50 L qora | y 7.4 0,-130 0,6 4,32 20,60 ; car motos 1.75 5 0 qizil ; car moto 1.75 5 0 qizil ; b 3.20 5.7 5 0 k1.45
+94.5 | shahar uy=past r=6 | 0 -16 4 0.6 3 0.6 48 | y 14 0,-130 0,150 ; y 7 -130,30 130,30 ; car sisterna -5.25 6 180 oq ; car truck -1.75 24 180 kok ; car sedan 5.25 6 0 qora ; car truck 1.75 20 0 oq ; b 2.3.1 9.4 4 0 k1.3 ; arr w 1.75,-6 1.75,2
+94.6 | dala | salon 1.75 -11 0 54 toqsariq | y 7.4 0,-130 0,150 ; car truck -1.75 14 180 qora R hl ; car suv -4.4 5 200 qora L
+94.7 | shahar uy=orta r=7 | salon 1.75 -16 0 56 R toqsariq | chor 8 8 ; arr w 2.2,-8 3.2,-3.2 5.4,-2.4 12,-2.4 ; arr w 1.4,-8 1.8,-1 4,1.7 12,1.9 ; tx А 8 -4 0.4 1 ; tx Б 1.4 1.8 0.6 1
+94.8 | shahar uy=orta | 3.6 -13 3 2.6 3 0.8 48 | y 14 0,-130 0,150 ; car police 1.75 -2 0 sir ; car sedan 1.75 9 0 sariq
+94.9 | orm | salon 1.75 -13 0 52 toqsariq | y 7 0,-130 0,3 ; y 4.4 0,2.8 0,18 m=- ; y 7 0,17.8 0,150 ; car moto -0.6 24 180 qora hl ; panjara -2.5,3 -2.5,18 ; panjara 2.5,3 2.5,18 ; b 2.6 5.4 -3 0 k1.4

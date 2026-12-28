@@ -1,0 +1,4 @@
+80.4 | B day | 1.6 3.4 -15 2.6 0.9 4 48 | car truck 5.25 6 N kok ; car sedan 5.25 -5 N qora L ; car hatch -1.75 28 S qizil hl ; arr w 5.25,-1.8 4.4,1 1.9,4 1.75,9
+80.6 | OD day | 5.6 3 -13 4 0.9 4 50 | car truck 1.75 2 N toqsariq ; car sedan 5.25 3 N havorang L ; b 5.8.5 8.6 9
+80.7 | O day | 0.4 26 -3 0.4 0 1 42 | car bus 1.75 -2 N sariq ; car sedan 0.4 8.4 N @-20 qizil R ; arr r -0.4,-13 -1.9,-8 -1.9,0 -0.9,5
+80.1 | OD day | 4 3.6 -15 4.4 0.9 8 48 | car truck 1.75 3 N kulrang ; car sedan 5.25 -2 N qora ; b 5.1 9 6

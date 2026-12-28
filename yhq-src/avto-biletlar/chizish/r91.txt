@@ -1,0 +1,10 @@
+91.1 | dala | -3 -13 12 0 1.6 0 46 | y 8 -130,0 130,0 m=e/0q ; car truck 2 1.9 270 oq ; car sedan 9.6 1.4 255 oq L ; arr y 7,0.4 4,-1.9 -2,-1.9 -6,0.6 -11,1.8 ; b 3.20 -3 5.6 270 ; bt 3.20 -3 6.6 2.6 1.6
+91.2 | shahar uy=orta r=7 | 2.4 -21 3.8 2.8 0 1 46 | chor 14 14 ; car hatch 1.75 -10 0 qizil R ; car moto 5.25 -10 0 qizil R ; bt dLT-R 9.4 -8 3 1.5 ; sv 9.4 -7.4 0 g t4.6 ; st 0.2,-7.8 6.8,-7.8 ; arr w 2,-6.4 3,-3.2 6,-1.9 12,-1.75 ; ys LT 1.75 -16.5 0 ; ys R 5.25 -16.5 0
+91.3 | dala daraxtsiz | salon 5.25 -9 0 52 qora | y 14 0,-130 0,150 ; panjara 7.6,-20 7.6,12 ; panjara 7.6,12 7.6,45 ; panjara -7.6,-20 -7.6,45 ; devor 7.9 20 0.3 80 0.5 ; devor -7.9 20 0.3 80 0.5 ; suv 8 14 90 60 ; suv -98 14 90 60 ; ped erkak2 6.8 6 200 idle .3 r=80,40 ; arr w 5.25,-1 5.9,1 6.1,4
+91.4 | shahar uy=past piy=1.5 | -0.4 -13 2.2 1 2 0.6 48 | y 7.4 0,-130 0,150 m=e/0s ; z 0 4 7.4 0 3 ; car hatch 2.4 -3.4 180 yashil ; car sedan -2.6 11 0 kulrang ; b 2.1+5.16.1 4.8 2.2 0 k1.1
+91.5 | dala | salon 1.75 -11 0 54 toqsariq | y 7.4 0,-130 0,150 ; may 3.4,3 26,3 26,22 3.4,22 ; azs 15 12 90 ; car samosval 7.6 6 270 toqsariq
+91.6 | dala | 0.8 -13 2.6 3.4 4 0.6 48 | y 14 0,-130 0,150 ; may 6.9,-130 10.4,-130 10.4,150 6.9,150 ; ch s 6.8,-130 6.8,150 ; car sedan 8.6 1 0 qizil H ; ped erkak1 6.9 1.6 90 idle .3 ; uch 8.6 -6 ; b 5.1 11.6 12 0 k1.3
+91.7 | shahar uy=orta | 3 -14 6 0.6 0 0.4 48 | y 14 0,-130 0,150 m=e/0s/3.5d/-3.5d ; car sedan 1.75 -3 0 qizil L ; car hatch 5.25 -4 0 kok L ; arr y 1.6,-0.2 0.6,3 -1.6,3 -1.75,-3 ; arr y 5,-1.2 3,6 -2.6,6.4 -5.25,-2 ; b 4.1.1 9.4 2 0 k1.3
+91.8 | shahar uy=orta | 9 -16 8 0 0.6 0.4 48 | y 14 0,-130 0,150 m=e/3.5d/-3.5d ; car sedan 1.75 -4.5 0 qizil L ; car bus -5.2 8 180 yashil L ; arr y 1.6,-1.6 0.4,1.6 -1.9,1.6 -2.2,-5 ; arr y -5,2 -3.6,-3.6 0.4,-3.6 3.6,1 4.6,7
+91.9 | dala piy=2 r=7 | salon 1.75 -16 0 54 qora | chor 8 8 ; car hatch -9 -1.9 90 yashil ; car truck -1.9 12 180 kok L ; b 2.1 6 -8 0 ; b 2.4 -6.4 -6 90
+91.10 | shahar uy=orta r=7 | salon 1.75 -12 0 44 qora | chor 14 14 ; ped ypx 0.6 -4 180 idle .2 r=170,0 tayoq

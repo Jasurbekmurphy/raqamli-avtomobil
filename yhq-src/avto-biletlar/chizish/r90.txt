@@ -1,0 +1,10 @@
+90.1 | shahar uy=orta r=7 | 6 -19 7 0 1 0.4 46 | chor 9 9 ; izlar -1.8,-130 -1.8,130 ; car bortli 2.4 -8.4 0 kok ; car suv 10 2.2 270 oq L ; car tramvay -1.8 16 180 qizil hl ; z 0 -5.8 9 0 2.6 ; b 2.1+pse 7.4 -7.6 0 ; arr y 2.4,-4 2.4,4 ; arr y 7,2.2 0.4,1.6 -3.2,-2 -3.4,-9 ; arr y -1.8,8 -1.8,-3
+90.2 | dala daraxtsiz | salon 1.75 -16 0 54 qora | y 7.4 0,-130 0,150 ; yt 7 0,0 130,0 ; car samosval 8 1.8 270 toqsariq L
+90.3 | dala piy=2 r=7 | 7 -17 8 0.4 0 0.2 46 | tchor 8 8 L ; car sedan -9 -1.9 90 yashil R ; car hatch 1.9 -8.4 0 sariq L ; car hatch -1.9 10 180 kok L ; b 2.4+pwn-s 6 -6 0 ; b 2.1+pse-w -7 -5.6 90 ; b 2.1+psw -5.6 7.6 180
+90.4 | shahar uy=orta | 3 -14 5 -0.4 2 0.3 48 | y 8 0,-130 0,150 m=e/0s ; may -30,4 -3.8,4 -3.8,9 -30,9 ; car hatch -8 5.4 90 kumush L ; car sedan 1.9 -3 0 binafsha L ; arr w -5,5.4 -1,6.6 1.6,10 1.9,16 ; arr w 1.7,0 0.4,5 -3,7.6 -7,7.8 ; tx А 3 14 0.6 1.1 ; tx Б -5 9.8 0.6 1.1
+90.5 | dala | -1 -13 16 0 0 0 44 | y 11 -130,0 130,0 m=e/0d ; car sedan -7 -3.4 82 kok L ; car sedan 6.6 2.4 270 qizil L ; arr w -4.4,-3.2 -1.6,-2.4 0.6,-2.2 ; arr w 4,2 1.4,0 2.4,-2.6 6,-3 ; or 1 -20,60 20,60
+90.6 | dala | 0.6 -14 2.6 2.8 4 0.8 48 | y 14 0,-130 0,150 ; car truck 5.25 3 0 kok L ; car sedan 1.75 0.4 0 qora ; b 1.18.2 9.2 8 0 k1.3
+90.7 | dala daraxtsiz r=7 | salon 1.75 -16 0 56 L kulrang | chor 8 8 ; car sedan -9.5 -1.9 90 qizil ; car moto 7.6 1.9 270 qizil ; b 2.1+pse 6 -8 0 ; b 2.4 -6.4 -6 90
+90.8 | shahar uy=past | -10 -14 9 0.4 0 0.2 46 | y 14 -130,0 130,0 ; z 0 0 14 90 4.5 ; car minivan -5 -1.8 90 kumush ; car suv 8 1.8 270 qizil ; car sedan -11 5.2 270 oq ; ped yigit 0.6 -5.6 0 walk .3 ; ped ayol1 -0.6 9.4 180 idle .3 ; b 5.16.1 -3 -8.4 90
+90.9 | dala piy=2 r=8 | 9 -17 8 -0.4 0 0.3 46 | chor 14 8 ; izlar -4.2,-130 -4.2,130 ; izlar -1.4,-130 -1.4,130 ; car tramvay -2.8 -3.4 172 havorang L ; car sedan 1.4 2.6 -52 qizil L ; b 2.1+pse 8.6 -7.6 0 ; b 2.4 -9 -6 90
+90.10 | dala | 0 -18 4.4 0.4 0 0.6 48 | tchor 7.4 8 S ; car sedan 1.75 -8 0 binafsha R ; car sedan -11 -1.9 90 kok ; devor 0 12 50 0.3 1.6

@@ -1,0 +1,10 @@
+84.1 | shahar uy=past piy=2.5 | -2.5 -14 4.2 3 3 0.4 48 | y 9 0,-130 0,150 m=e ; yt 5 4,6 40,6 ; car sedan 3 3 0 oq ; car hatch 3 24 0 kumush ; arr w 3.6,7.5 5.2,4 3.2,0 3,-5 ; b 5.5 6.4 -4 0
+84.2 | dala piy=1.5 r=7 | salon 1.75 -15.5 0 54 L qora | chor 7.4 7 ; car bus -1.9 10 180 oq ; car hatch 8.6 1.75 270 yashil L ; b 2.1 5.4 -8 ; b 2.4 7.6 5.4 270 ; uy house1 18 17 90 ; uy house2 -18 18 -90 ; panjara -6,9 -6,40
+84.3 | orm | salon 1.75 -14 0 50 L qora | y 7.4 0,-130 0,150 ; yt 6 -130,6 130,6 ; car moto 1.75 -3 0 qizil ; b 2.1 5.8 0 0 k1.4
+84.4 | dala daraxtsiz | -9 -15 8 0.5 0.5 0 46 | yt 9 -130,0 130,0 ; yt 8 0,-130 0,0 ; car samosval 8.5 2 270 sariq L ; car sedan 1.9 -7.5 0 kok L
+84.5 | shahar uy=orta r=7 | -8 -19 9 1.5 0 0.4 46 | chor 8 8 ; car minivan 1.9 -8.5 0 qizil ; car bus -1.9 13 180 yashil L ; b 2.4+pne 6 -6.6 0 ; sv 5.2 -6 0 g ; b 2.1+psw -6 6.6 180 ; sv -5.4 6 180 g ; arr w 1.9,-5.2 1.9,7 ; arr w -1.9,6.8 -1.6,2 1.5,-1.7 9,-1.9
+84.6 | orm | salon 1.75 -10 0 50 L qora | y 7.4 0,-130 0,150 ; car sisterna 1.75 9 0 kulrang H ; uch 1.75 1.5 ; car sedan -1.75 24 180 qora hl
+84.7 | dala daraxtsiz | -9 -17 6 0.5 1 0.4 46 | y 7.4 0,-130 0,150 m=0d ; y 7 -130,14 130,14 m=0d ; car sedan 1.6 -4 0 qora L ; car bus 1.75 7 0 havorang ; b 1.6 5.6 -7 0 k1.4 ; arr y 0.6,-1.6 -1.4,2 -1.7,8
+84.8 | dala | 3.4 -14 2.6 3.6 3 1 48 | y 14 0,-130 0,150 ; car samosval 1.75 0 0 toqsariq R ; car sedan 5.25 1.5 0 havorang
+84.9 | dala r=1 sh=0.8 | 0 -16 3 0 4 1 50 | y 7.4 6.4,-130 6.4,150 ; y 7.4 -6.4,-130 -6.4,150 ; car sedan 8.2 30 0 qora ; car suv 4.6 22 0 kulrang
+84.10 | shahar uy=past r=8 | 9 -21 9 0 1 0.2 46 | y 16 0,-130 0,150 m=e ; y 8 -130,0 130,0 ; izlar -3.6,-130 -3.6,150 ; izlar -1.2,-130 -1.2,150 ; izlar 1.2,-130 1.2,150 ; izlar 3.6,-130 3.6,150 ; car moto 3 -7 0 qora L ; car bus -5.8 11 180 sariq ; b 2.1+psw 9.4 -7.4 0 ; sv 9.2 -6.6 0 g ; arr y 3,-5 1.5,0.4 -4,2 -13,2 ; arr y -5.8,5 -5.8,-9

@@ -1,0 +1,144 @@
+1.10|belgi||Bu “Uzun o'lchamli transport vositasi” taniqlik belgisi. U uzunligi yuk bilan yoki yuksiz 20 metrdan oshgan transportning orqasiga o'rnatiladi.
+2.8|manyovr|65-band|Qarshi harakat tomoniga to'rt va undan ortiq tasmali yo'lda, tramvay izlari orqali va belgi yoki sidirg'a chiziq taqiqlagan joyda chiqilmaydi.
+2.9|texnika||Uzatma ulangan bo'lsa, dvigatel g'ildiraklarni bir maromda ushlab turadi. Uzatma ajratilsa yoki tezlik oshirilsa, avtomobil burilishda sirpanishi mumkin.
+3.4|belgi||Oq fonda, qizil chiziq bilan o'chirilgan aholi punkti nomi shu yerda aholi punkti harakat tartibi tugashini bildiradi.
+3.8|toxtash|89-band|Avtomobillar bir qator qo'yiladi. Faqat ikki g'ildirakli, kajavasiz transportni ikki qator qo'yish mumkin.
+4.1|belgi||1.20 “Piyodalar o'tish joyi” ogohlantiruvchi belgisi: oldinda piyodalar o'tish joyi bor, sekinlashing.
+4.3|belgi||1.3.1 belgisi: shlagbaumsiz, bir izli temir yo'l kesishmasi. Ikki va undan ko'p iz bo'lsa, ostida yana yarim xoch bo'ladi.
+4.8|toxtash|89-band|Odatda avtomobil chetga parallel qo'yiladi. Qatnov qismi kengaygan joyda boshqalarga xalaqit bermasa, burchak ostida qo'yish mumkin.
+5.3|belgi||3-raqamli belgi “Eng kam oraliq masofa”: ikki avtomobil orasida ko'rsatilgandan kam masofa qoldirish taqiqlanadi.
+6.3|belgi||Ogohlantiruvchi belgilar aholi punktida xavfli joydan 50–100 metr, undan tashqarida 150–300 metr oldin o'rnatiladi.
+6.4|shatak||Avtomagistralda shatakka olishning o'zi taqiqlanmagan. Faqat umumiy shatak qoidalariga va 50 km/soat chegarasiga amal qilinadi.
+6.9|belgi||3.11 “Vazn cheklangan” belgisi haqiqiy umumiy vaznga (yuk, yo'lovchi va tirkama bilan) qaraydi.
+7.3|belgi||“P” belgisi to'xtab turish joyini, ostidagi jadvalcha esa avtomobilni trotuar chetiga qanday qo'yishni ko'rsatadi.
+8.3|belgi||Qizil-oq strelkali uzun panel T-simon chorraha yoki keskin burilishda harakat yo'nalishini ko'rsatadi.
+8.8|yoritish|138-band|Kunduzi yaqin chiroqni yoqish mashinani ko'rinarli qiladi, lekin manyovr haqida ogohlantiruvchi ishora hisoblanmaydi.
+8.9|texnika||Tortish kuchi ilashish kuchidan oshsa, g'ildirak yo'lni ushlay olmay joyida aylanadi. Shuning uchun sirpanchiqda gaz sekin beriladi.
+9.4|svetofor||Bu reversiv svetofor: qizil X shu tasmada harakatni taqiqlaydi, pastga qaragan yashil strelka ruxsat beradi.
+10.9|haydovchi||O'quv avtomobilida qo'shimcha ulagich va tormoz tepkisi, o'rgatuvchi uchun orqa ko'zgu hamda “O'quv transport vositasi” taniqlik belgilari bo'ladi.
+11.2|belgi||2.6 “Ro'paradan harakatlanishning ustunligi”: tor joyda qarshidan kelayotganga yo'l berasiz. Qizil strelka sizning yo'nalishingiz.
+11.10|haydovchi|8-band|Yengil avtomobilni “B” toifasi bilan 18 yoshdan boshqarish mumkin.
+12.3|chiziq||To'xtab turish joyi chegarasini bildiradigan uzluksiz chiziqni kesib o'tish taqiqlanadi. Joyga ochiq tomonidan kiriladi va chiqiladi.
+13.10|nosozlik||Yengil avtomobilga ikkita tumanga qarshi old fara o'rnatiladi.
+14.2|belgi||Bu belgi yo'nalishli transport uchun qarshi tomonga tasma ajratilgan yo'lni bildiradi. Chapdagi tasma qarshidan kelayotgan avtobuslarniki, unga chiqilmaydi.
+14.3|chiziq||Ikkita parallel sidirg'a chiziq to'rt va undan ortiq tasmali yo'lda qarama-qarshi oqimlarni ajratadi. Uni kesib o'tish taqiqlanadi.
+14.10|belgi||Hammasi ogohlantiruvchi belgilar guruhiga kiradi. Burilish yo'nalishi paneli to'rtburchak bo'lsa ham shu guruhda.
+15.1|belgi||2.5 “STOP” belgisi: chiziq oldida, u bo'lmasa kesishadigan qatnov qismi chetida to'liq to'xtab, yo'l beriladi.
+15.8|toxtash|95-band|Mashinani qoldirishdan oldin to'xtab turish tormozi qo'yiladi, uzatma ulanadi va begona odam foydalana olmasligi ta'minlanadi.
+17.1|belgi||Kamera tasvirli belgi (3-raqam) yo'lda avtomatik foto va video qayd etish vositalari borligini bildiradi.
+17.3|belgi||2-raqamli “Uzunlik cheklangan” belgisi: yuk avtomobili ostidagi raqam eng katta uzunlikni ko'rsatadi.
+18.3|belgi||“Sohilga chiqish” (1.10) belgisi aholi punktidan tashqarida takrorlanadi, chunki xavf o'ta jiddiy.
+19.2|belgi||Belgi yonma-yon burilishlardan ogohlantiradi. Ikki tomonida strelkali “100 m” jadvalchasi shu xavfli qismning uzunligini bildiradi.
+19.3|belgi||Ko'k doirada pastga-chapga qaragan strelka to'siqni chapdan aylanib o'tishni buyuradi.
+19.6|texnika||Pastki uzatmaga o'tilsa, dvigatel sekinlashtiradi, to'xtab turish tormozi qo'shimcha yordam beradi. Oxirgi chora sifatida to'siqdan foydalaniladi.
+20.2|belgi||5.7.1 va 5.7.2 belgilari (ko'k uzun panelda oq strelka) bir tomonlama yo'lga chiqishni va undagi yo'nalishni ko'rsatadi.
+20.6|texnika||Keskin tormozlanganda odam va yuk o'z tezligini saqlab oldinga siljiydi. Shuning uchun kamar taqiladi va yuk mahkamlanadi.
+20.8|chiziq||Strelkali “zebra” piyodalar o'tish joyi. Strelkalar piyodalar qaysi tomondan yurishini ko'rsatadi.
+22.3|belgi||Ikki tik chiziqli belgi (3.30) oyning juft kunlarida, bitta chiziqlisi (3.29) toq kunlarida to'xtab turishni taqiqlaydi.
+22.4|belgi||Ko'k doiradagi raqam eng kam tezlikni bildiradi: shu tezlikda yoki undan tezroq yuriladi.
+24.2|belgi||Sariq fonli vaqtinchalik belgi qatnov qismi yopiq bo'lgani uchun boshqa tomonga o'tishni oldindan ko'rsatadi.
+24.3|chiziq||Qiya strelkalar qatnov qismi torayayotganini yoki sidirg'a chiziq boshlanishini bildiradi. Strelka tomonga qayta tiziling.
+26.3|chiziq||Ikkitali uzuq chiziq reversiv tasma chegarasini belgilaydi.
+26.6|umumiy|6-band|Oraliq masofa — bir yo'nalishda ketma-ket kelayotgan ikki transport orasidagi masofa. Yonma-yon turganlar orasidagisi yonlama masofa deyiladi.
+27.1|haydovchi|7-band|Boshqaruvni faqat tegishli toifadagi guvohnomasi bor va sug'urta polisiga kiritilgan (yoki polis cheklanmagan) shaxsga berish mumkin.
+27.2|belgi||Qizil doiradagi tirkamali transport tasviri (3.7) tirkama bilan harakatni ham, shatakka olishni ham taqiqlaydi.
+27.3|chiziq||Ko'ndalang keng sidirg'a chiziq “STOP” belgisi yoki svetofor bilan qo'llanib, to'xtash joyini ko'rsatadi.
+28.2|belgi||Qizil uchburchakdagi velosiped — ogohlantiruvchi “Velosiped yo'lkasi bilan kesishuv” belgisi. Ko'k doira yo'lkani, qizil doira taqiqni bildiradi.
+28.3|chiziq||Uchburchaklar qatori “Yo'l bering” belgisi bilan qo'llanadi va kutish joyini ko'rsatadi.
+29.2|belgi||Ko'k doiradagi 50 eng kam tezlikni, qizil doiradagi 50 eng yuqori tezlikni bildiradi.
+29.6|yoritish||Projektor-fara juda kuchli yoritadi, shuning uchun faqat aholi punktidan tashqarida va qarshida mashina bo'lmaganda ishlatiladi.
+30.3|chiziq||Egri strelka yo'l torayishiga yoki qarama-qarshi oqimlarni ajratuvchi sidirg'a chiziqqa yaqinlashishni bildiradi.
+30.10|belgi||Bir raqamli “300 m” kabi jadvalcha (7.1.1) belgidan uning ta'siri boshlanadigan joygacha masofani ko'rsatadi.
+31.2|belgi||2-raqamli belgi chapga xavfli burilishdan ogohlantiradi. 1 — yo'l torayishi, 3 — ketma-ket burilishlar.
+32.2|belgi||Yuk avtomobili va strelka tasvirli ko'k belgi yuk transporti uchun tavsiya etilgan yo'nalishni ko'rsatadi.
+32.3|belgi||“Sohilga chiqish” (1.10) belgisi yo'l daryo, anhor yoki suv havzasi qirg'og'iga chiqishidan ogohlantiradi.
+33.1|haydovchi|24-band|Yo'lovchiga harakat vaqtida haydovchini chalg'itish va eshikni ochish taqiqlanadi.
+33.4|chiziq||Enli uzuq chiziq tezlashish yoki sekinlashish tasmasini asosiy qatnov qismidan ajratadi.
+34.1|chiziq||Qiya chiziqli orolcha oqimlar qo'shiladigan joyni bildiradi, unga kirish taqiqlanadi.
+34.8|magistral||To'liq vazni 3,5 tonnadan oshmagan yuk avtomobillari avtomagistralda ikkinchi tasmadan nariga ham o'ta oladi, og'irroqlariga bu taqiqlanadi.
+35.1|haydovchi||Mansabdor shaxslar nosoz transportni yo'lga chiqarmasligi va haydovchi holatini nazorat qilishi shart, sanalganlarning hammasi ularning majburiyati.
+35.2|belgi||“Ta'mirlash ishlari” belgisi ostidagi jadvalcha yo'l yoqasi xavfli ekanini, unga chiqish mumkin emasligini bildiradi.
+35.3|chiziq||Shtrixi oralig'idan uch barobar uzun chiziq oldinda sidirg'a chiziq boshlanishidan ogohlantiradi.
+35.8|tezlik||Belgi 80 km/soatga ruxsat bergan. Rasmdagi transportlarning hech biri bu tezlikda qoidani buzmaydi.
+36.2|belgi||Ikki tomonida strelkasi bor jadvalcha (7.2.1) xavfli qismning uzunligini ko'rsatadi. Strelkasiz raqam esa belgigacha bo'lgan masofa.
+36.8|tezlik||Avtomobildagi “70” taniqlik belgisi shu transport uchun chegara. Yo'l belgisi 90 ga ruxsat bersa ham, 70 dan oshirilmaydi.
+37.2|belgi||3.7 belgisi tirkama bilan yurishni va har qanday mexanik transportni shatakka olishni taqiqlaydi.
+37.3|chiziq||Uchburchaklar chizig'i yo'l berayotganda qayerda to'xtash kerakligini ko'rsatadi.
+38.3|chiziq||Yo'naltirgichlar chorrahada shu tasmadan qaysi tomonlarga yurish mumkinligini bildiradi.
+38.10|belgi||Uchta qora nuqtali sariq doira — “Kar haydovchi” taniqlik belgisi.
+39.2|belgi||3.4 belgisi pochta transporti, shu hududga xizmat ko'rsatuvchilar va kuzovida qiya oq chizig'i bor yuk avtomobillariga ta'sir qilmaydi.
+39.10|belgi||Aravachadagi odam tasviri — “Nogiron” taniqlik belgisi.
+40.3|chiziq||Sidirg'a chiziqni kesib o'tish taqiqlanadi. Qatnov qismi chetini bildiruvchi chiziq bundan mustasno: uni yo'l yoqasida to'xtash uchun bosib o'tish mumkin.
+40.9|texnika||Suvdan keyin tormoz ustqo'ymalari ho'l bo'lib, yomon ishlaydi. Yurib ketayotib tepkini bir necha bor bosish ularni quritadi.
+40.10|belgi||Oq va zarg'aldoq qismli to'rtburchak — “Xavfli yuk” taniqlik belgisi.
+41.2|belgi||Oq doiradagi qiya qora chiziqlar (3.31) barcha cheklovlar hududi tugaganini bildiradi.
+41.10|texnika||Avval rulni qarama-qarshi tomonga burib joy olinadi, keyin chiqish tomoniga keskin buriladi. Shunda g'ildirak izdan sirg'almay chiqadi.
+42.1|yoritish||Tunda yo'lda qolgan mashina, material yoki qurilma belgi, to'siq va chiroqlarning hammasi bilan belgilanadi.
+42.2|belgi||2.4 “Yo'l bering” belgisi kesishadigan yo'ldagilarga yo'l berishni talab qiladi. Yo'l bo'sh bo'lsa, to'xtash shart emas.
+42.3|chiziq||Chiziqlar bilan belgilangan yo'naltiruvchi orolchaga kirish ham, unda to'xtash ham taqiqlanadi.
+42.9|yth||Hushsizlanganda boshni pastroq, oyoqni balandroq qo'yish miyaga qon kelishini yaxshilaydi. Jgut shifokorsiz yechilmaydi.
+42.10|belgi||Avtopoyezd kabina tepasidagi sariq uchburchak yoki uchta zarg'aldoq chiroq bilan belgilanadi.
+43.2|belgi||4-raqamli “Yo'l bering” belgisi kesishadigan yo'ldagilarga yo'l berishni yuklaydi.
+43.3|svetofor||Yashil ishora harakatga ruxsat beradi, to'xtash chizig'i esa faqat taqiqlovchi ishorada to'xtash joyini ko'rsatadi.
+44.2|belgi||Belgidagi “8 t” ruxsat etilgan to'liq vaznga tegishli: undan og'ir yuk avtomobillariga harakat taqiqlanadi.
+44.10|belgi||“T” harfli uchburchak shinalari tishli (shipli) avtomobilni bildiradi: uning tormoz yo'li boshqacha, oraliqni saqlang.
+45.3|belgi||Ko'k fondagi “M-39” — yo'l (marshrut) raqami.
+47.1|haydovchi||Shaharlararo avtobus yo'lga chiqishdan oldin yo'lovchilarga falokatda chiqish joylaridan foydalanish tushuntiriladi.
+47.2|belgi||Ko'k doiradagi strelka buyuruvchi belgi: faqat ko'rsatilgan tomonga yuriladi. To'rtburchak belgilar esa axborot beradi.
+47.3|chiziq||Ustundagi qora-oq qiya chiziqlar ko'prik tayanchi kabi xavfli to'siqlarning tik yuzasini ko'rsatadi.
+48.2|belgi||4-raqamli “Bojxona” belgisi nazorat joyida to'xtamasdan o'tishni taqiqlaydi.
+48.3|chiziq||Bordyurdagi qora-oq tik chiziq xavfli joylarda bordyurni ko'rinarli qiladi.
+48.9|svetofor||Qizil bilan sariq birga yonsa, hali yurilmaydi: bu tez orada yashil yonishini bildiradi.
+48.10|belgi||Ko'k fonda oq doira ichidagi qizil xoch — “Shifokor” taniqlik belgisi.
+49.2|belgi||3.2 “Harakatlanish taqiqlangan” belgisi hududdagi korxonalarga xizmat qiluvchi va shu yerda yashovchilarga tegishli transportga ta'sir qilmaydi.
+49.4|belgi||Xoch ostida yarim xoch bo'lsa (1.3.2), temir yo'l ikki va undan ko'p izli, shlagbaumsiz.
+50.1|belgi||4-raqamli “Tirkama bilan harakatlanish taqiqlangan” belgisi yuk avtomobilining tirkama bilan yurishini taqiqlaydi.
+50.2|belgi||Sariq fonli vaqtinchalik belgi (5-raqam) yopiq qatnov qismini aylanib o'tish yo'nalishini ko'rsatadi.
+50.3|chiziq||Chiziq bilan ajratilgan bekat maydonchasi yo'lovchilar uchun, unda harakatlanish taqiqlanadi.
+51.2|belgi||3-raqamli belgi faqat qayrilishni taqiqlaydi, chapga burilishga esa ruxsat bor.
+51.3|belgi||Bu “Avtomobillar uchun mo'ljallangan yo'l” (5.3). Unda avtomobil, avtobus va mototsikllar yuradi.
+51.8|quvib||Sizni quvib o'tishayotgan bo'lsa, avval sekinlashib o'tkazib yuborasiz, keyin burilasiz.
+52.1|texnika||Shina yorilganda rul mahkam ushlanadi va to'g'ri yuriladi. Keskin tormoz yoki burilish avtomobilni ag'daradi.
+52.2|belgi||Xoch shaklidagi belgi (1.3.1) bevosita kesishma oldiga qo'yiladi. Qolganlari xavfli joydan oldinroq o'rnatiladi.
+52.3|belgi||3.7 belgisi amal qiladigan yo'lda shatakka olish ham taqiqlanadi.
+53.3|chiziq||Qatnov qismi chetini bildiruvchi sidirg'a chiziqni bosib yo'l yoqasiga majburiy to'xtash uchun chiqish mumkin.
+53.6|manyovr||Belgi va qarama-qarshi harakat xalaqit bermasa, belgilangan tezlikda ketayotgan haydovchi yo'lini davom ettiradi. U orqadagilar uchun to'xtashi shart emas.
+54.2|belgi||Ko'k to'rtburchakdagi yuqoriga strelka (5.5) — “Bir tomonlama harakatlanish yo'li”. Doiradagi strelka esa buyuruvchi belgi.
+55.2|belgi||Panjara tasviri (1.1) shlagbaumli, parovoz tasviri (1.2) shlagbaumsiz temir yo'l kesishmasini bildiradi.
+55.3|belgi||3.4 belgisi yuk avtomobillariga tegishli, lekin odam tashishga moslashtirilgan yuk avtomobillariga ta'sir qilmaydi.
+55.7|belgi||3.6 belgisi traktor va o'ziyurar mashinalar harakatini taqiqlaydi.
+56.2|belgi||Karavot tasviri — mehmonxona. Karavot ustida xoch bo'lsa — shifoxona yoki tibbiyot muassasasi.
+56.3|belgi||Yengil avtomobil tasvirli jadvalcha belgini yengil avtomobil va 3,5 tonnagacha yuk avtomobillariga qo'llaydi.
+56.8|toxtash|90-band|Dam olish yoki tunash uchun faqat maxsus maydonchada yoki yo'ldan tashqarida to'xtaladi.
+57.2|belgi||3-raqamli jadvalcha avtomobilni trotuar chetiga qanday qo'yish kerakligini ko'rsatadi.
+57.7|manyovr|72-band|Trotuarda yurish taqiqlanadi. Faqat shu yerdagi savdo va boshqa korxonalarga xizmat ko'rsatuvchi transport, boshqa yo'l bo'lmasa, kiradi.
+57.10|belgi||“T” shaklida qizil chiziqli belgi oxiri berk yo'lni bildiradi.
+58.2|belgi||O'chirilgan tutun tasviri: bu joyda faqat dvigatelni o'chirib to'xtab turish mumkin.
+58.3|chiziq||Ikkitali uzuq chiziq reversiv tasmani belgilaydi.
+58.9|yth||Benzin bug'i asab tizimini zaharlaydi: mastlikka o'xshash holat, bosh aylanishi va qayt qilish kuzatiladi. Jabrlanuvchi toza havoga chiqariladi.
+60.1|navbat|26-band|O't o'chirish mashinasining mayoqchasi yonmagan, shuning uchun imtiyozi yo'q. O'tish tartibi asosiy yo'l belgisi bo'yicha aniqlanadi.
+60.3|belgi||Belgi har bir o'qqa tushadigan vaznni 5 tonna bilan cheklaydi. 12 tonna uch o'qqa bo'linsa, har biriga taxminan 4 tonna to'g'ri keladi.
+60.5|svetofor||Qizil va sariq yoritgichdagi strelka konturi yashil yonganda qaysi tomonga yurish mumkinligini oldindan bildiradi.
+61.2|belgi||“Chapga burilish taqiqlangan” belgisi (2-raqam) qayrilishni taqiqlamaydi.
+61.3|belgi||3.13 belgisi balandlikni cheklaydi. Transport undan baland bo'lsa, boshqa yo'ldan boriladi.
+61.6|belgi||Belgi va chiziq bir-biriga zid bo'lsa, yo'l belgisiga amal qilinadi.
+61.10|belgi||Kilometr ko'rsatkichi (1-raqam) yo'l boshi yoki oxirigacha masofani bildiradi.
+62.9|yth||Ko'krak qafasi pastdan yuqoriga qarab bog'lanadi, shunda bog'lam sirg'alib tushmaydi.
+63.2|belgi||Ko'k fonli nom shu manzilga avtomagistral bo'lmagan yo'l bilan borilishini bildiradi.
+63.6|tezlik||Transportdagi “Tezlik cheklangan” taniqlik belgisidagi tezlikdan hech qanday yo'lda oshirilmaydi.
+64.9|yoritish||Avtopoyezd belgisi harakatda har doim, tunda va yetarli ko'rinmaganda esa to'xtab turganda ham yoqiladi.
+65.2|belgi||Qizil chiziq bilan o'chirilgan yuqoriga strelka (5.6) bir tomonlama yo'l tugaganini bildiradi.
+65.10|belgi||Yuk avtomobili, tirkama va avtobuslarning orqasiga davlat raqami yirik qilib yoziladi, kir bo'lsa ham o'qilishi uchun.
+66.1|yth|14-band|Jabrlanganlar bo'lmasa va zarar oz bo'lsa, haydovchilar chizma tuzib imzolab, hodisani rasmiylashtirishga o'zlari bora oladi.
+66.3|belgi||5.3 belgili yo'lda avtomobil, avtobus va mototsikllar yuradi. Piyoda, velosiped va traktorlarga taqiqlanadi.
+66.5|svetofor||Reversiv svetofordagi qizil X faqat o'zi ustida turgan tasmaga tegishli.
+67.2|belgi||Belgi umumiy vaznni cheklaydi. Avtopoyezdning vazni shatakchi va tirkama bilan birga hisoblanadi: 5 + 4 = 9 tonna.
+67.3|belgi||Ikki tomonida strelkasi bor 4-raqamli jadvalcha xavfli qism uzunligini bildiradi.
+67.5|svetofor||T shaklida joylashgan to'rtta oq chiroqli svetofor tramvay va ajratilgan tasmadagi yo'nalishli transport uchun.
+67.8|toxtash|89-band|Trotuar chetiga chiqib turish faqat yengil avtomobil va ikki g'ildirakli transportga, piyodalarga xalaqit bermasa va belgi ruxsat etsa mumkin.
+67.9|texnika||Siyqalangan protektor yo'lni, ayniqsa ho'l asfaltni yomon ushlaydi: ilashish kamayadi, tormoz yo'li uzayadi.
+68.2|belgi||Uchta belgi birga: to'xtab turish joyi, faqat “Nogiron” belgili transport uchun, 30 metrli hududda.
+68.3|belgi||1-raqamli “Avtomagistral” belgisi: avtomagistralda orqaga yurish taqiqlanadi.
+69.3|belgi||3.3 belgisi barcha mexanik transport harakatini taqiqlaydi, faqat yengil avtomobilni emas.
+70.3|belgi||Strelkasiz “300 m” jadvalchasi belgidan cheklov boshlanadigan joygacha masofani bildiradi.
+70.6|chiziq||Bu tik chiziq yo'l chetidagi to'siqlarning yon yuzalarini bildiradi.

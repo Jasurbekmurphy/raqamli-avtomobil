@@ -40,7 +40,7 @@ def png_of(src):
         im = Image.open(p)
         if im.mode in ("RGBA", "P", "LA"):
             bg = Image.new("RGB", im.size, "white"); im = im.convert("RGBA"); bg.paste(im, mask=im.split()[3]); im = bg
-        im = im.convert("RGB"); im.thumbnail((1100, 1100)); im.save(out, quality=78)
+        im = im.convert("RGB"); im.thumbnail((1100, 1100)); im.save(out, quality=60, optimize=True, progressive=True)
     return out
 
 def svg_batch(srcs):
@@ -239,6 +239,13 @@ def pptx(T):
     for i, s in enumerate(T["slides"]):
         sl = pr.slides.add_slide(blank)
         sl.background.fill.solid(); sl.background.fill.fore_color.rgb = BG
+        wide = re.match(r"s\d{3}_", s.get("fig") or "") and png_of(s["fig"])
+        if wide:  # 3D rasm butun slaydga, matn ostida qorong'i soya
+            sl.shapes.add_picture(wide, 0, 0, pr.slide_width, pr.slide_height)
+            sh = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, 0, 0, pr.slide_width if i == 0 else Inches(7.4), pr.slide_height); sh.line.fill.background(); sh.shadow.inherit = False
+            sh.fill.gradient(); sh.fill.gradient_angle = 90 if i == 0 else 0
+            for st, (al, c) in zip(sh.fill.gradient_stops, ((94, "11141A"), (45, "11141A")) if i == 0 else ((95, "11141A"), (0, "11141A"))):
+                st.color.rgb = BG; e = st._gs.find(qn("a:srgbClr")); x = e.makeelement(qn("a:alpha"), {"val": str(al * 1000)}); e.append(x)
         for k in range(14):  # lane stripes
             r = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0.2 + k * 0.95), Inches(7.28), Inches(0.55), Inches(0.12)); r.fill.solid(); r.fill.fore_color.rgb = AC; r.line.fill.background()
         if i == 0:
@@ -249,8 +256,8 @@ def pptx(T):
             tb = sl.shapes.add_textbox(Inches(0.8), Inches(5.6), Inches(11.7), Inches(0.6)).text_frame
             tb.text = "Maxsus fan o‘qituvchisi Anvardinov Jasurbek"; p = tb.paragraphs[0]; p.alignment = PP_ALIGN.CENTER; p.runs[0].font.size = PPt(18); p.runs[0].font.color.rgb = MU
             continue
-        fig = png_of(s["fig"]) if s.get("fig") else None
-        tw = 6.2 if fig else 11.8
+        fig = png_of(s["fig"]) if s.get("fig") and not wide else None
+        tw = 5.6 if wide else 6.2 if fig else 11.8
         tb = sl.shapes.add_textbox(Inches(0.7), Inches(0.6), Inches(tw), Inches(1.2)).text_frame; tb.word_wrap = True
         tb.text = s["t"].upper(); r = tb.paragraphs[0].runs[0]; r.font.size = PPt(36 if len(s["t"]) < 40 else 28); r.font.bold = True; r.font.color.rgb = AC
         tb = sl.shapes.add_textbox(Inches(0.7), Inches(2.0), Inches(tw), Inches(5)).text_frame; tb.word_wrap = True

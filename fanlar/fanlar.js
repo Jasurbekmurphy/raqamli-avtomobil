@@ -16,7 +16,7 @@ window.FANLAR = [
     nomi: "Yoʻl harakati qoidalari va harakat xavfsizligi",
     kasb: "Avtomobillar servisi",
     izoh: "3D haydash missiyalari, maʼruza, video, test va jarimalar.",
-    raqamlar: ["105 mavzu", "24 missiya"],
+    raqamlar: ["105 mavzu", "105 ta 3D topshiriq"],
     havola: "yhq/",
     rasm: "fanlar/km17.webp",
     rang: "#f5b301",

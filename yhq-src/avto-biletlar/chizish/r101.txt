@@ -1,0 +1,7 @@
+101.2 | shahar uy=orta | salon 1.75 -16.5 0 56 toqsariq | y 14 0,-130 0,150 m=e/0D/3.5d/-3.5d ; y 12 -130,2 130,2 ; car sedan -5 30 180 oq
+101.3 | shahar uy=past r=8 | salon 1.75 -16.5 0 56 Q kulrang | chor 8 8 ; b 2.1+psw 5.9 -7.4 0 k1.35
+101.4 | shahar uy=orta r=8 | salon 1.75 -16 0 56 oq | chor 8 8 ; b 3.18.2 5.9 -7.4 0 k1.35
+101.6 | orm r=7 | salon 1.75 -13 0 52 L qora | y 7.4 0,-130 0,150 ; y 7 -130,24 130,24 ; car moto 1.75 4 0 qizil ; b 2.1 5.6 5 0 k1.4
+101.7 | shahar uy=orta | salon 3.6 -14 0 60 L toqsariq | y 16 0,-130 0,150 m=e/5.4d ; izlar -1.4,-130 -1.4,150 ; izlar 1.4,-130 1.4,150 ; arr w 4.2,-8 4.6,3 1.6,7 -3,5 -5,0 ; arr w 3.4,-8 1.6,-5 1.4,-1 -0.6,1.6 -3,0 -5.4,-4 ; tx А 3.2 6 0.6 1.2 ; tx Б -6 -3 0.5 1.1
+101.8 | dala r=9 | salon 1.75 -16.5 0 58 Q qora | chor 8 8 ; b 2.1+pse 5.9 -7.4 0 k1.35 ; car sedan -3 10 180 oq
+101.9 | shahar uy=orta r=8 | 4.6 -21 4.6 4 0 2.4 48 | y 18 0,-130 0,150 m=e/5.4d/-5.4d ; y 12 -130,2 130,2 ; or 2.4 0,-130 0,-7 ; or 2.4 0,11 0,130 ; st 1.4 -8 9 -8 ; car hatch 2.9 -11 0 qizil L ; car bortli 5.4 -12 0 kok ; car bus 8.2 -12.6 0 yashil ; bt svL 2.4 -5 5.6 2.2 ; bt svT 5.4 -5 5.6 2.2 ; bt svTr 8.4 -5 5.6 2.2

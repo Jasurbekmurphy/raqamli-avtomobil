@@ -1,0 +1,31 @@
+2.2|belgi||3.18.2 “Chapga burilish taqiqlanadi” belgisi faqat chapga burilishni taqiqlaydi. To'g'riga, o'ngga va qayrilib olishga ruxsat qoladi.
+2.3|chiziq||Qatnov qismidagi “TO'XTANG” yozuvi oldinda to'xtash chizig'i va 2.5 “To'xtamasdan harakatlanish taqiqlangan” belgisi borligidan ogohlantiradi.
+7.2|manyovr||Chetki chap tasmadan chapga burilish va qayrilib olish mumkin. O'ngga burilish uchun oldindan chetki o'ng tasmaga o'tish kerak.
+9.2|chiziq||Tasmadagi chiziq-strelka shu tasmadan ruxsat etilgan yo'nalishni ko'rsatadi. Chapga burilish strelkasi bor tasmadan qayrilib olish ham mumkin.
+10.2|belgi|124-band|5.38 “Turar joy dahasi” belgisi. Bu hududda transport vositasini boshqarishni o'rgatish taqiqlanadi, tezlik 20 km/soatdan oshmaydi.
+10.3|belgi||1.6 “Teng ahamiyatli yo'llar kesishuvi” belgisi (5-raqam): qora qiya xoch. 1 va 2 ikkinchi darajali yo'l bilan kesishuv va tutashuvni, 4 aylanma harakatni bildiradi.
+11.1|cop||Tartibga soluvchining o'ng qo'li oldinga cho'zilgan, siz uning chap yon tomonidasiz. Bu holatda hamma yo'nalishda harakatlanish mumkin. Tartibga soluvchining ishorasi svetofordan ustun.
+11.3|chiziq||Ikkala holatda ham avtomobil bir yo'nalishdagi tasmalar orasidagi uzuq chiziqni kesib o'tadi, qo'sh uzluksiz chiziqqa chiqmaydi. Shuning uchun ikkisi ham mumkin.
+11.4|svetofor||Yuqori qatordagi chap chiroq o'chgan, qolganlari yongan. Yuqoridagi chiroqlar chapga, to'g'riga va o'ngga yo'nalishni bildiradi, demak chapga harakat taqiqlangan.
+11.5|navbat||Ko'k avtomobil oldida “Yo'l bering” belgisi bor, qizil avtomobil esa aylanada, ya'ni asosiy yo'lda. Shuning uchun ustunlik qizil avtomobilda.
+12.5|navbat|106-band|Asosiy yo'l buriladi: yashil va qizil avtomobillar asosiy yo'lda va birinchi o'tadi. Keyin ikkinchi darajali yo'ldagilardan ko'k avtomobil, oxirida sariq avtomobil o'tadi.
+12.7|toxtash|91-band|Boshqa transportning chiqishiga to'sqinlik qiladigan joyda to'xtab turish taqiqlanadi. Qizil avtomobil hovlidan chiqish yo'lini to'sib qo'ygan.
+13.1|navbat|105-band|Teng ahamiyatli chorraha. Yashil avtomobil ko'k yuk avtomobiliga nisbatan o'ngda, shuning uchun birinchi o'tadi. Chapga burilayotgan qizil avtomobil qarshidan kelayotgan ko'k avtomobilni o'tkazib yuboradi.
+13.2|toxtash||A yo'lning chap tomonida turibdi, Б esa qatnov qismi chetidan uzoqda, ikkinchi tasmada. Faqat В o'ng chetda to'g'ri to'xtagan.
+13.3|belgi||2.4 “Yo'l bering” belgisi (3-raqam) kesib o'tilayotgan yo'ldagi transportga yo'l berishni talab qiladi. 5-raqamdagi 2.6 belgisi esa qarshidan kelayotganga yo'l berishni bildiradi.
+29.8|toxtash||Rasmdagi avtomobil yo'lning o'ng chetida, yo'l yoqasida turibdi. Aholi punkti nomi yozilgan belgi to'xtashni taqiqlamaydi.
+2.10|nosozlik|!|Biletda ishchi tormoz belgilangan. Amaldagi qoidada tormozdan suyuqlik oqishi va pnevmatik tormozda bosim yetishmasligi ham foydalanishni taqiqlaydigan nosozliklar hisoblanadi.
+7.10|velosiped|!|Biletda “taqiqlanadi” javobi belgilangan. Velosiped, moped va individual harakatlanish vositalari haqidagi qoidalar keyin yangilangan, amaldagi matnni lex.uz'dan tekshirib oling.
+12.4|temiryol|!|Biletdagi javob shunday. Amaldagi 118-band kesishma oldida navbatda turgan transportni qarshi tomonga chiqib aylanib o'tishni taqiqlaydi, yopiq shlagbaumdan o'tish ham taqiqlangan.
+15.7|quvib|!|Biletda ikkala rasm belgilangan. Amaldagi 6-bandga ko'ra quvib o'tish qarama-qarshi tasmaga chiqish bilan bog'liq, chiqmasdan ortda qoldirish “o'zib ketish” deyiladi.
+15.10|nosozlik|3-ilova 1.6|Jihozlangan (yuksiz) yengil avtomobil va avtobusni to'xtab turish tormozi 25 foizgacha qiyalikda ushlab turishi kerak. To'liq yuklangan transport uchun bu ko'rsatkich 16 foiz.
+16.7|manyovr|!|Biletdagi javob shunday. Bunda ham qayrilish taqiqlangan joylar (piyodalar o'tish joyi, ko'prik, tonnel va boshqalar) hamda yo'l berish talabi kuchda qoladi.
+18.6|yoritish|!|Biletda ikkala chiroq belgilangan. Yoritilgan yo'lda odatda yaqinni yorituvchi faralar yetarli, aholi punktining yoritilgan yo'lida uzoqni yorituvchi chiroq boshqalarni ko'zini qamashtiradi.
+21.2|belgi|!|Biletdagi javob eski ma'noda berilgan. Amaldagi qoidada fotoapparat tasviri tushirilgan belgi yo'lda qoidabuzarliklar foto va video qayd etilishini bildiradi.
+23.10|shatak|!|Biletda “ruxsat etiladi” belgilangan. Amaldagi 159-bandga ko'ra 12 yoshga to'lmagan bolani old o'rindiqda faqat maxsus ushlab turuvchi qurilma bilan tashish mumkin.
+31.10|haydovchi|!|Biletda 10 kun belgilangan. Ro'yxatdan o'tkazish muddati alohida hujjat bilan belgilanadi va o'zgarishi mumkin, amaldagisini tekshirib oling.
+46.1|haydovchi|!|Biletdagi javob shunday. Bu qoidaning hozirgi tahriri boshqacha bo'lishi mumkin, amaldagi matnni lex.uz'dan tekshirib oling.
+49.7|belgi|!|Biletda 4-raqam belgilangan, lekin rasmdagi 4-raqam aholi punktining oxiri belgisidir. Avtomagistralga tegishli yo'l raqami yashil fonda (3-raqam) ko'rsatiladi.
+52.9|shatak|!|Biletdagi javob eski talabga tegishli. Haydashni o'rgatuvchiga qo'yiladigan hozirgi talablarni amaldagi hujjatdan tekshirib oling.
+62.2|belgi|!|Biletda 5-raqam belgilangan. Amaldagi 1-ilovaga ko'ra yo'nalishli transportga 3.27 “To'xtash taqiqlangan” (4-raqam) belgisining ta'siri tegishli emas, tezlik cheklovi esa hammaga tegishli.
+64.1|toxtash||Chapdagi avtomobil chorraha chetidan belgilangan masofada to'xtagan. O'ngdagi avtomobil piyodalar o'tish joyi yonida turibdi, u yerda to'xtash taqiqlangan.

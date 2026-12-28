@@ -1,0 +1,231 @@
+=teng|navbat|105-band|Belgisi yo'q, teng ahamiyatli chorrahada “o'ng qo'l” qoidasi ishlaydi: o'ngdan yaqinlashayotganga yo'l beriladi. Chapga yoki orqaga burilayotgan esa qarshidan to'g'riga va o'ngga ketayotganni ham o'tkazadi. Yo'llari kesishmaydiganlar bir vaqtda o'tadi.
+=tram|navbat|105-band|Teng ahamiyatli chorrahada tramvay qaysi tomonga ketayotganidan qat'i nazar relssiz transportdan oldin o'tadi. Qolganlar o'zaro “o'ng qo'l” qoidasiga amal qiladi.
+=asos|navbat|104-band|Asosiy yo'ldagilar birinchi o'tadi. Ikkinchi darajali yo'ldagi (“Yo'l bering” yoki “STOP” belgili) haydovchi ularning qaysi tomonga ketishidan qat'i nazar kutadi. Bir xil darajadagilar o'zaro “o'ng qo'l” qoidasi va chapga burilish qoidasiga amal qiladi.
+=buril|navbat|106-band|Belgi ostidagi jadvalcha asosiy yo'l chorrahada burilishini ko'rsatadi. Avval asosiy yo'ldagilar o'tadi va o'zaro “o'ng qo'l” qoidasiga amal qiladi. Keyin ikkinchi darajali yo'ldagilar ham xuddi shunday o'tadi.
+=astr|navbat|104-band|Avval asosiy yo'ldagilar o'tadi. Darajasi bir xil yo'lda tramvay relssiz transportdan ustun. Shundan keyin ikkinchi darajali yo'ldagilar xuddi shu tartibda harakatlanadi.
+=chap|navbat|99-band|Yashil ishorada chapga yoki orqaga burilayotgan haydovchi qarshidan to'g'riga va o'ngga kelayotganlarga yo'l beradi.
+=strel|navbat|100-band|Qizil yoki sariq bilan birga yongan qo'shimcha yashil strelka yurishga ruxsat beradi, lekin imtiyoz bermaydi: boshqa yo'nalishlardan kelayotganlarga yo'l berish kerak.
+=svet|svetofor|101-band|Avval svetofor kimga ruxsat berayotganiga qaraladi: taqiqlovchi ishora oldida turganlar kutadi. Ruxsat bir vaqtda berilgan bo'lsa, tramvay relssiz transportdan oldin o'tadi.
+=navb|navbat||Tartib shunday aniqlanadi: avval svetofor yoki tartibga soluvchi, keyin imtiyoz belgilari, ular bo'lmasa “o'ng qo'l” qoidasi. Chapga burilayotgan qarshidagini o'tkazadi, teng sharoitda tramvay ustun.
+=tugat|navbat|103-band|Chorrahada harakatini tugatayotgan transport va piyodalarga yo'l beriladi, sizga yashil yongan bo'lsa ham.
+=tirb|chorraha|97-band|Chorrahadan keyin tirbandlik bo'lsa va ko'ndalang harakatni to'sib qo'yadigan bo'lsangiz, yashil yonsa ham chorrahaga kirish mumkin emas.
+=cop|cop||Tartibga soluvchining holatiga qarang. Qo'llari yonga uzatilgan yoki tushirilgan bo'lsa, uning yon tomonlaridan to'g'riga va o'ngga (tramvay faqat to'g'riga) yuriladi, ko'kragi va orqasi tomondan harakat taqiqlanadi. O'ng qo'li oldinga cho'zilgan bo'lsa, chap yonidan hamma tomonga, ko'kragi tomondan faqat o'ngga yuriladi, o'ng yoni va orqasidan yurilmaydi.
+=qator|manyovr|56-band|Burilishdan oldin shu tomonga mo'ljallangan chetki holat egallanadi: o'ngga burilishda eng o'ng, chapga burilish va qayrilishda eng chap tasma. Tasma belgilari yoki chiziqlari boshqacha ko'rsatsa, ularga amal qilinadi.
+=yonal|belgi||Harakat yo'nalishini belgi va yo'l chiziqlari belgilaydi. Belgi ko'rsatgan yo'nalishdan boshqa tomonga burilish taqiqlanadi, belgi yo'q joyda esa ruxsat etilgan yo'nalishlarning hammasi ochiq.
+=toxbelgi|toxtash||Belgi o'zi o'rnatilgan tomonda va ostidagi jadvalcha ko'rsatgan transport hamda masofaga ta'sir qiladi. “To'xtab turish taqiqlangan” belgisi yo'lovchini tushirish uchun qisqa to'xtashga to'sqinlik qilmaydi, “To'xtash taqiqlangan” belgisi esa ikkalasini ham taqiqlaydi.
+=nogiron|toxtash||Jadvalchadagi istisno “Nogiron” taniqlik belgisi bor avtomobilga tegishli: taqiqlovchi belgi unga ta'sir qilmaydi.
+=tox|toxtash|88-band|Transport yo'lning o'ng tomonida, chetga parallel, bir qator to'xtaydi. Aholi punktida har yo'nalishda bittadan tasma bo'lgan (tramvaysiz) yo'lda va bir tomonlama yo'lda chap tomonda ham to'xtash mumkin.
+=tox91|toxtash|91-band|Taqiq joylar: temir yo'l kesishmasi, tunnel, tor ko'prik, piyodalar o'tish joyi va unga yaqin joy, chorraha yaqini, bekat, ko'rinish cheklangan burilish va tepaliklar, boshqalarning o'tishiga xalaqit beradigan joylar.
+=tox3|toxtash|91-band|To'xtagan transport bilan sidirg'a chiziq orasida kamida 3 metr qolishi kerak, aks holda boshqa mashinalar o'ta olmaydi.
+=bekat|toxtash|91-band|Yo'nalishli transport bekatiga 15 metrdan yaqin joyda to'xtash taqiqlanadi. Yo'lovchini chiqarish-tushirish, avtobusga xalaqit bermasa, bundan mustasno.
+=sariq|chiziq||Uzluksiz sariq chiziq to'xtash taqiqlangan joyni bildiradi, qatnov qismi chetiga yoki bordyur ustiga chiziladi. Uzuq sariq chiziq to'xtab turishni taqiqlaydi. Chiziq belgi bilan qo'llansa, belgi ta'siri chiziq oxirida tugaydi.
+=zigzag|chiziq||Sariq zigzag chiziq yo'nalishli transport bekati va taksi to'xtash joyini bildiradi.
+=velchiz|chiziq||Ikki qator kvadratlar velosiped yo'lkasi qatnov qismini kesib o'tadigan joyni bildiradi.
+=quv|quvib|86-band|Quvib o'tish qarshi tasmaga chiqish bilan bog'liq. U tartibga solingan chorrahada, ikkinchi darajali yo'lda chorrahada, piyodalar o'tish joyida, temir yo'l kesishmasida va unga 100 metr qolganda, ko'prik va tunnelda, ko'rinishi cheklangan burilish va tepalikda taqiqlanadi. Taqiq bo'lmasa va qarshi tasma bo'sh bo'lsa, ruxsat etiladi.
+=quvbelgi|quvib||“Quvib o'tish taqiqlangan” (3.20) belgisi hududida faqat 40 km/soatdan sekin yurayotgan yakka transportni quvib o'tish mumkin. “Yuk avtomobillarida quvib o'tish taqiqlangan” (3.22) belgisi esa faqat to'liq vazni 3,5 tonnadan ortiq yuk avtomobillariga tegishli.
+=quvosh|quvib|82-band|Quvib o'tishdan oldin tekshiring: qarshi tasma yetarli masofada bo'sh, orqadagi haydovchi sizni quvib o'tishni boshlamagan, oldingisi chapga burilish ishorasini bermayapti, o'z qatoringizga qaytish joyi bor.
+=quvilgan|quvib|84-band|Quvib o'tilayotgan haydovchi tezligini oshirib yoki boshqa harakat bilan to'sqinlik qilishi mumkin emas.
+=qosh|quvib|86-band|Oldingi mashina boshqa transportni quvib o'tayotgan yoki to'siqni aylanib o'tayotgan bo'lsa, uning orqasidan quvib o'tish taqiqlanadi.
+=ongdan|quvib|83-band|Oldingi avtomobil chapga burilish ishorasini berib, burila boshlagan bo'lsa, u faqat o'ng tomondan o'zib ketiladi.
+=qiya|manyovr|128-band|Qiyalikda o'tish qiyin bo'lsa, pastga tushayotgan haydovchi yuqoriga chiqayotganga yo'l beradi. To'siq bor joyda esa to'siq o'z tomonida bo'lgan haydovchi yo'l beradi.
+=tosiq|manyovr|75-band|Qarama-qarshi harakatni to'siq qiyinlashtirsa, to'siq o'z tomonida bo'lgan haydovchi yo'l beradi.
+=ustun|belgi||2.6 belgisi (aylana ichida qizil va qora strelka) qarshidan kelayotganga yo'l berishni buyuradi. 2.7 belgisi (ko'k to'rtburchak) esa tor joyda sizga ustunlik beradi.
+=qayta|manyovr|55-band|Qayta tizilayotgan haydovchi yo'nalishini o'zgartirmay ketayotganga yo'l beradi. Bir vaqtda o'zaro qayta tizilishda o'ng tomondagi ustun.
+=manxav|manyovr|53-band|Har qanday manyovr boshqa ishtirokchilar uchun xavfsiz bo'lishi va ularga xalaqit bermasligi kerak.
+=qayril|manyovr|62-band|Qayrilib olish piyodalar o'tish joyida, tunnelda, ko'prik va estakadada, temir yo'l kesishmasida va ko'rinish biror yo'nalishda 100 metrdan kam joyda taqiqlanadi. Boshqa joyda, belgi yoki sidirg'a chiziq bo'lmasa, mumkin.
+=qayong|manyovr|59-band|Yo'l tor bo'lsa, chorrahadan tashqarida o'ng chetdan yoki o'ng yoqadan qayrilish mumkin. Bunda yo'lakay va qarshi transportning hammasiga yo'l beriladi.
+=sekin|manyovr|61-band|Sekinlashish tasmasi bo'lsa, haydovchi oldin unga o'tib, tezlikni faqat o'sha yerda kamaytiradi. Tezlashish tasmasida esa asosiy yo'ldagilarga yo'l berib qo'shiladi.
+=sekin40|manyovr|68-band|Tezligi 40 km/soatdan oshmaydigan transport chetki o'ng tasmada yuradi. Aylanib o'tish, quvib o'tish, chapga burilish va qayrilish bundan mustasno.
+=yuk3|manyovr|67-band|Bir yo'nalishda uch va undan ortiq tasma bo'lsa, chetki chap tasma faqat boshqa tasmalar band bo'lganda, chapga burilish va qayrilishda egallanadi. 3,5 tonnadan og'ir yuk avtomobillari unga faqat burilish va qayrilish uchun chiqadi.
+=ongtas|manyovr|67-band|Aholi punktidan tashqarida o'ng tasma bo'sh bo'lsa, chap tasmada yurish taqiqlanadi: qatnov qismining o'ng chetiga yaqin yuriladi.
+=uch|manyovr|66-band|Uch tasmali ikki tomonlama yo'lda o'rta tasmaga faqat quvib o'tish, aylanib o'tish, chapga burilish va qayrilish uchun chiqiladi. Chetki chap tasma qarshi harakat uchun.
+=rever|manyovr|71-band|Reversiv yo'lga burilib chiqqanda chetki o'ng tasma egallanadi. Boshqa tasmada harakatga ruxsat borligiga ishonch hosil qilgandan keyingina qayta tizilinadi.
+=tramiz|manyovr|69-band|Yo'lakay tramvay izidan, u qatnov qismi bilan bir sathda va boshqa tasmalar band bo'lsa, tramvayga xalaqit bermasdan yurish mumkin. Qarshi iz taqiqlanadi.
+=orqa|manyovr|63-band|Orqaga yurish xavfsiz bo'lishi kerak, zarur bo'lsa boshqa odam yordam beradi. Chorrahada va qayrilish taqiqlangan joylarda orqaga yurilmaydi.
+=tasma|manyovr|64-band|Tasmalar soni belgi va chiziqlar bilan belgilanadi. Ular bo'lmasa, haydovchi yo'l kengligi, transport o'lchami va oraliq masofaga qarab o'zi aniqlaydi.
+=chet|manyovr||Katta o'lchamli transport chetki holatdan burila olmasa, boshqalarga xalaqit bermagan holda bu talabdan chekinishi mumkin.
+=hovli|manyovr|54-band|Hovli yoki yondosh hududdan yo'lga chiqayotgan haydovchi yo'ldagi piyodalar va hamma transportga yo'l beradi.
+=piyo|piyoda|109-band|Haydovchi yo'lni kesib o'tayotgan piyodani o'tkazib yuborishi shart. Burilayotganda ham, yashil yonganda ulgurmagan piyoda qolganda ham shu qoida ishlaydi.
+=piyqosh|piyoda|110-band|Qo'shni tasmadagi mashina o'tish joyi oldida to'xtagan bo'lsa, uning oldida ko'rinmay qolgan piyoda bo'lishi mumkin. Piyoda yo'qligiga ishonch hosil qilgachgina yuriladi.
+=piytir|piyoda|112-band|Oldinda tirbandlik bo'lib, o'tish joyida to'xtab qoladigan bo'lsangiz, unga kirish taqiqlanadi.
+=hassa|piyoda|113-band|Oq hassa bilan ishora berayotgan ko'zi ojiz piyodaga hamma joyda, o'tish joyidan tashqarida ham yo'l beriladi.
+=tramyol|piyoda|114-band|Yo'l o'rtasidagi bekatda turgan yo'lakay tramvayga borayotgan va undan kelayotgan yo'lovchilarga yo'l beriladi.
+=bola|piyoda|115-band|Bolalar guruhini tashiyotgan avtobus to'xtaganda haydovchi sekinlashadi, zarur bo'lsa to'xtab bolalarni o'tkazadi.
+=avtobus|piyoda|133-band|Aholi punktida bekatdan qo'zg'alayotgan avtobus va trolleybusga boshqa haydovchilar yo'l beradi. Avtobus haydovchisi esa yo'l berilganiga ishonch hosil qilib yuradi.
+=piyyur|piyoda|15-band|Piyoda trotuar yoki yo'lkadan yuradi. Ular bo'lmasa velosiped yo'lkasidan yoki qatnov qismi chetidan, transport harakatiga qarama-qarshi yuradi.
+=piykes|piyoda|17-band|O'tish joyi va chorraha ko'rinmasa, piyoda ikki tomon yaxshi ko'rinadigan joydan, chetga nisbatan to'g'ri burchak ostida o'tadi. Ajratuvchi bo'lak yoki to'siq bor yo'lda bunga ruxsat yo'q.
+=piymax|piyoda|21-band|Mayoqcha va sirenasi yoqilgan transport yaqinlashganda piyoda qatnov qismiga chiqmaydi, yo'ldagilar uni bo'shatadi.
+=yolov|piyoda|23-band|Yo'lovchi transport to'liq to'xtagach, trotuar yoki yo'l yoqasi tomondan chiqadi va tushadi. Qatnov qismi tomondan faqat boshqa iloj bo'lmasa va xavfsiz bo'lsa mumkin.
+=mayoq|haydovchi|26-band|Ko'k mayoqchasi va sirenasi yoqilgan transportga yo'l berish shart: o'ngga olinadi, zarur bo'lsa to'xtaladi. Qarshidan kelayotgan haydovchi unga xalaqit bermasdan davom etadi.
+=sarmay|haydovchi|28-band|Sariq yoki zarg'aldoq mayoqcha faqat xavf haqida ogohlantiradi, harakatda imtiyoz bermaydi.
+=tyboshla|haydovchi|11-band|Haydovchi yo'lga chiqishdan oldin texnik holatni tekshiradi, harakatni boshlashdan oldin esa boshqalarga xalaqit bermasligiga ishonch hosil qiladi.
+=tyber|haydovchi|11-band|Haydovchi transportini shoshilinch tibbiy yordamga ketayotgan tibbiyot xodimiga va qonunda belgilangan kechiktirib bo'lmaydigan hollarda ichki ishlar xodimiga beradi.
+=mast|haydovchi|12-band|Mast, betob, charchagan yoki diqqatni susaytiradigan dori ta'sirida transport boshqarish taqiqlanadi. Charchoq e'tibor va reaksiyani pasaytiradi.
+=t100|tezlik|79-band|Aholi punktidan tashqarida yengil va 3,5 tonnagacha yuk avtomobillari 100 km/soatgacha yuradi. Ko'k fonli aholi punkti belgisi shahar tezlik cheklovini kiritmaydi.
+=t80|tezlik|79-band|Aholi punktidan tashqarida tirkamali yengil avtomobil, mototsikl, 3,5 tonnadan og'ir yuk avtomobili va shaharlararo bo'lmagan avtobus 80 km/soatgacha yuradi. Ko'k fonli aholi punkti belgisi shahar cheklovini kiritmaydi.
+=t90|tezlik|79-band|Shaharlararo avtobuslar aholi punktidan tashqarida 90 km/soatgacha yuradi. Ko'k fonli aholi punkti belgisi shahar cheklovini kiritmaydi.
+=t60|tezlik|80-band|Yukxonasida odam tashiyotgan yuk avtomobili va bolalar guruhini tashiyotgan avtobus har qanday yo'lda 60 km/soatdan oshmaydi.
+=t50|tezlik|80-band|Transportni shatakka olgan avtomobil har qanday yo'lda, belgi kattaroq tezlikka ruxsat bersa ham, 50 km/soatdan oshmaydi.
+=tez|tezlik|77-band|Tezlik harakat zichligi, yo'l va ob-havo, transport va yuk holati hamda ko'rinishga qarab tanlanadi, belgilangan chegara va transportning texnik tezligidan oshmaydi.
+=t4x|tezlik|77-band|Tormoz yo'li tezlikning kvadratiga bog'liq: tezlik 2 marta oshsa, tormoz yo'li 4 marta uzayadi.
+=xavf|tezlik|77-band|Xavf paydo bo'lganda haydovchi to'liq to'xtagunicha sekinlashadi yoki to'siqni xavfsiz aylanib o'tadi. Zaruratsiz keskin tormozlash orqadagi mashina urilishiga olib keladi.
+=yoqsekin|quvib|87-band|Sekin yoki katta o'lchamli transport orqasida mashinalar to'planib qolsa, haydovchi o'ngga oladi va zarur bo'lsa to'xtab ularni o'tkazib yuboradi.
+=ty|temiryol|118-band|Shlagbaum yopiq yoki yopilayotgan, svetofor taqiqlayotgan (shlagbaum ochiq bo'lsa ham), navbatchi taqiqlayotgan yoki oldinda tirbandlik bo'lsa, kesishmaga kirilmaydi. Shlagbaumni o'zboshimcha ochish yoki aylanib o'tish taqiqlanadi.
+=ty5|temiryol|119-band|“To'xtash” chizig'i, 2.5 belgisi yoki svetofor oldida to'xtaladi. Ular bo'lmasa shlagbaumgacha kamida 5 metr, shlagbaum ham bo'lmasa birinchi izgacha kamida 10 metr qoldiriladi.
+=tynav|temiryol|118-band|Navbatchi ko'kragi yoki orqasi bilan tursa, tayoqcha yoki qizil bayroqni ko'tarsa yoxud qo'llarini yonga uzatsa, kesishmaga kirish taqiqlanadi.
+=tyqol|temiryol|120-band|Kesishmada qolganda umumiy xatar ishorasi: bitta uzun va uchta qisqa signal. Poyezdga to'xtash ishorasi: qo'lni (kunduzi yorqin mato, tunda chiroq bilan) gir aylantirish.
+=ty8|temiryol|118-band|Tezligi 8 km/soatdan kam transport kesishmadan faqat temir yo'l distansiyasi ruxsati bilan o'tadi. Zanjirli mashinalar esa boshqa transportga yuklab olib o'tiladi.
+=ty50|temiryol|92-band|Temir yo'l kesishmasiga 50 metrdan yaqin joyda to'xtab turish taqiqlanadi.
+=tymum|temiryol|116-band|Temir yo'l faqat kesishmadan, poyezdga yo'l berib va belgi, svetofor, shlagbaum hamda navbatchi ko'rsatmasiga amal qilib kesib o'tiladi.
+=mag|magistral|121-band|Avtomagistralda piyodalar, tezligi 40 km/soatdan kam transport, orqaga yurish, ajratuvchi bo'lak uzilishidan qayrilish, haydashni o'rgatish va belgilangan maydonchadan boshqa joyda to'xtash taqiqlanadi.
+=dahatas|manyovr|132-band|“A” belgili, sidirg'a chiziq bilan ajratilgan tasmada faqat yo'nalishli transport yuradi. Tasma uzuq chiziq bilan ajratilgan bo'lsa, o'ngga burilish va yo'lovchi chiqarish-tushirish uchun unga o'tish mumkin.
+=yor|yoritish|134-band|Tunda, yetarli ko'rinmaganda va tunnelda fara yoqiladi. Yoritilgan yo'lda yaqin chiroq ishlatiladi. Shatakdagi transportda falokat ishorasi, u ishlamasa orqasida falokat belgisi bo'ladi.
+=yor150|yoritish|135-band|Qarshidagi transportga kamida 150 metr qolganda, u fara miltillatsa bundan uzoqroqda ham yaqin chiroqqa o'tiladi. Ko'zi qamashgan haydovchi falokat ishorasini yoqib, tasmani o'zgartirmasdan sekinlashadi va to'xtaydi.
+=yortox|yoritish|136-band|Yoritilmagan yo'lda tunda to'xtagan transportda gabarit chiroqlari yoqiladi. Ular nosoz bo'lsa, transport yo'ldan chetga chiqariladi yoki falokat belgisi bilan belgilanadi.
+=yortum|yoritish|137-band|Tumanga qarshi old faralar yetarli ko'rinmaganda va yoritilmagan yo'lda yaqin yoki uzoq chiroq bilan birga yoqiladi. Orqa tuman chiroqlari faqat yetarli ko'rinmaganda ishlatiladi.
+=ish|ishora|45-band|Burilish ishorasi manyovrdan oldinroq beriladi va tugashi bilan o'chiriladi. Ishora imtiyoz bermaydi va boshqalarni chalg'itadigan bo'lsa berilmaydi. Qo'l bilan berilgan ishorani manyovrdan bevosita oldin tugatish mumkin.
+=tov|ishora|48-band|Tovush ishorasi aholi punktida faqat YTH ning oldini olish uchun, undan tashqarida quvib o'tishdan ogohlantirish uchun ham beriladi. Faralarni yoqib-o'chirish ham ogohlantirish hisoblanadi.
+=fal|ishora|51-band|Majburiy to'xtaganda falokat ishorasi yoqiladi. Falokat belgisi aholi punktida kamida 15 metr, undan tashqarida kamida 30 metr masofaga qo'yiladi.
+=sht|shatak||Shatakka olish: qattiq ulagichda oraliq 4 metrdan oshmaydi, egiluvchanda 4–6 metr. Ulagich qizil-oq bayroqcha yoki taxtacha bilan belgilanadi. Sirpanchiq yo'lda egiluvchan ulagich taqiqlanadi.
+=shtnos|shatak||Rul boshqaruvi ishlamasa, transport qisman ortib tortiladi. Tormozi ishlamasa, qattiq ulagichda va shatakchining vazni ikki barobar ortiq bo'lsagina tortiladi.
+=shtodam|shatak||Shatakka olingan yengil avtomobilda va yuk avtomobili kabinasida odam bo'lishi mumkin. Shatakka olingan avtobus va yuk avtomobili yukxonasida odam tashilmaydi. Qisman ortishda yo'lovchilar faqat shatakchida bo'ladi.
+=shtmot|shatak||Moped va kajavasiz mototsiklni shatakka olish, ular bilan boshqa transportni tortish ham taqiqlanadi. Kajavali mototsiklga ruxsat bor.
+=yuk|shatak||Yuk transport o'lchamidan oldinda yoki orqada 1 metrdan ortiq chiqsa, kunduzi qizil-oq taxtacha yoki bayroqcha bilan, tunda oldidan oq, orqasidan qizil chiroq yoki qaytargich bilan belgilanadi.
+=yukol|shatak||Maxsus ruxsatsiz eng katta o'lchamlar: balandlik 4 m, kenglik 2,55 m, bir tirkamali avtopoyezd uzunligi 20 m, yukning orqadan chiqishi 2 m. Bundan ortig'iga YHX ruxsati kerak.
+=yukjoy|shatak||Yuk vazni ishlab chiqaruvchi belgilagan me'yordan oshmasligi, transport turg'unligini buzmasligi, shovqin va chang chiqarmasligi, yo'lni ifloslantirmasligi kerak.
+=odam|shatak||Yukxonada faqat jihozlangan o'rindiqlar soniga teng odam tashiladi. Tirkamada odam tashish taqiqlanadi. Moslashtirilmagan yukxonada faqat yukni kuzatuvchi yoki oluvchi, bortdan pastda o'rindig'i bo'lsa, boradi.
+=bol12|shatak|159-band|12 yoshga to'lmagan bolani maxsus qurilmasiz old o'rindiqda va mototsiklda tashish taqiqlanadi.
+=bolgr|shatak||Bolalar guruhi tashilayotganda avtobusda “Bolalar” taniqlik belgisi bo'ladi, yaqin chiroq har doim yoqiladi, tezlik 60 km/soatdan oshmaydi.
+=shina|nosozlik||Protektorning eng kam qoldig'i: yengil avtomobil 1,6 mm, yuk avtomobili 1 mm, avtobus 2 mm, mototsikl 0,8 mm. Bitta o'qqa turli naqshli shina qo'yilmaydi. Ta'mirlangan shina oldingi o'qqa faqat 1-toifada qo'yiladi.
+=nos|nosozlik||Foydalanish taqiqlanadi: tormoz, rul yoki ulagich nosoz, chiroqlar talabga javob bermaydi, orqa ko'zgu yo'q, oyna tozalagich ishlamaydi, tormoz tizimi zich emas, texnik ko'rikdan o'tilmagan bo'lsa.
+=nosyol|nosozlik|12-band|Yo'lda nosozlik chiqsa, joyida tuzatiladi. Iloji bo'lmasa, ehtiyot choralari bilan ta'mirlash joyiga boriladi. Tormoz yoki rul ishlamasa, tunda chiroqlar yonmasa, harakat butunlay taqiqlanadi.
+=jihoz|nosozlik||Avtomobilda tibbiyot qutichasi (ishlab chiqaruvchi belgilagan joyda, yopiq holda), o't o'chirgich va falokat belgisi bo'lishi shart.
+=sirp|texnika||Sirpanchiqda ravon harakat qiling: gazni keskin bosmang, ulagichni ajratmang, tormozni uzuq-uzuq va sekin bosing. Avtomobil sirpansa, tormozni qo'yib yuboring va rulni sirpanish tomoniga buring.
+=orqag|texnika||Tormozlashda og'irlik oldinga o'tadi, orqa g'ildiraklar yengillashadi va oldinroq sirpanib ketadi. Sirpanayotgan g'ildirak yo'lni yomonroq ushlaydi, tormoz yo'li uzayadi.
+=turg|texnika||Og'irlik markazi qancha past bo'lsa, avtomobil shuncha turg'un. Baland yuk, tik turgan yo'lovchilar va chala to'ldirilgan sisternada chayqaladigan suyuqlik ag'darilish xavfini oshiradi.
+=markaz|texnika||Burilishda markazdan qochirma kuch tezlik kvadratiga mutanosib o'sadi. Shuning uchun burilishdan oldin sekinlashiladi. Avtopoyezd tirkamasi burilish markaziga siljiydi, unga joy qoldiriladi.
+=qiyalik|texnika|130-band|Qiyalikda avtomobil to'xtab turish tormozi bilan ushlanadi. Pastga uzatma ulangan holda tushiladi: neytralda tormoz qizib ishdan chiqadi, shuning uchun bu taqiqlanadi.
+=reak|texnika||Reaksiya vaqti — xavfni ko'rgandan harakat boshlagunchagacha vaqt. Tormoz yo'li — tepki bosilgandan to'xtagunchagacha masofa. To'xtash yo'li ikkalasida o'tilgan masofani o'z ichiga oladi.
+=yord|yth||Singan joy topilgan holatda shina bilan qimirlamaydigan qilinadi, shina singan joydan yuqori va pastdagi bo'g'imlarni ham qamraydi. Kiyim avval sog' tomondan yechiladi, kiydirish esa jarohatlangan tomondan boshlanadi.
+=tashish|yth||Umurtqa shikastida qattiq tekis taxtada, ko'krak qafasi shikastida yarim o'tirgan holatda, tos suyagi singanda chalqancha, tizzalar ostiga yostiqcha qo'yib tashiladi. Lat yegan joyga sovuq qo'yiladi.
+=jgut|yth||Jgut yaradan yuqoriga qo'yiladi, vaqti yozib qo'yiladi. Qishda 1 soatdan ortiq qoldirilmaydi. Yod eritmasi yaraning ichiga emas, atrofidagi teriga surtiladi.
+=rean|yth||Avval nafas yo'li ochiladi, keyin sun'iy nafas va yurak massaji bajariladi: 2 marta nafas, 30 marta bosish.
+=yth1|yth|13-band|YTH da darhol to'xtab, falokat ishorasi yoqiladi, falokat belgisi qo'yiladi, hech narsa joyidan siljitilmaydi. Jabrlanuvchi bo'lsa tez yordam chaqiriladi.
+=velo|velosiped||Velosipedchi qatnov qismining o'ng chetida yuradi. Chorrahadan tashqarida velosiped yo'lkasi yo'lni kesib o'tsa, u transportga yo'l beradi.
+=ta|umumiy|6-band|Bu Qoidalarda berilgan atama ta'rifi. Imtihonda atamalar aynan shu ma'noda so'raladi.
+=yondosh|umumiy|6-band|Yonilg'i quyish joyi, hovli, turargohdan chiqish joylari chorraha hisoblanmaydi. Tuproq yo'lning chorraha oldidagi qismi qoplamali bo'lsa ham, u ikkinchi darajali bo'lib qoladi.
+#
+teng: 1.4 13.5 19.4 20.1 20.5 21.5 22.5 24.7 25.4 26.5 27.5 28.4 28.5 31.5 32.4 32.5 33.5 36.4 42.4 48.1 50.4 51.4 54.4 56.4 58.4 60.4 61.4 66.4 67.4 68.4 68.5 70.5 70.8
+tram: 8.6 34.4 37.8 47.6 69.5
+asos: 15.5 16.5 17.5 18.5 19.5 30.4 38.4 44.7 55.6 69.4 70.4
+buril: 7.5 14.5 21.4 23.5 24.5 25.5 28.1 39.4 40.1 43.4 46.4 62.4 63.4 64.4 65.4
+astr: 9.5 10.5 29.5 41.4 52.4 53.4 55.8 65.1
+chap: 4.4 56.5 64.5
+strel: 2.6 3.6 4.6 37.5 57.5
+svet: 1.6 9.1 30.5 35.5 39.5 53.5 55.5 58.5 59.5
+navb: 30.1 40.5 45.5
+tugat: 61.5
+tirb: 5.4 22.1
+cop: 1.5 2.5 4.5 5.6 6.6 7.6 8.5 14.4 15.4 27.4 42.5 46.5 47.5 48.5 49.5 50.5 51.5 52.5 62.6 61.1
+qator: 4.7 5.8 41.9 5.5 32.8 54.5 38.5 43.6 46.6 46.8
+yonal: 1.2 3.2 7.7 15.2 16.2 17.2 20.3 21.3 21.8 22.2 23.2 25.2 31.3 34.2 34.6 38.2 41.3 45.2 46.2 53.2 59.2 60.2 64.2 65.5
+toxbelgi: 1.7 4.2 18.2 25.7 27.8 30.8 33.2 38.8 39.7 41.1 45.9 49.1 60.7 66.2 69.2
+nogiron: 1.1 31.1
+tox: 23.3 31.7 48.6 49.3 33.3 62.7
+tox91: 12.1 21.7 31.8 43.7 47.8 51.6 52.6 54.6 56.7 59.8 68.8 69.1 70.7 33.8
+tox3: 9.8 58.8
+bekat: 24.8 55.1
+sariq: 15.3 16.3 17.9 29.3 57.3 59.3 56.10
+zigzag: 25.3 36.3
+velchiz: 44.3 63.3 64.3
+quv: 8.2 8.7 9.3 10.7 13.7 17.7 25.8 28.7 33.6 40.7 41.8 43.1 53.7 63.9 65.7 66.7 50.6 61.7 70.1
+quvbelgi: 26.2 30.2 65.3
+quvosh: 26.7 43.8 53.8 58.7 
+quvilgan: 42.7 62.8
+qosh: 47.7
+ongdan: 23.7
+qiya: 30.7 44.6 66.6
+tosiq: 23.8
+ustun: 3.3 5.2 40.2 70.2
+qayta: 18.8 24.6 44.8 54.8
+manxav: 16.8 
+qayril: 6.2 18.7 19.7 42.6 52.7 62.3 69.8
+qayong: 48.7 64.6
+sekin: 45.6 49.6
+sekin40: 11.7 52.8 54.3
+yuk3: 32.6 35.7 48.8
+ongtas: 50.7 63.8
+uch: 36.7 45.7
+rever: 33.7 39.3 
+tramiz: 34.7 54.7
+orqa: 2.7 37.4
+tasma: 41.7
+chet: 7.8
+hovli: 39.8
+piyo: 8.4 12.6 23.4 35.6 36.10 40.4 43.5 62.5 63.5 29.9
+piytir: 40.6
+hassa: 7.4 48.4
+tramyol: 17.4 18.4 35.4 
+avtobus: 39.6 47.4 6.5
+piyyur: 24.1 67.1 68.1
+piykes: 6.1 29.1 39.1
+piymax: 36.1
+yolov: 7.1 25.1 38.1 68.7
+mayoq: 10.1 21.1 45.1 67.7
+sarmay: 2.1
+tyboshla: 1.8
+tyber: 3.1 5.1
+mast: 24.9 34.9 63.1
+t100: 5.7 9.7
+t80: 6.7 27.7 37.7 38.7 51.7
+t90: 56.6 57.8
+t60: 34.5 44.1
+t50: 31.6 69.6
+tez: 28.8 32.7 59.6 64.7 66.8
+t4x: 9.9
+xavf: 37.9 49.8
+yoqsekin: 44.9
+ty: 20.4 26.4 36.6 36.5
+ty5: 10.4 28.6 59.4
+tynav: 40.8
+tyqol: 13.4 24.4
+ty8: 55.4 57.4
+ty50: 50.8
+tymum: 16.4 38.6 58.6
+mag: 2.4 29.4 31.4 37.1 44.4 45.4 57.6 64.8 65.6
+dahatas: 34.3 37.6 41.5 44.5 3.5 46.3
+yor: 17.6 17.8 19.8 22.8 61.8
+yor150: 22.6 27.6
+yortox: 4.10 11.6 21.6
+yortum: 21.9 25.6 67.6
+ish: 6.8 10.8 11.8 15.6 42.8 43.9 45.8 46.7 69.7
+tov: 13.8 14.8 29.7
+fal: 26.8 63.7 65.8
+sht: 7.9 26.1 55.9 56.9 59.7 11.9 10.6
+shtnos: 23.9 43.10 59.9
+shtodam: 8.1 16.1 18.9 28.9 58.1
+shtmot: 14.9 57.9 66.10
+yuk: 20.7 37.10 52.10
+yukol: 9.10 34.10 35.10 47.10 51.9
+yukjoy: 3.10 12.8 50.10
+odam: 20.10 22.10 29.10 46.10 53.10 58.10 60.6
+bol12: 32.10 33.10 68.6
+bolgr: 27.10 60.8 68.10
+shina: 6.10 8.10 14.7 17.10 18.10 19.10 31.9 60.10 62.10 63.10 64.10
+nos: 10.10 16.10 28.10 49.10 54.10 55.10 59.10 70.10 26.10 67.10 12.10 21.10 51.10 69.10
+nosyol: 25.10 45.10
+jihoz: 1.3 22.9
+sirp: 12.2 13.6 14.6 20.9 32.1 33.9 38.9 39.9 47.9 61.9 12.9
+orqag: 3.7 26.9 25.9 53.9
+turg: 9.6 16.6 23.6
+markaz: 30.6 30.9 32.9 46.9 62.1
+qiyalik: 5.9 68.9 70.9
+reak: 22.7 35.9 65.9
+yord: 3.9 4.9 13.9 15.9 54.9 66.9
+tashish: 1.9 14.1 16.9 36.9 41.6 69.9
+jgut: 19.9 27.9 60.9
+rean: 49.9 50.9
+yth1: 19.1
+velo: 5.10 24.10
+ta: 23.1 51.1 53.1 54.1 59.1
+yondosh: 18.1 56.1 57.1

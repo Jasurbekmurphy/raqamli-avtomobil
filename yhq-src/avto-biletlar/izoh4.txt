@@ -1,0 +1,90 @@
+71.1|belgi||1.1 “Shlagbaumli temir yo'l kesishmasi” belgisi. Oldinda shlagbaum bilan jihozlangan temir yo'l kesishmasi bor.
+71.2|belgi||1.2 “Shlagbaumsiz temir yo'l kesishmasi” belgisi. Oldinda shlagbaumsiz temir yo'l kesishmasi bor: poyezd yo'qligiga o'zingiz ishonch hosil qiling.
+71.3|belgi||1.3.1 “Bir izli temir yo'l” belgisi. Shlagbaum bilan jihozlanmagan, bir izli temir yo'l kesishmasi oldiga qo'yiladi.
+71.4|belgi||1.3.2 “Ko'p izli temir yo'l” belgisi. Shlagbaumsiz, ikki va undan ortiq izli temir yo'l kesishmasi oldiga qo'yiladi.
+71.5|belgi||1.3.2 “Ko'p izli temir yo'l” belgisi. Shlagbaumsiz, ikki va undan ortiq izli temir yo'l kesishmasi oldiga qo'yiladi.
+71.6|belgi||1.4.1 “Temir yo'l kesishmasiga yaqinlashuv” belgisi. Aholi punktidan tashqarida temir yo'l kesishmasiga yaqinlashayotganlik haqida qo'shimcha ogohlantiradi.
+71.8|belgi||1.5 “Tramvay yo'li bilan kesishuv” belgisi. Oldinda tramvay izlari bilan kesishuv bor.
+71.9|belgi||1.6 “Teng ahamiyatli yo'llar kesishuvi” belgisi. Oldinda teng ahamiyatli chorraha: o'ngdan kelayotganga yo'l beriladi.
+71.10|belgi||1.6 “Teng ahamiyatli yo'llar kesishuvi” belgisi. Oldinda teng ahamiyatli chorraha: o'ngdan kelayotganga yo'l beriladi.
+72.1|belgi||1.7 “Aylanma harakatlanish bilan kesishuv” belgisi. Oldinda aylanma harakatli chorraha bor.
+72.2|belgi||1.8 “Svetofor bilan tartibga solish” belgisi. Oldinda harakat svetofor bilan tartibga solinadigan joy bor.
+72.3|belgi||1.9 “Ko'tarma ko'prik” belgisi. Oldinda ko'tarma ko'prik yoki sol bilan kesib o'tish joyi bor.
+72.4|belgi||1.10 “Sohilga chiqish” belgisi. Yo'l daryo yoki suv havzasi qirg'og'iga chiqadi.
+72.5|belgi||1.11.1 “Xavfli burilish (o'ngga)” belgisi. Kichik radiusli yoki ko'rinishi cheklangan o'ngga burilish.
+72.6|belgi||1.11.2 “Xavfli burilish (chapga)” belgisi. Kichik radiusli yoki ko'rinishi cheklangan chapga burilish.
+72.7|belgi||1.12.1 “Xavfli burilishlar (birinchisi o'ngga)” belgisi. Ketma-ket xavfli burilishlar, birinchisi o'ngga.
+72.8|belgi||1.13 “Tik nishablik” belgisi. Oldinda tik nishablik (pastga tushish). Neytral uzatmada harakatlanish taqiqlanadi.
+72.9|belgi||1.14 “Tik balandlik” belgisi. Oldinda tik balandlik (yuqoriga ko'tarilish) bor.
+72.10|belgi||1.15 “Sirpanchiq yo'l” belgisi. Qatnov qismi o'ta sirpanchiq: tezlikni kamaytiring, keskin manyovr qilmang.
+73.2|belgi||1.16 “Notekis yo'l” belgisi. Qatnov qismida o'nqir-cho'nqir joylar bor.
+73.4|belgi||1.17 “Tosh otilishi xavfi” belgisi. G'ildirak ostidan shag'al, tosh otilib chiqishi mumkin.
+73.5|belgi||1.18.1 “Yo'lning torayishi (ikki tomondan)” belgisi. Yo'l ikki tomondan torayadi.
+73.6|belgi||1.18.2 “Yo'lning torayishi (o'ngdan)” belgisi. Yo'l o'ng tomondan torayadi.
+73.7|belgi||1.18.3 “Yo'lning torayishi (chapdan)” belgisi. Yo'l chap tomondan torayadi.
+73.8|belgi||1.19 “Ikki tomonlama harakatlanish” belgisi. Qarama-qarshi harakat boshlanadigan yo'l qismi.
+73.9|belgi||1.20 “Piyodalar o'tish joyi” belgisi. Oldinda piyodalar o'tish joyi bor.
+73.10|belgi||1.21 “Bolalar” belgisi. Maktab, bog'cha yaqini: yo'lga bolalar chiqib qolishi mumkin.
+74.1|belgi||1.22 “Velosiped yo'lkasi bilan kesishuv” belgisi. Oldinda velosiped yo'lkasi kesib o'tadi.
+74.3|belgi||1.23 “Ta'mirlash ishlari” belgisi. Yo'lda ta'mirlash ishlari olib borilmoqda.
+74.4|belgi||1.24 “Mol haydab o'tish” belgisi. Yo'lda chorva mollari chiqib qolishi mumkin.
+74.5|belgi||1.25.1 “Yovvoyi hayvonlar” belgisi. Yo'lga yovvoyi hayvonlar chiqib qolishi mumkin.
+74.6|belgi||1.26 “Toshlar tushishi” belgisi. Tosh ko'chishi, surilishi mumkin bo'lgan yo'l qismi.
+74.7|belgi||1.27 “Yonlama shamol” belgisi. Kuchli yonlama shamol bo'lishi mumkin: rulni mahkam ushlang, tezlikni kamaytiring.
+74.8|belgi||1.29 “Tunnel” belgisi. Sun'iy yoritilmagan yoki kirish qismi yomon ko'rinadigan tunnel: chiroqlarni yoqing.
+74.9|belgi||1.31.1 “Burilishning yo'nalishi (o'ngga)” belgisi. Ko'rinishi cheklangan burilishda harakat yo'nalishini ko'rsatadi.
+74.10|belgi||1.31.3 “Burilishning yo'nalishi (T-simon chorraha)” belgisi. T-simon chorraha yoki yo'l ayrilishida harakat yo'nalishlarini ko'rsatadi.
+75.1|belgi||2.3.1 “Ikkinchi darajali yo'l bilan kesishuv” belgisi. Siz asosiy yo'ldasiz, oldinda ikkinchi darajali yo'l kesib o'tadi.
+75.2|belgi||2.3.2 “Ikkinchi darajali yo'l bilan tutashuv (o'ngdan)” belgisi. Siz asosiy yo'ldasiz, o'ngdan ikkinchi darajali yo'l tutashadi.
+75.3|belgi||2.4 “Yo'l bering!” belgisi. Kesib o'tilayotgan (asosiy) yo'ldagi transportga yo'l bering. Ular bo'lmasa, to'xtash shart emas.
+75.4|belgi||2.5 “To'xtamasdan harakatlanish taqiqlangan” belgisi. To'xtash chizig'i oldida albatta to'xtang, keyin yo'l bering.
+75.5|belgi||2.6 “Ro'para harakatlanishning ustunligi” belgisi. Tor joyda ro'paradan kelayotgan transportga yo'l bering.
+75.6|belgi||2.7 “Ro'paradagi harakatlanishga nisbatan imtiyoz” belgisi. Tor joydan birinchi bo'lib siz o'tasiz.
+75.7|belgi||2.1 “Asosiy yo'l” belgisi. Tartibga solinmagan chorrahalarda oldin o'tish huquqini beradi.
+75.9|belgi||2.2 “Asosiy yo'lning oxiri” belgisi. Asosiy yo'l tugadi, keyingi chorrahada ustunlik yo'q.
+75.10|belgi||3.1 “Kirish taqiqlangan” belgisi. Barcha transport vositalarining shu tomondan kirishi taqiqlanadi.
+76.2|belgi||3.2 “Harakatlanish taqiqlangan” belgisi. Barcha transport vositalarining harakatlanishi taqiqlanadi.
+76.5|belgi||3.5 “Mototsikl va elektromototsikllar harakatlanishi taqiqlangan” belgisi. Mototsikl va elektromototsikllar kirishi mumkin emas.
+76.6|belgi||3.6 “Traktorlar harakatlanishi taqiqlangan” belgisi. Traktor va o'ziyurar uskunalarga taqiq.
+76.8|belgi||3.7 “Tirkama bilan harakatlanish taqiqlangan” belgisi. Yuk avtomobili va traktorlarning tirkama bilan harakati hamda shatakka olish taqiqlanadi.
+76.9|belgi||3.8 “Ot-arava harakatlanishi taqiqlangan” belgisi. Ot-arava, otliqlar va poda haydash taqiqlanadi.
+77.1|belgi||3.10 “Piyodaning harakatlanishi taqiqlangan” belgisi. Belgi qaysi tomonga o'rnatilgan bo'lsa, o'sha tomonda piyodalar yurishi taqiqlanadi.
+77.2|belgi||3.11 “Vazn cheklangan” belgisi. Haqiqiy umumiy vazni belgidagidan ortiq transportga taqiq.
+77.3|belgi||3.12 “O'qqa tushadigan og'irlik cheklangan” belgisi. Biror o'qiga tushadigan haqiqiy og'irlik belgidagidan ortiq bo'lsa, taqiq.
+77.5|belgi||3.13 “Cheklangan balandlik” belgisi. Gabarit balandligi (yuk bilan yoki yuksiz) belgidagidan ortiq transportga taqiq.
+77.7|belgi||3.14 “Cheklangan kenglik” belgisi. Gabarit kengligi belgidagidan ortiq transportga taqiq.
+77.8|belgi||3.15 “Cheklangan uzunlik” belgisi. Uzunligi (tarkib bilan) belgidagidan ortiq transportga taqiq.
+77.10|belgi||3.18.1 “O'ngga burilish taqiqlangan” belgisi. Shu chorrahada o'ngga burilish mumkin emas.
+78.1|belgi||3.18.2 “Chapga burilish taqiqlanadi” belgisi. Shu chorrahada chapga burilish mumkin emas (qayrilib olish taqiqlanmaydi).
+78.4|belgi||3.20 “Quvib o'tish taqiqlangan” belgisi. Soatiga 40 km dan sekin yurayotgan yakka transportdan boshqasini quvib o'tish taqiqlanadi.
+78.6|belgi||3.24 “Yuqori tezlik cheklangan” belgisi. Belgidagidan yuqori tezlikda harakatlanish taqiqlanadi.
+78.10|belgi||3.29 “Oyning toq kunlarida to'xtab turish taqiqlangan” belgisi. Toq sanalarda (1, 3, 5…) belgi tomonida to'xtab turish taqiqlanadi.
+79.1|belgi||3.30 “Oyning juft kunlarida to'xtab turish taqiqlangan” belgisi. Juft sanalarda (2, 4, 6…) belgi tomonida to'xtab turish taqiqlanadi.
+79.2|belgi||4.1.1 “Harakatlanish to'g'riga” belgisi. Faqat to'g'riga harakatlanishga ruxsat.
+79.4|belgi||4.1.2 “Harakatlanish o'ngga” belgisi. Faqat o'ngga harakatlanishga ruxsat.
+79.6|belgi||4.1.4 “Harakatlanish to'g'riga yoki o'ngga” belgisi. To'g'riga yoki o'ngga; chapga va orqaga mumkin emas.
+71.7|belgi|!|Biletda 150-300 m belgilangan. Amaldagi 1-ilovada bu masofalar aholi punktidan tashqari uchun ko'rsatilgan, aholi punktida ogohlantiruvchi belgilar 50-100 m oldin o'rnatiladi.
+73.1|belgi||1.15 “Sirpanchiq yo'l” belgisi. Keskin tormoz yoki burilish sirpanishga olib keladi, shuning uchun tezlik oldindan ravon kamaytiriladi.
+73.3|belgi||1.16 “Notekis yo'l” belgisi. Notekislikda g'ildirak yo'ldan uziladi, keskin harakat avtomobil turg'unligini buzadi.
+74.2|belgi||1.22 belgisi velosiped yo'lkasi bilan kesishuv haqida ogohlantiradi. Chorrahadan tashqarida, tartibga solinmagan kesishuvda velosipedchi yo'l beradi.
+75.8|belgi||7.13 “Asosiy yo'lning yo'nalishi” jadvalchasi 2.1 belgisi bilan birga chorrahada asosiy yo'l qayerga burilishini ko'rsatadi.
+76.1|belgi||3.1 “Kirish taqiqlangan” belgisi hamma transportga tegishli, faqat belgilangan yo'nalishli transport mustasno.
+76.3|belgi||3.3 belgisi faqat mexanik transportni taqiqlaydi. Velosiped, ot-arava va yo'nalishli transport harakatlanishi mumkin.
+76.4|belgi||3.4 belgisida vazn yozilgan bo'lsa, taqiq to'liq vazni shu ko'rsatkichdan ortiq yuk avtomobillariga tegishli.
+76.7|belgi||3.6 belgisi sekin yuradigan traktorlarni yo'ldan chiqaradi, shunda umumiy oqim tezligi oshadi.
+76.10|belgi||3.8 belgisi sekin yuradigan ot-aravalarni cheklaydi, mexanik transport harakati yengillashadi.
+77.4|belgi||3.12 belgisi o'qqa tushadigan og'irlikni cheklaydi, umumiy vaznni emas. 17 tonna uch o'qqa bo'linsa, har biriga 6 tonnadan kam tushadi.
+77.6|belgi||Yuk bilan birga balandlik 3,6 m, belgi esa 3,5 m dan baland transportni taqiqlaydi.
+77.9|belgi||3.18.1 belgisining ta'siri belgilangan yo'nalishli transportga tegishli emas, qolganlarga o'ngga burilish taqiqlanadi.
+78.2|belgi||3.18.2 belgisi faqat chapga burilishni taqiqlaydi, qayrilib olishga ruxsat qoladi.
+78.3|belgi||3.19 belgisi faqat qayrilib olishni taqiqlaydi. Chapga burilish mumkin.
+78.5|belgi||3.20 belgisi ta'sirida ham soatiga 40 km dan sekin yurayotgan yakka transportni quvib o'tish mumkin.
+78.7|belgi||3.26 belgisi tovush ishorasini taqiqlaydi, faqat yo'l-transport hodisasining oldini olish holati mustasno.
+78.8|belgi||3.27 “To'xtash taqiqlangan” belgisining ta'siri belgilangan yo'nalishli transportga tegishli emas.
+78.9|belgi||3.28 to'xtab turishni taqiqlaydi. Yuk ortish yoki tushirish uchun to'xtash mumkin, nogironligi bor haydovchilarga esa istisno qilingan.
+79.3|belgi||4.1.1 belgisi qarshisida faqat to'g'riga harakatlanish mumkin, burilish va qayrilish taqiqlanadi.
+79.5|belgi||4.1.3 belgisi chapga burilishga ruxsat beradi. Chapga ruxsat bergan belgi qayrilib olishga ham ruxsat beradi.
+79.7|navbat||Aylanma harakatdagi avtomobil asosiy yo'lda. Kirish oldida “Yo'l bering” belgisi bor, shuning uchun qizil avtomobil sariqni o'tkazib yuboradi.
+79.8|toxtash||Ikkala transport yo'lning ikki chetida ro'parama-ro'para to'xtagan va oraliqni toraytirib qo'ygan. Biletga ko'ra ikkalasi ham qoidani buzgan.
+79.9|toxtash|91-band|Bekatdan 15 metrdan yaqin joyda to'xtash taqiqlanadi, chunki bu avtobusga bekatga kirish va chiqishni qiyinlashtiradi.
+79.10|navbat|!|Biletda avtobus belgilangan. Lekin svetofor ishlab turganda imtiyoz belgilari hisobga olinmaydi va 99-bandga ko'ra chapga burilayotgan avtomobil qarshidan to'g'riga kelayotganga yo'l beradi.

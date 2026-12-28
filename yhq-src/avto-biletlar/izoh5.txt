@@ -1,0 +1,593 @@
+80.1|magistral|121-band|5.1 “Avtomagistral” belgisi. Unda faqat piyodalar, velosiped, moped, traktor kabi sekin transport yurishi taqiqlanadi. Ko'rsatilgan yuk mashinasi, yengil avtomobil va mototsikl o'z tasmasida ketmoqda.
+80.2|tezlik||3.24 belgisi ostidagi “yuk avtomobili” jadvalchasi cheklov to'liq vazni 3,5 tonnadan ortiq yuk transportiga tegishli ekanini bildiradi: 50 km/soat.
+80.3|navbat|104-band|Mayoqchasi va sirenasi yoqilgan tez yordam birinchi o'tadi. Asosiy yo'ldagi yengil avtomobil ikkinchi. Yuk avtomobilidagi sariq mayoqcha imtiyoz bermaydi va u ikkinchi darajali yo'lda turibdi.
+80.4|manyovr||Avtomobil qarshi harakat tomoniga chiqmasdan bir tasmadan boshqasiga o'tmoqda. Bu harakatlanish bo'lagini o'zgartirish, ya'ni qayta tizilish.
+80.5=ty5
+80.6|manyovr|55-band|Yengil avtomobilning tasmasi tugaydi va u chapga o'tishi kerak. Qayta tizilayotgan haydovchi yo'nalishini o'zgartirmay ketayotganga yo'l beradi.
+80.7|quvib||Quvib o'tgan haydovchi o'z tasmasiga qaytishda quvib o'tilgan transportga xalaqit bermasligi kerak. Rasmdagi avtomobil avtobusning oldini juda yaqin kesib chiqqan.
+80.8|belgi||3.24 “Yuqori tezlik cheklangan” belgisi: raqamdan yuqori tezlikda, ya'ni 40 km/soatdan tez yurish taqiqlanadi.
+80.9=qiya
+80.10|tezlik||3.25 belgisi 70 km/soat cheklovini tugatadi va umumiy cheklov qaytadi. Biletda aholi punktidan tashqaridagi chegara 90 km/soat deb olingan.
+81.1|navbat|!|Biletda faqat avtobus belgilangan. Qoidaga ko'ra esa “Yo'l bering” belgisi oldida kesib o'tilayotgan asosiy yo'ldagi hamma transportga yo'l beriladi.
+81.2=strel
+81.3|quvib|86-band|1.14 “Tik balandlik” belgisi. Ko'rinish cheklangan balandlikning oxirida qarshi tasmaga chiqib quvib o'tish taqiqlanadi.
+81.4|manyovr||Oldindagi ko'k avtomobil burilish uchun sekinlashmoqda. Orqadagi haydovchi oraliq masofani saqlab sekinlashadi, zarur bo'lsa to'xtaydi.
+81.5=fal
+81.6|navbat|!|Biletda yashil avtomobil belgilangan, chunki asosiy yo'l jadvalchasi hisobga olingan. Lekin svetofor ishlab turganda imtiyoz belgilariga qaralmaydi va chapga burilayotgan qarshidagiga yo'l beradi.
+81.7|toxtash||5.15 belgisi ostidagi jadvalcha joy yengil avtomobillar uchun ekanini bildiradi. Yuk avtomobili bu yerda tura olmaydi.
+81.8|navbat|106-band|Siz ikkinchi darajali yo'ldasiz. Avtobus ham, traktor ham asosiy yo'lda, shuning uchun ikkalasiga yo'l berasiz.
+81.9|navbat||4.3 “Aylanma harakat” belgisi. Biletga ko'ra aylanaga kirayotgan haydovchi unda harakatlanayotgan barcha transportga yo'l beradi.
+81.10|belgi||Ko'k avtomobil qayrilib olish joyi belgisi (5.11.1) bor uzilishdan qayrilmoqda. Oq avtomobil esa ajratuvchi bo'lak bilan bo'lingan yo'lda belgi ko'rsatgan yo'nalishga zid qayrilmoqda.
+82.1|quvib|82-band|Taqiq hududi tugagan bo'lsa ham, oldindagi yuk avtomobili chapga burilish ishorasini beryapti. Bunday paytda uni chapdan quvib o'tish mumkin emas.
+82.2|manyovr|55-band|Sariq avtomobilning tasmasi tugaydi va u qayta tiziladi. O'z yo'nalishini o'zgartirmayotgan yashil avtomobil ustun.
+82.3|svetofor|40-band|Tartibga soluvchi sizga chap yoni bilan turib, o'ng qo'lini oldinga uzatgan. Bu tomondan hamma yo'nalishga ruxsat bor, lekin siz chap tasmadasiz: to'g'riga, chapga va qayrilishga yurasiz.
+82.4|navbat|104-band|Yengil avtomobil tuproq yo'ldan chiqmoqda. Qoplamali yo'l tuproq yo'lga nisbatan asosiy, shuning uchun yuk avtomobili birinchi o'tadi.
+82.5|belgi||2.5 “To'xtamasdan harakatlanish taqiqlangan” belgisida “To'xtash” chizig'i oldida, chiziq bo'lmasa kesib o'tiladigan qatnov qismi chetida to'xtaladi. Biletda belgi turgan A chizig'i belgilangan.
+82.6|navbat|!|Biletda tramvay belgilangan. Tramvayning relssiz transportdan ustunligi yo'llar darajasi bir xil bo'lganda ishlaydi, shuning uchun avval asosiy yo'l jadvalchasiga qarang.
+82.7|navbat|106-band|Asosiy yo'l chapga buriladi va siz unda burilasiz. Avtobus ikkinchi darajali yo'lda, yengil avtomobil esa o'ngga burilyapti va yo'llaringiz kesishmaydi.
+82.8|navbat|106-band|Ikkala avtomobil ham asosiy yo'lda, demak “o'ng qo'l” qoidasi ishlaydi. Yashil avtomobil jigarrangga nisbatan o'ngda, shuning uchun birinchi o'tadi.
+82.9|navbat|104-band|Yengil avtomobil “Yo'l bering” belgisi bor ikkinchi darajali yo'ldan chiqmoqda, yuk avtomobili asosiy yo'lda.
+82.10|quvib|82-band|Avtobus chapga burilish ishorasini bergan. Bunday paytda uni chapdan quvib o'tish mumkin emas.
+83.1|belgi||4.1.1 “Harakatlanish to'g'riga” belgisi faqat o'zidan keyingi birinchi qatnov qismlari kesishuviga ta'sir qiladi. Undan keyin hovliga burilish mumkin.
+83.2=qosh
+83.3|manyovr|55-band|Ikkalasi bir vaqtda qayta tizilmoqda. Bunday holatda chapdagi haydovchi o'ngdagiga yo'l beradi: yuk avtomobili chapda.
+83.4|yth|!|Biletda qizil avtomobil aybdor: u “Yo'l bering” belgisi tomondan kelgan. Lekin svetofor ishlab turganda belgilar emas, svetofor qoidasi amal qiladi va chapga burilayotgan qarshidagiga yo'l beradi.
+83.5|toxtash||To'xtab turish joyida transport chiziqlar ko'rsatgan tarzda qo'yiladi. Qizil avtomobil qiya turib, ikki joyni band qilgan.
+83.6|tezlik||5.1 “Avtomagistral” belgisi. Biletda avtomagistralda yengil avtomobil uchun chegara 110 km/soat.
+83.7|manyovr|55-band|O'ngdagi tasma tugaydi, yashil avtomobil qayta tiziladi va o'z tasmasida ketayotgan qizil avtomobilga yo'l beradi.
+83.8|navbat|106-band|Asosiy yo'l chapga buriladi va siz asosiy yo'ldasiz. Avtobus ikkinchi darajali yo'lda, chapdagi avtomobil esa sizga nisbatan chapda turibdi.
+83.9|quvib||3.20 belgisi sekin yuruvchi transportni, ot-aravani, velosipedni, mopedni va kajavasiz ikki g'ildirakli mototsiklni quvib o'tishni taqiqlamaydi.
+83.10|navbat|106-band|Asosiy yo'lda avtobus va o'ngdagi yengil avtomobil bor, ularga yo'l berasiz. Mototsikl sizdek ikkinchi darajali yo'lda va chapda, u sizga yo'l beradi.
+84.1|belgi||5.5 “Bir tomonlama harakatli yo'l”. Qatnov qismi yonidagi joyga kirib, orqaga yurib chiqishga ruxsat beriladi, harakat bir tomonlama yo'nalishga zid emas.
+84.2|navbat|104-band|Ikkalangiz ham asosiy yo'ldasiz, chapga burilayotganda qarshidan to'g'riga kelayotgan avtobusga yo'l berasiz. Yashil avtomobil ikkinchi darajali yo'lda.
+84.3|quvib|86-band|2.1 “Asosiy yo'l” belgisi. Tartibga solinmagan chorrahada quvib o'tish faqat ikkinchi darajali yo'lda taqiqlanadi, asosiy yo'lda mumkin.
+84.4=teng
+84.5|navbat|99-band|Ikkalasiga yashil yongan, svetofor ishlaganda imtiyoz belgilariga qaralmaydi. Chapga burilayotgan avtobus qarshidan to'g'riga kelayotgan yengil avtomobilga yo'l beradi.
+84.6=tosiq
+84.7|quvib|86-band|1.6 belgisi teng ahamiyatli yo'llar kesishuvidan ogohlantiradi. Tartibga solinmagan chorrahada asosiy bo'lmagan yo'lda quvib o'tish taqiqlanadi.
+84.8|manyovr|55-band|Yuk avtomobili o'ngga qayta tizilmoqda, u o'z yo'nalishida to'g'ri ketayotgan yengil avtomobilga yo'l beradi.
+84.9|manyovr|!|Biletda to'rtta belgilangan. Qoidaga ko'ra esa ajratuvchi bo'lak yo'lni ikkita qatnov qismiga bo'ladi, to'rtta esa tasmalar soni.
+84.10=chap
+85.1|toxtash|89-band|Avtomobillar belgi va jadvalcha ko'rsatgan usulda, bir xil tartibda qo'yiladi. Ko'k avtomobil qolganlaridan boshqacha turibdi.
+85.2|belgi||2.7 “Qarama-qarshi harakatga nisbatan imtiyoz” belgisi. Tor joydan siz birinchi o'tasiz, qarshidagi haydovchi yo'l beradi.
+85.3|manyovr|61-band|Mototsikl tezlashish tasmasidan asosiy tasmaga qo'shilmoqda, u asosiy yo'ldagi transportga yo'l beradi.
+85.4|navbat|105-band|1.6 belgisi yo'llar teng ekanini bildiradi. Qizil avtomobil ko'k avtomobilga nisbatan o'ngda, shuning uchun ko'k avtomobil unga yo'l beradi.
+85.5|manyovr|55-band|Aylanadan chiqish uchun qizil avtomobil ichki tasmadan tashqi tasmaga o'tadi, ya'ni qayta tiziladi. O'z tasmasidagi sariq avtomobil ustun.
+85.6|chiziq||Ikki parallel chiziqdan sizga yaqini uzuq. Uni uzuq chiziq tomondan kesib o'tish mumkin, shuning uchun quvib o'tishga ruxsat bor.
+85.7|navbat|104-band|2.1 “Asosiy yo'l” belgisi. Siz asosiy yo'ldasiz, ikkinchi darajali yo'ldan chiqayotgan avtomobil sizga yo'l beradi.
+85.8|belgi||3.20 “Quvib o'tish taqiqlangan” belgisi. Avtobus sekin yuruvchi transport emas, shuning uchun uni quvib o'tib bo'lmaydi.
+85.9|belgi||4.1.1 “Harakatlanish to'g'riga” belgisi. Chorrahada faqat to'g'riga, ya'ni Б yo'nalishida yurish mumkin.
+85.10|navbat|104-band|Qizil avtomobil asosiy yo'lda. Yashil avtomobil “Yo'l bering” belgisi oldida uni o'tkazib yuboradi.
+86.1|quvib|86-band|Piyodalar o'tish joyida quvib o'tish taqiqlanadi, unda piyoda ham bor.
+86.2=mag
+86.3|navbat|104-band|Yengil avtomobil qoplamali yo'lda, yuk avtomobili tuproq yo'ldan chiqmoqda. Qoplamali yo'l tuproq yo'lga nisbatan asosiy.
+86.4|belgi||Jadvalcha “Nam qoplama” (7.16): 40 km/soat cheklovi yomg'ir yog'ayotganda ham, yog'ib o'tganda ham, yo'l nam bo'lgan har qanday paytda amal qiladi.
+86.5|yth|82-band|Yashil avtomobil oldinda chapga burilish ishorasini berib burilmoqda. Ko'k avtomobil uni chapdan quvib o'tishga urinib, aybdor bo'ladi.
+86.6|manyovr|!|Biletda qayrilish mumkin deb belgilangan: bu yerda taqiqlovchi belgi va sidirg'a chiziq yo'q. Lekin ko'rinish biror tomonga 100 metrdan kam bo'lsa, qayrilib bo'lmaydi.
+86.7|quvib||Yo'l bir tomonlama va bir nechta tasmali. Qarshi harakat tomoniga chiqilmaydi, shuning uchun o'z yo'nalishidagi istalgan qo'shni tasmadan o'zib ketish mumkin.
+86.8|belgi||Belgi kesishayotgan yo'lda chap tomonga faqat yo'nalishli transport yurishini ko'rsatadi. Boshqa haydovchilar faqat o'ngga buriladi.
+86.9|quvib|86-band|2.3.1 belgisi siz asosiy yo'lda ekaningizni bildiradi. Tartibga solinmagan chorrahada asosiy yo'lda quvib o'tish mumkin.
+86.10|navbat|106-band|Asosiy yo'l chapga buriladi. Siz va yuk avtomobili asosiy yo'ldasiz, siz unga nisbatan o'ngda turibsiz. Shuning uchun birinchi o'tasiz.
+87.1|navbat|104-band|Yuk avtomobili asosiy yo'lda, qizil avtomobil “Yo'l bering” belgisi oldida. Sariq mayoqcha bu yerda imtiyoz bermaydi, tartibni belgi hal qiladi.
+87.2|cop||Tartibga soluvchi chap yoni bilan turib, o'ng qo'lini oldinga uzatgan. Bu tomondan hamma yo'nalishga ruxsat bor, uning ishorasi svetofor va belgilardan ustun.
+87.3|navbat|105-band|Mayoqcha va sirenasi yoqilgan avtomobil birinchi o'tadi. Keyin avtobus: u chapga burilayotgan yuk avtomobiliga nisbatan o'ngda turibdi.
+87.4|quvib|86-band|Temir yo'l kesishmasida va unga 100 metrdan yaqin joyda quvib o'tish taqiqlanadi. Aholi punktida ogohlantiruvchi belgi 50–100 metr oldin qo'yiladi.
+87.5|manyovr||Ikkala haydovchi ham chetki chap tasmadan, belgilangan joydan qayrilmoqda. Svetofor va belgilar bunga ruxsat bergan.
+87.6|svetofor|101-band|Yengil avtomobilga qizil yongan, u kutadi. Shuning uchun yuk avtomobili birinchi harakatlanadi.
+87.7|manyovr|56-band|O'ngga burilishda qatnov qismining o'ng chetiga imkon qadar yaqin yuriladi. Bu A yo'nalishi.
+87.8|navbat|!|Biletda qizil avtomobil birinchi. Unga qo'shimcha yashil strelka yongan, lekin qoidaga ko'ra strelka imtiyoz bermaydi. Shuning uchun boshqa yo'nalishdagilarga ham qarang.
+87.9|navbat|104-band|Maxsus avtomobilning mayoqchasi yonmagan, demak uning imtiyozi yo'q. Qizil avtomobil asosiy yo'lda va birinchi o'tadi.
+87.10=yonal
+88.1=fal
+88.2|navbat|104-band|Siz qoplamali yo'ldasiz, ko'k avtomobil esa tuproq yo'ldan chiqmoqda. Qoplamali yo'l unga nisbatan asosiy.
+88.3|manyovr||4.3 “Aylanma harakat” belgisi. Faqat strelkalar yo'nalishida, orolni o'ngdan aylanib yuriladi, bu Б yo'nalishi.
+88.4=toxbelgi
+88.5|toxtash||3.27 belgisi ta'siri belgidan keyingi eng yaqin chorrahagacha. A avtomobil taqiq hududida, Б esa chorrahadan keyin turibdi.
+88.6|manyovr|56-band|Chap tasmadan chapga burilgan haydovchi burilishdan keyin ham o'z qatorini saqlashi kerak. Qizil avtomobil ko'k avtomobilning yo'liga chiqib ketmoqda.
+88.7|toxtash|91-band|Tunnelda to'xtash taqiqlanadi, yo'lovchi chiqarish va tushirish uchun ham.
+88.8|belgi||3.20 “Quvib o'tish taqiqlangan” belgisi va “Nam qoplama” jadvalchasi. Biletda yo'l nam deb olingan, shuning uchun quvib o'tish taqiqlanadi.
+88.9|belgi||Chap tasma ustidagi belgi chapga burilishni ko'rsatadi. Chapga burilishga ruxsat bergan belgi qayrilishga ham ruxsat beradi.
+88.10|quvib|!|Biletda taqiqlanadi deb belgilangan: bir nechta transportni birdaniga quvib o'tishda o'z tasmangizga xavfsiz qaytishingizga ishonch bo'lishi kerak. Sidirg'a chiziq va belgi bo'lmagan yo'lda umumiy taqiq esa yo'q.
+89.1|belgi||1.1 “Shlagbaumli temir yo'l kesishmasi” belgisi. Shlagbaumsiz kesishma parovoz tasviri bilan (1.2) ko'rsatiladi.
+89.2|toxtash|89-band|Ikkala haydovchi ham joylarni belgilovchi chiziqlarga amal qilmagan va mashinasini bir nechta joyni egallab qo'ygan.
+89.3|yth|!|Biletda oq avtomobil aybdor deb belgilangan. Oq avtomobil “Yo'l bering” belgisi tomondan kelgan. Lekin svetofor ishlab turganda tartibni svetofor belgilaydi va chapga burilayotgan qizil avtomobil qarshidagiga yo'l berishi kerak bo'lar edi.
+89.4|navbat|104-band|Siz “Yo'l bering” belgisi oldidasiz, chapdan kelayotgan avtomobil esa kesib o'tilayotgan yo'lda. Unga yo'l berasiz.
+89.5|navbat|!|Biletda yashil avtomobil belgilangan. Teng ahamiyatli chorrahada esa o'ngdan kelayotgan ustun: qizil avtomobil yashil avtomobilga yo'l beradi, ko'k avtomobil esa qizilga.
+89.6|quvib|!|Biletda taqiqlanadi deb belgilangan. Rasmdagi chorraha oldida piyodalar o'tish joyi bor, unda quvib o'tish taqiqlanadi. Asosiy yo'ldagi tartibga solinmagan chorrahaning o'zida esa umumiy taqiq yo'q.
+89.7|manyovr|55-band|O'ngdagi tasma tugaydi va yengil avtomobil chapga qayta tiziladi. Yuk avtomobili o'z tasmasida ketmoqda, shuning uchun ustun.
+89.8|manyovr|56-band|O'ngga burilishda qatnov qismining o'ng chetiga imkon qadar yaqin yuriladi. Bu A yo'nalishi.
+89.9=mayoq
+89.10=ustun
+90.1|navbat|106-band|Asosiy yo'l o'ngga buriladi. Undagi yuk avtomobili va yengil avtomobildan yengil avtomobil o'ngda turibdi, shuning uchun birinchi o'tadi. Tramvay ikkinchi darajali yo'lda.
+90.2|navbat|104-band|Yuk avtomobili tuproq yo'ldan chiqmoqda. Qoplamali yo'l unga nisbatan asosiy, shuning uchun u sizga yo'l beradi.
+90.3|navbat|106-band|Yashil va ko'k avtomobil asosiy yo'lda. Yashil avtomobil ko'k avtomobilga nisbatan o'ngda, shuning uchun birinchi o'tadi. Sariq avtomobil ikkinchi darajali yo'lda.
+90.4|chiziq|!|Biletda Б yo'nalishi belgilangan. Sidirg'a chiziqni kesib o'tish esa taqiqlangan, shuning uchun rasmdagi chiziq uzilishiga e'tibor bering.
+90.5|manyovr||Qizil avtomobil qayrilmoqda, ko'k avtomobil esa chetdan endi harakatni boshlayapti. Harakatni boshlayotgan haydovchi yo'ldagi transportga yo'l beradi.
+90.6|manyovr|55-band|1.18.2 belgisi yo'l o'ngdan torayishini bildiradi. Yuk avtomobilining tasmasi tugaydi, u qayta tiziladi va chapdagi yengil avtomobilga yo'l beradi.
+90.7|navbat|106-band|Asosiy yo'l o'ngga buriladi. Siz va mototsikl asosiy yo'ldasiz, mototsikl sizdan o'ngda. Qizil avtomobil ikkinchi darajali yo'lda va sizga yo'l beradi.
+90.8=piyo
+90.9|yth|106-band|Asosiy yo'l o'ngga buriladi. Tramvay ikkinchi darajali yo'ldan kelgan va asosiy yo'ldagi avtomobilga yo'l bermagan. Tramvay ustunligi faqat yo'llar teng bo'lganda ishlaydi.
+90.10|navbat||Bu yerda belgi yo'q, tartib yo'llarning joylashuviga qarab aniqlanadi. Biletga ko'ra o'ngga burilayotgan haydovchi chapdan yaqinlashayotgan avtomobilga yo'l beradi.
+91.1|belgi||3.20 “Quvib o'tish taqiqlangan” belgisi. Quvib o'tishni belgi hududiga kirgunga qadar tugatib, o'z tasmasiga qaytish kerak edi.
+91.2|belgi||Tasma ustidagi belgi chap tasmadan to'g'riga va o'ngga yurishga ruxsat beradi. Svetofor yashil, shuning uchun qizil avtomobil o'ngga burilishi mumkin.
+91.3|toxtash|91-band|Ko'prik, estakada va osma yo'lda, bir yo'nalishda uchtadan kam tasma bo'lsa, to'xtash taqiqlanadi. Yo'lovchini chiqarish va tushirish ham bunga kiradi.
+91.4|toxtash|91-band|Yaqindagi avtomobil piyodalar o'tish joyi oldida turibdi. Uzoqdagisi bilan sidirg'a chiziq orasida 3 metr joy qolmagan. Ikkalasi ham qoidani buzyapti.
+91.5=hovli
+91.6=mag
+91.7|manyovr||Chap tasmadagi haydovchi 4.1.1 “Harakatlanish to'g'riga” belgisiga qaramay qayrilmoqda, o'ngdagisi esa chetki chap holatni egallamagan. Biletga ko'ra ikkalasi ham qoidani buzadi.
+91.8|manyovr|53-band|Avtobus chetki chap holatdan qayrilmayapti va yengil avtomobilning yo'lini kesib o'tmoqda. Biletga ko'ra avtobus haydovchisi yo'l beradi.
+91.9|navbat|104-band|2.1 “Asosiy yo'l” belgisi. Chapdagi avtomobil ikkinchi darajali yo'lda, qarshidagisi esa chapga burilmoqda, ikkalasi ham sizga yo'l beradi.
+91.10|cop||Tartibga soluvchi qo'lini yuqoriga ko'targan. Bu hamma yo'nalishda, barcha transport va piyodalar uchun harakat taqiqlanganini bildiradi.
+92.1|navbat|!|Biletda yengil avtomobil yuk avtomobiliga yo'l berishi kerak deb belgilangan. Belgisiz teng chorrahada yuk avtomobili chapdan kelyapti, shuning uchun yo'llarning qaysi biri asosiy ekaniga e'tibor bering.
+92.2|haydovchi|26-band|Tez yordam avtomobilining mayoqchasi va sirenasi yoqilgan. 2.7 belgisi sizga ustunlik bersa ham, unga yo'l berish shart.
+92.3|belgi||4.1.4 “Harakatlanish to'g'riga yoki o'ngga” belgisi. А va Б yo'nalishlariga yurish mumkin, chapga burilish mumkin emas.
+92.4|navbat|99-band|Yashil ishorada chapga burilayotgan haydovchi qarshidan to'g'riga kelayotgan transportga va o'zi kirayotgan yo'lni kesib o'tayotgan piyodalarga yo'l beradi.
+92.5=hovli
+92.6|chiziq||Uzuq chiziqni istalgan tomondan kesib o'tish mumkin. Shuning uchun quvib o'tish, aylanib o'tish va qayrilish taqiqlanmagan.
+92.7|navbat||Tramvay depodan chiqayotganda relssiz transport haydovchilari unga yo'l beradi. Bu qoida ikkala haydovchiga ham tegishli.
+92.8|belgi||5.11.1 “Qayrilib olish joyi” belgisi chapga burilishni taqiqlaydi, lekin hovli kabi yondosh hududga kirish chorraha hisoblanmaydi. Biletda barcha yo'nalish ruxsat etilgan.
+92.9|belgi||1.11.2 “Xavfli burilish” belgisi faqat ogohlantiradi, burilish yoki yo'ldan tushishni taqiqlamaydi.
+92.10|tezlik|124-band|5.38 “Turar joy dahasi” belgisi. Bu hududda tezlik 20 km/soatdan oshmaydi.
+93.1|manyovr||Yo'l ajratuvchi bo'lakli. Qayrilgandan keyin haydovchi chetki tasmani egallaydi, biletda faqat А traektoriyasi to'g'ri deb olingan.
+93.2|navbat|106-band|Asosiy yo'l chapga buriladi va siz asosiy yo'ldasiz. Avtobus o'ngga burilmoqda va yo'llaringiz kesishmaydi, qarshidagi avtomobil ikkinchi darajali yo'lda.
+93.3|toxtash|88-band|Aholi punkti tugagan. Undan tashqarida ikki tomonlama yo'lning chap tomonida to'xtash mumkin emas, faqat o'ng chetda, ya'ni В joyida to'xtaladi.
+93.4|toxtash|88-band|Aholi punktidan tashqarida to'xtash uchun yo'l yoqasiga chiqiladi. Mototsikl qatnov qismida, avtomobil esa yo'lning chap tomonida to'xtagan.
+93.5|manyovr|128-band|1.13 “Tik nishablik” belgisi. Qizil avtomobil pastga tushmoqda, to'siq ham uning tomonida, shuning uchun u yo'l beradi.
+93.6|belgi||В belgisi (2.6) qarshi harakatga imtiyoz beradi: tor joyga qarshidagilarga xalaqit beradigan bo'lsangiz kirmaysiz. Г belgisi (2.7) esa sizga ustunlik beradi.
+93.7|svetofor||Strelkali svetofor har bir yo'nalishni alohida boshqaradi. To'g'riga yashil strelka o'rta tasma uchun yongan, u yerda yuk avtomobili turibdi.
+93.8|manyovr||Avtomobil temir yo'l kesishmasiga kirmaydi, uzuq chiziqni kesib, undan oldingi yo'lga buriladi. Bunga taqiq yo'q.
+93.9|quvib|86-band|Oldinda chorraha bor. Quvib o'tish undan oldin tugatilishi kerak, bu А yo'nalishi.
+93.10|quvib||5.5 “Bir tomonlama harakatli yo'l” belgisi. Bu yerda qarshi harakat yo'q, shuning uchun chap chetki tasmadan o'zib ketish mumkin.
+94.1|belgi||4.3 “Aylanma harakat” belgisi. Faqat strelkalar yo'nalishida yuriladi: А va Б to'g'ri, В esa qarshi harakatga olib chiqadi.
+94.2|tezlik||4.7 belgisi eng kam tezlikni belgilaydi, jadvalcha esa bu qaysi tasmaga tegishli ekanini ko'rsatadi. Yuqori chegara biletda aholi punktidan tashqaridagi 90 km/soat deb olingan.
+94.3|belgi||Chapdagi tasma belgisi faqat chapga burilishni ko'rsatadi. Tasma belgisi yo'nalishidan boshqa tomonga yurish taqiqlanadi.
+94.4|belgi||3.20 “Quvib o'tish taqiqlangan” belgisi. Biletda bu mototsiklga ham tegishli deb olingan, oldinda ko'rinish cheklangan burilish ham bor.
+94.5|quvib|86-band|2.3.1 belgisi siz asosiy yo'lda ekaningizni bildiradi. O'z yo'nalishingizdagi ikki tasmadan foydalanib, qarshi tomonga chiqmasdan o'zib ketish mumkin.
+94.6|manyovr|75-band|To'siq qarshidagi yuk avtomobilining tomonida. U yo'l beradi, siz birinchi o'tasiz.
+94.7|manyovr|56-band|O'ngga burilishda qatnov qismining o'ng chetiga imkon qadar yaqin yuriladi. Bu А yo'nalishi.
+94.8=mayoq
+94.9|belgi||2.6 belgisi qarshi harakatga imtiyoz beradi. Qarshidan mototsikl kelyapti, u o'tib bo'lguncha ko'prikka kirmaysiz.
+94.10|haydovchi||Qo'llar rul chambaragida ikki yonda tursa, avtomobilni aniq boshqarish va kerakli paytda tez burish oson bo'ladi.
+95.1=zigzag
+95.2|navbat|106-band|“STOP” belgisi ostidagi jadvalcha asosiy yo'l boshqa ikki yo'nalishda ekanini ko'rsatadi. Sariq avtomobil avval ikkala asosiy yo'ldagini o'tkazib yuboradi va uchinchi bo'lib yuradi.
+95.3|belgi||4.1.1 belgisi ostidagi 7.4.1 jadvalchasi uni faqat yuk avtomobillariga tegishli qiladi. Yengil avtomobil istalgan tomonga yurishi mumkin.
+95.4=piyo
+95.5|navbat|99-band|Yashil ishorada chapga burilayotgan haydovchi qarshidan kelayotganlarga yo'l beradi. Bir xil yo'nalishdagi tramvay ham sizdan oldin o'tadi.
+95.6|toxtash|88-band|5.15 belgisi ostidagi jadvalcha avtomobilni qanday qo'yishni ko'rsatadi: orqa qismi yo'lka chetida, old qismi yo'l tomonda. А avtomobili teskari qo'yilgan.
+95.7|manyovr|62-band|Piyodalar o'tish joyida qayrilib olish taqiqlanadi. А yo'nalishi o'tish joyiga kirmaydi, Б esa uning ustidan o'tadi.
+95.8|navbat|105-band|Teng chorrahada chapga burilayotgan haydovchi qarshidan to'g'riga kelayotganga yo'l beradi. Siz to'g'riga ketyapsiz, demak birinchi o'tasiz.
+95.9|toxtash||3.27 “To'xtash taqiqlangan” belgisi hududida to'xtash mumkin emas, trotuarga chiqib to'xtash ham bunga ruxsat bermaydi.
+95.10|belgi||3.16 “Eng kam oraliq” belgisi oldingi transportgacha belgida yozilganidan yaqin borishni taqiqlaydi. Jadvalcha bu talab qancha masofada amal qilishini ko'rsatadi.
+96.1|manyovr|56-band|O'ngga burilishda qatnov qismining o'ng chetiga yaqin yuriladi. Yuk avtomobili chap tasmada, shuning uchun o'ng tasmaga burilish unga xalaqit bermaydi.
+96.2=tram
+96.3|manyovr|56-band|Chapga burilganda qarshi harakat tasmasiga chiqib qolmaslik kerak. Б yo'nalishi o'z tomoningizga olib boradi, А esa qarshi tasmaga tushadi.
+96.4|ishora|45-band|4.1.6 belgisi faqat o'ngga yoki chapga burilishga ruxsat beradi. Burilishni xohlagan haydovchi ishorani oldindan yoqadi.
+96.5|chorraha||Ajratuvchi bo'lakli ko'chani kesib o'tish joyi alohida chorrahalarga bo'linmaydi. Yo'llar bir sathda kesishgan joy bitta chorraha hisoblanadi.
+96.6|piyoda|109-band|Hovliga yoki yondosh yo'lga burilayotganda kesib o'tayotgan piyoda va velosipedchining ikkalasiga ham yo'l beriladi.
+96.7|manyovr|72-band|Reversiv svetofor o'chiq bo'lsa, qo'sh uzuq chiziq bilan ajratilgan reversiv tasmaga kirish taqiqlanadi.
+96.8|belgi||3.7 “Tirkama bilan harakatlanish taqiqlangan” belgisi boshqa transportni shatakka olishni ham taqiqlaydi. Belgidan oldin o'ngga burilish mumkin.
+96.9|manyovr|56-band|Tasmalar ustidagi belgi chapga burilishga ikki chap tasmadan ruxsat beradi. Shuning uchun А ham, Б ham to'g'ri.
+96.10|toxtash|88-band|Jadvalcha avtomobilni yo'l chetiga parallel, bir tomon g'ildiraklarini yo'lka chetiga chiqarib qo'yishni ko'rsatadi. Б avtomobili ko'ndalang qo'yilgan.
+97.1|manyovr|69-band|Biletda tramvay iziga chiqmasdan, chetki chap tasmadan burilish to'g'ri deb belgilangan. Bu Б yo'nalishi.
+97.2|toxtash|91-band|Yuk avtomobili bilan sidirg'a chiziq orasida 3 metr qolmagan, yengil avtomobil esa chorrahaga 5 metr masofada turibdi. Biletga ko'ra ikkalasi ham qoidani buzadi.
+97.3|belgi||4.1.1 “Harakatlanish to'g'riga” belgisi o'zidan keyingi birinchi kesishmaga ta'sir qiladi. Biletda faqat А yo'nalishi to'g'ri deb olingan.
+97.4|cop||Tartibga soluvchining o'ng qo'li oldinga uzatilgan va u sizga chap yoni bilan turibdi. Chap yon tomondan barcha yo'nalishga ruxsat, siz egallagan chap tasmadan esa to'g'riga, chapga va qayrilishga yuriladi.
+97.5=strel
+97.6|belgi||Ogohlantiruvchi belgilar aholi punktidan tashqarida xavfli joydan 150–300 metr oldin, aholi punktida 50–100 metr oldin o'rnatiladi.
+97.7|manyovr||Burilishda o'z tasmangizdan chiqmaslik kerak. O'ngdagi rasmdagi avtomobil qarshi tasmaga o'tib ketgan, u yerda qarshidan kelayotgan mashina ko'rinmay qoladi.
+97.8|navbat|104-band|2.4 “Yo'l bering” belgisi turibdi va siz chapga burilyapsiz. Asosiy yo'ldagi avtobusga ham, qarshidan kelayotgan avtomobilga ham yo'l berasiz.
+97.9|navbat|105-band|Teng ahamiyatli chorrahada tramvay relssiz transportdan oldin o'tadi. Avtomobil esa chapdan kelyapti, unga siz yo'l bermaysiz.
+97.10|navbat||Turargoh va boshqa hududda o'tish tartibi ko'rsatilmagan bo'lsa, o'ng tomondan kelayotgan transportga yo'l beriladi.
+98.1|cop||Tartibga soluvchi qo'lini yuqoriga ko'targan: hamma yo'nalishda harakat taqiqlanadi. Uning ishorasi svetofordan ustun, shuning uchun to'xtash chizig'ida to'xtaladi.
+98.2|manyovr|72-band|Reversiv svetofor o'chiq. Bunday holda reversiv tasmaga chiqish taqiqlanadi, qarshi harakat bo'lmasa ham.
+98.3|navbat|104-band|Siz asosiy yo'ldasiz, o'ngdagi avtomobil ikkinchi darajali yo'lda. Chapga burilishda esa asosiy yo'lda qarshidan kelayotgan avtobusga yo'l berasiz.
+98.4=tram
+98.5|ishora|45-band|Chap qo'lni yonga uzatish chapga burilish yoki qayrilish ishorasini bildiradi.
+98.6|cop||Tartibga soluvchining to'xtash buyrug'i belgilardan ustun. U ko'rsatgan joyda, 3.27 belgisi bo'lsa ham, to'xtash shart.
+98.7|belgi||5.3 yo'li faqat avtomobillar uchun bo'lsa ham, biletda uchala belgi ham og'ir yuk avtomobilini cheklaydi deb belgilangan. 3.1 hammaga, 3.4 esa 3,5 tonnadan og'ir yuk avtomobillariga tegishli.
+98.8=piyo
+98.9|manyovr|54-band|Chapdagi rasmda haydovchi hududga orqasi bilan kirib, yo'lga oldi bilan chiqadi. Shunda yo'l ikki tomonga yaxshi ko'rinadi.
+98.10|quvib|86-band|1.6 belgisi oldinda chorraha borligini bildiradi. Quvib o'tish chorrahagacha tugatilsa, bunga ruxsat bor.
+99.1|manyovr|55-band|Ikkala haydovchi bir vaqtda qayta tizilyapti. Bunday holda chapdagi avtomobil o'ng tomondagi mototsiklga yo'l beradi.
+99.2|belgi||3.5 belgisi mototsikllarga tegishli, mopedga ta'sir qilmaydi. Avtomagistral va avtomobillar yo'lida moped yurmaydi, 3.9 belgisi esa velosiped va mopedni taqiqlaydi.
+99.3|belgi||Kesib o'tiladigan yo'l bir tomonlama, o'ngga faqat yo'nalishli transport yuradi. Shuning uchun boshqa avtomobil to'g'riga, chapga yoki orqaga yuradi, o'ngga burilmaydi.
+99.4|toxtash||Bordyurli yo'lda pastga qarab turganda g'ildirak bordyur tomonga, yuqoriga qarab turganda esa yo'l tomonga buriladi. Avtomobil qo'zg'alib ketsa, g'ildirak bordyurga tiraladi.
+99.5=strel
+99.6|temiryol|92-band|Temir yo'l kesishmasiga 50 metrdan yaqin joyda to'xtab turish taqiqlanadi. А 40 metrda turibdi, Б esa yo'lning chap tomonida va undan ham yaqin.
+99.7=qayril
+99.8|belgi||2.1 belgisi asosiy yo'lni, 2.3.1 esa ikkinchi darajali yo'l bilan kesishuvni bildiradi: ikkalasida ham siz asosiy yo'ldasiz. Uchinchi belgi bir tomonlama yo'lga chiqishni ko'rsatadi.
+99.9=tox3
+99.10|manyovr|56-band|Belgi ikki tomonlama yo'lga chiqayotganingizni ko'rsatadi. O'ngga burilishda chetki o'ng holat saqlanadi, А esa qarshi tasmaga olib chiqadi.
+100.1|cop||Tartibga soluvchi sizga yon tomoni bilan turibdi, qo'llari yonga uzatilgan. Relssiz transport to'g'riga va o'ngga yuradi, belgi bu paytda hisobga olinmaydi.
+100.2|belgi||Aylanma harakat faqat bir yo'nalishda bo'ladi, shuning uchun В taqiqlangan. А yo'nalishida o'ngga burilishni taqiqlovchi belgi bor, Б esa ruxsat etilgan.
+100.3=tox
+100.4|belgi||3.18.2 “Chapga burilish taqiqlanadi” belgisi qayrilib olishni taqiqlamaydi. Biletda ikkala yo'nalish ham to'g'ri deb olingan.
+100.5|cop||Tartibga soluvchining o'ng qo'li oldinga uzatilgan va u sizga o'ng yoni bilan turibdi. O'ng yon va orqa tomondan harakat taqiqlanadi.
+100.6|belgi||Biletga ko'ra chapga burilishni А va В belgilari taqiqlaydi: birida chapga faqat avtobus yuradi, ikkinchisi faqat qayrilish joyi. Б belgisi esa faqat qayrilishni taqiqlaydi.
+100.7|tezlik||4.7 belgisi eng kam tezlikni bildiradi, ostidagi jadvalcha uni faqat shu tasmaga tegishli qiladi.
+100.8|toxtash|88-band|Bir tomonlama yo'lda chap chetda ham to'xtash mumkin. Taqiqlovchi belgi o'zidan keyingi joyga ta'sir qiladi, shuning uchun undan oldingi В joyi ruxsat etilgan.
+100.9=qayril
+100.10|cop||Tartibga soluvchi chap yoni bilan turibdi, o'ng qo'li oldinga uzatilgan. Chap yondan hamma yo'nalishga ruxsat, uning ishorasi qizil chiroqdan ustun.
+101.1|toxtash||Bordyursiz yo'lda ham g'ildirak shunday buriladiki, avtomobil o'zi yurib ketsa, qatnov qismiga chiqib ketmasin. Biletda А va Г to'g'ri deb belgilangan.
+101.2|manyovr|56-band|Siz chetki chap tasmadasiz. Belgi yo'q joyda undan to'g'riga, chapga va qayrilishga yurish mumkin, o'ngga esa chetki o'ng tasmadan buriladi.
+101.3=ish
+101.4|belgi||3.18.2 “Chapga burilish taqiqlanadi” belgisi faqat chapga burilishni taqiqlaydi. Biletda to'g'riga yurish va qayrilish javob sifatida berilgan.
+101.5|belgi||2.6 belgisi tor joyda qarshidagiga yo'l berishni buyuradi. 1.13 nishabligida esa pastga tushayotgan haydovchi yuqoriga chiqayotganga yo'l beradi.
+101.6|quvib|86-band|2.1 belgisi siz asosiy yo'lda ekaningizni ko'rsatadi, chorrahada quvib o'tish mumkin. Lekin avval qarshi tasma bo'shligiga ishonch hosil qilinadi.
+101.7|manyovr|69-band|Biletda yo'l bilan bir sathdagi, shu yo'nalishdagi tramvay izidan qayrilish to'g'ri deb olingan. Bu Б yo'nalishi, tramvayga xalaqit berilmaydi.
+101.8=ish
+101.9|svetofor||Strelkali svetoforlar har bir yo'nalishni alohida boshqaradi. To'g'riga yashil strelka o'rta tasmada yongan, u yerda yuk avtomobili turibdi.
+101.10|tezlik||3.24 belgisi yuqori tezlikni cheklaydi, 7.14 jadvalchasi uni bitta tasmaga tegishli qiladi. Ko'k doira eng kam, ko'k to'rtburchak esa tavsiya etilgan tezlikni bildiradi.
+102.1|navbat|105-band|Teng chorrahada o'ngga burilayotganda yo'lingiz boshqalar bilan kesishmaydi. Qarshidagi avtomobil chapga burilyapti, u sizga yo'l beradi.
+102.2|chiziq||Uzluksiz sidirg'a chiziqni kesib o'tish taqiqlanadi, ko'rinish yaxshi bo'lsa ham bu yerda qayrilib bo'lmaydi.
+102.3|manyovr|56-band|4.1.2 belgisi faqat o'ngga burilishga ruxsat beradi. Burilishda qatnov qismining o'ng chetiga yaqin yuriladi, bu А yo'nalishi.
+102.4|belgi||5.5 “Bir tomonlama harakatli yo'l” belgisi to'liq enli yo'l uchun. А yo'nalishli transport tasmasini, qolganlari yo'nalish ko'rsatkichlarini bildiradi.
+102.5=strel
+102.6|manyovr|72-band|Reversiv svetofor o'chiq bo'lsa, qo'sh uzuq chiziqdan o'rta tasmaga chiqish taqiqlanadi.
+102.7|toxtash||3.28 “To'xtab turish taqiqlangan” belgisi qisqa to'xtashni, ya'ni yo'lovchi olish va tushirishni taqiqlamaydi.
+102.8=piyo
+102.9|toxtash||3.28 belgisi faqat uzoq to'xtab turishni taqiqlaydi. Yo'lovchi olish uchun qisqa to'xtash mumkin.
+102.10=tram
+103.1|cop||Tartibga soluvchi sizga orqasi bilan turibdi. Uning orqa tomonidan hech qaysi yo'nalishga harakatlanib bo'lmaydi.
+103.2|chiziq||Yo'ldagi “A” harfi bu tasma yo'nalishli transport vositalariga ajratilganini bildiradi. Boshqalar unga chiqmaydi.
+103.3|belgi||4.1.3 chapga burilish bilan birga qayrilishga ham ruxsat beradi, 3.18.2 faqat chapga burilishni taqiqlaydi. Biletda uchala belgi ham qayrilishga xalal bermaydi deb olingan.
+103.4|belgi||4.1.1 “To'g'riga harakatlanish” belgisi faqat to'g'riga yurishni buyuradi. U ajratuvchi tasma oldida turibdi, shuning uchun butun chorrahaga ta'sir qiladi.
+103.5|navbat||Chapga qayrilayotganda o'ngdan kelayotgan avtomobil bilan yo'lingiz kesishadi. Teng sharoitda o'ngdagiga yo'l beriladi.
+103.6|chiziq||Chap tasma velosipedchilarga ajratilgan: yo'lda velosiped belgisi chizilgan. U yerga avtomobil chiqmaydi.
+103.7|chiziq||Chapga ko'rsatuvchi strelka chapga burilishga ham, qayrilishga ham ruxsat beradi.
+103.8|belgi||3.19 faqat qayrilishni taqiqlaydi. Б belgisi boshi berk yo'lni, В esa avtobus tasmasi bor yo'lga chiqishni bildiradi. Ularning hech biri chapga burilishni taqiqlamaydi.
+103.9|belgi||3.18.1 belgisi faqat o'zi oldidagi qatnov qismlari kesishuvida ishlaydi va o'ngga burilishni taqiqlaydi. Biletda А va В yo'nalishlari to'g'ri deb berilgan.
+103.10|toxtash|88-band|Piyodalar o'tish joyida va unga 5 metr qolganda to'xtash taqiqlanadi. А va В aynan shu joyda, Б esa o'tish joyidan keyin turibdi.
+104.1|navbat||Teng huquqli holatda tramvay relssiz transportdan oldin o'tadi. Shuning uchun unga yo'l berasiz.
+104.2|manyovr||Avval o'ngga siljish uchun o'ng chiroq, trotuar yonidan qayrilishni boshlashda esa chap chiroq yoqiladi. Har bir harakat o'z ishorasini talab qiladi.
+104.3|cop||Tartibga soluvchining ko'krak tomonidan faqat o'ngga burilish mumkin. Burilishda qatnov qismining o'ng chetiga yaqin yuriladi, bu А yo'nalishi.
+104.4|svetofor||Tasma ustidagi yashil strelka yongan: bu tasmada harakatlanishga ruxsat bor.
+104.5|manyovr||Chapga burilganda kesib o'tilayotgan yo'lning o'z yo'nalishingizdagi istalgan tasmasiga kirish mumkin, faqat qarshi tomonga chiqib ketilmasa bo'lgani.
+104.6|belgi||4.2.2 “To'siqni chapdan aylanib o'tish” belgisi strelka ko'rsatgan tomondan o'tishni buyuradi. Bu А yo'nalishi.
+104.7|navbat||2.4 belgisi va 7.13 jadvalchasi siz ikkinchi darajali yo'lda ekaningizni ko'rsatadi. Asosiy yo'ldagi barcha transportga yo'l berasiz.
+104.8|svetofor||Qo'shimcha seksiyadagi chapga strelka yongan. U chapga burilishga va belgi taqiqlamasa, qayrilishga ruxsat beradi.
+104.9|belgi||Chodir tasviri kempingni bildiradi. Karavot mehmonxonani, archa va stol esa dam olish joyini ko'rsatadi.
+104.10|belgi||Ogohlantiruvchi belgilar aholi punktida xavfli joyga 50–100 metr, undan tashqarida 150–300 metr qolganda o'rnatiladi.
+105.1|belgi||Avtomagistral va 2.3 turkumidagi belgi qo'yilgan yo'l kesib o'tilayotgan yo'lga nisbatan asosiy hisoblanadi. 5.5 esa faqat bir tomonlama harakatni bildiradi.
+105.2|manyovr||Siz chetki o'ng tasmadasiz va hovliga o'ngga burilyapsiz. Taqiqlovchi belgi ham, chiziq ham yo'q.
+105.3|belgi||Б belgisi qayrilish joyining uzunligini ko'rsatadi. А esa jadvalcha bilan qayrilish joyigacha qolgan masofani bildiradi.
+105.4|manyovr||Xavfli burilishda o'z tasmangizdan chiqmay yuriladi. Burilishni “kesib” o'tgan avtomobil qarshi tomonga chiqib qoladi.
+105.5|navbat||Asosiy yo'l o'ngga buriladi, siz ham, tramvay ham, o'ngdagi avtomobil ham shu yo'lda. Teng holatda tramvayga va o'ngdagiga yo'l beriladi.
+105.6|manyovr|69-band|Bir tomonlama yo'lda hamma bir tomonga yuradi, shuning uchun qayrilib bo'lmaydi.
+105.7|quvib||3.20 “Quvib o'tish taqiqlangan” belgisi yuk avtomobilini quvib o'tishga yo'l qo'ymaydi.
+105.8|manyovr||Oddiy chorrahada taqiqlovchi belgi va chiziq bo'lmasa, uchala yo'nalishga ham yurish mumkin.
+105.9|navbat||2.4 “Yo'l bering” belgisi oldida turibsiz. Kesishayotgan yo'ldagi hamma transportga yo'l beriladi.
+105.10|aylanma||4.3 belgisi faqat strelkalar yo'nalishida, ya'ni soat miliga teskari aylanib yurishni buyuradi.
+106.1|belgi||3.2 “Harakatlanish taqiqlangan” belgisi ostidagi jadvalchada ish kunlari ko'rsatilgan. Demak, taqiq faqat ish kunlarida amal qiladi.
+106.2|belgi||1.19 belgisi oldinda ikki tomonlama harakat boshlanishidan ogohlantiradi. Б reversiv yo'lga, В esa tasmalar bo'yicha harakatga tegishli.
+106.3|cop||Tartibga soluvchining ishorasi to'g'riga va o'ngga yurishga ruxsat beradi, lekin siz turgan o'ng tasmadagi strelka faqat o'ngga buyuradi.
+106.4|chorraha||Yo'llar bir sathda tutashgan joy chorraha hisoblanadi. O'ngdagi rasmda esa yo'l kesishmasdan davom etgan.
+106.5|svetofor||Chapga strelka yongan, avtomobil chap tasmada turibdi. U chapga ham burila oladi, qayrila ham oladi.
+106.6|manyovr|56-band|Chapga burilish va qayrilish chetki chap tasmadan, o'ngga burilish chetki o'ng tasmadan qilinadi. Rasmdagi haydovchilarning barchasi buni buzgan.
+106.7|toxtash||To'xtash chizig'i bo'lsa, aynan uning oldida to'xtaladi. Svetofor undan narida turgan bo'lishi mumkin.
+106.8|toxtash||Avtomagistralda faqat belgi bilan ko'rsatilgan maxsus to'xtash yoki dam olish joyida to'xtash mumkin.
+106.9|toxtash||Bu joyda to'xtash taqiqlangan, yo'lovchi olish ham to'xtash hisoblanadi.
+106.10|cop||Tartibga soluvchining yon tomonidan, qo'li tushirilgan yoki ikki yonga uzatilgan bo'lsa, relssiz transport to'g'riga va o'ngga yuradi.
+107.1|belgi||Kilometr belgisi yo'l boshidan shu joygacha bo'lgan masofani ko'rsatadi. М va Е harflari yo'l raqamini bildiradi.
+107.2|toxtash||Bu yerda biletga ko'ra yaqin relsgacha 15 metr masofa saqlanadi. Shunda o'tayotgan poyezddan xavf bo'lmaydi.
+107.3|aylanma||4.3 belgisi qo'yilgan aylanma harakatda aylanadagi transport ustun bo'ladi. Shuning uchun siz birinchi o'tasiz.
+107.4|toxtash|88-band|To'xtagan transport bilan sidirg'a chiziq orasida kamida 3 metr qolishi kerak. Bu yerda butun tasma 3 metr, shuning uchun ikkalasiga ham ruxsat yo'q.
+107.5|imo||Mototsiklchining tirsakdan yuqoriga bukilgan chap qo'li o'ngga burilishni bildiradi.
+107.6|navbat||Hovlidan yoki yon hududdan yo'lga chiqayotganda yo'ldagi barcha transportga yo'l beriladi.
+107.7|manyovr||Reversiv yo'lga chiqishda avval chetki o'ng tasmaga kiriladi. Boshqa tasmaga undan keyin, svetofor ruxsat bersa o'tiladi.
+107.8|belgi||4.1.6 belgisi o'ngga va chapga burilishni buyuradi. Siz chetki chap tasmadasiz, shuning uchun faqat chapga burilasiz yoki qayrilasiz.
+107.9|belgi||2.5 belgisi va “STOP” to'xtash chizig'i belgisi to'xtamay o'tishni taqiqlaydi. 2.4 va 2.6 da faqat yo'l berish talab qilinadi.
+107.10|belgi||Ikki uchli strelka 5.37 reversiv harakatli yo'lga chiqishni bildiradi. Undagi tasmalarda yo'nalish o'zgarib turadi.
+108.1|belgi||Belgi ostidagi yuk avtomobili tasvirli jadvalcha uni faqat vazni 3,5 tonnadan ortiq yuk avtomobillariga tegishli qiladi.
+108.2|manyovr|69-band|Piyodalar o'tish joyida qayrilish taqiqlanadi. Б yo'nalishi undan o'tadi, А esa chorrahaning o'zidan qayriladi.
+108.3|toxtash||Bir tomonlama yo'lda chap chetda ham to'xtash mumkin. Б ikkinchi qatorda turibdi, В esa avtobus tasmasini egallagan.
+108.4|belgi||Ikki uchli strelka 5.35 reversiv harakat boshlanishini bildiradi.
+108.5|toxtash||Jadvalcha avtomobilni trotuar yoniga parallel qo'yishni ko'rsatadi. Б avtomobili unga amal qilmagan.
+108.6|navbat||Qizil avtomobil oldida 2.4 “Yo'l bering” belgisi bor, yashil esa asosiy yo'lda. Yo'l bermagan qizil avtomobil aybdor.
+108.7|navbat||2.1 belgisi siz asosiy yo'lda ekaningizni ko'rsatadi. Ikkinchi darajali yo'ldan chiqayotgan avtomobil sizga yo'l beradi.
+108.8|manyovr||Magistralga chiqishda avval tezlanish tasmasida tezlik olinadi, keyin yo'l berib qayta tizilinadi. Yengil avtomobil esa birdan asosiy tasmaga o'tmoqchi.
+108.9|manyovr||Avtopoyezd bu tor yo'lda qayrilish uchun trotuarga chiqadi va qarshi harakatni to'sib qo'yadi. Bunday qayrilish taqiqlanadi.
+108.10|toxtash||Avtomagistralda maxsus joydan tashqarida to'xtash taqiqlanadi. Yo'l yoqasi ham bunga kiradi.
+109.1|toxtash||Jadvalcha avtomobilni qay tarzda qo'yish kerakligini ko'rsatadi. Faqat А avtomobili shunday turibdi, qolganlari buzgan.
+109.2|yth||Jabrlanganlar bo'lmasa va zarar kichik bo'lsa, haydovchilar hodisa chizmasini birga tuzib imzolaydi va YXXXga borib rasmiylashtiradi.
+109.3|yordam||Kiyim avval sog' qo'ldan yechiladi. Shunda jarohatlangan qo'lni deyarli qimirlatmasdan bo'shatish mumkin.
+109.4|svetofor||Reversiv svetoforning har bir ishorasi faqat o'zi ustida turgan tasmaga tegishli.
+109.5|navbat||Nishablikda to'siq tufayli o'tib ketish qiyin bo'lsa, pastga tushayotgan haydovchi yuqoriga chiqayotganga yo'l beradi.
+109.6|navbat||Teng chorrahada o'ngdagiga yo'l beriladi. Yashil o'ngga buriladi, uning yo'li hech kim bilan kesishmaydi va u birinchi o'tadi.
+109.7|tezlik||Haydovchiga belgilangan tezlikdan oshirish ham, xavf bo'lmasa keskin tormoz berish ham taqiqlanadi.
+109.8|chiziq||Qo'sh uzuq chiziq reversiv tasmani ajratadi. Reversiv svetofor ruxsat bermasa, unga chiqib quvib o'tib bo'lmaydi.
+109.9|belgi||5.3 “Avtomobillar uchun mo'ljallangan yo'l” belgisi. Unda faqat avtomobil, avtobus va mototsikllar yuradi.
+109.10|shatak||Mopedda shatakka olish ham, uni shatakka olish ham taqiqlangan, chunki u muvozanatini oson yo'qotadi.
+110.1|svetofor||T shaklidagi to'rt chiroqli svetofor tramvaylarga va ajratilgan tasmada yuradigan yo'nalishli transportga ishora beradi.
+110.2|toxtash||Trotuar chetiga faqat yengil avtomobil va mototsikllar qo'yiladi, piyodalarga xalaqit bermasligi shart.
+110.3|chiroq||Tumanga qarshi orqa chiroqlar faqat ko'rinish yetarli bo'lmaganda yoqiladi. Ochiq havoda ular orqadagi haydovchining ko'zini oladi.
+110.4|belgi||3.11 belgisi haqiqiy vazni 5 tonnadan ortiq transportga yo'lni yopadi. Avtopoyezd vazni 15 tonna.
+110.5|texnik||Gaz balonidagi ma'lumotlar texnik pasportga mos kelishi va tekshiruv sanalari bo'lishi kerak. Shu shart bajarilsa, foydalanish mumkin.
+110.6|piyoda||Trotuar va piyodalar yo'lkasi bo'lmasa, piyodalar velosiped yo'lkasidan yurishi mumkin.
+110.7|belgi||Ikki yonida strelkasi bor jadvalcha belgining ta'sir uzunligini ko'rsatadi. Strelkasiz jadvalcha esa xavfli joygacha masofani bildiradi.
+110.8|texnik||Silliqlashib ketgan protektor yo'l bilan yaxshi tishlashmaydi, suvni ham chiqarib tashlay olmaydi. Tormoz yo'li uzayadi.
+110.9|navbat||Teng chorrahada yashilning o'ngida hech kim yo'q, u birinchi. Keyin qizil bilan ko'k birga o'tadi, sariq esa o'ngidagilarni kutadi.
+110.10|maxsus||Yalt-yult chiroq va maxsus tovush ishorasi bilan kelayotgan transportga yo'l beriladi, kerak bo'lsa o'ng chetga olib to'xtaladi.
+111.1|texnik||Uzoq qiyalikda tormoz bosib borilsa, ustqo'ymalar qiziydi va tormoz ishlamay qoladi. Uzatmani qo'shib, dvigatel bilan sekinlashtiriladi.
+111.2|toxtash||Tramvay izlarida, unga xalaqit beradigan joyda va darvozadan chiqish joyida to'xtash taqiqlanadi.
+111.3|yolovchi||Biletga ko'ra maxsus qurilmasiz bolani oldingi o'rindiqda 12 yoshdan tashish mumkin.
+111.4|navbat||Qizil chorrahaga chiqadi va qarshisidan kelayotgan ko'kni kutadi. Yashil o'tib ketgach, ko'k yuradi va qizil burilishni tugatadi.
+111.5|piyoda||Yoqa yoki qatnov qismi chetidan yurganda piyoda transportga qarama-qarshi yuradi. Shunda kelayotgan mashinani ko'rib turadi.
+111.6|belgi||Bolalarni tashiyotgan transportga qizil hoshiyali sariq kvadrat ichida bolalar tasviri bor taniqli belgi o'rnatiladi.
+111.7|belgi||To'xtab turish joyi 30 metr davom etadi va u “Nogiron” taniqli belgisi bor transport uchun ajratilgan.
+111.8|navbat||Teng yo'llarda o'ngdan kelayotganga yo'l beriladi. Mototsiklning o'ngi bo'sh, keyin avtobus, oxirida yuk avtomobili o'tadi.
+111.9|belgi||1-belgi avtomagistralni bildiradi. Avtomagistralda orqaga yurish taqiqlangan.
+111.10|xavfsizlik||Eshik ochish boshqalarga xavf tug'dirsa yoki xalaqit bersa, uni ochish taqiqlanadi. Avval ko'zguga qaraladi.
+112.1|ishora||Chapga burilishda chap qo'l yon tomonga to'g'ri uzatiladi. Tirsakdan yuqoriga bukilgan chap qo'l esa o'ngga burilishni bildiradi.
+112.2|manyovr|69-band|Ko'prik va estakadada, temir yo'l kesishmasida, yo'l 100 metrdan kam ko'ringan joyda qayrilish taqiqlanadi.
+112.3|belgi||3.3 “Mexanik transport vositalarining harakatlanishi taqiqlangan” belgisi barcha mexanik transportga tegishli.
+112.4|toxtash||3.28 belgisi ostida yuk avtomobili tasvirli jadvalcha bor. Taqiq faqat vazni 3,5 tonnadan ortiq yuk avtomobillariga tegishli.
+112.5|navbat||Qizil va ko'k asosiy yo'lda. Qizil to'g'riga birinchi o'tadi, chapga burilayotgan ko'k uni kutadi va sariq bilan birga yuradi.
+112.6|yordam||Qorin yopiq jarohatlanganda ichki qon ketishi mumkin. Shuning uchun jabrlanuvchi yotqiziladi va lat yegan joyga sovuq qo'yiladi.
+112.7|shatak||Biletda shatakka olingandagi eng yuqori tezlik 50 km/soat deb berilgan.
+112.8|navbat||Tramvay relssiz transportdan oldin o'tadi. Avtobus chapga burilyapti va o'ngidan kelayotgan yengil avtomobilga yo'l beradi.
+112.9|texnik||Biletga ko'ra tamg'alanmagan spidometr faqat xususiy egalarning yengil transportida ruxsat etiladi.
+112.10|toxtash|88-band|Temir yo'l kesishmasida, hovlidan chiqish joyida va piyodaga xalaqit beradigan joyda to'xtash taqiqlanadi.
+113.1|chiziq||Tik chiziqlar to'siqlarning yon yuzasini ko'rinarli qiladi. Qora-oq hoshiya burilishdagi to'siqni uzoqdan bildiradi.
+113.2|navbat||Teng chorrahada o'ngdan kelayotganga yo'l beriladi. Mototsikl yuk avtomobilining o'ng tomonida.
+113.3|toxtash|88-band|Ko'rinish cheklangan burilish va qavariq joylarda, tasmasi kam ko'prik va estakadalarda to'xtash taqiqlanadi.
+113.4|xavfsizlik||Tik qiyalikda uzatmani ajratib g'ildiratib tushish taqiqlanadi. Dvigatel tormozi ishlamaydi, tormozlar esa qizib ketadi.
+113.5|belgi||7.1.1 jadvalchasi belgidan cheklov boshlanadigan joygacha masofani ko'rsatadi, uning uzunligini emas.
+113.6|navbat||Asosiy yo'lda ko'k to'g'riga birinchi o'tadi. Chapga burilayotgan qizil uni kutib, ikkinchi bo'ladi. Yashil 2.4 belgisi oldida turibdi.
+113.7|quvib|85-band|Yashil yuk avtomobilining oldidagi qo'shni tasma bo'sh. Ko'k yengil avtomobil esa qarshi tomonga chiqib, o'zi ham quvib o'tayotgan sariqni quvib o'tmoqchi.
+113.8|navbat||Yo'l bo'lmagan ochiq joyda ham o'ng qo'l qoidasi ishlaydi: o'ngidan transport kelayotgan haydovchi yo'l beradi.
+113.9|texnik||Ish tormozi, rul boshqaruvi yoki ulagich moslamasi nosoz bo'lsa, yo'lda ham harakatni davom ettirish taqiqlanadi.
+113.10|navbat||2.7 belgisi traktorga tor joydan birinchi o'tish huquqini beradi. Qarshidan kelayotgan yuk avtomobili kutadi.
+114.1|manyovr||Uzluksiz chiziq yo'lni ikki tasmaga ajratgan: har yo'nalishga bittadan.
+114.2|navbat||Qizil chapga burilyapti, siz to'g'riga ketyapsiz. U sizga yo'l berishi kerak, lekin yurishdan oldin bunga ishonch hosil qilinadi.
+114.3|navbat||Mototsikl avtomagistralga kirish tasmasidan chiqyapti. U magistralda ketayotgan sizga yo'l beradi.
+114.4|svetofor||Yashil miltillashi harakatga ruxsat beradi va tez orada taqiqlovchi ishora yonishini bildiradi.
+114.5|toxtash|88-band|Avtomobil uzluksiz chiziqqa 3 metrdan yaqin turib qoladi, boshqalar o'tishi uchun joy qolmaydi.
+114.6|shatak||Yaxmalak yo'lda egiluvchan ulagichda shatakka olish taqiqlanadi, chunki orqadagi avtomobil sirpanib urilishi mumkin.
+114.7|chiziq|72-band|Uzuq chiziqni faqat qayta tizilishda bosib o'tish mumkin. Boshqa paytda tasma ichida yuriladi.
+114.8|chiziq||“TO'XTASH” yozuvi to'xtash chizig'i va 2.5 belgisi bor chorrahaga yaqinlashayotganingizni bildiradi.
+114.9|belgi||5.5 belgisi bir tomonlama harakatli yo'lning boshida qo'yiladi. a belgisida avtobus tasviri bor, qolganlari yo'nalish ko'rsatkichlari.
+114.10|navbat||Asosiy yo'l chapga buriladi va siz shu yo'ldasiz. Avtobus o'ngga burilyapti, qizg'ish avtomobil esa ikkinchi darajali yo'lda.
+115.1|toxtash||Avtomobil trotuarga chiqib turibdi, bunga ruxsat beruvchi belgi yo'q. Mototsikl esa qatnov qismi chetida turibdi.
+115.2|chiroq||Old tomonda oq yoki sariq tumanga qarshi faralar bo'lishi mumkin. Iflos yoki noto'g'ri sozlangan chiroqlar bilan yurish taqiqlanadi.
+115.3|toxtash||Jadvalcha faqat yengil avtomobil va mototsiklni ko'rsatilgan usulda qo'yishga ruxsat beradi, yuk avtomobili esa bu yerda turmaydi.
+115.4|shatak||Qattiq ulagichda oradagi masofa 4 metrdan oshmasligi kerak. 4–6 metr egiluvchan ulagich uchun.
+115.5|xavfsizlik||Orqa g'ildiraklar sirpansa, rul sirpanish tomonga buriladi va avtomobil darhol to'g'rilanadi. Tormoz bosilsa, sirpanish kuchayadi.
+115.6|belgi||3.2 va 3.3 belgilari shu hududda yashovchilarga taalluqli emas. 3.1 “Kirish taqiqlangan” esa ularga ham amal qiladi.
+115.7|ishora||Aholi punktida tovush ishorasi faqat hodisaning oldini olish uchun beriladi.
+115.8|hudud||Turar joy dahasida dvigatelni ishlatib turish ham, o'quv mashg'uloti ham taqiqlanadi.
+115.9|cop||Siz chorrahaga ruxsat etilgan ishorada kirgansiz. Qo'l ko'tarilganda chorrahadagilar uni bo'shatib o'tib ketadi.
+115.10|belgi||Nam yo'l tasviri bor 7.16 jadvalchasi belgi faqat qoplama nam paytda amal qilishini bildiradi.
+116.1|chiroq||Ko'rinish yetarli bo'lmaganda old va orqa tumanga qarshi chiroqlar birga yoqilishi mumkin.
+116.2|manyovr||Chapga faqat chetki chap tasmadan buriladi. Siz o'rta tasmadasiz, chorrahada esa qayta tizilish ham mumkin emas.
+116.3|belgi||a rasmida avariya sababli to'xtash belgisi — qizil hoshiyali uchburchak. U majburan to'xtagan transport orqasiga qo'yiladi.
+116.4|xavfsizlik||Haydovchi qo'lini band qilmaydigan moslama orqali gaplashishi mumkin. Telefonni qo'lda ushlash taqiqlanadi.
+116.5|xavfsizlik||Yonlama oraliq yonma-yon ketayotgan transportlar orasidagi masofa: А va С. В esa oldindagi avtomobilgacha masofa.
+116.6|belgi||Ikki uchli strelka reversiv harakat boshlanishini bildiradi.
+116.7|navbat||1.6 belgisi teng ahamiyatli yo'llar kesishuvidan ogohlantiradi. Bunday chorrahada o'ngdan kelayotganga yo'l beriladi.
+116.8|xavfsizlik||ABS g'ildiraklar bloklanishiga yo'l qo'ymaydi. Shuning uchun tepki oxirigacha bosiladi va to'xtaguncha qo'yib yuborilmaydi.
+116.9|shatak||To'g'rida 3.7 “Tirkama bilan harakatlanish taqiqlangan” belgisi turibdi, u shatakka olishni ham taqiqlaydi. Shuning uchun faqat o'ngga burilasiz.
+116.10|manyovr|69-band|Hovliga orqa bilan kirib qayrilish mumkin, faqat boshqalarga xalaqit berilmasligi shart.
+117.1|ishora||Aholi punktida quvib o'tishni bildirish uchun faqat chiroqlar qisqa yoqib o'chiriladi, tovush ishorasi berilmaydi.
+117.2|belgi||4.1.1 belgisi ostida yuk avtomobili tasvirli jadvalcha bor. 3,5 tonnadan ortiq yuk avtomobili faqat to'g'riga yuradi.
+117.3|tezlik||108 km/soatni 3,6 ga bo'lsak, sekundiga 30 metr chiqadi.
+117.4|texnik||Tovush ishorasi ishlamasa, transportdan foydalanish taqiqlanadi. Qolganlari noqulaylik, lekin taqiqlangan nosozliklarga kirmaydi.
+117.5|belgi||Gorizontal ikki uchli strelka 5.37 “Reversiv harakatlanish yo'liga chiqish” belgisidir.
+117.6|chiziq||Uzuq chiziqni istalgan tomondan kesib o'tish mumkin. Shuning uchun u hech bir manyovrni taqiqlamaydi.
+117.7|tezlik||72 km/soatni 3,6 ga bo'lsak, sekundiga 20 metr chiqadi.
+117.8|svetofor||Svetofor ishlab turganda navbatni u belgilaydi, shuning uchun imtiyoz belgilari hisobga olinmaydi.
+117.9|belgi||4.1.6 belgisi o'ngga va chapga burilishni buyuradi. Chapga burilish ruxsat etilgan joyda qayrilish ham mumkin.
+118.1|piyoda||Turar joy dahasida piyodalar trotuarda ham, qatnov qismida ham yurishi mumkin va ular ustun huquqqa ega.
+118.2|chiroq||Kunduzi yaqinni yorituvchi chiroq sanab o'tilgan barcha transportda yoqiladi. Bu ularni uzoqdan ko'rinarli qiladi.
+118.3|yth||Avval transport to'xtatiladi, avariya chiroqlari yoqiladi va avariya sababli to'xtash belgisi qo'yiladi. Keyin yordam chaqiriladi.
+118.4|texnik||Yengil avtomobilda o't o'chirgich, tibbiy quticha va to'xtash belgisi bo'lishi shart. G'ildirak tirgagi unga majburiy emas.
+118.5|haydovchi||Uyquchanlik, bo'shashish va diqqatning susayishi charchash belgilari. Bunday paytda to'xtab dam olish kerak.
+118.6|chiziq||Chorrahadagi uzuq chiziqlar burilishda tasma chegarasini ko'rsatadi va adashmaslikka yordam beradi.
+118.7|manyovr||Aholi punktidan tashqarida transport qatnov qismining o'ng chetiga yaqin yuradi. Chap tasma band bo'lmagan o'ng tasma turganda egallanmaydi.
+118.8|belgi||a va d belgilari oldingizdagi yo'lda harakat faqat o'ngga ekanini bildiradi. Chapga burilsangiz, qarshi oqimga chiqasiz.
+118.9|belgi||4.1.1 belgisi ikkala tasmada ham faqat to'g'riga yurishni buyuradi. Biri chapga, biri o'ngga burilib, ikkalasi ham uni buzmoqda.
+118.10|ishora||Burilish chirog'i manyovr tugashi bilan o'chiriladi. Aks holda u boshqalarni chalg'itadi.
+119.1|belgi||2.6 belgisi qarshidagiga yo'l berishni talab qiladi. 1.13 nishabligida pastga tushayotgan haydovchi yuqoriga chiqayotganga yo'l beradi.
+119.2|belgi||b va c jadvalchalaridagi strelkalar belgi qayergacha ta'sir qilishini ko'rsatadi. a esa belgidan xavfli joygacha masofani bildiradi.
+119.3|chiroq||Yoritilgan yo'lda yaqinni yorituvchi chiroq yetarli. Uzoqni yorituvchisi boshqalarning ko'zini oladi.
+119.4|belgi||4.6 “Piyodalar yo'lkasi” ko'k doira ichida piyoda tasviri. a — piyodalarga taqiq, c — piyodalar o'tish joyi.
+119.5|toxtash||Majburiy to'xtash nosozlik, yuk xavfi yoki haydovchining ahvoli sababli bo'ladi. Piyodaga yo'l berib to'xtash bunga kirmaydi.
+119.6|texnik||Qorong'ida va ko'rinish yetarli bo'lmaganda faralar yoki orqa gabarit chiroqlar yonmasa, yurishni davom ettirish taqiqlanadi.
+119.7|ishora||Aholi punktidan tashqarida chiroq ham, tovush ham, ikkalasi birga ham qo'llanishi mumkin.
+119.8|texnik||Birinchi uzatmada uzoq tezlashganda dvigatel yuqori aylanishda ishlaydi va yoqilg'i ko'p sarflanadi.
+119.9|xavfsizlik||Og'irlik markazi qancha past bo'lsa, avtomobil shuncha turg'un. Yo'lovchi va tomdagi yuk uni yuqoriga ko'taradi.
+119.10|texnik||Mototsikllarda o't o'chirgich bo'lishi shart emas, avtomobil va avtobuslarda esa majburiy.
+120.1|xavfsizlik||Har qanday tormozlashda orqadagi transport yetib kelib urilishi mumkin. Shuning uchun avval ko'zguga qaraladi.
+120.2|belgi||b — 3.17.2 “Xatar” belgisi. U hodisa yoki boshqa xavf tufayli barcha transportning harakatini istisnosiz taqiqlaydi.
+120.3|belgi||4.1.2 belgisi barcha transportga o'ngga burilishni buyuradi. a va c belgilari esa yo'nalish haqida axborot beradi.
+120.4|haydovchi||Qorong'ida va bulutli havoda qarshidagi avtomobil sekinroq kelayotgandek tuyuladi. Shu sababli masofa katta olinadi.
+120.5|xavfsizlik||Tezlik burilishdan oldin kamaytiriladi. Burilish ichida tormoz bosish yoki ilashmani uzish sirpanishga olib keladi.
+120.6|chiroq||Ko'rinish 300 metrdan kam bo'lsa, yaqinni yorituvchi yoki tumanga qarshi faralar kerak. Kunduzgi chiroqlar yetarli emas.
+120.7|quvib||Quvib o'tish qarama-qarshi yo'nalish tasmasiga chiqib, keyin o'z tasmasiga qaytish bilan bog'liq o'zib ketishdir.
+120.8|texnik||Tormozsiz tirkama avtomobilni orqadan itaradi, umumiy vazn ham ortadi. Tormoz yo'li uzayadi.
+120.9|shatak||Shatakka olayotgan yuk avtomobili kuzovida odam tashish mumkin. Taqiq shatakka olingan transportga tegishli.
+120.10|aylanma||Biletda aylanaga kirayotgan haydovchi ikkalasiga ham yo'l beradi deb olingan. Shoshmasdan, aylana bo'shagach kiriladi.
+121.1|tezlik||90 km/soatni 3,6 ga bo'lsak, sekundiga 25 metr chiqadi.
+121.2|temiryol||Kesishmadan keyin yuk avtomobili turibdi. Kesishma ortida joy bo'lmasa, unga chiqish taqiqlanadi, aks holda rels ustida qolib ketasiz.
+121.3|texnik||To'xtab turish tormozi harakat boshlanishi bilan bir vaqtda bo'shatiladi. Ertaroq bo'shatilsa, avtomobil orqaga ketadi.
+121.4|texnik||ABS g'ildirak bloklanishini oldini oladi, lekin tezlik katta bo'lsa, sirpanish va yonga siljishdan asramaydi.
+121.5|toxtash|88-band|Piyodalar o'tish joyi oldida 5 metrdan yaqin to'xtab bo'lmaydi, undan keyin esa mumkin. Shuning uchun faqat В to'g'ri.
+121.6|shatak||Avariya chiroqlari ishlamasa, shatakdagi transport orqasiga avariya sababli to'xtash belgisi mahkamlanadi.
+121.7|navbat||Oldingizda 2.4 belgisi bor. Asosiy yo'ldagi avtobusga ham, yuk avtomobiliga ham yo'l beriladi.
+121.8|toxtash|88-band|Bu chorraha hududi. Uning ichida to'xtash taqiqlanadi.
+121.9|navbat||To'siq yuk avtomobilining tomonida turibdi. U qarshi tasmaga chiqadi, shuning uchun u sizga yo'l beradi.
+121.10|texnik||Orqa oynaga parda yoki jalyuzi faqat ikki tomonda tashqi ko'zgu bo'lsa o'rnatiladi.
+122.1|shatak||Shatakka olayotgan yengil avtomobil salonida odam tashish taqiqlanmagan.
+122.2|xavfsizlik||Tezlik oshgani sari avtomobil yon tomonga ko'proq siljiydi. Shuning uchun yonlama oraliq ham kattalashtiriladi.
+122.3|piyoda||Biletga ko'ra to'xtab turgan avtobus va trolleybus orqa tomonidan aylanib o'tiladi, bunda yo'l yaxshiroq ko'rinadi.
+122.4|toxtash||2.5 belgisi bor joyda to'xtash chizig'i oldida to'xtash shart. Chiziq bo'lmasa, kesib o'tiladigan qatnov qismi chetida to'xtaladi.
+122.5|toxtash|88-band|Tasma kengligi 4 metr. Avtomobil to'xtasa, uzluksiz chiziqqacha 3 metr qolmaydi, bunday joyda to'xtash taqiqlanadi.
+122.6|xavfsizlik||Yo'lning yopiq qismidan ochiqqa chiqqanda yon shamol birdan uriladi va avtomobilni surib yuborishi mumkin.
+122.7|haydovchi||Uzoq va ravon yo'lda ko'z tezlikka o'rganadi va u kamroqdek tuyuladi. Shuning uchun spidometrga qarab turiladi.
+122.8|manyovr||Orqa yaxshi ko'rinmasa, boshqa odam yordamida yuriladi.
+122.9|ishora||Aholi punktidan tashqarida chiroq ham, tovush ham, ikkalasi birga ham qo'llanishi mumkin.
+122.10|manyovr||Uch tasmali ikki tomonlama yo'lda o'rta tasma faqat quvib o'tish, aylanib o'tish, burilish va qayrilish uchun.
+123.1|xavfsizlik||Gaz bosilganda sirpanish boshlansa, tepkiga kuch kamaytiriladi. Shunda g'ildiraklar yana yo'lga tishlashadi.
+123.2|toxtash||Jadvalcha avtomobilni qay tarzda qo'yish kerakligini ko'rsatadi. В unga amal qilmagan. Yuk avtomobilining vazni 3 tonna, u buzmagan.
+123.3|xavfsizlik||Yomg'irning birinchi tomchilari chang bilan aralashib, yo'lni eng sirpanchiq qiladi. Tezlik kamaytiriladi.
+123.4|ishora||Burilish ishorasi manyovr tugashi bilan darhol o'chiriladi.
+123.5|belgi||Bu belgilar yo'nalish haqida axborot beradi, birortasi ham qayrilishni taqiqlamaydi. Biletda hammasi to'g'ri deb olingan.
+123.6|navbat||Yo'nalishli transportga faqat bekatdan qo'zg'alayotganda yo'l beriladi. Bu yer esa bekat emas.
+123.7|shatak||Tormozi ishlamaydigan avtomobilning vazni shatakka oluvchi vaznining yarmidan ortiq bo'lsa, uni shatakka olish taqiqlanadi.
+123.8|toxtash||3.28 belgisi uzoq to'xtab turishni taqiqlaydi. Odam tushirish yoki yuk ortish uchun to'xtash mumkin.
+123.9|belgi||Jadvalcha belgini faqat yuk avtomobillariga tegishli qiladi. Yengil avtomobil istalgan yo'nalishga yuradi.
+123.10|hudud||Aholi punkti qoidalari oq rangli 5.22 belgisidan boshlanadi. Ko'k belgi esa faqat nomini bildiradi.
+124.1|piyoda||Piyodalar o'tish joyi — qatnov qismining piyodalar kesib o'tishi uchun belgi yoki chiziq bilan ajratilgan qismi.
+124.2|texnik||Ohista tezlashish va ohista sekinlashish yoqilg'ini tejaydi.
+124.3|yth||Yo'l-transport hodisasi transport harakati paytida yuz bergan va odamga yoki mulkka zarar yetkazgan voqeadir.
+124.4|cop||Tartibga soluvchi qo'llarini yonga uzatgan. Uning yon tomonlaridan to'g'riga va o'ngga yuriladi, chapga burilayotgan ko'kka ruxsat yo'q.
+124.5|velo||Moped o'ng chetki tasmada bir qator bo'lib yoki piyodaga xalaqit bermasa, yo'l yoqasida yuradi.
+124.6|chiziq||Shaxmat ko'rinishidagi chiziq sun'iy yo'l notekisligini bildiradi. Undan oldin tezlik kamaytiriladi.
+124.7|belgi||c — 1.30 “Boshqa xavf-xatarlar” belgisi. a — to'xtab qolgan transportniki, b — yuk chetini bildiruvchi belgi.
+124.8|belgi||1.32 “Tirbandlik” belgisi oldinda transport to'planib qolganidan ogohlantiradi.
+124.9|navbat||Asosiy yo'l chapga buriladi va siz shu yo'ldasiz. Qizg'ish avtomobil ikkinchi darajali yo'lda, avtobus esa siz bilan kesishmaydi.
+124.10|svetofor||Qizil yoki sariq bilan birga yongan yashil strelka yo'nalishida yuriladi, lekin boshqa yo'nalishdagilarga yo'l beriladi.
+125.1|xavfsizlik||Suvli yo'lda g'ildirak tishlashmasa, tormoz keskin bosilmaydi. Gaz qo'yib yuborilib, dvigatel bilan sekinlashtiriladi.
+125.2|manyovr||Ajratuvchi mintaqa yo'lni ikki qatnov qismiga bo'ladi. Tasmalar soni bunga ta'sir qilmaydi.
+125.3|texnik||Qiyalikda avtomobil to'xtab turish tormozi bilan ushlab turiladi.
+125.4|belgi||c — 3.31 “Barcha cheklovlarning oxiri”. a va b faqat quvib o'tish cheklovini, d esa asosiy yo'lni tugatadi.
+125.5|belgi||3.2 belgisi shu hududda yashovchi yoki ishlovchilarga taalluqli emas. 3.1 va “Xatar” esa ularga ham amal qiladi.
+125.6|belgi||2.6 belgisi tor joyda qarshidan kelayotgan transportga yo'l berishni buyuradi.
+125.7|manyovr||Ajratuvchi mintaqa qatnov qismlarini konstruktiv ajratib turadi. Pastdagi rasmda faqat chiziq bor.
+125.8|yordam||Xotira yo'qolishi, qayt qilish va hushdan ketish bosh miya jarohatining belgilari. Shoshilinch yordam chaqiriladi.
+125.9|piyoda||Piyodalar yo'lkasi — yo'lning faqat piyodalar yuradigan, transport harakati taqiqlangan qismi.
+125.10|texnik||N toifasi — yuk avtomobillari. Ularning to'xtab turish tormozi kamida 31 foizli qiyalikda ushlab turishi kerak.
+126.1|aylanma||Aylanaga kirayotgan ko'k avtomobil aylanada yurayotgan mototsikl va sariq avtomobilga yo'l beradi.
+126.2|belgi||c — ko'k doira ichida velosiped, bu velosiped yo'lkasi. a undan ogohlantiradi, b velosipedga taqiq.
+126.3|manyovr||Harakatlanish tasmasi — avtomobillar bir qator bo'lib yurishi uchun yetarli kenglikdagi bo'ylama qism.
+126.4|xavfsizlik||Xavfsiz oraliq masofa — oldindagi transportgacha bo'lgan masofa, ya'ni В. А va С yonlama oraliq.
+126.5|belgi||c — 3.32 belgisi xavfli yuk tashiyotgan transportga taqiq. a esa portlovchi va tez alangalanuvchi yukka tegishli.
+126.6|chorraha||Yo'llar bir sathda kesishgan, tutashgan yoki ayrilgan joy chorraha deyiladi.
+126.7|svetofor||Sariq ishorada faqat keskin tormozlashga majbur bo'lmaslik uchun o'tib ketish mumkin.
+126.9|belgi||“Bojxona” belgisi nazorat joyida barcha transportning to'xtamasdan o'tishini taqiqlaydi.
+126.10|belgi||a — quvib o'tish taqiqlangan, c — yuk avtomobillariga quvib o'tish taqiqlangan. b esa tirbandlikdan ogohlantiradi.
+127.1|xavfsizlik||Hayvonlar yo'ldan faqat kunning yorug' vaqtida haydab o'tiladi, chunki qorong'ida ular ko'rinmaydi.
+127.2|velo||Tartibga solinmagan kesishmada chorrahadan tashqarida velosiped va moped haydovchisi yo'ldagi transportga yo'l beradi.
+127.3|belgi||3.23 aynan shu taqiqni, 3.21 quvib o'tish taqiqini, 3.31 esa barcha cheklovlarni tugatadi. Biletda uchalasi ham to'g'ri.
+127.4|belgi||b — 2.5 belgisi to'xtash chizig'i oldida, u bo'lmasa kesib o'tiladigan qatnov qismi chetida to'xtashni talab qiladi.
+127.5|xavfsizlik||Harakat xavfsizligini ta'minlash — hodisalarning oldini olish va ularning og'ir oqibatini kamaytirishga qaratilgan ish.
+127.6|svetofor||Miltillovchi sariq ishora harakatga ruxsat beradi va chorraha tartibga solinmaganini bildiradi.
+127.7|yordam||Hushdan ketish, qayt qilish va xotira yo'qolishi — uchalasi ham bosh miya jarohatining belgilari.
+127.8|toxtash|88-band|Kengaytirilmagan joyda transport qatnov qismi chetiga parallel, bir qator qilib qo'yiladi.
+127.9|xavfsizlik||Nishablik qancha tik bo'lsa, shuncha past uzatma tanlanadi. Past uzatmada dvigatel kuchliroq tormozlaydi.
+127.10|navbat||Avtobus bekatdan emas, yo'l chetidan qo'zg'alyapti. U yo'lda ketayotgan yengil avtomobilga yo'l beradi.
+128.1|toxtash||Nosozlik, yuk, odamning ahvoli yoki to'siq sababli to'xtash majburiy to'xtash deyiladi.
+128.2|manyovr||Tezlik sekinlashish tasmasiga o'tgandan keyin kamaytiriladi, aks holda orqadagilarga xalaqit beriladi.
+128.3|belgi||c — 1.15 “Sirpanchiq yo'l” belgisi. a nam paytdagi tezlik cheklovi, b esa tosh otilishi xavfi.
+128.4|yordam||Arteriya jarohatlanganda pushti-qizil qon bosim bilan otilib chiqadi. Darhol jarohatdan yuqoridan bog'lanadi.
+128.5|ishora||Chap qo'lni yonga cho'zish yoki o'ng qo'lni tirsakdan yuqoriga bukish chapga burilish yoki qayrilishni bildiradi.
+128.6|belgi||c — to'xtash chizig'i belgisi. U taqiqlovchi ishorada transport qayerda to'xtashini ko'rsatadi.
+128.7|navbat||To'siq yuk avtomobilining tomonida. U qarshi tasmaga chiqishi kerak, shuning uchun u yo'l beradi.
+128.8|belgi||b — falokatli holatlar uchun yo'l. Tormozi ishlamay qolgan transport unga kirib to'xtashi mumkin.
+128.9|shatak||Shatakka olingan avtobus va trolleybusda odam tashish taqiqlanadi.
+129.1|xavfsizlik||Burilishda tirkama avtomobil izidan ichkariroqdan yuradi. Shuning uchun burilish kengroq olinadi.
+129.2|navbat||To'siq kimning tomonida bo'lsa, u qarshidan kelayotganga yo'l beradi.
+129.3|chiroq||Yoritilmagan yo'lda qorong'ida tumanga qarshi old faralar uzoqni yorituvchi chiroq bilan birga ishlatilishi mumkin.
+129.4|yordam||Vena jarohatlanganda to'q qizil qon bir tekis oqadi, otilib chiqmaydi.
+129.5|belgi||c — ikki uchli strelka, reversiv harakat boshlanishini bildiradi.
+129.6|xavfsizlik||Suvli yo'lda tormoz keskin bosilmaydi. Gaz qo'yib yuborilib, dvigatel bilan sekinlashtiriladi.
+129.7|navbat||Turar joy dahasidan chiqayotgan haydovchi yo'ldagi barcha qatnashchilarga yo'l beradi.
+129.8|belgi||c belgisi to'suvchi moslama borligidan ogohlantiradi. a — shlagbaumli kesishma, d — bir izli temir yo'l.
+129.9|navbat||Sariq avtomobil chapga burilyapti. U to'g'riga ketayotgan oq avtomobilga yo'l beradi.
+129.10|navbat||Imtiyoz — boshqa qatnashchilardan oldin harakatlanish huquqi.
+130.1|navbat||Oq avtomobil chapga burilayotgan asosiy yo'lda ketyapti, shuning uchun u hech kimga yo'l bermaydi.
+130.2|belgi||c — 1.16 “Notekis yo'l” belgisi. b esa sun'iy yo'l notekisligini bildiradi.
+130.3|belgi||Jadvalcha belgini faqat yuk avtomobillariga tegishli qiladi. Yengil avtomobil istalgan yo'nalishga yuradi.
+130.4|texnik||Mexanik transport vositasi — dvigatel bilan harakatlanadigan transport vositasi.
+130.5|haydovchi||Tezlik oshgani sari haydovchining ko'rish maydoni torayadi va yon tomondagi xavf kech seziladi.
+130.6|xavfsizlik||Tormozlanish yo'li tepki bosilgan paytdan to'liq to'xtaguncha o'lchanadi. Reaksiya vaqtidagi masofa bunga kirmaydi.
+130.7|yordam||Qorin jarohatida suv, ovqat va dori berilmaydi, chunki shoshilinch operatsiya kerak bo'lishi mumkin.
+130.8|tezlik||Aholi punktidan tashqarida tirkamali yuk avtomobili uchun eng yuqori tezlik 70 km/soat.
+130.9|belgi||1.31 belgisi oldinda sun'iy yo'l notekisligi borligidan ogohlantiradi.
+130.10|belgi||Belgilar 7 guruh: ogohlantiruvchi, imtiyoz, taqiqlovchi, buyuruvchi, axborot-ishora, servis va qo'shimcha axborot.
+131.1|belgi||d — 2.7 belgisi tor joyda qarshidagidan oldin o'tish huquqini beradi. c esa, aksincha, yo'l berishni buyuradi.
+131.2|xavfsizlik||Oldingi uzatmali avtomobilda gaz ohista bosiladi, oldingi g'ildiraklar avtomobilni tortib to'g'rilaydi. Tormoz bosilmaydi.
+131.3|manyovr||Chorrahada orqaga harakatlanish taqiqlanadi, shuning uchun bunday qayrilib bo'lmaydi.
+131.4|belgi||3.32 belgisi xavfli yuk tashiyotgan transportning harakatini taqiqlaydi.
+131.5|yordam||Bosh yoki bo'yin jarohatida odam qattiq tekis zambilga yotqiziladi va bo'yni qimirlamaydigan qilib mahkamlanadi.
+131.6|chiziq||Qora-oq tik chiziq xavfli joydagi yo'l to'siqlarining yon yuzasini ko'rinarli qiladi.
+131.7|haydovchi||Haydovchining o'rtacha reaksiya vaqti taxminan 1 sekund. Shu vaqtda 60 km/soatda qariyb 17 metr yo'l bosiladi.
+131.8|belgi||“Bojxona” belgisi nazorat joyidan to'xtamasdan o'tishni taqiqlaydi.
+131.9|hudud||Yondosh hudud — yo'lga tutash, lekin o'tib ketish uchun mo'ljallanmagan joy: hovli, to'xtash joyi, yonilg'i shoxobchasi.
+131.10|texnik||M3 toifasi — katta avtobuslar. Ularda rulning erkin yurishi 20 darajadan oshmasligi kerak.
+132.1|manyovr||Tepadagi rasmda qatnov qismlarini ko'kalamzor mintaqa ajratgan. Pastdagi rasmda faqat chiziq bor.
+132.2|xavfsizlik||Nam yo'l yoqasida tormoz bosilsa, avtomobil yonga tortadi. Tormozlamasdan ohista qaytib chiqiladi.
+132.3|tezlik||Qorong'ida tezlik ko'rinish sharoitiga qarab tanlanadi: to'xtash masofasi fara yoritgan joydan oshmasligi kerak.
+132.4|yordam||Shish, og'riq va ko'karish pay cho'zilganini yoki mushak ezilganini bildiradi. Sovuq qo'yiladi.
+132.5|texnik||M2 toifasi — kichik avtobuslar. Ularda rulning erkin yurishi 20 darajadan oshmasligi kerak.
+132.6|toxtash||Jadvalcha to'xtab turish joyida transportni trotuar yoniga qanday qo'yish kerakligini ko'rsatadi.
+132.7|tezlik||Turar joy dahasida eng katta tezlik 20 km/soat, chunki piyodalar qatnov qismida ham yuradi.
+132.8|navbat||Burilayotganda kesishayotgan yo'ldan o'tayotgan piyodaga doim yo'l beriladi, o'tish joyi belgilanmagan bo'lsa ham.
+132.9|aylanma||Aylanada yurayotgan transport aylanaga kirayotgandan ustun.
+132.10|navbat||Oq avtomobil asosiy yo'lda. Ikkinchi darajali yo'ldagi avtobus unga yo'l beradi.
+133.1|hudud||Aholi punkti — kirish va chiqish yo'llari 5.22–5.25 belgilari bilan belgilangan hudud.
+133.2|belgi||В — 1.31 “Sun'iy yo'l notekisligi”. С belgisi esa notekis yo'lni bildiradi.
+133.3|belgi||b — 2.5, d — 2.4 belgisi. Ikkalasi ham kesib o'tilayotgan yo'ldagi transportga yo'l berishni buyuradi.
+133.4|yordam||Kuchli ter, hushning xiralashishi, chanqoq va tez nafas olish — bularning hammasi shok belgisi.
+133.5|navbat||Mototsikl magistralga kirish tasmasidan chiqyapti. U magistralda ketayotgan avtomobilga yo'l beradi.
+133.6|manyovr||Ajratuvchi mintaqa yonma-yon qatnov qismlarini konstruktiv ajratadi, unda yurish va to'xtash mumkin emas.
+133.7|xavfsizlik||Harakat xavfsizligini ta'minlash — hodisalarning oldini olish va oqibatini kamaytirishga qaratilgan faoliyat.
+133.8|xavfsizlik||Nishablik qancha tik bo'lsa, uzatma shuncha past tanlanadi, dvigatel shunda kuchliroq tormozlaydi.
+133.9|chiroq||Yoritilmagan yo'lda qorong'ida tumanga qarshi old faralar yaqin yoki uzoqni yorituvchi chiroq bilan birga ishlatiladi.
+134.1|svetofor||Qayrilayotib, qarshi yo'nalishdagi svetoforning qizil ishorasiga duch keldingiz. Ruxsat beruvchi ishorani kutasiz.
+134.2|toxtash||Ko'k avtomobil belgi o'rnatilgan o'ng tomonda, qizil esa chap chetda chorraha yonida to'xtagan. Biletda qizil buzgan deb olingan.
+134.3|navbat||Oq avtomobil chapga burilyapti. U tramvayga ham, qarshidan kelayotgan avtobusga ham yo'l berib, oxirida o'tadi.
+134.4|belgi||3.32 belgisi xavfli yuk tashiyotgan transportning harakatini taqiqlaydi.
+134.5|shatak||Sirpanchiq yo'lda egiluvchan ulagichda shatakka olish taqiqlanadi, orqadagi avtomobil to'xtay olmay urilishi mumkin.
+134.6|navbat||Qayta tizilayotgan haydovchi o'z tasmasida ketayotganga yo'l beradi. Siz tasmangizni o'zgartirmayapsiz.
+134.7|toxtash||3.28 belgisi uzoq to'xtab turishni taqiqlaydi, yo'lovchi tushirish yoki olish uchun esa to'xtash mumkin.
+134.8|belgi||Jadvalcha tezlik cheklovi faqat qatnov qismi nam bo'lganda amal qilishini bildiradi.
+134.9|belgi||e — 4.2.3 belgisi to'siqni istalgan tomondan aylanib o'tishga ruxsat beradi.
+134.10|navbat||Imtiyoz — boshqa qatnashchilardan oldin harakatlanish huquqi. Birinchi javobda esa “yo'l berish” ta'riflangan.
+135.1|svetofor||Miltillovchi sariq ishora tartibga solinmagan chorraha yoki piyodalar o'tish joyi borligini bildiradi.
+135.2|svetofor||Qizil bilan birga yongan yashil strelkada o'ngga burilish mumkin, lekin piyodalarga ham, boshqa transportga ham yo'l beriladi.
+135.3|belgi||a — 2.3.1 “Ikkinchi darajali yo'l bilan kesishuv”. b esa bir tomondan tutashuvni, e teng yo'llar kesishuvini bildiradi.
+135.4|texnik||N1 toifasi — vazni 3,5 tonnagacha yuk avtomobillari. Biletga ko'ra rulning erkin yurishi 20 darajadan oshmaydi.
+135.5|belgi||3.4 belgisi vazni 3,5 tonnadan ortiqlarga tegishli, bu avtomobil esa 3 tonna. O'ng tasmadan to'g'riga va o'ngga yuriladi.
+135.6|manyovr||Yo'lda ajratuvchi mintaqa yo'q, shuning uchun qatnov qismi bitta. Qo'sh chiziq uni ikkiga bo'lmaydi.
+135.7|belgi||d — oxiri berk yo'l belgisi. Undagi qizil to'rtburchak yo'l davom etmasligini bildiradi.
+135.8|svetofor||T shaklidagi svetoforda pastki chiroq yongan, yuqorida o'rta va o'ng chiroqlar ham yongan. Bu to'g'riga va o'ngga yurishni bildiradi.
+135.9|cop||Mototsikl tartibga soluvchining ko'krak tomonida, unga faqat o'ngga. Yengil avtomobil chap yonda, o'ng tasmadan u to'g'riga va o'ngga yuradi.
+135.10|manyovr||Ikkala rasmda ham ajratuvchi mintaqa yo'q. Chiziq qatnov qismini ikkiga bo'lmaydi.
+136.2|manyovr||Ajratuvchi mintaqa konstruktiv bo'ladi: maysazor, ariq yoki to'siq. Rasmlarda esa faqat yo'l chiziqlari bor.
+136.3|tezlik||Turar joy dahasida eng katta tezlik 20 km/soat.
+136.4|belgi||Strelkali jadvalcha obyekt qaysi tomonda va qancha masofada ekanini ko'rsatadi.
+136.5|belgi||7.21 jadvalchasi belgi ta'sirida to'xtagan transport majburan evakuatsiya qilinishini bildiradi.
+136.6|chorraha||Svetofor va tartibga soluvchi yo'q, 2.1 va 2.4 belgilari bor. Demak, bu teng bo'lmagan yo'llar kesishgan tartibga solinmagan chorraha.
+136.7|chiziq||“A” tasmasiga yo'lovchi olib-tushirish va o'ngga burilish uchun kirish mumkin, faqat yo'nalishli transportga xalaqit berilmasa.
+136.8|navbat||Avval asosiy yo'ldagi tramvay va qizil o'tadi. Keyin yashil bilan ko'k teng: yashil ko'kning o'ngida, shuning uchun ko'k oxirida.
+137.1|belgi||Sun'iy yo'l notekisligi haydovchini majburan sekinlashtirish uchun quriladi.
+137.2|xavfsizlik||Oldingi uzatmali avtomobilda gaz ohista bosiladi, oldingi g'ildiraklar uni tortib to'g'rilaydi. Tormoz bosilmaydi.
+137.3|chorraha||Harakatni tartibga soluvchi boshqaryapti, shuning uchun chorraha tartibga solingan hisoblanadi.
+137.4|belgi||2.7 belgisi ustunlik beradi. 1.14 balandligida esa yuqoriga chiqayotganga qarshidan tushayotgan haydovchi yo'l beradi.
+137.5|navbat||Tartibga soluvchining chap yonidan ikkalasiga ham ruxsat bor. Lekin tramvay ustun, qayrilayotgan avtomobil uni o'tkazib yuboradi.
+137.6|belgi||e — 1.11 “Xavfli burilish” belgisi. c ketma-ket burilishlarni, d yo'l torayishini bildiradi.
+137.7|belgi||b va c ko'k axborot-ishora belgilariga kiradi. a va d esa servis belgilaridir.
+137.8|chiziq||Qora-oq tik chiziq xavfli joydagi yo'l to'sig'ining yon yuzasini ko'rinarli qiladi.
+137.9|ishora||Yuqoriga to'g'ri ko'tarilgan qo'l to'xtash ishorasidir.
+137.10|texnik||ABS g'ildirak bloklanishini oldini oladi, lekin tezlik katta bo'lsa, sirpanish va yonga siljishdan asramaydi.
+138.1|belgi||Belgi oldinda boshqariladigan to'suvchi qurilma borligidan ogohlantiradi.
+138.2|navbat||Asosiy yo'lda avval yashil, keyin chapga burilayotgan qizil o'tadi. Oq bilan sariq ikkalasi ham chapga buriladi va birga o'tadi.
+138.3|xavfsizlik||Aniq metr belgilanmagan. Oldingi transport keskin tormoz bersa ham urilib ketmaydigan masofa saqlanadi.
+138.4|manyovr|70-band|Chorrahada, piyodalar o'tish joyida va tunnelda orqaga harakatlanish taqiqlanadi.
+138.5|manyovr||O'ng rasmda avtomobil hovliga oldi bilan kirib, orqasi bilan o'z tomoniga chiqadi. Chap rasmda esa u qarshi tasmani orqaga yurib kesib o'tadi.
+138.6|xavfsizlik||Yuk va yo'lovchi og'irlik markazini ko'taradi. Bo'sh avtomobil ag'darilishga turg'unroq.
+138.7|shatak||Shatakka olingan avtobusda odam tashish taqiqlanadi.
+138.8|piyoda||Biletga ko'ra to'xtab turgan avtobus va trolleybus orqa tomonidan aylanib o'tiladi.
+138.9|cop||Yuk avtomobili tartibga soluvchining orqa tomonida, u yerdan harakat taqiqlangan. Mototsikl va yengil avtomobil chap yonida.
+138.10|tezlik||108 km/soatni 3,6 ga bo'lsak, sekundiga 30 metr chiqadi.
+139.1|manyovr||Chap rasmda avtomobil hovliga orqasi bilan kirib, oldi bilan chiqadi va yo'lni yaxshi ko'radi. O'ng rasmda esa orqaga yurib qarshi tasmaga chiqadi.
+139.2|manyovr||Qatnov qismi — yo'lning relssiz transport harakatlanadigan qismi. Trotuar va yo'l yoqasi unga kirmaydi.
+139.3|belgi||a yo'lda harakat faqat o'ngga ekanini, c esa bu joy faqat qayrilish uchun ekanini bildiradi. b faqat qayrilishni taqiqlaydi.
+139.4|texnik||M toifasi — kamida to'rt g'ildirakli, yo'lovchi tashiydigan mexanik transport. N toifasi yuk tashiydi.
+139.5|manyovr||Chapga burilganda o'z yo'nalishingizdagi istalgan tasmaga kirish mumkin, faqat qarshi tomonga chiqib ketilmasa bo'lgani.
+139.6|navbat||Yashil o'ngga buriladi, yuk avtomobili to'g'riga ketadi. Chapga burilayotgan qizil yuk avtomobiliga yo'l berib, oxirida o'tadi.
+139.7|manyovr||Chiziq va belgi bo'lmasa, tasmalar sonini haydovchi yo'l kengligi, avtomobil o'lchami va oraliqqa qarab o'zi aniqlaydi.
+139.8|yuk||Yuk yon tomondan 0,4 metrdan ko'p chiqsa, u belgilanishi shart. А rasmida u 0,5 metr chiqqan.
+139.9|belgi||3.32 “Xavfli yuk tashiyotgan transport vositasining harakatlanishi taqiqlangan” belgisi.
+139.10|toxtash||G'ildirak shunday buriladiki, avtomobil siljisa, bordyurga tiralib qoladi: pastga qaraganda bordyur tomonga, tepaga qaraganda yo'l tomonga.

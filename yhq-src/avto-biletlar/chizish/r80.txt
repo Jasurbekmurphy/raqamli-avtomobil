@@ -1,0 +1,10 @@
+80.1 | dala | 0.5 -14 3.2 0.5 6 1 48 | y 11 0,-130 0,150 m=e/-1.8d/1.8d ; car tentli -3.6 4 0 kulrang ; car sedan 0 -2 0 qora ; car moto 3.6 9 0 qizil ; b 5.1 7.6 9 0
+80.2 | orm | 2 -16 1.7 3.5 6 1.2 48 | y 7.4 2,-120 2,-10 4,12 20,40 60,62 120,70 ; b 3.24:50+7.4.1 9 5 0 k1.4
+80.3 | shahar r=7 | 15 -15 10 -1.5 1 0 47 | chor 8 8 ; car tez 1.9 -9 0 sir ; car bus -12 -1.9 90 oq L ; car sisterna -1.9 11 180 qizil hl ; car hatch 9 1.9 270 yashil L ; b 2.4 6 -8 0 ; b 2.1 8.5 6 270 ; b 2.1 -8.5 -6 90
+80.4 | shahar uy=baland | 1.4 -15 3.6 2.6 5 0.8 48 | y 14 0,-130 0,150 ; car bortli 5.25 7 0 kok ; car sedan 5.25 -5 0 qora L ; car hatch -1.75 30 180 qizil hl ; arr w 5.1,-1.5 4.4,1 2.1,4 1.75,9.5
+80.5 | dala | salon 1.75 -5 0 52 toqsariq | y 7.4 0,-120 0,120 ; izlar t -130,16 130,16 ; car vagon -22 16 90 kulrang ; car vagon -8.6 16 90 kok ; car vagon 4.8 16 90 kok ; car vagon 18.2 16 90 yashil ; b 1.3.1 6 12.5 ; b 2.5 5.6 5
+80.6 | dala | 5.4 -13 3.2 4 4 0.9 50 | y 14 0,-130 0,150 ; car samosval 1.75 2 0 toqsariq ; car sedan 5.25 4 0 havorang L ; b 5.8.5 9 9
+80.7 | dala | 0.4 -1.5 27 0.4 1 0 42 | y 7 0,-130 0,150 ; car bus 1.75 -2 0 sariq ; car sedan 0.4 8.6 22 qizil R ; arr r 0.2,-13 -1.9,-8 -1.9,0 -0.8,5
+80.8 | orm yomgir | salon 1.75 -6 0 50 qora | y 7.4 0,-120 0,5 -4,30 -22,60 -60,85 ; car truck -3.4 25 172 qizil hl ; b 3.24:40 5.4 6 0 k1.5
+80.9 | dala | salon 1.75 -10 0 50 L qora | y 7.4 0,-120 0,120 ; car sedan 1.4 7 70 jigar H ; uch 1.6 0 ; car hatch -1.75 20 180 qizil hl ; b 1.14 5.6 4
+80.10 | orm | salon 1.75 -8 0 50 qora | y 7.4 0,-120 0,120 ; b 3.25:70 5.6 6 0 k1.45

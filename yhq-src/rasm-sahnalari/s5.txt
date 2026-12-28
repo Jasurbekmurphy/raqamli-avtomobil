@@ -1,0 +1,38 @@
+13.0 | OD day | 4.6 1.8 -9 7.6 1.8 3 50 | sign children 8.4 -2 ; sign main 8.4 3 ; sign noOvertake 8.4 8 ; sign straight 8.4 13 ; car sedan 5.25 7 N
+19.0 | Z2 day | 1.75 2.4 -17 1.4 0.9 0 44 | car sedan 1.75 -8 N br ; ped ayol3 1.6 0 W walk ; sign speed 4.9 -10 S 40
+20.5 | XL3 day | 6.4 5 -19 1.2 0.4 -6 44 | tl r ; car sedan 1.75 -12 N br ; dim y 3.8 -9.6 -5.2 Shu yerda ; ped kampir 0 -7 W walk
+21.6 | R2 day | 0.4 1.9 -15 3.6 2 -4 42 | bar 1 ; train -30 ; lab r 4 4.4 -5 Navbatma-navbat ; car hatch 1.75 -9 N br
+22.6 | XL2 day | 4 15 -20 5 0 -2 44 | tl r ; car hatch 5.25 -7 N R ; arr g 5.25,-4 6,-2.4 14,-1.75 ; car sedan 1.75 -9 N br ; lab g 11 1.4 -2 Faqat o'ngga
+23.2 | G day | 0.9 1.6 -6 0 1.35 0 42 | reg 170 12 80 0 0 ; lab y 0 2.7 0 Hammadan ustun
+24.3 | XL day | 0 23 -16 0 0 -1 46 | tl r ; car taxi 1.75 -8 N R ; arr g 1.75,-5 2.2,-2.4 10,-1.75 ; car sedan -9 -1.75 E ; arr y -6,-1.75 1,-1.75 ; num y -9 3 -1.75 1 ; num y 1.75 3 -8 2
+24.5 | XL3 day | -1 2.2 -11 3.4 0.9 0 46 | tl g ; car hatch 2.6 -1.4 N R @-40 br ; ped ayol2 5.4 -1 S walk ; ped qiz 5.4 0.4 S walk 0.6 ; circ g 5.4 -0.4 1.5
+27.0 | X day | 5 9 -17 1.6 0 -1 46 | car sedan 1.75 -8 N R ; ped ayol2 5 -3 S walk ; ped bola 5.6 -3.3 S walk ; car taxi -8 -1.75 E
+27.3 | X3 day | 11 6 -17 3 0.4 -5 46 | car hatch 6.6 -8.4 W br ; ped erkak2 3 -6 S walk ; ped ayol1 5.4 -5 N walk ; arr r 4,-8.4 1.8,-7.6 1.75,-1 ; lab g 5.4 2.4 -5 Avval piyoda
+30.6 | X day | 0 22 -16 0 0 -2 46 | car sedan 1.75 -8 N ; ped erkak1 5 -5 W walk ; car hatch -9 -1.75 E ; num y 1.75 2.4 -8 1 ; num y 5 2.6 -5 2 ; num y -9 2.6 -1.75 3
+35.6 | XL day | 7 2.4 -9 2.6 0.7 1 46 | tl r ; car sedan 1.2 1 N @-34 ; car suv 5.4 1.7 W @-8 br ; smoke 3.2 0.8 1.6 0.5 ; ped erkak1 5 -4 -20
+36.0 | X day | -11 13 -17 1 0 -1 46 | sign yield 4.9 -6 ; car hatch 1.75 -8 N br ; car sedan -9 -1.75 E ; car truck 11 1.75 W
+37.0 | X2 day | 0 25 -19 0 0 -1 48 | car sedan 1.75 -8 N ; car taxi 9 1.75 W ; car hatch -9 -1.75 E ; num y 1.75 2.4 -8 ? ; num y 9 2.4 1.75 ? ; num y -9 2.4 -1.75 ?
+37.6 | X day | -3 25 -17 0 0 -1 46 | zone y 0.1,-12 3.6,-12 3.6,0 -12,3.6 -12,-3.6 0.1,-3.6 ; car sedan 1.75 -8 N L ; car hatch -9 -1.75 E ; car suv 9 1.75 W br ; car taxi -1.75 9 S br ; num y 1.75 2 -8 A ; num y -9 2 -1.75 B
+39.4 | XL2 day | 2 3 -13 6.4 0.8 -1 46 | tl g ; car hatch 6 -4 N R @-30 br ; ped ayol3 8.8 -1.6 S walk ; ped bola 9.4 -0.6 S walk ; circ y 9 -1 1.7
+44.6 | R2 day | 0 21 -19 0.3 0 -1 46 | car sedan 1.75 -9 N ; num g 1.75 2.6 -9 1 ; num g 1.75 1 -3 2 ; num g 1.75 1 0.5 3 ; num g 1.75 1 6 4
+48.0 | X3 day | 0 15 -20 0 0 -1 46 | car sedan 1.75 -8 N L ; car hatch -9 -1.75 E R ; car suv -1.75 8 S ; ped yigit 5 -5 N
+49.4 | O day | 1 27 -12 0 0 7 50 | car truck 1.75 6 N ; car sedan 1.75 -7 N L ; arr y 1.75,-4 -0.4,0 -1.75,6 -1.4,14 1.75,20 ; num y 1.75 2 -7 1 ; num y -1.75 1 6 2 ; num y 1.75 1 20 3
+56.5 | A3 day | 6.4 1.5 -1 1.75 0.9 1 44 | car sedan 1.75 1 N ; circ g 1.75 1 2.8 ; lab g 1.75 1.9 1 Kamar + yostiqcha + tayanch
+64.0 | O day | -3 2 -9 1.75 1 1 46 | car truck_flat 1.75 1 N H ; box #8a6a42 4.6 -3 0.7 0.7 0.7 ; box #8a6a42 5.4 -2.4 0.6 0.5 0.6 ; ped ishchi 4.2 -4 -40 ; lab r 1.75 4 1 Ortiqcha yuklangan
+66.6 | P day | 7.8 1.8 -6 4.6 1.3 0.4 46 | car van 4.5 1.4 N ; ped ishchi 6.6 -1.2 -100 idle ; num y 3.6 2.5 1.2 1 ; num y 4.6 2.5 1.2 2 ; num y 5.6 2.5 1.2 3
+70.6 | O dusk | b*1.1 | hole 1 1 0.5 ; hole 2.6 4 0.7 ; hole 1.4 8 0.6 ; car suv 1.75 -4 N br ; wet 0.4 3.4 9 14
+72.6 | O dusk | 5.4 2.4 -11 1.2 1.2 1 48 | car truck 1.2 1 N @7 ; arr y 6,-2 3,-2 ; arr y 6,-4 3,-4 ; lab y 4.4 1 -3 Yon shamol
+76.5 | B3 day | hb*1.3 | car truck 8.4 3 N ; car bus 5.25 10 N ; car taxi 1.75 -2 N ; car van 1.75 9 N ; lab r 8.4 4 3 Uzoq tormoz ; lab y 5.25 3.9 10 Tez-tez to'xtaydi
+93.4 | O day | 7 1.8 -9 2.2 1.5 1 46 | car truck 2.4 2 N @-5 H ; skid 1.4,-10 1.8,-5 2.2,-2 ; box #1c1c1c 3.7 -3.4 0.7 0.12 0.5 ; box #1c1c1c 1.2 -5 0.4 0.08 0.6 ; lab r 2.4 3.9 2 Shina yorildi
+98.4 | P2 day | 8.6 1.6 -4 5 1 0.6 44 | car sedan 4.75 0.8 N ; ped ayol1 6.6 -0.4 -40 ; ped bola 6.5 0.6 -90 ; box #3569b8 6.6 1.6 0.5 0.25 0.5 ; box #3569b8 6.85 1.6 0.12 0.7 0.5 ; lab g 5.8 2.2 1 Bolalar o'rindig'i
+101.0 | O night | -4 3 -12 1 0.8 1 46 | car sedan 1.4 3 N H @-20 ; car hatch -1.2 6 S H @12 ; tri 1.75 -5 ; car ambulance 1.9 -9 N sir hl ; ped erkak1 4.6 0 -60
+101.6 | A day | 6 1.8 -7 2.4 1.1 2 48 | car sedan 1.75 -0.4 N H ; car hatch 1.8 4 N H ; ped yigit 3.4 -1.6 -60 idle ; ped erkak2 4.6 3.6 180 ; lab b 3.2 2.3 -1.6 1. Suratga ol ; lab g 5.2 2.6 3.6 2. Ma'lumot almash
+102.0 | O dusk | hl*0.9 | car suv 1.2 0 N H @-40 ; car taxi 0.6 5 N H @70 ; ped yigit 0.8 9.6 E die 1 ; ped ishchi 2.2 9.4 -90 pick-up 0.85 ; tri 1.75 -9 ; cone 3.4 -3 ; cone 0 -4
+102.4 | O day | h*1.1 | tri 1.75 -11 ; car van 1.6 -3 N @-50 H ; ped yigit 1.6 4 E die 1 ; ped ayol1 0.6 4.4 E pick-up 0.8 ; zone g 0,1 3.6,1 3.6,8 0,8 ; lab g 1.8 1 7 Himoyalangan joy ; arr r 1.75,-18 1.75,-7
+102.5 | O dusk | 5.4 1.6 -5 2 0.9 1 44 | car hatch 1.8 1.6 N @14 H ; smoke 2 1 3.6 1 ; smoke 2.2 1.9 3.6 1 ; ped ishchi 3.8 4.6 -80 ; box r 3.4 4.4 0.2 0.5 0.2 ; lab r 2 2.8 3.4 Kalitni o'chir
+102.6 | O day | 0.4 2 -8 1.4 0.9 1 44 | car sedan 1 6 N H @30 ; ped erkak1 1.6 0 0 signal 0.4 ; ped ayol1 3.4 2 200 ; ped yigit 0 2.4 160 ; ped ishchi 4.4 0.4 -110 ; num g 3.4 2.3 2 1 ; num g 0 2.4 2.4 2 ; num g 4.4 2.4 0.4 3 ; ped erkak2 2.2 3.4 E die 1
+103.0 | A2 day | 4.6 1.5 -3.4 2.2 0.4 0.6 40 | ped yigit 1.4 0.6 E die 1 ; ped ayol1 2.6 1.4 200 pick-up 0.85 ; car hatch 1.4 5 N H @16 ; ped erkak1 4.8 2.4 -120
+103.6 | A day | -1.4 1.7 -4 1.8 0.4 0.6 42 | ped erkak2 1 0.6 E die 1 ; ped yigit 2.8 0.2 -60 pick-up 0.8 ; ped ishchi 0.2 1.8 160 ; car sedan 2 6 N H @-12 ; lab r 1.6 1.6 0.6 Ko'chirma!
+104.0 | A3 day | 5 1.2 -2 2 0.4 0.8 38 | ped erkak1 1.2 0.6 E die 1 ; ped ishchi 2.2 1.6 190 pick-up 0.9 ; ped ayol2 4 3 -150 idle ; car ambulance 1.2 9 S sir
+104.5 | P2 day | 2.8 1.5 -3.6 4.4 0.5 0.4 40 | ped qiz 3.4 0.4 E die 1 ; ped ayol1 4.4 1.2 200 pick-up 0.85 ; ped erkak2 5.8 1.6 -140 ; car hatch 4.75 6 N H ; lab g 4 1.7 0.6 Bola: 5 sm chuqurlik
+105.0 | O dusk | 5.4 1.8 -6 2 0.7 1 46 | car ambulance 1.9 4 N sir ; ped yigit 1.2 -0.6 E die 1 ; ped ypx 3.6 -0.2 -100 pick-up 0.8 ; ped ishchi 0.6 0.8 170 pick-up 0.8 ; car sedan -1.4 8 S H @20
