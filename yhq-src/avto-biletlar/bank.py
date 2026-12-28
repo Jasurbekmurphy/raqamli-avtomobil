@@ -2,7 +2,7 @@
 import json,re,os,collections,hashlib,sys
 from PIL import Image
 P='/tmp/w/pt/';OUT='/tmp/w/app/public/avto/';IMG=OUT+'img/';os.makedirs(IMG,exist_ok=True)
-MAXB=int(sys.argv[1]) if len(sys.argv)>1 else 70
+MAXB=int(sys.argv[1]) if len(sys.argv)>1 else 79
 def n(s):
     s=s.replace('ﬁ','fi').replace('ﬂ','fl').replace('ﬀ','ff').replace('ﬃ','ffi').replace('ﬄ','ffl')
     s=re.sub(r"([oOgG])['`‘’ʻʼ´]",r"\1ʻ",s);s=re.sub(r"(?<=\w)['`‘’ʼ´](?=\w)","ʼ",s)
@@ -16,7 +16,7 @@ for l in open(P+'izoh1.txt'):
     else:
         k,v=l.split(':')
         for i in v.split(): M[i]=R[k]
-for f in ('izoh2.txt','izoh3.txt'):
+for f in ('izoh2.txt','izoh3.txt','izoh4.txt'):
     for l in open(P+f):
         i,t,b,e=l.strip().split('|');M[i]=(t,'' if b=='!' else b,e,int(b=='!'))
 NOIMG={'59.4'};MOVE={'14.4':'a-35','59.5':None}
