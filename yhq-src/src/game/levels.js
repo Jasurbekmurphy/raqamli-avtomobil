@@ -20,7 +20,7 @@ export const LEVELS = [
     id: 3, name: "Maktab yonida", tag: "3-mavzu · Kundalik vaziyatlar",
     brief: "Maktab hududida tezlik 40 km/soat bilan cheklangan. Yoʻl chetida avtomobillar turibdi — ular ortidan bola chiqib qolishi mumkin.",
     goals: ["40 km/soatdan oshmaslik", "Toʻp yoki bola koʻrinsa — darhol tormoz", "Piyodalar oʻtish joyida yoʻl berish"],
-    world: { length: 500, belt: true, parking: true, seed: 8, features: [ON(0, 500, 7), { type: "sign", d: 95, sign: "school", say: "Ogohlantiruvchi belgi: «Bolalar». Ehtiyot boʻling!" }, { type: "limit", d: 110, n: 40 }, { type: "child", d: 240, trigger: 30, limit: 40 }, { type: "crosswalk", d: 350, trigger: 50, who: "mini_female_c", child: true }, { type: "limit", d: 420, n: 0, prev: 40 }] }
+    world: { length: 500, belt: true, parking: true, seed: 8, features: [ON(0, 500, 7), { type: "sign", d: 95, sign: "school", say: "Ogohlantiruvchi belgi: «Bolalar». Ehtiyot boʻling!" }, { type: "limit", d: 110, n: 40 }, { type: "child", d: 240, trigger: 30, limit: 40 }, { type: "crosswalk", d: 350, trigger: 50, who: "qiz", child: true }, { type: "limit", d: 420, n: 0, prev: 40 }] }
   },
   {
     id: 4, name: "Vaziyatli savollar", tag: "4-mavzu · Amaliy",

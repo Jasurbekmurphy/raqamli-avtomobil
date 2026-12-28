@@ -1,8 +1,9 @@
 // KM.17 3D yoʻl simulyatori: har bir xatoning oqibati koʻrsatiladi.
 // Koordinatalar: oʻyinchi -Z yoʻnalishida harakatlanadi, d = -z (start chizigʻidan masofa). Oʻng tomonlama harakat.
 import * as THREE from "three";
-import { makeVehicle, makePerson, makeStatic, preload, CARS, BIG, BUILDINGS, TREES, PEOPLE } from "./assets.js";
-import { signTexture, surfaceTextures } from "./textures.js";
+import { makeVehicle, makePerson, preload, CARS, BIG, PEOPLE, KIDS, VEHICLE_FILES, MOBILE, tex } from "./assets.js";
+import { buildCity, cityFiles, setupSky, moveSun } from "./city.js";
+import { signTexture } from "./textures.js";
 import { sfx, engineSound, engineUpdate, audioCtx } from "./audio.js";
 import { VIOL } from "./rules.js";
 
@@ -17,7 +18,7 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 
 const MAT = {};
 function mat(key, make) { return MAT[key] || (MAT[key] = make()); }
-const white = () => mat("white", () => new THREE.MeshStandardMaterial({ color: 0xf2f2f2, roughness: 0.6 }));
+const white = () => mat("white", () => new THREE.MeshStandardMaterial({ color: 0xe4e4df, roughness: 0.75, normalMap: tex("asphalt_n"), polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }));
 const yellowM = () => mat("yel", () => new THREE.MeshStandardMaterial({ color: 0xf5c400, roughness: 0.6 }));
 const darkM = () => mat("dark", () => new THREE.MeshStandardMaterial({ color: 0x22262b, roughness: 0.5, metalness: 0.3 }));
 const poleM = () => mat("pole", () => new THREE.MeshStandardMaterial({ color: 0x8a9099, roughness: 0.4, metalness: 0.6 }));
@@ -51,23 +52,15 @@ export class Game {
   /* ---------- tayyorlash ---------- */
   async init(onProgress) {
     const r = this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: "high-performance" });
-    r.setPixelRatio(Math.min(window.devicePixelRatio, this.demo ? 1.5 : 2));
+    r.setPixelRatio(Math.min(window.devicePixelRatio, this.demo || MOBILE ? 1.5 : 2));
     r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
-    r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
+    r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.82;
     r.outputColorSpace = THREE.SRGBColorSpace;
-    const sc = this.scene = new THREE.Scene();
-    const rain = this.L.weather === "rain";
-    const sky = rain ? 0x8e99a6 : 0xa9d4f5;
-    sc.background = new THREE.Color(sky);
-    sc.fog = new THREE.Fog(sky, 90, rain ? 210 : 330);
-    this.camera = new THREE.PerspectiveCamera(58, 1, 0.1, 600);
-    const hemi = new THREE.HemisphereLight(0xdfefff, 0x5b6b4a, rain ? 1.4 : 1.25); sc.add(hemi);
-    const sun = this.sun = new THREE.DirectionalLight(0xfff1dc, rain ? 1.1 : 2.4);
-    sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
-    const sh = sun.shadow.camera; sh.left = -45; sh.right = 45; sh.top = 45; sh.bottom = -45; sh.near = 1; sh.far = 160;
-    sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.03;
-    sc.add(sun); sc.add(sun.target);
-    await preload(undefined, onProgress);
+    this.scene = new THREE.Scene();
+    this.camera = new THREE.PerspectiveCamera(55, 1, 0.15, 1600);
+    await setupSky(this);
+    const feats = (this.L.features || []).map(f => f.type), cop = feats.some(t => t === "post" || t === "regulator");
+    await preload([...VEHICLE_FILES, ...PEOPLE.map(n => "h_" + n), ...KIDS.map(n => "h_" + n), ...(cop ? ["h_ypx"] : []), ...cityFiles(this.L)], onProgress);
     if (this.disposed) return;
     await this.buildWorld();
     await this.buildFeatures();
@@ -76,6 +69,8 @@ export class Game {
     this._onResize = () => this.resize();
     window.addEventListener("resize", this._onResize);
     this.state = this.demo ? "drive" : "ready";
+    moveSun(this, this.player.x, 0);
+    await this.ambientPeds();
     this.updateCamera(1, true);
     this.render();
     this.loop();
@@ -84,7 +79,7 @@ export class Game {
   resize() {
     const c = this.canvas; const w = c.clientWidth || 800, h = c.clientHeight || 450;
     this.renderer.setSize(w, h, false); this.camera.aspect = w / h;
-    this.camera.fov = w / h < 1 ? 72 : 58; this.camera.updateProjectionMatrix();
+    this.camera.fov = w / h < 1 ? 70 : 54; this.camera.updateProjectionMatrix();
   }
 
   start() {
@@ -100,6 +95,7 @@ export class Game {
     window.removeEventListener("resize", this._onResize);
     if (this.renderer) {
       this.scene.traverse(o => { if (o.geometry) o.geometry.dispose(); });
+      this.envRT && this.envRT.dispose(); this.skyTex && this.skyTex.dispose();
       this.renderer.dispose();
     }
   }
@@ -132,27 +128,21 @@ export class Game {
   /* ---------- dunyo ---------- */
   async buildWorld() {
     const sc = this.scene, len = this.length, R = rng(this.L.seed || 7);
-    const tx = surfaceTextures();
     const rain = this.L.weather === "rain";
-    const zA = 60, zB = -(len + 140), roadLen = zA - zB, zMid = (zA + zB) / 2;
-    // yer
-    const g = tx.grass.clone(); g.needsUpdate = true; g.repeat.set(60, roadLen / 8);
-    const ground = flat(500, roadLen + 200, new THREE.MeshStandardMaterial({ map: g, roughness: 1 }), -0.02);
-    ground.position.z = zMid; sc.add(ground);
-    // yoʻl qoplamasi
-    const a = tx.asphalt.clone(); a.needsUpdate = true; a.repeat.set(this.roadHalf / 2, roadLen / 4);
-    this.roadMat = new THREE.MeshStandardMaterial({ map: a, roughness: rain ? 0.35 : 0.92, metalness: rain ? 0.25 : 0 });
-    const road = flat(this.roadHalf * 2, roadLen, this.roadMat, 0); road.position.z = zMid; sc.add(road);
     // kesishmalar (koʻndalang yoʻllar)
     this.cross = (this.L.features || []).filter(f => ["light", "stop", "yield", "regulator", "junction"].includes(f.type)).map(f => f.d);
     this.rails = (this.L.features || []).filter(f => f.type === "rail").map(f => f.d);
     const crossHalf = W + 0.6;
+    this.crossHalf = crossHalf;
+    await buildCity(this, R);
+    if (this.disposed) return;
+    // barcha chiziqlar bitta meshda
+    const LQ = []; const quad = (x, z, w, d) => LQ.push([x - w / 2, x + w / 2, z - d / 2, z + d / 2]);
     for (const d of this.cross) {
-      const cr = flat(500, crossHalf * 2, this.roadMat, 0.004); cr.position.z = -d; sc.add(cr);
       // koʻndalang yoʻl chiziqlari
       for (let x = -240; x < 240; x += 9) {
         if (Math.abs(x) < this.roadHalf + 2) continue;
-        const m = flat(3, 0.15, white(), 0.016); m.position.set(x, 0.016, -d); sc.add(m);
+        quad(x, -d, 3, 0.15);
       }
     }
     const inCross = (d, pad = 0) => this.cross.some(c => Math.abs(c - d) < crossHalf + pad) || this.rails.some(c => Math.abs(c - d) < 4 + pad);
@@ -160,7 +150,7 @@ export class Game {
     // chiziqlar
     const step = 0.5;
     const edge = this.nL * W;
-    const lineMesh = (x, d0, d1, wdt = 0.15) => { const m = flat(wdt, d1 - d0, white(), 0.014); m.position.set(x, 0.014, -(d0 + d1) / 2); sc.add(m); };
+    const lineMesh = (x, d0, d1, wdt = 0.15) => { quad(x, -(d0 + d1) / 2, wdt, d1 - d0); };
     // markazni boʻlaklarga ajratib chizamiz
     let segStart = -60, segType = null;
     const flush = (dEnd) => {
@@ -172,72 +162,30 @@ export class Game {
       else if (segType === "double") { lineMesh(-0.18, d0, d1); lineMesh(0.18, d0, d1); }
       else if (segType === "mixed") { lineMesh(-0.18, d0, d1); for (let d = Math.ceil(d0 / 9) * 9; d < d1; d += 9) lineMesh(0.18, d, Math.min(d + 3, d1)); }
     };
-    for (let d = -60; d < len + 140; d += step) {
+    for (let d = -60; d < len + 150; d += step) {
       const tp = inCross(d) ? null : this.centerAt(d);
       if (tp !== segType) { flush(d); segStart = d; segType = tp; }
     }
-    flush(len + 140);
+    flush(len + 150);
     // boʻlaklar orasidagi va chekka chiziqlar
     for (let side of [1, -1]) {
       for (let i = 1; i < this.nL; i++) {
-        for (let d = -60; d < len + 140; d += 9) { if (!inCross(d) && !inCross(d + 3)) lineMesh(side * i * W, d, d + 3); }
+        for (let d = -60; d < len + 150; d += 9) { if (!inCross(d) && !inCross(d + 3)) lineMesh(side * i * W, d, d + 3); }
       }
       let s0 = -60;
-      for (let d = -60; d <= len + 140; d += step) {
+      for (let d = -60; d <= len + 150; d += step) {
         const c = inCross(d);
         if (c && s0 != null) { lineMesh(side * (edge + 0.1), s0, d, 0.12); s0 = null; }
         else if (!c && s0 == null) s0 = d;
       }
-      if (s0 != null) lineMesh(side * (edge + 0.1), s0, len + 140, 0.12);
+      if (s0 != null) lineMesh(side * (edge + 0.1), s0, len + 150, 0.12);
     }
-    // trotuarlar
-    const sw = tx.sidewalk.clone(); sw.needsUpdate = true;
-    const swMat = new THREE.MeshStandardMaterial({ map: sw, roughness: 0.95 });
-    const curbMat = mat("curb", () => new THREE.MeshStandardMaterial({ color: 0xb9b6ae, roughness: 0.8 }));
-    const swW = 4;
-    for (const side of [1, -1]) {
-      let s0 = -60;
-      const put = (d0, d1) => {
-        if (d1 - d0 < 1) return;
-        const t2 = sw.clone(); t2.needsUpdate = true; t2.repeat.set(1, (d1 - d0) / 4);
-        const m = new THREE.Mesh(new THREE.BoxGeometry(swW, 0.16, d1 - d0), new THREE.MeshStandardMaterial({ map: t2, roughness: 0.95 }));
-        m.position.set(side * (this.roadHalf + swW / 2), 0.08, -(d0 + d1) / 2); m.receiveShadow = true; sc.add(m);
-        const c = box(0.25, 0.2, d1 - d0, curbMat); c.position.set(side * (this.roadHalf + 0.12), 0.1, -(d0 + d1) / 2); sc.add(c);
-      };
-      for (let d = -60; d <= len + 140; d += step) {
-        const c = this.cross.some(x => Math.abs(x - d) < crossHalf);
-        if (c && s0 != null) { put(s0, d); s0 = null; } else if (!c && s0 == null) s0 = d;
-      }
-      if (s0 != null) put(s0, len + 140);
+    {
+      const g = new THREE.BufferGeometry(), P = [], N = [], U = [], I = [];
+      LQ.forEach(([a, b, c, e], i) => { P.push(a, 0.012, e, b, 0.012, e, b, 0.012, c, a, 0.012, c); for (let q = 0; q < 4; q++) N.push(0, 1, 0); U.push(a / 5, -e / 5, b / 5, -e / 5, b / 5, -c / 5, a / 5, -c / 5); const k = i * 4; I.push(k, k + 1, k + 2, k, k + 2, k + 3); });
+      g.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); g.setAttribute("normal", new THREE.Float32BufferAttribute(N, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(U, 2)); g.setIndex(I);
+      const m = new THREE.Mesh(g, white()); m.receiveShadow = true; sc.add(m);
     }
-    swMat.dispose();
-    // binolar va daraxtlar
-    const jobs = [];
-    const bx = this.roadHalf + swW + 1;
-    for (const side of [1, -1]) {
-      let d = -50 + R() * 10;
-      while (d < len + 130) {
-        const wdt = 12 + R() * 8;
-        if (!inCross(d, 10) && !inCross(d + wdt, 10) && !(this.L.open && d > this.L.open[0] && d < this.L.open[1])) {
-          const nm = pick(R, BUILDINGS);
-          const sky = nm.startsWith("sky");
-          const dd = d + wdt / 2, sd = side;
-          jobs.push(makeStatic(nm, sky ? 14 : wdt * 0.9).then(o => {
-            o.position.set(sd * (bx + o.userData.size.x / 2 + R() * 3), 0, -dd);
-            o.rotation.y = sd > 0 ? -Math.PI / 2 : Math.PI / 2;
-            const s = o.userData.size; o.position.x = sd * (bx + Math.max(s.x, s.z) / 2 + 0.5);
-            sc.add(o);
-          }));
-        }
-        d += wdt + 2 + R() * 6;
-      }
-      for (let d2 = -40; d2 < len + 130; d2 += 14 + R() * 10) {
-        if (inCross(d2, 4)) continue;
-        const nm = pick(R, TREES), dd = d2, sd = side;
-        jobs.push(makeStatic(nm, 5 + R() * 2.5, "y").then(o => { o.position.set(sd * (this.roadHalf + swW - 0.8), 0.16, -dd); sc.add(o); }));
-      }
-    }
-    await Promise.all(jobs);
     // finish darvozasi
     const fin = new THREE.Group();
     const fm = new THREE.MeshStandardMaterial({ color: 0x16a34a, emissive: 0x0b5f2a, emissiveIntensity: 0.4 });
@@ -260,15 +208,15 @@ export class Game {
 
   /* ---------- oʻyinchi ---------- */
   async makePlayer() {
-    const o = await makeVehicle(this.L.playerCar || "hatchback_sports", 4.2);
+    const o = await makeVehicle(this.L.playerCar || "player");
     o.position.set(this.laneX(0), 0, 0);
     this.scene.add(o);
     // burilish koʻrsatkichlari
     const sm = new THREE.MeshStandardMaterial({ color: 0x553300, emissive: 0xffa000, emissiveIntensity: 0 });
     const dims = o.userData.dims; const sig = [];
     for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
-      const b = box(0.14, 0.1, 0.1, sx < 0 ? sm : sm.clone()); b.castShadow = false;
-      b.position.set(sx * dims.x * 0.47, dims.y * 0.42, sz * dims.z * 0.49); o.add(b); sig.push({ sx, m: b.material });
+      const b = box(0.14, 0.1, 0.1, sx < 0 ? sm : sm.clone()); b.castShadow = false; b.visible = false;
+      b.position.set(sx * dims.x * 0.40, dims.y * 0.43, sz * dims.z * 0.487); o.add(b); sig.push({ sx, m: b.material, b });
     }
     const p = { obj: o, x: this.laneX(0), z: 0, v: (this.L.startSpeed || 0) / KMH, lane: 0, len: dims.z, wid: dims.x, dir: "N", sig, yaw: 0, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, player: true, signalUsed: 0, laneTimer: 0 };
     return p;
@@ -316,7 +264,7 @@ export class Game {
   /* ---------- NPC ---------- */
   async spawnCar(dir, laneOff, s, v, opt = {}) {
     const name = opt.name || pick(Math.random, opt.big ? BIG : CARS);
-    const o = await makeVehicle(name, opt.len || (opt.big || BIG.includes(name) ? 7.5 : 4.3));
+    const o = await makeVehicle(name);
     if (this.disposed) return null;
     const [dx, dz] = DIRS[dir];
     // laneOff: yoʻnalishning oʻng tomonidagi siljish (musbat)
@@ -340,8 +288,8 @@ export class Game {
   removeNpc(n) { this.scene.remove(n.obj); this.npcs = this.npcs.filter(x => x !== n); }
 
   async spawnPerson(x, z, opt = {}) {
-    const nm = opt.name || pick(Math.random, PEOPLE);
-    const o = await makePerson(nm, opt.h || 1.75);
+    const kid = opt.h && opt.h < 1.45, nm = opt.name || pick(Math.random, kid ? KIDS : PEOPLE);
+    const o = await makePerson(nm, kid ? opt.h : 0);
     if (this.disposed) return null;
     o.position.set(x, opt.y ?? 0.16, z);
     this.scene.add(o);
@@ -349,6 +297,23 @@ export class Game {
     o.userData.play(opt.anim || "idle");
     this.peds.push(p);
     return p;
+  }
+
+  /* Trotuarda yurgan odamlar (faqat koʻrinish uchun) */
+  async ambientPeds() {
+    const n = MOBILE ? 4 : 9;
+    for (let i = 0; i < n; i++) {
+      const side = i % 2 ? 1 : -1, x = side * (this.roadHalf + 2.1 + Math.random() * 1.5), d = 12 + i * 11 + Math.random() * 6, dir = Math.random() < 0.5 ? 1 : -1;
+      if (this.inCross(d, 8)) continue;
+      const p = await this.spawnPerson(x, -d, { anim: "walk", safe: true, ambient: true, name: PEOPLE[(i * 5 + (this.L.seed || 0)) % PEOPLE.length] });
+      if (!p) return;
+      p.vz = dir * (0.95 + Math.random() * 0.25);
+      p.script = (q) => {
+        const pd = -this.player.z, dd = -q.z;
+        if (this.inCross(dd - Math.sign(q.vz) * 1.5, 1.5) && !q.turn) { q.vz = -q.vz; q.turn = 60; } if (q.turn) q.turn--;
+        if (dd < pd - 25) { let nd = pd + 70 + Math.random() * 50; while (this.inCross(nd, 5)) nd += 6; q.z = -nd; }
+      };
+    }
   }
 
   sOf(n) { return n.x * n.dx + n.z * n.dz; }
@@ -407,7 +372,7 @@ export class Game {
     n.obj.position.x = n.x + (n.offX || 0); n.obj.position.z = n.z;
     n.wheels.forEach(w => { w.rotation.x -= n.v * dt / 0.35; });
     if (n.brakeMat) n.brakeMat.emissiveIntensity = n.braking || n.v < 0.3 ? 2.2 : 0.15;
-    if (n.siren) { const on = Math.floor(this.t * 6) % 2; n.siren[0].emissiveIntensity = on ? 3 : 0.1; n.siren[1].emissiveIntensity = on ? 0.1 : 3; }
+    if (n.siren) { const on = Math.floor(this.t * 6) % 2; n.siren[0].emissiveIntensity = on ? 1.3 : 0.05; n.siren[1].emissiveIntensity = on ? 0.05 : 1.6; }
   }
 
   /* ---------- xususiyatlar (svetofor, piyoda, poyezd...) ---------- */
@@ -514,6 +479,17 @@ export class Game {
     else if (this.state === "ready") { this.peds.forEach(p => p.ud.mixer.update(dt)); }
     this.updateCamera(Math.min(0.05, (now - (this.lastC || now)) / 1000)); this.lastC = now;
     this.render();
+    // sust qurilmada sifatni bosqichma-bosqich pasaytirish
+    if (document.hidden) { this._fn = 0; return; }
+    this._ft = (this._ft || 0) + Math.min(0.2, (now - (this._fp || now)) / 1000); this._fp = now;
+    if (++this._fn >= 60) {
+      const avg = this._ft / this._fn; this._fn = 0; this._ft = 0; this._q = this._q || 0;
+      if (avg > 1 / 30 && this._q < 3) {
+        const r = this.renderer; this._q++;
+        if (this._q === 1) r.setPixelRatio(Math.min(1, window.devicePixelRatio)); else if (this._q === 2) { r.setPixelRatio(0.75); this.peds.forEach(p => { if (p.ambient) p.obj.visible = false; }); } else { this.sun.castShadow = false; this.scene.fog.far = 260; }
+        this.resize();
+      }
+    } else this._fn = this._fn || 1;
   };
 
   render() { this.renderer.render(this.scene, this.camera); }
@@ -557,7 +533,7 @@ export class Game {
     p.wheels.forEach(w => { w.rotation.x -= p.v * dt / 0.33; });
     p.brakeMat.emissiveIntensity = p.braking ? 2.4 : 0.15;
     const blink = Math.floor(this.t * 3) % 2 === 0;
-    p.sig.forEach(s => { s.m.emissiveIntensity = this.signal && Math.sign(s.sx) === this.signal && blink ? 3 : 0; });
+    p.sig.forEach(s => { s.m.emissiveIntensity = this.signal && Math.sign(s.sx) === this.signal && blink ? 3 : 0; s.b.visible = s.m.emissiveIntensity > 0; });
     if (this.signal && blink !== this._blk) { this._blk = blink; if (blink) sfx.tick(); }
 
     // ---- xususiyatlar ----
@@ -588,7 +564,7 @@ export class Game {
       else if (!this.pendingViolation) this.finish(true);
     }
     if (this.rain) this.rain.position.set(p.x, 0, p.z - 10), this.rain.material.opacity = 0.4;
-    this.sun.position.set(p.x + 30, 60, p.z + 20); this.sun.target.position.set(p.x, 0, p.z - 10);
+    moveSun(this, p.x, p.z);
     this.shake = Math.max(0, this.shake - dt * 1.2);
     this.flash = Math.max(0, this.flash - dt * 1.5);
     if (this.msgs.length && this.msgs[0].until < this.t) this.msgs = this.msgs.filter(m => m.until >= this.t);
@@ -603,7 +579,7 @@ export class Game {
   }
 
   updatePed(ped, dt) {
-    ped.ud.mixer.update(dt);
+    if (Math.abs(ped.z - this.player.z) < 90) ped.ud.mixer.update(dt);
     if (ped.dead) {
       if (ped.vy !== undefined) {
         ped.vy -= 9.8 * dt; ped.obj.position.y = Math.max(0.0, ped.obj.position.y + ped.vy * dt);
@@ -631,7 +607,7 @@ export class Game {
     if (A.mode === "smart" || A.mode === "stop" || A.mode === "slow") {
       const fake = { x: p.x, z: p.z, dx: 0, dz: -1, len: p.len, wid: p.wid, v: p.v, player: true };
       let [gap] = this.obstacleAheadP(fake);
-      if (gap < Infinity) { const safe = Math.max(0, gap - 2.2); vt = Math.min(vt, Math.sqrt(2 * 4.5 * safe)); }
+      if (gap < Infinity) { const safe = Math.max(0, gap - 2.2); const wet = this.L.weather === "rain" || this.features.some(f => f.type === "wet" && d > f.d - 40 && d < f.d + f.len); vt = Math.min(vt, Math.sqrt(2 * (wet ? 2.2 : 4.5) * safe)); }
     }
     const e = vt - p.v;
     return e > 0.2 ? [clamp(e * 0.6, 0, 1), 0] : e < -0.2 ? [0, clamp(-e * 0.5, 0, 1)] : [0, 0];
@@ -683,7 +659,7 @@ export class Game {
       const v = this.view || 0;
       if (v === 1) { pos = new THREE.Vector3(p.x, 26, p.z + 14); look = new THREE.Vector3(p.x, 0, p.z - 14); }
       else if (v === 2) { pos = new THREE.Vector3(p.x - 0.35, 1.25, p.z - 0.2); look = new THREE.Vector3(p.x - 0.35, 1.1, p.z - 20); }
-      else { pos = new THREE.Vector3(p.x * 0.8, 3.6, p.z + 8.2); look = new THREE.Vector3(p.x * 0.85, 1.2, p.z - 12); }
+      else { pos = new THREE.Vector3(p.x * 0.85, 2.75, p.z + 7.4); look = new THREE.Vector3(p.x * 0.88, 1.35, p.z - 14); }
     }
     const k = snap ? 1 : 1 - Math.pow(0.0015, dt);
     cam.position.lerp(pos, (this.view === 2 && this.state === "drive") ? 1 : k);
@@ -726,7 +702,7 @@ function trafficLightHead(states = 3) {
 }
 function poleWith(h = 3) { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, h, 10), poleM()); p.position.y = h / 2; p.castShadow = true; return p; }
 
-function signPost(type, o = {}, h = 2.6, size = 0.9) {
+function signPost(type, o = {}, h = 2.8, size = 1.05) {
   const g = new THREE.Group();
   g.add(poleWith(h));
   const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshStandardMaterial({ map: signTexture(type, o), transparent: true, alphaTest: 0.3, roughness: 0.5, side: THREE.FrontSide }));
@@ -768,7 +744,7 @@ const FEATURES = {
       const mk = (x, z, rot) => {
         const grp = new THREE.Group();
         grp.add(poleWith(3.2));
-        const h = trafficLightHead(); h.g.position.set(0, 3.6, 0); grp.add(h.g);
+        const h = trafficLightHead(); h.g.position.set(0, 3.6, 0); h.g.scale.setScalar(1.25); grp.add(h.g);
         grp.position.set(x, 0.16, z); grp.rotation.y = rot; g.scene.add(grp);
         return h.lamps;
       };
@@ -779,6 +755,11 @@ const FEATURES = {
       this.heads.push({ axis: "NS", lamps: mk(-g.roadHalf - 0.6, -d - hw - 0.8, Math.PI) });
       this.heads.push({ axis: "EW", lamps: mk(-g.roadHalf - 0.6, -d + hw + 0.8, -Math.PI / 2) });
       this.heads.push({ axis: "EW", lamps: mk(g.roadHalf + 0.6, -d - hw - 0.8, Math.PI / 2) });
+      // yoʻl ustidagi konsol svetofor: haydovchiga uzoqdan koʻrinadi
+      const mast = new THREE.Group(), reach = 0.9 + W * 0.75, top = trafficLightHead(), arm = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.08, reach, 10), poleM());
+      mast.add(poleWith(6.2)); arm.rotation.z = Math.PI / 2; arm.position.set(-reach / 2, 6.05, 0); arm.castShadow = true; mast.add(arm);
+      top.g.position.set(-reach, 5.6, 0.12); top.g.scale.setScalar(1.35); mast.add(top.g); mast.position.set(g.roadHalf + 0.9, 0.16, -d - hw - 0.9); g.scene.add(mast);
+      this.heads.push({ axis: "NS", lamps: top.lamps });
       stopLineMesh(g, d - hw - 0.6);
       if (this.zebra !== false) { zebra(g, d - hw - 3); }
       this.offset = this.offset ?? 0;
@@ -849,7 +830,7 @@ const FEATURES = {
         if (ph.ns === "g") return null;
         const line = this.d - hw - 0.6;
         const s = -n.z;
-        if (ph.ns === "y" && line - (s + n.len / 2) < (n.v * n.v) / 8) return null;
+        if (ph.ns === "y" && line - (s + n.len / 2) < (n.v * n.v) / 13) return null; // endi toʻxtab ulgurmaydi
         if (s + n.len / 2 > line + 0.5) return null;
         return line;
       }
@@ -924,7 +905,7 @@ const FEATURES = {
         const n = await g.spawnCar("N", 0, d - 7 + i * 6.5, 0, { vt: 0, ignore: true, keep: true });
         if (n) { n.x = g.nL * W + 1.25; n.z = -(d - 3 + i * 6.2); n.obj.position.set(n.x, 0, n.z); n.parked = true; }
       }
-      this.kid = await g.spawnPerson(g.nL * W + 1.6, -d - 0.3, { name: "mini_male_c", h: 1.15, y: 0 });
+      this.kid = await g.spawnPerson(g.nL * W + 1.6, -d - 0.3, { name: "bola", h: 1.2, y: 0 });
       this.kid.isKid = true;
       // toʻp
       this.ball = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12), new THREE.MeshStandardMaterial({ color: 0xff3b30, roughness: 0.5 }));
@@ -1102,8 +1083,9 @@ const FEATURES = {
       const g = this.g, c = this.car; if (!c || c.crashed) return;
       const cd = -c.z;
       for (const [i, b] of (this.brakes || []).entries()) {
-        if (!this.state.braked[i] && cd > b.at) { this.state.braked[i] = true; c.vt = b.to ?? 0; c.hard = true; if (b.resume) setTimeout(() => { c.vt = this.v || 12; }, b.resume * 1000); }
+        if (!this.state.braked[i] && cd > b.at) { this.state.braked[i] = true; c.vt = b.to ?? 0; c.hard = true; if (b.resume) this.state.goAt = g.t + b.resume + 1.5; }
       }
+      if (this.state.goAt && g.t > this.state.goAt) { this.state.goAt = 0; c.vt = this.v || 12; }
       if (cd > g.length + 40) c.vt = 0;
     }
   },
@@ -1130,7 +1112,7 @@ const FEATURES = {
       this.state.t -= dt;
       if (this.state.t <= 0) {
         this.state.t = this.every || (3 + Math.random() * 3);
-        const s = pd + 150 + Math.random() * 40;
+        const s = Math.min(pd + 150 + Math.random() * 40, g.length + 140);
         g.spawnCar("S", W / 2, -s, 13, { vt: 13 }).then(n => { if (n) { n.x = -W / 2 - (g.nL > 1 && Math.random() < 0.5 ? W : 0); n.obj.position.x = n.x; n.z = -s; n.obj.position.z = n.z; } });
       }
     }
@@ -1285,20 +1267,22 @@ const FEATURES = {
       const g = this.g, d = this.d;
       const booth = new THREE.Group();
       const b = box(3, 2.8, 3, mat("booth", () => new THREE.MeshStandardMaterial({ color: 0xeef2f6, roughness: 0.6 }))); b.position.y = 1.4; booth.add(b);
-      const st = box(3.1, 0.35, 3.1, mat("boothS", () => new THREE.MeshStandardMaterial({ color: 0x1a5fb4 }))); st.position.y = 2.2; booth.add(st);
-      booth.position.set(g.roadHalf + 6, 0.16, -d - 4); g.scene.add(booth);
+      const st = box(3.1, 0.35, 3.1, mat("boothS", () => new THREE.MeshStandardMaterial({ color: 0x1a5fb4 }))); st.position.y = 2.55; booth.add(st);
+      const win = box(3.04, 1.05, 2.4, mat("boothG", () => new THREE.MeshPhysicalMaterial({ color: 0x0c1216, roughness: 0.05, ior: 2 }))), win2 = box(2.4, 1.05, 3.04, win.material); win.position.y = win2.position.y = 1.65; booth.add(win, win2);
+      const roof = box(3.6, 0.14, 3.6, white()); roof.position.y = 2.85; booth.add(roof);
+      const bc = document.createElement("canvas"); bc.width = 256; bc.height = 32; const bg = bc.getContext("2d"); bg.fillStyle = "#1a5fb4"; bg.fillRect(0, 0, 256, 32); bg.fillStyle = "#fff"; bg.font = "bold 26px Arial"; bg.textAlign = "center"; bg.textBaseline = "middle"; bg.fillText("YPX  ·  DYHXX", 128, 17);
+      const bt = new THREE.CanvasTexture(bc); bt.colorSpace = THREE.SRGBColorSpace; for (const a of [0, -Math.PI / 2]) { const t = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 0.34), new THREE.MeshStandardMaterial({ map: bt, roughness: 0.5 })); t.position.set(a ? -1.56 : 0, 2.55, a ? 0 : 1.56); t.rotation.y = a; booth.add(t); }
+      booth.position.set(g.roadHalf + 5.6, 0.16, -d - 4); g.scene.add(booth);
       const s = signPost("police"); s.position.set(g.roadHalf + 0.7, 0.16, -d + 150); g.scene.add(s);
       const s40 = signPost("speed", { n: 40 }); s40.position.set(g.roadHalf + 0.7, 0.16, -d + 100); g.scene.add(s40);
-      this.cop = await g.spawnPerson(g.roadHalf + 0.9, -d, { name: "mini_male_d" });
-      dressCop(this.cop);
+      this.cop = await g.spawnPerson(g.roadHalf + 0.9, -d, { name: "ypx" });
       this.cop.obj.rotation.y = 2.3;
       this.state = {};
     },
     update(dt) {
       const g = this.g, p = g.player, d = this.d, st = this.state; const pd = -p.z;
       if (pd > d - 100 && !st.lim) { st.lim = true; g.limit = 40; }
-      if (!st.signal && pd > d - (this.trigger || 90)) { st.signal = true; sfx.whistle(); g.msg("👮 Inspektor tayoqcha bilan ishora qilmoqda: oʻng chetga toʻxtang!", "warn", 6); }
-      if (st.signal && !st.ok) { const arm = this.cop.ud.bones["arm-right"]; if (arm) arm.rotation.x = -1.4 + Math.sin(g.t * 3) * 0.25; }
+      if (!st.signal && pd > d - (this.trigger || 90)) { st.signal = true; sfx.whistle(); this.cop.ud.play("signal"); g.msg("👮 Inspektor tayoqcha bilan ishora qilmoqda: oʻng chetga toʻxtang!", "warn", 6); }
       const front = pd + p.len / 2;
       if (st.signal && !st.ok && !st.failed && p.v < 0.3 && front > d - 35 && front < d + 1 && p.lane === g.nL - 1) {
         st.ok = true; g.state = "check"; engineSound(false);
@@ -1307,7 +1291,7 @@ const FEATURES = {
           (fines || []).forEach(k => { g.fines.push({ key: k, fine: VIOL[k]?.fine || k }); g.score -= 12; });
           g.state = "drive"; engineSound(true); g.limit = g.L.limit || 70; sfx.whistle();
           g.msg("Inspektor: «Yoʻlingiz bexatar boʻlsin!»", "good", 3);
-          const arm = this.cop.ud.bones["arm-right"]; if (arm) arm.rotation.x = 0;
+          this.cop.ud.play("idle");
         });
       }
       if (st.signal && !st.ok && !st.failed && front > d + 4) {
@@ -1339,8 +1323,7 @@ const FEATURES = {
       const plat = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.2, 0.25, 24), mat("plat", () => new THREE.MeshStandardMaterial({ color: 0xf0f0f0 })));
       plat.position.set(0, 0.12, -d); plat.receiveShadow = true; g.scene.add(plat);
       const stripes = new THREE.Mesh(new THREE.CylinderGeometry(1.12, 1.22, 0.1, 24), mat("platR", () => new THREE.MeshStandardMaterial({ color: 0xd71920 }))); stripes.position.set(0, 0.2, -d); g.scene.add(stripes);
-      this.cop = await g.spawnPerson(0, -d, { name: "mini_male_d", y: 0.25 });
-      dressCop(this.cop);
+      this.cop = await g.spawnPerson(0, -d, { name: "ypx", y: 0.25 });
       this.cop.ud.mixer.stopAllAction();
       stopLineMesh(g, d - g.crossHalf - 0.6);
       this.seq = this.seq || [{ pose: "side", face: "player", t: 6 }, { pose: "up", t: 2.5 }, { pose: "side", face: "side", t: 8 }, { pose: "up", t: 2.5 }];
@@ -1357,15 +1340,12 @@ const FEATURES = {
       if (!st.started && pd > d - (this.trigger || 90)) { st.started = true; st.t0 = g.t; }
       if (st.started && g.t - st.t0 > this.seq[st.i].t) { st.i = (st.i + 1) % this.seq.length; st.t0 = g.t; sfx.whistle(); }
       const s = this.seq[st.i];
-      const B = this.cop.ud.bones;
       const face = s.face === "side" ? Math.PI / 2 : s.face === "leftside" ? -Math.PI / 2 : Math.PI;
       this.cop.obj.rotation.y = THREE.MathUtils.lerp(this.cop.obj.rotation.y, face, 0.15);
-      const al = B["arm-left"], ar = B["arm-right"];
-      if (al && ar) {
-        if (s.pose === "side") { al.rotation.set(0, 0, 1.5); ar.rotation.set(0, 0, -1.5); }
-        else if (s.pose === "up") { al.rotation.set(0, 0, 0); ar.rotation.set(0, 0, -2.95); }
-        else if (s.pose === "forward") { al.rotation.set(0, 0, 0); ar.rotation.set(-1.5, 0, 0); }
-      }
+      const A = this.cop.ud.setArm, q = 0.12, side = Math.PI / 2;
+      if (s.pose === "side") { A("left", side, 0, q); A("right", side, 0, q); }
+      else if (s.pose === "up") { A("left", 0.12, 0, q); A("right", 2.95, 0, q); }
+      else if (s.pose === "forward") { A("left", 0.12, 0, q); A("right", 0.1, 1.55, q); }
       // koʻndalang oqim (oʻyinchi uchun "stop" boʻlganda)
       st.spawnT -= dt;
       if (this.signal() === "stop" && s.pose === "side" && st.spawnT <= 0 && Math.abs(pd - d) < 140) { st.spawnT = 2.6; crossSpawn(g, this, Math.random() < 0.5 ? "E" : "W"); }
@@ -1417,47 +1397,5 @@ const FEATURES = {
     }
   }
 };
-
-function dressCop(cop) {
-  cop.obj.updateMatrixWorld(true);
-  const B = cop.ud.bones;
-  const headM = B["head-mesh"], bodyM = B["body-mesh"];
-  if (!headM || !bodyM) return;
-  const hb = new THREE.Box3().setFromObject(headM), bb = new THREE.Box3().setFromObject(bodyM);
-  const hs = hb.getSize(new THREE.Vector3()), bs = bb.getSize(new THREE.Vector3());
-  if (!isFinite(hs.x) || !isFinite(bs.x)) return;
-  const attach = (bone, mesh, worldPos) => {
-    const ws = bone.getWorldScale(new THREE.Vector3()).x || 1;
-    mesh.scale.multiplyScalar(1 / ws);
-    mesh.position.copy(bone.worldToLocal(worldPos.clone()));
-    bone.add(mesh);
-  };
-  const capM = new THREE.MeshStandardMaterial({ color: 0x1f3a5f, roughness: 0.6 });
-  const cap = new THREE.Group();
-  const top = new THREE.Mesh(new THREE.CylinderGeometry(hs.x * 0.55, hs.x * 0.5, hs.y * 0.22, 20), capM); top.position.y = hs.y * 0.09; cap.add(top);
-  const band = new THREE.Mesh(new THREE.CylinderGeometry(hs.x * 0.51, hs.x * 0.51, hs.y * 0.07, 20), new THREE.MeshStandardMaterial({ color: 0xd71920 })); cap.add(band);
-  const visor = new THREE.Mesh(new THREE.BoxGeometry(hs.x * 0.7, hs.y * 0.03, hs.z * 0.35), capM); visor.position.set(0, -hs.y * 0.02, hs.z * 0.52); cap.add(visor);
-  const hc = hb.getCenter(new THREE.Vector3());
-  // qahramon -Z ga qaragan (inner π burilgan) — kozirek oldinga
-  cap.rotation.y = Math.PI;
-  attach(B["head"] || headM, cap, new THREE.Vector3(hc.x, hb.max.y - hs.y * 0.06, hc.z));
-  const vest = new THREE.Mesh(new THREE.BoxGeometry(bs.x * 0.86, bs.y * 0.3, bs.z * 1.12), new THREE.MeshStandardMaterial({ color: 0xd8ff2e, emissive: 0x445500, emissiveIntensity: 0.35, roughness: 0.6 }));
-  const bc = bb.getCenter(new THREE.Vector3());
-  attach(B["torso"] || bodyM, vest, new THREE.Vector3(bc.x, bb.max.y - bs.y * 0.2, bc.z));
-  const sleeveM = new THREE.MeshStandardMaterial({ color: 0x1f3a5f, roughness: 0.7 });
-  const gloveM = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.5 });
-  const L = bs.y * 0.62, R = bs.x * 0.11;
-  for (const nm of ["arm-left", "arm-right"]) {
-    const arm = B[nm]; if (!arm) continue;
-    const g = new THREE.Group();
-    const sl = new THREE.Mesh(new THREE.CylinderGeometry(R, R, L, 10), sleeveM); sl.position.y = -L / 2; g.add(sl);
-    const gl = new THREE.Mesh(new THREE.SphereGeometry(R * 1.35, 12, 10), gloveM); gl.position.y = -L - R * 0.6; g.add(gl);
-    if (nm === "arm-right") {
-      for (let i = 0; i < 4; i++) { const sg = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.55, R * 0.55, L * 0.22, 8), new THREE.MeshStandardMaterial({ color: i % 2 ? 0x111111 : 0xffffff })); sg.position.y = -L - R - L * 0.11 - i * L * 0.22; g.add(sg); }
-    }
-    const ap = arm.getWorldPosition(new THREE.Vector3());
-    attach(arm, g, ap);
-  }
-}
 
 export { FEATURES, W };

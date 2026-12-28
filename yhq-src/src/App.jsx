@@ -74,7 +74,7 @@ function Footer() {
         </div>
         <div>
           <div className="mb-2 font-bold text-fg">3D modellar</div>
-          <p>Avtomobillar, binolar, odamlar: Kenney (Car Kit, City Kit, Mini Characters, Nature Kit) va Quaternius — CC0 litsenziya.</p>
+          <p>Avtomobil, bino va daraxt modellari shu loyiha uchun Blenderda yasalgan. Odamlar tanasi MakeHuman (CC0) asosida.</p>
           <a href="../" className="mt-2 inline-block hover:text-acc">← Barcha fanlar</a>
         </div>
       </div>

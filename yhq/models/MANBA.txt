@@ -1,0 +1,2 @@
+Avtomobillar (r_*), binolar (b_*), daraxtlar (d_*) va teksturalar (tex/) — shu loyiha uchun Blenderda yasalgan.
+Odamlar (h_*) — tana shakli MakeHuman (makehumancommunity.org, CC0) asosida; kiyim, soch, skelet va harakatlar shu loyihada yasalgan.
