@@ -13,10 +13,10 @@ Burilishda uch xavf birlashadi: ko'rinish qisqaradi, avtomobil tashqariga tortil
 Asosiy qoida: sekinlash burilishdan oldin tugaydi. Burilish ichida tormoz bosilsa, og'irlik old g'ildirakka o'tib, orqa qism sirpanadi.
 [fig: scene curve_line.svg :: Burilishdagi xavfsiz chiziq :: curve_line]
 ### Ko'tarilish va tushish
-[slide: Ko'tarilishga oldindan past uzatma ;; Tushishda dvigatel bilan tormozlash ;; Neytral — taqiqlangan odat ;; Tormoz qizishidan saqlan | slope.svg]
+[slide: Ko'tarilishga oldindan past uzatma ;; Tushishda dvigatel bilan tormozlash ;; Neytral — taqiqlangan odat ;; Tormoz qizishidan saqlan | down69.svg]
 Qaysi uzatmada ko'tarilgan bo'lsangiz, o'sha yoki undan past uzatmada tushing. Shunda dvigatel avtomobilni ushlab turadi, tormoz esa sovuq qoladi.
 Neytralda tushganda butun yuk tormozga tushadi. U qiziydi, suyuqlik qaynaydi va pedal birdan yumshab qoladi.
-[fig: scene slope.svg :: Nishablikda uzatma tanlash :: slope]
+[fig: chain down69.svg :: Uzun tushishda harakat :: Cho'qqi | Tushishdan oldin sekinla ;; Uzatma | Ko'tarilgandagidan yuqori emas ;; Gaz | Qo'yib yubor ;; Tormoz | Qisqa, bosqichma-bosqich ;; Sovit | Kuygan hid kelsa, to'xta]
 | Belgidagi nishablik | Ma'nosi | Harakat |
 | 6 % | 100 m da 6 m | Uzatma pasaytirish |
 | 10 % | 100 m da 10 m | 2–3-uzatma |
@@ -26,6 +26,7 @@ Neytralda tushganda butun yuk tormozga tushadi. U qiziydi, suyuqlik qaynaydi va 
 Nishablik belgisi qo'yilgan joyda qarama-qarshi ajralish qiyin bo'lsa, tushib kelayotgan haydovchi yo'l beradi. Chunki ko'tarilayotgan og'ir avtomobil to'xtasa, qayta qo'zg'alishi qiyin va orqaga ketishi mumkin.
 Boshqa joyda to'siq kimning bo'lagida bo'lsa, o'sha yo'l beradi.
 [fig: compare pass69.svg :: Kim yo'l beradi? :: Nishablikda | Tekis yo'lda to'siq :: Tushayotgan to'xtaydi ;; Ko'tarilayotgan o'tadi ;; Belgi bo'lsa belgi hal qiladi :: To'siq kimning tomonida ;; O'sha haydovchi kutadi ;; Ikkinchisi o'tib ketadi]
+[fig: scene slope.svg :: Nishablikda yo'l berish :: slope]
 ### Tor yo'l
 [slide: Tezlikni kamaytir ;; Kengroq joyda kut ;; Ko'zgu bilan masofani o'lcha ;; Chetdagi yumshoq tuproqdan ehtiyot]
 Tor yo'lda ikki avtomobil orasida kamida yarim metr zaxira qolishi uchun sekin yuriladi. Kengroq joyni ko'rgan haydovchi oldinroq to'xtab, boshqasini o'tkazib yuborgani ma'qul.

@@ -73,7 +73,8 @@ def chain(name, title, items):
 
 def colour(head, i):
     """Rang nomi bilan boshlangan kartochka o'z rangida chiqadi."""
-    for w, c in (("qizil", "#d7262e"), ("sariq", "#f5a700"), ("yashil", "#1f9d55")):
+    for w, c in (("qizil", "#d7262e"), ("sariq", "#f5a700"), ("yashil", "#1f9d55"),
+                 ("yuqori", "#d7262e"), ("o‘rta", "#f5a700"), ("o'rta", "#f5a700"), ("past", "#1f9d55")):
         if head.lower().startswith(w):
             return c
     return PAL[i % len(PAL)]
@@ -447,7 +448,7 @@ def curve_line(t):
     W, H = 900, 520
     b = f'<rect x="0" y="70" width="{W}" height="{H-70}" fill="{C["grass"]}"/><path d="M200 520 L200 420 Q200 200 420 200 L900 200" stroke="{C["road"]}" stroke-width="150" fill="none"/><path d="M200 520 L200 420 Q200 200 420 200 L900 200" stroke="#fff" stroke-width="3" stroke-dasharray="22 16" fill="none"/>'
     b += arrow("M240 470 L240 410 Q250 244 420 240 L700 240", GRN, 6, True) + car(240, 440, -90, BLU, "A")
-    b += T(640, 105, "1. Kirishdan oldin tormoz", 18, "bold")[0] + T(300, 420, "2. Burilishda bir tekis tezlik, 3. Chiqishda silliq gaz", 18, "bold")[0]
+    b += T(330, 452, "1. Kirishdan oldin tormoz", 18, "bold")[0] + T(380, 395, "2. Burilishda bir tekis tezlik", 18, "bold")[0] + T(690, 350, "3. Chiqishda silliq gaz", 18, "bold")[0]
     return W, H, b + caption(W, H, "Burilishga sekin kiriladi, tormoz burilish ichida emas, undan oldin bosiladi")
 @scene
 def skid(t):

@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.150
+Mavzu: Yo‘lga chiqishdan oldingi xavfsizlik tekshiruvi va qaror qabul qilish.
+
+00:00:05.850 --> 00:00:14.750
+Transport vositasining xavfsizlik tekshiruvini o‘tkazish va uning natijasi asosida asosli, hujjatlashtirilgan qaror qabul qilish algoritmini o‘rgatish.
+
+00:00:15.450 --> 00:00:18.920
+Tekshiruvlar chuqurligi va o‘tkazuvchisi bilan farqlanadi.
+
+00:00:18.920 --> 00:00:29.150
+Kundalik ko‘rik haydovchi zimmasida, tashkilotda mexanik nazorati qo‘shiladi, texnik xizmat yurilgan masofaga qarab, majburiy texnik ko‘rik belgilangan davrda o‘tkaziladi.
+
+00:00:29.850 --> 00:00:34.621
+Algoritm doim bir xil tartibda bajariladi, shunda hech bir nuqta unutilmaydi.
+
+00:00:34.621 --> 00:00:39.950
+Tartib buzilsa, tekshiruvchi eng ko‘p aynan «ko‘nikib qolgan» joyni o‘tkazib yuboradi.
+
+00:00:40.650 --> 00:00:47.365
+Har topilmaga ehtimol va oqibat bo‘yicha 1 dan 3 gacha ball beriladi, keyin ko‘paytiriladi.
+
+00:00:47.365 --> 00:00:51.350
+1–2 ball past, 3–4 o‘rta, 6–9 yuqori xavf hisoblanadi.
+
+00:00:52.050 --> 00:00:56.713
+Amalda rahbar yoki mijoz «bir safar borib kelsin» deb bosim qilishi mumkin.
+
+00:00:56.713 --> 00:01:01.750
+Tekshiruvchi xotirjam holda me’yor va o‘lchovni ko‘rsatadi, qarorni yozma beradi.
+
+00:01:02.450 --> 00:01:05.409
+Yaxshi qaror qisqa va aniq bo‘ladi.
+
+00:01:05.409 --> 00:01:09.973
+Masalan: «Old chap kolodka 1 mm, me’yor kamida 2–3 mm.
+
+00:01:09.973 --> 00:01:12.932
+Tormoz ishdan chiqish xavfi yuqori.
+
+00:01:12.932 --> 00:01:15.975
+Almashtirilmaguncha foydalanilmasin.
+
+00:01:15.975 --> 00:01:17.750
+Mas’ul: usta, bugun».
+
+00:01:18.450 --> 00:01:23.364
+Xavfsizlik tekshiruvi doimiy algoritm, o‘lchov va xavf matritsasiga tayanadi.
+
+00:01:23.364 --> 00:01:28.150
+Qaror yozma asoslanadi va hech kimning shoshilishi me’yorni o‘zgartirmaydi.

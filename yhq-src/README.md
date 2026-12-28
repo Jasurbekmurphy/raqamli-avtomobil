@@ -12,4 +12,4 @@ Sayt `../yhq/` papkasiga build qilinadi (texnikumrtr.uz/yhq/).
 ## RTR mazmuni (8 bo'lim)
 
 - `rtr/mazmun/tNNN.txt` — har bir mavzu matni (ma'ruza, texnologiya, slaydlar, rasmlar, xarita, test, glossariy)
-- `rtr/tools/build.py` — txt → `public/rtr/tNNN.json`; `figs.py` — SVG sxemalar; `docs.py` — .docx va .pptx
+- `rtr/tools/build.py` — txt → `public/rtr/tNNN.json`; `figs.py` — SVG sxemalar; `docs.py` — .docx va .pptx; `video.py` + `frames.cjs` — ovozli videodars (mp4) va subtitr (vtt)

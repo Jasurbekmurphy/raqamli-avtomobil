@@ -12,10 +12,10 @@ task: Evakuator dispetcheriga aytiladigan matnni yozing.
 To'satdan nosozlikda haydovchining birinchi vazifasi avtomobil boshqaruvini saqlashdir. Keyin sekinlash, chetga chiqish va himoyalanish keladi.
 [fig: chain sudden67.svg :: To'satdan nosozlikda ketma-ketlik :: Ushla | Rul to'g'ri ;; Sekinla | Gazni qo'yib yubor ;; Ko'rsat | Avariya chirog'i ;; Chiq | O'ng chetga ;; Himoyalan | Nimcha, belgi, to'siq orti]
 ### Tormoz ishlamay qolsa
-[slide: Pedalni tez-tez bosish ;; Pastki uzatma ;; Qo'l tormozi asta ;; Signal, chiroq ;; Qiyalik, to'siqqa ishqalash | slope.svg]
+[slide: Pedalni tez-tez bosish ;; Pastki uzatma ;; Qo'l tormozi asta ;; Signal, chiroq ;; Qiyalik, to'siqqa ishqalash | fade67.svg]
 Pedal cho'ksa, u tez-tez bosiladi: ba'zan bosim qisman tiklanadi. Uzatma pasaytirilib dvigatel bilan tormozlanadi, qo'l tormozi esa asta-sekin, tugmasi bosilgan holda tortiladi.
 Keskin tortilgan qo'l tormozi orqa g'ildirakni bloklab, avtomobilni aylantirib yuboradi. Dvigatel harakatda o'chirilmaydi, chunki kuchaytirgichlar yo'qoladi va rul qulflanishi mumkin.
-[fig: scene slope.svg :: Nishablikda tormozsiz qolish xavfi :: slope]
+[fig: chain fade67.svg :: Tormoz ishlamay qolsa :: Pedal | Tez-tez bos ;; Uzatma | Bittadan pasaytir ;; Qo'l tormozi | Asta, tugmasi bosilgan ;; Ogohlantir | Signal, avariya chirog'i ;; Chiq | Yuqoriga nishab yoki yumshoq joy]
 ### Shina yorilsa
 [slide: Rulni ikki qo'lda ushla ;; Keskin tormoz berma ;; Gazni asta qo'yib yubor ;; To'g'ri yo'nalishni saqla | blow67.svg]
 Old shina yorilsa, avtomobil yorilgan tomonga tortadi. Rul mahkam ushlanib yo'nalish saqlanadi, tormoz bosilmaydi yoki juda yumshoq bosiladi, tezlik o'z-o'zidan pasayadi.

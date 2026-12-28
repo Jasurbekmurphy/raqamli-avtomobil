@@ -12,10 +12,10 @@ task: Tirkamali avtomobil uchun qo'shimcha qoidalarni yozing.
 Bir xil pedal turli usulda ishlatiladi. Silliq tormozda bosim asta oshirilib, oxirida biroz bo'shatiladi, shunda avtomobil silkinmay to'xtaydi. Bosqichli usulda esa bosish va bo'shatish navbatlashadi.
 [fig: grid types90.svg :: Tormozlanish usullari :: 1 | Silliq | Kundalik holat, bosim asta oshadi ;; 2 | Bosqichli | Ho'l yo'l, orqadagini ogohlantirish ;; 3 | Dvigatel bilan | Tushish, muz: past uzatma ;; 4 | Favqulodda | ABS: qattiq bosib ushlash]
 ### Dvigatel bilan tormozlash
-[slide: Gazni qo'yib yubor ;; Uzatmani bittadan pasaytir ;; Ilashishni yumshoq qo'yib yubor ;; Tormoz chirog'i yonmaydi — orqaga qara | slope.svg]
+[slide: Gazni qo'yib yubor ;; Uzatmani bittadan pasaytir ;; Ilashishni yumshoq qo'yib yubor ;; Tormoz chirog'i yonmaydi — orqaga qara | down90.svg]
 Gaz qo'yib yuborilib, uzatma pasaytirilsa, dvigatel g'ildirak aylanishiga qarshilik qiladi. Avtomatik uzatmada buning uchun «L», «2» yoki qo'l rejimi bor.
 Bu usulda tormoz chirog'i yonmaydi, shuning uchun orqada avtomobil bo'lsa, pedalga yengil tegib ogohlantiriladi.
-[fig: scene slope.svg :: Tushishda dvigatel bilan tormozlash :: slope]
+[fig: chain down90.svg :: Dvigatel bilan tormozlash :: Gaz | Qo'yib yubor ;; Uzatma | Bittadan pasaytir ;; Ilashish | Yumshoq qo'yib yubor ;; Ogohlantir | Pedalga yengil teg ;; Nazorat | Ko'zgu va tezlik]
 ### Masofa va vaqt
 [slide: Quruq 2 s ;; Ho'l 4 s ;; Zich qor 8 s ;; Muz 10 s ;; Og'ir yuk yoki tirkama +2 s | gap90.svg]
 Murakkab sharoitda masofa ikki maqsadga xizmat qiladi: to'xtashga joy va yumshoq harakatga vaqt beradi.

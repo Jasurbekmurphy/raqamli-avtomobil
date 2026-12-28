@@ -299,7 +299,9 @@ function Video({ T }) {
       <div className="card p-5 sm:p-8">
         <h2 className="mb-4 text-xl font-bold">{T.n}-mavzu videodarsi</h2>
         {miss ? <div className="rounded-2xl border-2 border-dashed border-line p-8 text-center text-fg3">Videodars tayyorlanmoqda. Hozircha <a className="text-acc underline" href={`#/mavzu/${T.n}/taqdimot`}>taqdimot</a>{lv && <> va <a className="text-acc underline" href={`#/mavzu/${T.n}/missiya`}>3D missiya</a></>}dan foydalaning.</div>
-          : <video controls preload="metadata" src={BASE + file} onError={() => setMiss(true)} className="w-full rounded-2xl bg-black" />}
+          : <video controls preload="metadata" src={BASE + file} onError={() => setMiss(true)} className="w-full rounded-2xl bg-black">
+              <track kind="subtitles" srcLang="uz" label="Oʻzbekcha" src={(BASE + file).replace(/mp4$/, "vtt")} />
+            </video>}
       </div>
       <div className="grid gap-6 md:grid-cols-2">
         {v.pre?.length > 0 && <div className="card p-5"><h3 className="mb-2 font-bold">Videoni koʻrishdan oldin</h3><p className="mb-2 text-sm text-fg3">Mavzu rejasi bilan tanishing:</p><ol className="list-decimal space-y-1 pl-6">{v.pre.map((x, i) => <li key={i}>{x}</li>)}</ol></div>}
