@@ -14,6 +14,7 @@ export function useHash() {
 }
 
 const MENU = [
+  ["Fanlar", "../", /^fanlar$/],
   ["Mundarija", "#/mavzular", /^(mavzular|mavzu)$/],
   ["3D missiyalar", "#/missiyalar", /^(missiyalar|missiya)$/],
   ["Avtotest", "#/avtotest", /^avtotest$/],
@@ -72,7 +73,7 @@ function Footer() {
         <div>
           <div className="mb-2 font-bold text-fg">3D modellar</div>
           <p>Avtomobillar, binolar, odamlar: Kenney (Car Kit, City Kit, Mini Characters, Nature Kit) va Quaternius — CC0 litsenziya.</p>
-          <a href="../" className="mt-2 inline-block hover:text-acc">← KM.1 Dvigatellarni tashxislash resursi</a>
+          <a href="../" className="mt-2 inline-block hover:text-acc">← Barcha fanlar</a>
         </div>
       </div>
     </footer>

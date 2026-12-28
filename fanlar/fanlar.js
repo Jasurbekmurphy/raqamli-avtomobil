@@ -1,0 +1,24 @@
+// Yangi fan qo'shish: quyidagi ro'yxatga yana bitta { ... } blok yozing.
+// havola — fan papkasi, rasm — fanlar/ papkasidagi rasm (16:9), rang — kartochka rangi.
+window.FANLAR = [
+  {
+    kod: "KM.1",
+    nomi: "Avtomobil dvigatellarini tashxislash",
+    kasb: "Avtomobillar servisi",
+    izoh: "3D dvigatel laboratoriyasi, maʼruza, video, test, AR va VR.",
+    raqamlar: ["30 mavzu", "750 test"],
+    havola: "km1/",
+    rasm: "fanlar/km1.webp",
+    rang: "#4a9bec",
+  },
+  {
+    kod: "KM.17",
+    nomi: "Yoʻl harakati qoidalari va harakat xavfsizligi",
+    kasb: "Avtomobillar servisi",
+    izoh: "3D haydash missiyalari, maʼruza, video, test va jarimalar.",
+    raqamlar: ["105 mavzu", "24 missiya"],
+    havola: "yhq/",
+    rasm: "fanlar/km17.webp",
+    rang: "#f5b301",
+  },
+];
