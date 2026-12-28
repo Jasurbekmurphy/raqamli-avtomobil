@@ -1,0 +1,49 @@
+@meta
+form: Ko'rgazmali ma'ruza, 3D missiya bilan namoyish, juftlikda ishlash
+methods: «Svetofor pasporti», «Rangni ayt — harakatni ayt» o'yini, 3D missiya «Svetofor turlari»
+tools: Taqdimot, RTR (sxemalar, 3D missiya), svetofor maketi yoki rasmlari
+result: O'quvchi svetofor turlarini (transport, qo'shimcha seksiyali, piyodalar, temir yo'l, reversiv, miltillovchi) farqlaydi va ularning vazifasini tushuntiradi.
+warm: «Svetoforning nechta turi bor deb o'ylaysiz?» savoli bilan aqliy hujum. || Turlarini sanaydi.
+main: Svetofor tushunchasi, turlari, ranglar ketma-ketligi, ishlash tartibi, chorrahalar va piyodalar harakatidagi vazifasini sxemalar va 3D sahnalar asosida tushuntiradi.
+fix: «Rangni ayt — harakatni ayt»: o'qituvchi ishora ko'rsatadi, o'quvchilar haydovchi va piyoda harakatini aytadi; 3D missiyada turli svetoforlar. || Tezkor javob beradi.
+home: Shahringizda ko'rgan svetofor turlarini ro'yxat qiling va qayerda o'rnatilganini yozing.
+method: «Svetofor pasporti» || Svetofor turlarini tizimlashtirish || 15 daqiqa || Juftlikka bitta svetofor turi beriladi ;; Pasport to'ldiriladi: ko'rinishi, ranglari, qayerda o'rnatiladi, kim uchun ;; Juftlar pasportlarni almashib o'qiydi || O'quvchi har bir svetofor turini tavsiflaydi
+task: Svetofor turlari jadvalini tuzing.
+task: 3D missiya «Svetofor turlari»ni bajaring.
+
+@slides
+Svetofor turlari va ularning ishlash vazifalari :: 21-mavzu · Nazariy mashg'ulot :: :: Yigirma birinchi mavzuda svetofor turlari va ularning ishlash vazifalarini o'rganamiz.
+Dars rejasi :: Svetofor tushunchasi ;; Turlari ;; Ranglar va tartib ;; Chorrahadagi vazifasi ;; Piyodalar uchun :: :: Svetofor tushunchasi, uning turlari, ranglar tartibi, chorraha va piyodalar uchun vazifasini ko'rib chiqamiz.
+Svetofor turlari :: Transport ;; Qo'shimcha seksiyali ;; Piyodalar ;; Temir yo'l ;; Miltillovchi sariq :: light_types.svg :: Transport svetofori uch rangli. Qo'shimcha seksiyali svetofor strelka bilan alohida yo'nalishga ruxsat beradi. Piyodalar svetofori ikki rangli, temir yo'l svetofori esa ikki qizil chiroqdan iborat.
+Ranglar tartibi :: Yuqoridan: qizil, sariq, yashil ;; Gorizontal — chapdan o'ngga ;; Rangni ko'rmaydiganlar — joyidan taniydi :: light_phases.svg :: Vertikal svetoforda qizil yuqorida, yashil pastda bo'ladi. Shu tartib rangni yaxshi ajratmaydigan odamlarga ham ishorani tanishga yordam beradi.
+Chorrahada :: Oqimlarni navbat bilan o'tkazadi ;; Ziddiyatli yo'nalishlarni ajratadi ;; Qo'shimcha seksiya — burilish uchun :: shot-light.webp :: Chorrahadagi svetofor ziddiyatli oqimlarni navbat bilan o'tkazib, to'qnashuv xavfini kamaytiradi.
+Piyodalar svetofori :: Qizil odamcha — kutish ;; Yashil — o'tish ;; Yashil miltillasa — yangi o'tishni boshlamang :: img/image28.webp :: Piyodalar svetoforida yashil odamcha miltillay boshlasa, o'tishni yangidan boshlamang. Yo'lda bo'lsangiz, xavfsiz yakunlang.
+Temir yo'l svetofori :: Ikki qizil — navbatma-navbat ;; Poyezd yaqinlashmoqda ;; Oq-oy rang — o'tish mumkin :: shot-rail.webp :: Temir yo'l kesishmasidagi ikki qizil chiroq navbatma-navbat miltillasa, poyezd yaqinlashmoqda — o'tish taqiqlangan.
+Mustahkamlash :: «Svetofor pasporti» ;; «Rangni ayt — harakatni ayt» ;; 3D missiya :: :: Endi svetofor pasportlarini tuzamiz va 3D missiyada turli svetoforlarni ko'ramiz.
+
+@figs
+scene light_types.svg :: Svetofor turlari :: light_types
+scene light_phases.svg :: Transport svetofori ishoralari :: light_phases
+img/image28.webp :: Chorrahadagi svetofor va piyodalar
+shot-light.webp :: Svetofor bilan boshqariladigan chorraha (3D sahna)
+shot-rail.webp :: Temir yo'l kesishmasidagi svetofor (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: «Svetofor pasporti»
+goal: Svetofor turlarini tavsiflash va har biriga mos harakatni aniqlash.
+tools: Svetofor rasmlari, RTR sxemalari, ish varag'i
+safety: Real svetoforlarni kuzatishda trotuardan chiqmang.
+Tur tanlash :: Kartochka :: Juftlikka berilgan svetofor turini aniqlang. :: Tur aniqlandi
+Tavsif :: Ish varag'i :: Ko'rinishi, ranglari va seksiyalarini yozing. :: Tavsif tayyor
+O'rnatish joyi :: Ish varag'i :: Qayerda va kim uchun o'rnatilishini yozing. :: Joy aniqlandi
+Harakatlar :: Ish varag'i :: Har bir ishora uchun haydovchi yoki piyoda harakatini yozing. :: Jadval to'ldirildi
+Almashish :: Pasportlar :: Pasportlarni almashib o'qing, xatolarni tuzating. :: Tekshirildi
+check: Tur to'g'ri aniqlandi ;; Tavsif to'liq ;; O'rnatish joyi yozildi ;; Ishoralar uchun harakatlar to'g'ri ;; O'zaro tekshirildi
+
+@gloss
+Svetofor :: Traffic light :: Yorug'lik ishoralari bilan harakatni tartibga soluvchi qurilma.
+Qo'shimcha seksiya :: Filter arrow :: Alohida yo'nalishga harakatni ruxsat etuvchi strelkali seksiya.
+Piyodalar svetofori :: Pedestrian signal :: Piyodalar harakatini tartibga soluvchi ikki rangli svetofor.
+Reversiv svetofor :: Lane-use signal :: Bo'laklar bo'yicha harakat yo'nalishini o'zgartiruvchi svetofor.
+Temir yo'l svetofori :: Level crossing signal :: Poyezd yaqinlashganini bildiruvchi ikki qizil chiroqli svetofor.
+Svetofor sikli :: Signal cycle :: Ishoralarning to'liq bir marta almashinish davri.

@@ -1,0 +1,48 @@
+@meta
+form: Ko'rgazmali ma'ruza, sxemalar va 3D sahnalar bilan ishlash
+methods: «Kim ustun?» o'yini (belgi, chiziq, svetofor), keys-stadi, 3D missiya «Belgi va chiziq birga»
+tools: Taqdimot, RTR (sxemalar, 3D missiya), kartochkalar
+result: O'quvchi belgilar, chiziqlar va svetoforning birgalikda qo'llanishini, ular zid kelganda qaysi biri ustun ekanini tushuntiradi.
+warm: «Chiziq uzlukli, lekin «Quvib o'tish taqiqlangan» belgisi bor. Quvib o'tish mumkinmi?» savoli bilan munozara. || Fikr bildiradi.
+main: Belgilar va chiziqlarning birgalikda qo'llanishi, ogohlantiruvchi/taqiqlovchi/buyuruvchi belgilar chiziqlar bilan, ustuvorlik tartibi (tartibga soluvchi > svetofor > vaqtinchalik belgi > doimiy belgi > chiziq) ni tushuntiradi.
+fix: «Kim ustun?» o'yini: 8 ta zid vaziyatda qaysi vosita ustun ekanini aniqlash; 3D missiyada belgi va chiziq birga. || Javob beradi, asoslaydi.
+home: Ustuvorlik zinapoyasini chizing va har pog'onaga misol yozing.
+method: «Kim ustun?» || Tartibga solish vositalari ierarxiyasini tushunish || 15 daqiqa || 8 ta zid vaziyat kartochkasi beriladi ;; Guruh qaysi vosita talabiga amal qilish kerakligini aniqlaydi ;; Javob ustuvorlik zinapoyasi bilan tekshiriladi || O'quvchi zid holatda to'g'ri vositani tanlaydi
+task: Ustuvorlik zinapoyasini misollar bilan tuzing.
+task: 3D missiya «Belgi va chiziq birga»ni bajaring.
+
+@slides
+Yo'l chiziqlari va yo'l belgilarining birgalikda qo'llanilishi :: 19-mavzu · Nazariy mashg'ulot :: :: O'n to'qqizinchi mavzuda yo'l chiziqlari va yo'l belgilarining birgalikda qo'llanilishini o'rganamiz.
+Dars rejasi :: Birgalikda qo'llash ;; Ogohlantiruvchi belgi + chiziq ;; Taqiqlovchi belgi + chiziq ;; Svetofor + belgi + chiziq ;; Kim ustun? :: :: Belgi va chiziqlarning birgalikdagi ishlashini va ular zid kelganda qaysi biri ustun ekanini ko'rib chiqamiz.
+Birgalikda ishlaydi :: Belgi — nima qilish ;; Chiziq — qayerda qilish ;; Svetofor — qachon qilish :: :: Belgi nima qilishni, chiziq qayerda qilishni, svetofor esa qachon qilishni aytadi. Ular bir-birini to'ldiradi.
+Belgi + chiziq misollari :: «Piyodalar o'tish joyi» + zebra ;; «Quvib o'tish taqiqlangan» + uzluksiz ;; «STOP» + to'xtash chizig'i :: crosswalk_top.svg :: Piyodalar o'tish joyi belgisi zebra chizig'i bilan, STOP belgisi to'xtash chizig'i bilan birga qo'llanadi.
+Zid kelsa — kim ustun? :: Tartibga soluvchi ;; Svetofor ;; Vaqtinchalik belgi ;; Doimiy belgi ;; Chiziq :: prio19.svg :: Agar talablar zid kelsa: tartibga soluvchi svetofordan, svetofor belgilardan, vaqtinchalik belgi doimiy belgidan, belgi esa chiziqdan ustun turadi.
+Vaqtinchalik belgi :: Sariq fon yoki ko'chma tayanch ;; Yo'l ishlari :: img/image10.webp :: Yo'l ta'mirlash joylarida o'rnatilgan vaqtinchalik belgilar doimiy belgi va chiziqlardan ustun turadi.
+Xato tanlov — oqibat :: Uzlukli chiziqqa ishonib belgini ko'rmaslik ;; Quvib o'tishda to'qnashuv :: shot-truck.webp :: Uzlukli chiziqqa ishonib, «Quvib o'tish taqiqlangan» belgisini ko'rmaslik qarama-qarshi to'qnashuvga olib kelishi mumkin.
+Mustahkamlash :: «Kim ustun?» ;; 3D missiya :: :: Endi zid vaziyatlarda qaysi vosita ustun ekanini aniqlaymiz.
+
+@figs
+grid prio19.svg :: Tartibga solish vositalarining ustuvorligi :: 1 | Tartibga soluvchi | Barcha vositalardan ustun ;; 2 | Svetofor | Imtiyoz belgilaridan ustun ;; 3 | Vaqtinchalik belgi | Doimiy belgidan ustun ;; 4 | Doimiy belgi | Chiziqdan ustun ;; 5 | Yo'l chizig'i | Qolgan hollarda amal qiladi
+scene crosswalk_top.svg :: «Piyodalar o'tish joyi» belgisi va zebra chizig'i :: crosswalk_top
+scene intersection_main.svg :: Imtiyoz belgilari va chorraha :: intersection_main
+img/image10.webp :: Vaqtinchalik belgilar: yo'l ishlari
+shot-truck.webp :: Quvib o'tish: belgi va chiziqqa e'tibor (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: «Kim ustun?» vaziyatlari
+goal: Belgi, chiziq va svetofor talablari zid kelgan vaziyatlarda to'g'ri qaror qabul qilish.
+tools: Vaziyat kartochkalari, RTR, ish varag'i
+safety: Kompyuter bilan ishlash qoidalariga rioya qiling.
+Zinapoyani chizish :: Ish varag'i :: Ustuvorlik zinapoyasini xotiradan chizing. :: 5 pog'ona
+Vaziyatlarni tahlil qilish :: 8 ta kartochka :: Har vaziyatda zid talablarni yozing. :: Zidliklar aniqlandi
+Qaror :: Ish varag'i :: Qaysi talabga amal qilinishini zinapoya bo'yicha aniqlang. :: 8 ta qaror
+3D missiya :: RTR :: «Belgi va chiziq birga» missiyasini bajaring. :: Xatosiz
+Taqdimot :: Ish varag'i :: Eng qiyin vaziyatni guruhga tushuntiring. :: Baholandi
+check: Zinapoya to'g'ri ;; Zidliklar topildi ;; Qarorlar to'g'ri ;; 3D missiya bajarildi ;; Taqdimot qilindi
+
+@gloss
+Ustuvorlik tartibi :: Hierarchy of traffic controls :: Tartibga solish vositalari talablari zid kelganda qaysi biri ustunligini belgilovchi tartib.
+Vaqtinchalik belgi :: Temporary sign :: Yo'l ishlari va boshqa vaqtinchalik holatlarda o'rnatiladigan belgi.
+Doimiy belgi :: Permanent sign :: Yo'lda doimiy o'rnatilgan belgi.
+Tartibga solish vositalari :: Traffic control devices :: Belgilar, chiziqlar, svetoforlar va tartibga soluvchi ishoralari.
+Yo'l ishlari :: Roadworks :: Yo'lni ta'mirlash yoki qurish ishlari olib borilayotgan joy.

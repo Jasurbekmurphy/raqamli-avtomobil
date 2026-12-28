@@ -1,0 +1,79 @@
+@meta
+form: Amaliy mashg'ulot: hujjat namunalari bilan ishlash, vaziyatli topshiriqlar, 3D missiya
+methods: Hujjatlarni guruhlash, vaziyatli tahlil, rolli o'yin «YPX posti», o'zaro baholash
+tools: Hujjat namunalari, RTR (3D missiya «Hujjatlarni farqlash»), ish varag'i, natijalar jadvali
+result: O'quvchi vaziyatga qarab qaysi hujjat yetishmayotganini aniqlaydi, hujjatlar muddati va mosligini tekshiradi, YPX tekshiruvida to'g'ri harakat qiladi.
+warm: Hujjat kartochkalarini ko'rsatib «Bu kimning hujjati?» tezkor savollarini beradi. || Tezkor javob beradi.
+main: Joriy yo'riqnoma: guruhlar 5 ta vaziyat bo'yicha hujjatlarni tekshiradi, natijalar jadvalini to'ldiradi; «YPX posti» rolli o'yinini tashkil etadi; 3D missiyada hujjat tanlash bajariladi.
+fix: Guruhlar natijalarini taqdim etadi, rolli o'yindagi xatolar tahlil qilinadi. || Natijani himoya qiladi, xatolarni tahlil qiladi.
+home: «Yo'lga chiqishdan oldin hujjatlar» eslatma kartochkasini tayyorlang.
+method: Rolli o'yin «YPX posti» || Tekshiruvda madaniyatli va qonuniy harakat qilish || 15 daqiqa || Juftlikda biri inspektor, biri haydovchi bo'ladi ;; Inspektor sababini aytib, hujjatlarni so'raydi ;; Haydovchi hujjatlarni ko'rsatadi, kamchilik bo'lsa oqibatini muhokama qiladi ;; Rollar almashtiriladi || O'quvchi tekshiruvda o'z huquq va majburiyatlarini biladi
+task: 5 ta vaziyat bo'yicha «Hujjat — holati — xulosa» jadvalini to'ldiring.
+task: 3D missiya «Hujjatlarni farqlash»ni xatosiz yakunlang.
+
+@slides
+Haydovchi hujjatlari va transport vositasiga oid hujjatlarni vaziyatlar bo'yicha farqlash :: 8-mavzu · Amaliy mashg'ulot :: :: Sakkizinchi mashg'ulot amaliy: haydovchi va transport vositasi hujjatlarini vaziyatlar bo'yicha farqlaymiz.
+Ish tartibi :: Hujjatlarni guruhlash ;; Vaziyatlarni tahlil qilish ;; Jadvalni to'ldirish ;; «YPX posti» rolli o'yini :: :: Avval hujjatlarni guruhlaymiz, so'ng vaziyatlarni tahlil qilib jadval to'ldiramiz va rolli o'yin o'ynaymiz.
+1-vaziyat :: Polis muddati kecha tugagan ;; Haydovchi bilmaydi ;; Xulosa: yo'lga chiqmaslik :: img/image14.webp :: Sug'urta polisi muddati tugagan bo'lsa, transport vositasidan foydalanish mumkin emas. Avval polisni yangilash kerak.
+2-vaziyat :: B toifali guvohnoma ;; Mikroavtobus 12 o'rindiq ;; Xulosa: D toifa kerak :: cat8.svg :: Sakkizdan ortiq yo'lovchi o'rindig'i bo'lgan avtobusni boshqarish uchun D toifasi kerak. B toifasi yetarli emas.
+3-vaziyat :: Do'stining avtomobili ;; Polisda haydovchi yo'q ;; Xulosa: polisga kiritish :: :: Agar sug'urta polisi cheklangan bo'lsa va haydovchi unga kiritilmagan bo'lsa, polisga o'zgartirish kiritmasdan boshqarish mumkin emas.
+4-vaziyat :: Raqam belgisi ifloslangan ;; Xulosa: tozalab, keyin harakatlanish :: img/image21.webp :: Davlat raqam belgisi o'qilmaydigan bo'lsa, bu ham qoidabuzarlik. Yo'lga chiqishdan oldin uni tozalang.
+YPX postida :: Inspektor sababini aytadi ;; Haydovchi hujjatlarni ko'rsatadi ;; Muloqot — xotirjam va hurmat bilan :: shot-police.webp :: YPX postida inspektor to'xtatish sababini aytadi, haydovchi hujjatlarni ko'rsatadi. Muloqot xotirjam va o'zaro hurmat asosida bo'lishi kerak.
+Natijalar jadvali :: Hujjat ;; Holati ;; Muddati ;; Xulosa :: :: Har bir vaziyat uchun natijalar jadvaliga hujjat nomi, holati, muddati va xulosani yozing.
+Baholash :: To'g'ri farqlash ;; Asosli xulosa ;; Rolli o'yindagi madaniyat :: :: Baholashda hujjatlarni to'g'ri farqlash, xulosaning asoslanganligi va rolli o'yindagi muloqot madaniyati hisobga olinadi.
+
+@figs
+img/image12.webp :: Haydovchilik guvohnomasi (namuna)
+img/image13.webp :: Qayd guvohnomasi (xorijiy namuna)
+img/image14.webp :: Sug'urta polisi rekvizitlari (namuna)
+img/image15.webp :: Texnik ko'rik jarayoni
+grid cat8.svg :: Vaziyat va kerakli toifa :: B | Yengil avtomobil | 8 o'rindiqgacha, 3,5 t gacha ;; C | Yuk avtomobili | 3,5 t dan ortiq ;; D | Avtobus | 8 dan ortiq yo'lovchi o'rindig'i ;; BE | Tirkamali yengil | Og'ir tirkama bilan
+shot-police.webp :: YPX postida hujjat tekshiruvi (3D sahna)
+
+@xarita
+title: Amaliy ish: vaziyatlar bo'yicha hujjatlarni tekshirish
+goal: Har bir vaziyatda hujjatlar yetarli va amalda ekanini aniqlash, natijani jadvalga qayd etish.
+tools: Hujjat namunalari, vaziyat kartochkalari, natijalar jadvali, RTR
+safety: Haqiqiy shaxsiy hujjatlardan foydalanmang, faqat o'quv namunalarini ishlating.
+Vaziyatni o'qish :: Kartochka :: Vaziyatni o'qib, qaysi hujjatlar tekshirilishi kerakligini yozing. :: Ro'yxat tuzildi
+Hujjatlarni ko'rib chiqish :: Namunalar :: Har bir hujjatning turi, egasi va muddatini aniqlang. :: Ma'lumotlar yozildi
+Moslikni tekshirish :: Ish varag'i :: Toifa, polis va qayd ma'lumotlari vaziyatga mosmi — tekshiring. :: Nomuvofiqlik topildi
+Jadvalni to'ldirish :: Natijalar jadvali :: «Hujjat — holati — muddati — xulosa» ustunlarini to'ldiring. :: Jadval tayyor
+Rolli o'yin :: Juftlik :: «YPX posti» rolli o'yinini bajaring, rollarni almashtiring. :: Ikkala rol bajarildi
+Taqdimot :: Jadval :: Natijani guruhga taqdim eting. :: Baholandi
+check: Kerakli hujjatlar aniqlandi ;; Muddatlar tekshirildi ;; Toifa mosligi baholandi ;; Jadval to'liq ;; Rolli o'yin bajarildi ;; Natija taqdim etildi
+
+@quiz
+? Sug'urta polisi muddati tugagan. Haydovchi nima qilishi kerak?
+- Yo'lga chiqib, keyin yangilash
++ Polisni yangilamaguncha transport vositasidan foydalanmaslik
+- Faqat shahar ichida yurish
+- Hech narsa qilmaslik
+? 12 o'rindiqli mikroavtobusni boshqarish uchun qaysi toifa kerak?
+- B
+- C
++ D
+- A
+? Davlat raqam belgisi loy bilan bekilib qolgan. To'g'ri harakat?
++ To'xtab tozalash, so'ng harakatlanish
+- E'tibor bermaslik
+- Faqat kechqurun tozalash
+- Raqamni olib qo'yish
+? YPX inspektori to'xtatganda haydovchi birinchi navbatda nima qiladi?
+- Avtomobildan chiqib ketadi
++ Xavfsiz to'xtaydi va inspektor talabi bo'yicha hujjatlarni ko'rsatadi
+- Hujjat ko'rsatishdan bosh tortadi
+- Harakatni davom ettiradi
+? 3,5 tonnadan og'ir yuk avtomobili uchun qaysi toifa kerak?
+- B
++ C
+- D
+- A
+
+@gloss
+Hujjatlar tekshiruvi :: Document check :: Vakolatli shaxs tomonidan haydovchi va transport hujjatlarini ko'rib chiqish.
+Amal qilish muddati :: Validity period :: Hujjat kuchga ega bo'lgan vaqt oralig'i.
+Cheklangan polis :: Restricted policy :: Faqat ro'yxatga kiritilgan haydovchilarga amal qiladigan sug'urta polisi.
+Cheklanmagan polis :: Unrestricted policy :: Har qanday qonuniy haydovchiga amal qiladigan sug'urta polisi.
+Texnik ko'rik :: Technical inspection :: Transport vositasining texnik holati talablarga mosligini davriy tekshirish.
+YPX inspektori :: Traffic police officer :: Yo'l harakati xavfsizligini nazorat qiluvchi vakolatli xodim.

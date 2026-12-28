@@ -1,0 +1,50 @@
+@meta
+form: Muammoli ma'ruza, 3D missiya bilan namoyish, keys-stadi
+methods: «Ishoralar zanjiri», «Sariq dilemma» keysi, 3D missiya «Ishoralar zanjiri»
+tools: Taqdimot, RTR (sxemalar, 3D missiya), svetofor rasmlari, ish varag'i
+result: O'quvchi har bir svetofor ishorasining talabini, miltillovchi va yo'nalish ko'rsatuvchi ishoralarni izohlaydi, sariq ishorada to'g'ri qaror qabul qiladi.
+warm: «Sariq yondi. Tezlikni oshirasizmi yoki to'xtaysizmi?» savoli bilan munozara. || Fikrini asoslaydi.
+main: Qizil, sariq, yashil, miltillovchi va yo'nalish ko'rsatuvchi ishoralar talablarini, ishoralarning haydovchi qaroriga ta'sirini va buzish oqibatlarini tushuntiradi; 3D missiyada sariq dilemmani ko'rsatadi.
+fix: «Sariq dilemma» keysi: tezlik va masofa berilgan, guruh to'xtash mumkinmi — hisoblaydi; 3D missiyada ishoralar zanjiri. || Hisoblaydi, qaror qabul qiladi.
+home: Tezlik 40, 60 va 80 km/soat bo'lganda to'xtash masofasini (reaksiya + tormoz) jadvaldan yozing va sariq ishorada qaror qoidasini tuzing.
+method: «Sariq dilemma» || Sariq ishorada xavfsiz qaror qabul qilish || 15 daqiqa || Guruhga tezlik va to'xtash chizig'igacha masofa beriladi ;; To'xtash masofasi grafikdan topiladi ;; Agar masofa yetarli bo'lsa — to'xtash, yetarli bo'lmasa — ehtiyotkorlik bilan o'tish ;; Qaror 3D missiyada tekshiriladi || O'quvchi sariqda tezlashmaslikni va to'g'ri qarorni asoslaydi
+task: Har bir ishora uchun haydovchi va piyoda harakatini yozing.
+task: «Sariq dilemma» uchun 3 ta hisob-kitob bajaring.
+
+@slides
+Svetofor ishoralari va ularning haydovchi harakatiga ta'siri :: 22-mavzu · Nazariy mashg'ulot :: :: Yigirma ikkinchi mavzuda svetofor ishoralari va ularning haydovchi harakatiga ta'sirini o'rganamiz.
+Dars rejasi :: Qizil ;; Sariq ;; Yashil ;; Miltillovchi ishoralar ;; Yo'nalish ko'rsatuvchi ishoralar :: :: Har bir ishorani, miltillovchi va yo'nalish ko'rsatuvchi ishoralarni hamda ularning haydovchi qaroriga ta'sirini ko'rib chiqamiz.
+Qizil :: Harakat taqiqlanadi ;; To'xtash chizig'i oldida to'xtash ;; Chiziq bo'lmasa — svetofor oldida :: light_phases.svg :: Qizil ishora harakatni taqiqlaydi. To'xtash chizig'i oldida, u bo'lmasa svetofor oldida to'xtang.
+Sariq :: Harakat taqiqlanadi ;; Xavfsiz to'xtash imkoni bo'lmasa — davom ettirish ;; Sariqda tezlashish — xato :: stopping_dist.svg :: Sariq ishora ham harakatni taqiqlaydi. Faqat keskin tormozlamasdan to'xtash imkoni bo'lmasagina harakatni davom ettirish mumkin. Sariqda tezlikni oshirish — xato.
+Yashil va yashil miltillash :: Harakat ruxsat etiladi ;; Chorrahadagi piyodalarga yo'l bering ;; Miltillasa — tez orada sariq :: :: Yashil ishora harakatga ruxsat beradi, lekin chorrahada qolgan piyodalar va transportni o'tkazib yuborish kerak. Yashil miltillasa, vaqt tugayotganini bildiradi.
+Miltillovchi sariq :: Tartibga solinmagan chorraha ;; Belgilarga amal qilish ;; Ehtiyotkorlik :: :: Miltillovchi sariq ishora chorraha tartibga solinmaganini bildiradi. Bunday chorrahada belgilar va ustuvorlik qoidalariga amal qilinadi.
+Strelkali ishoralar :: Qo'shimcha seksiya — faqat ko'rsatilgan yo'nalish ;; Boshqa yo'nalishlarga yo'l bering ;; Strelka o'chsa — to'xta :: light_types.svg :: Qo'shimcha seksiyadagi yashil strelka faqat ko'rsatilgan yo'nalishga ruxsat beradi. Bunda boshqa yo'nalishlardan kelayotganlarga yo'l bering.
+Qizilda o'tish — oqibat :: 2 BHM jarima ;; Yon tomondan urilish ;; Eng og'ir YTH turlaridan :: shot-crash.webp :: 3D missiyada qizil chiroqda o'tsangiz, kesishuvchi yo'nalishdagi avtomobil yon tomondan uriladi. Yon zarbalar eng og'ir jarohatlarga sabab bo'ladi.
+Mustahkamlash :: «Sariq dilemma» ;; 3D missiya «Ishoralar zanjiri» :: :: Endi sariq dilemmani hisoblaymiz va 3D missiyada ishoralar zanjirini bajaramiz.
+
+@figs
+scene light_phases.svg :: Transport svetofori ishoralari :: light_phases
+scene stopping_dist.svg :: To'xtash masofasi: reaksiya va tormoz yo'li :: stopping_dist
+scene light_types.svg :: Qo'shimcha seksiyali svetofor :: light_types
+shot-light.webp :: Svetofor oldida to'xtash (3D sahna)
+shot-crash.webp :: Qizil chiroqda o'tish oqibati (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: «Sariq dilemma» hisob-kitobi
+goal: Tezlik va masofaga qarab sariq ishorada to'xtash yoki davom etish qarorini asoslash.
+tools: To'xtash masofasi grafigi, RTR (3D missiya), kalkulyator, ish varag'i
+safety: Hisob-kitoblar o'quv maqsadida; real yo'lda sariqda tezlashmang.
+Ma'lumotlarni yozish :: Kartochka :: Tezlik va to'xtash chizig'igacha masofani yozing. :: Ma'lumot bor
+To'xtash masofasi :: Grafik :: Grafikdan reaksiya va tormoz yo'lini toping, qo'shing. :: Masofa topildi
+Solishtirish :: Ish varag'i :: To'xtash masofasini chiziqqacha masofa bilan solishtiring. :: Xulosa
+Qaror :: Ish varag'i :: To'xtash yoki ehtiyotkorlik bilan davom etishni tanlang. :: Qaror asoslandi
+3D tekshiruv :: RTR :: Missiyada qaroringizni sinab ko'ring. :: Natija qayd etildi
+check: Ma'lumotlar to'g'ri ;; Masofa hisoblandi ;; Solishtirildi ;; Qaror asoslandi ;; 3D missiyada tekshirildi
+
+@gloss
+Qizil ishora :: Red signal :: Harakatni taqiqlovchi svetofor ishorasi.
+Sariq ishora :: Amber (yellow) signal :: Harakatni taqiqlovchi va ishoralar almashinishini bildiruvchi ishora.
+Yashil ishora :: Green signal :: Harakatga ruxsat beruvchi ishora.
+Miltillovchi sariq :: Flashing amber :: Chorraha tartibga solinmaganini bildiruvchi ishora.
+To'xtash masofasi :: Stopping distance :: Reaksiya yo'li va tormoz yo'lining yig'indisi.
+Reaksiya yo'li :: Reaction distance :: Xavfni ko'rib tormozni bosguncha o'tilgan masofa.

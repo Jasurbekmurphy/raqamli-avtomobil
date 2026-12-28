@@ -1,0 +1,76 @@
+@meta
+form: Axborotli ma'ruza, hujjatlar bilan ishlash, guruhda ishlash
+methods: «Hujjat pasporti», klaster, lex.uz bilan ishlash, «Qaysi hujjat javob beradi?» o'yini
+tools: Taqdimot, RTR, lex.uz, hujjat kartochkalari, ish varag'i
+result: O'quvchi yo'l harakatiga oid normativ hujjatlar turlarini va vazifalarini farqlaydi, amaldagi tahririni tekshirish tartibini tushuntiradi.
+warm: «Yo'l belgisining shakli va rangi qayerda belgilangan? Avtomobilning texnik ko'rigi-chi?» savollari bilan suhbat o'tkazadi. || Taxminlarini aytadi.
+main: Normativ-huquqiy hujjat tushunchasi, hujjat turlari (qonun, qaror, qoida, standart, texnik reglament, yo'riqnoma), ularning vazifalari va o'zaro bog'liqligi, amaldagi tahririni tekshirishni tushuntiradi.
+fix: «Qaysi hujjat javob beradi?» o'yini: guruhlar 8 ta savolga mos hujjat turini tanlaydi. || Guruhda javob topadi, asoslaydi.
+home: Bitta normativ hujjat uchun «Hujjat pasporti» tuzing: nomi, raqami, sanasi, kim qabul qilgan, vazifasi, oxirgi tahriri.
+method: «Hujjat pasporti» || Hujjat rekvizitlarini o'qishni o'rganish || 15 daqiqa || Guruhga lex.uz dan bitta hujjat beriladi ;; Pasport jadvali to'ldiriladi: nomi, turi, raqami, sanasi, organ, vazifa ;; Oxirgi o'zgartirish sanasi topiladi || O'quvchi hujjat rekvizitlarini to'g'ri aniqlaydi
+task: Yo'l harakatiga oid hujjat turlarini klaster ko'rinishida tasvirlang.
+task: «Hujjat pasporti» jadvalini YHQ uchun to'ldiring.
+
+@slides
+Yo'l harakati sohasiga oid normativ hujjatlar va ularning vazifalari :: 6-mavzu · Nazariy mashg'ulot :: :: Oltinchi mavzuda yo'l harakati sohasiga oid normativ hujjatlar va ularning vazifalarini o'rganamiz.
+Dars rejasi :: Normativ hujjat tushunchasi ;; Hujjat turlari ;; Vazifalari ;; Amaldagi tahririni tekshirish ;; Kasbiy ahamiyati :: :: Normativ hujjat nima ekanini, uning turlari va vazifalarini, amaldagi tahririni qanday tekshirishni va kasbimizdagi ahamiyatini ko'rib chiqamiz.
+Normativ hujjat :: Umumiy majburiy qoida ;; Vakolatli organ qabul qiladi ;; Rekvizitlari: nomi, raqami, sanasi :: :: Normativ-huquqiy hujjat — vakolatli organ qabul qilgan, hamma uchun majburiy qoidalarni belgilovchi hujjat. Uning nomi, raqami va sanasi bo'ladi.
+Hujjat turlari :: Qonun ;; Hukumat qarori ;; Qoidalar (YHQ) ;; Standart va texnik reglament ;; Yo'riqnoma :: types6.svg :: Yo'l harakati sohasida qonunlar, hukumat qarorlari, yo'l harakati qoidalari, standartlar, texnik reglamentlar va idoraviy yo'riqnomalar amal qiladi.
+Qaysi hujjat nimaga javob beradi? :: Harakat tartibi — YHQ ;; Jarima — MJtK ;; Belgi o'lchami — standart ;; Texnik ko'rik — hukumat qarori :: :: Harakat tartibi yo'l harakati qoidalarida, jarimalar kodeksda, belgilar va chiziqlarning o'lchamlari standartlarda, texnik ko'rik tartibi hukumat qarorlarida belgilanadi.
+Amaldagi tahrir :: Hujjatlar o'zgarib turadi ;; lex.uz da «tahrir sanasi» ;; Eski nusxa — xato qaror :: check6.svg :: Hujjatlar tez-tez o'zgaradi. Doimo lex.uz saytida amaldagi tahrirni tekshiring, eski nusxa xato qarorga olib kelishi mumkin.
+Servis ustasi uchun :: Texnik holat talablari ;; Nosozliklar ro'yxati ;; Qayd etish va hisobot :: img/image15.webp :: Avtoservis mutaxassisi uchun transport vositalarining texnik holatiga qo'yiladigan talablar va foydalanish taqiqlanadigan nosozliklar ro'yxati eng muhim hujjatlardir.
+Mustahkamlash :: «Qaysi hujjat javob beradi?» ;; «Hujjat pasporti» :: :: Endi o'yin orqali qaysi savolga qaysi hujjat javob berishini aniqlaymiz.
+
+@figs
+grid types6.svg :: Yo'l harakati sohasidagi normativ hujjatlar :: Q | Qonun | Asosiy tamoyillar, huquq va majburiyatlar ;; K | Kodeks | Javobgarlik turlari va jarimalar ;; H | Hukumat qarori | YHQ, texnik ko'rik, imtihon tartibi ;; S | Standart | Belgi, chiziq, svetofor talablari ;; T | Texnik reglament | Transport vositasi xavfsizligi ;; Y | Yo'riqnoma | Idoralar ish tartibi
+chain check6.svg :: Hujjatning amaldagi tahririni tekshirish :: Rasmiy manba | lex.uz ga kiring ;; Qidiruv | Nomi yoki raqami bo'yicha ;; Holat | «Amalda» belgisini tekshiring ;; Tahrir sanasi | Oxirgi o'zgartirishni ko'ring
+img/image10.webp :: Yo'l belgilarini o'rnatish — standart talablari asosida
+img/image15.webp :: Texnik ko'rik — normativ talablar ijrosi
+sign-speed.png :: Tezlik cheklovi belgisi — YHQ va standart bo'yicha
+
+@xarita
+title: Amaliy topshiriq: «Hujjat pasporti»ni to'ldirish
+goal: Normativ hujjat rekvizitlarini aniqlash va amaldagi tahririni tekshirish.
+tools: lex.uz, kompyuter yoki smartfon, ish varag'i
+safety: Faqat rasmiy manbalardan foydalaning.
+Hujjatni tanlash :: Kartochka :: O'qituvchi bergan hujjat nomini lex.uz da qidiring. :: Hujjat topildi
+Rekvizitlar :: Ish varag'i :: Nomi, turi, raqami, sanasi va qabul qilgan organni yozing. :: 5 rekvizit yozildi
+Vazifa :: Ish varag'i :: Hujjat yo'l harakatining qaysi masalasini tartibga solishini yozing. :: Vazifa aniqlandi
+Tahrir :: lex.uz :: Hujjatning amalda ekanini va oxirgi tahrir sanasini tekshiring. :: Tahrir sanasi yozildi
+Taqdimot :: Ish varag'i :: Pasportni guruhga taqdim eting. :: Taqdimot qilindi
+check: To'g'ri hujjat topildi ;; Rekvizitlar to'liq ;; Vazifa aniq yozildi ;; Amaldagi tahrir tekshirildi ;; Taqdimot qilindi
+
+@quiz
+? Yo'l belgilarining o'lchami va rangiga oid talablar odatda qaysi hujjatda bo'ladi?
+- Jinoyat kodeksida
++ Standartda
+- Sug'urta polisida
+- Haydovchilik guvohnomasida
+? Hujjatning amaldagi tahririni qayerdan tekshirish kerak?
+- Ijtimoiy tarmoqlardan
++ lex.uz rasmiy bazasidan
+- Eski darslikdan
+- Do'stlardan so'rab
+? Normativ hujjat rekvizitlariga nima kirmaydi?
+- Nomi
+- Raqami
+- Qabul qilingan sanasi
++ Muallifning telefon raqami
+? Texnik nosozlik bilan transport vositasidan foydalanish taqiqlanishi qaysi hujjatda nazarda tutilgan?
++ «Yo'l harakati to'g'risida»gi Qonun va YHQ
+- Mehnat kodeksi
+- Bojxona kodeksi
+- Ta'lim to'g'risidagi qonun
+? YHQ qaysi turdagi hujjat bilan tasdiqlangan?
+- Prezident farmoni
++ Vazirlar Mahkamasi qarori
+- Mahalla qarori
+- Idora buyrug'i
+
+@gloss
+Normativ-huquqiy hujjat :: Regulatory legal act :: Vakolatli organ qabul qilgan, umumiy majburiy qoidalarni belgilovchi hujjat.
+Standart :: Standard :: Mahsulot yoki jarayonga qo'yiladigan texnik talablarni belgilovchi hujjat.
+Texnik reglament :: Technical regulation :: Mahsulot xavfsizligiga majburiy talablarni belgilovchi hujjat.
+Rekvizit :: Document details :: Hujjatning nomi, raqami, sanasi kabi majburiy ma'lumotlari.
+Tahrir :: Revision, edition :: Hujjatga kiritilgan o'zgartishlardan keyingi amaldagi matni.
+Yo'riqnoma :: Instruction :: Muayyan ishni bajarish tartibini belgilovchi hujjat.

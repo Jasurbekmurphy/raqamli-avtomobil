@@ -1,0 +1,50 @@
+@meta
+form: Muammoli ma'ruza, sxemalar tahlili, 3D missiya
+methods: «Mumkin / mumkin emas» kartochkalari, sxema tahlili, 3D missiya «Qo'sh chiziq»
+tools: Taqdimot, RTR (sxemalar, 3D missiya), kartochkalar
+result: O'quvchi uzluksiz, uzlukli va qo'sh chiziqlar talablarini farqlaydi, chiziqni kesib o'tish mumkin bo'lgan va mumkin bo'lmagan holatlarni aniqlaydi.
+warm: Ikki chiziq rasmini ko'rsatib «Qaysi birini kesib o'tish mumkin?» deb so'raydi. || Javob beradi, asoslaydi.
+main: Uzluksiz, uzlukli, qo'sh uzluksiz va qo'sh aralash chiziqlar talablari, farqlari, kesib o'tishda haydovchi majburiyatlari va buzilish oqibatlarini tushuntiradi.
+fix: «Mumkin / mumkin emas»: 10 ta vaziyat kartochkasini ikki guruhga ajratish; 3D missiyada qo'sh chiziq yonidan o'tish. || Kartochkalarni ajratadi.
+home: Qo'sh aralash chiziqda qaysi tomondan kesib o'tish mumkinligini rasm bilan tushuntiring.
+method: «Mumkin / mumkin emas» || Chiziqni kesib o'tish qoidalarini mustahkamlash || 10 daqiqa || 10 ta vaziyat kartochkasi beriladi ;; Guruh kartochkalarni ikki ustunga ajratadi ;; Har javob chiziq turi bilan asoslanadi || O'quvchi har bir chiziq talabini to'g'ri qo'llaydi
+task: To'rt xil chiziq bo'yicha «kesish mumkin / mumkin emas» jadvalini tuzing.
+task: 3D missiya «Qo'sh chiziq»ni bajaring.
+
+@slides
+Uzluksiz, uzlukli va qo'sh chiziqlarning talablari :: 18-mavzu · Nazariy mashg'ulot :: :: O'n sakkizinchi mavzuda uzluksiz, uzlukli va qo'sh chiziqlarning talablarini o'rganamiz.
+Dars rejasi :: Uzluksiz chiziq ;; Uzlukli chiziq ;; Qo'sh chiziq ;; Farqlari ;; Oqibatlar :: :: Uzluksiz, uzlukli, qo'sh chiziqlarni, ularning farqlarini va rioya qilmaslik oqibatlarini ko'rib chiqamiz.
+Uzluksiz (1.1) :: Kesib o'tish taqiqlangan ;; Ustidan yurish ham mumkin emas ;; Chapga burilish va orqaga qaytish — yo'q :: line_solid.svg :: Uzluksiz chiziqni kesib o'tish, ustidan yurish, undan chapga burilish yoki orqaga qaytish taqiqlanadi.
+Uzlukli (1.5) :: Kesib o'tish mumkin ;; Qayta tizilish, quvib o'tish ;; Avval ishora va xavfsizlik :: line_dash.svg :: Uzlukli chiziqni kesib o'tish mumkin, lekin avval burilish ko'rsatkichini yoqib, xavfsizlikka ishonch hosil qilish kerak.
+Qo'sh uzluksiz (1.3) :: Qat'iyan kesib o'tmang ;; Ko'p bo'lakli yo'lda :: line_double.svg :: Qo'sh uzluksiz chiziq qarama-qarshi oqimlarni ajratadi. Uni kesib o'tish qat'iyan taqiqlanadi.
+Qo'sh aralash (1.11) :: Uzlukli tomondan — mumkin ;; Uzluksiz tomondan — mumkin emas ;; Faqat manevrni yakunlash uchun :: line_mixed.svg :: Aralash qo'sh chiziqni faqat uzlukli chiziq tomonidan kesib o'tish mumkin. Uzluksiz tomondan kesib o'tish taqiqlanadi.
+Farqlari :: Uzluksiz — devor ;; Uzlukli — eshik ;; Aralash — bir tomonlama eshik :: cmp18.svg :: Eslab qolish oson: uzluksiz chiziq — devor, uzlukli chiziq — eshik, aralash chiziq — bir tomonga ochiladigan eshik.
+Oqibat :: Qarama-qarshi bo'lak — 10 BHM ;; Peshonama-peshona to'qnashuv ;; Huquqdan mahrum qilish xavfi :: shot-solid.webp :: Uzluksiz chiziqni kesib, qarama-qarshi bo'lakka chiqish og'ir jarima va peshonama-peshona to'qnashuv xavfini keltiradi.
+Mustahkamlash :: «Mumkin / mumkin emas» ;; 3D missiya «Qo'sh chiziq» :: :: Endi kartochkalarni ajratamiz va 3D missiyani bajaramiz.
+
+@figs
+scene line_solid.svg :: Uzluksiz chiziq (1.1) :: line_solid
+scene line_dash.svg :: Uzlukli chiziq (1.5) :: line_dash
+scene line_double.svg :: Qo'sh uzluksiz chiziq (1.3) :: line_double
+scene line_mixed.svg :: Qo'sh aralash chiziq (1.11) :: line_mixed
+compare cmp18.svg :: Chiziqni kesib o'tish :: Mumkin | Mumkin emas :: Uzlukli chiziq (xavfsiz bo'lsa) ;; Aralash chiziqning uzlukli tomonidan ;; Ishora berib, oynalarni tekshirib :: Uzluksiz chiziq ;; Qo'sh uzluksiz chiziq ;; Aralash chiziqning uzluksiz tomonidan
+shot-solid.webp :: Uzluksiz chiziq yonida qarama-qarshi oqim (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: chiziqlar bo'yicha qaror qabul qilish
+goal: Turli chiziqlar yonida qayta tizilish, quvib o'tish va burilish mumkinligini aniqlash.
+tools: Vaziyat kartochkalari, RTR sxemalari va 3D missiya, ish varag'i
+safety: Kompyuter bilan ishlash qoidalariga rioya qiling.
+Kartochkalarni ajratish :: 10 ta kartochka :: Har vaziyatni «mumkin» yoki «mumkin emas» ustuniga joylang. :: Ajratildi
+Asoslash :: Ish varag'i :: Har javobga chiziq turini yozing. :: Asoslar yozildi
+Aralash chiziq :: Sxema :: Qaysi tomondan kesish mumkinligini sxemada ko'rsating. :: Strelka bilan ko'rsatildi
+3D missiya :: RTR :: «Qo'sh chiziq» missiyasida qarama-qarshi bo'lakka chiqmang. :: Missiya xatosiz
+Xulosa :: Ish varag'i :: «Devor — eshik» qoidasini o'z so'zingiz bilan yozing. :: Xulosa yozildi
+check: Kartochkalar to'g'ri ajratildi ;; Javoblar asoslandi ;; Aralash chiziq tushunildi ;; 3D missiya bajarildi ;; Xulosa yozildi
+
+@gloss
+Qo'sh uzluksiz chiziq :: Double solid line :: Ikki parallel uzluksiz chiziq; kesib o'tish qat'iyan taqiqlanadi.
+Qo'sh aralash chiziq :: Solid-broken double line :: Biri uzluksiz, biri uzlukli chiziq; faqat uzlukli tomondan kesish mumkin.
+Qarama-qarshi bo'lak :: Oncoming lane :: Qarshi yo'nalishdagi transport harakatlanadigan bo'lak.
+Manevr :: Manoeuvre :: Harakat yo'nalishi yoki bo'lakni o'zgartirish harakati.
+Peshonama-peshona to'qnashuv :: Head-on collision :: Qarama-qarshi harakatlanayotgan transport vositalarining old qismlari bilan urilishi.

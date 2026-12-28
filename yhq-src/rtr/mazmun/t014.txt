@@ -1,0 +1,65 @@
+@meta
+form: Ko'rgazmali ma'ruza, 3D missiya bilan namoyish, juftlikda ishlash
+methods: «Belgi — talab — oqibat» jadvali, «Tezkor belgi» o'yini, 3D missiya «Sirpanchiq yo'l va «Yo'l bering»»
+tools: Taqdimot, RTR (belgilar galereyasi, 3D missiya), belgi kartochkalari
+result: O'quvchi ogohlantiruvchi, imtiyozli va taqiqlovchi belgilarni taniydi, har birining talabi va buzilish oqibatini izohlaydi.
+warm: «Tezkor belgi»: belgini 2 soniya ko'rsatib, nomini so'raydi. || Tezkor javob beradi.
+main: Ogohlantiruvchi belgilar (o'rnatish masofasi), imtiyoz belgilari (asosiy yo'l, yo'l bering, STOP) va taqiqlovchi belgilar (tezlik, quvib o'tish, to'xtash, kirish) talablarini 3D sahnalar bilan tushuntiradi.
+fix: Juftliklar «Belgi — talab — oqibat» jadvalini to'ldiradi; 3D missiyada sirpanchiq yo'l va «Yo'l bering» bajariladi. || Jadval to'ldiradi, missiyani bajaradi.
+home: 5 ta taqiqlovchi belgi uchun amal qilish zonasi qayerda tugashini yozing.
+method: «Belgi — talab — oqibat» || Belgini talab va xavf bilan bog'lash || 15 daqiqa || Juftlikka 9 ta belgi beriladi (3 tadan har guruhdan) ;; Har belgi uchun haydovchi talabi yoziladi ;; Talab bajarilmasa nima bo'lishi yoziladi || O'quvchi belgining talabini oqibat bilan asoslaydi
+task: Ogohlantiruvchi, imtiyozli va taqiqlovchi belgilardan 4 tadan tanlab, «Belgi — talab — oqibat» jadvalini to'ldiring.
+task: 3D missiyani yakunlab, «Yo'l bering» belgisi oldidagi harakatingizni tasvirlang.
+
+@slides
+Ogohlantiruvchi, imtiyozli va taqiqlovchi yo'l belgilari :: 14-mavzu · Nazariy mashg'ulot :: :: O'n to'rtinchi mavzuda ogohlantiruvchi, imtiyozli va taqiqlovchi yo'l belgilarini batafsil o'rganamiz.
+Dars rejasi :: Ogohlantiruvchi belgilar ;; Imtiyoz belgilari ;; Taqiqlovchi belgilar ;; Amal qilish zonasi ;; Servis ustasi uchun :: :: Uch guruh belgilarini, taqiqlovchi belgilarning amal qilish zonasini va servis ustasi uchun ahamiyatini ko'rib chiqamiz.
+Ogohlantiruvchi belgilar :: Sirpanchiq yo'l ;; Bolalar ;; Piyodalar o'tish joyi ;; Temir yo'l kesishmasi :: warn14.svg :: Ogohlantiruvchi belgi ko'rinsa, tezlikni pasaytiring va diqqatni oshiring. Xavf sizni belgi ortida kutmoqda.
+Imtiyoz belgilari :: Asosiy yo'l ;; Yo'l bering ;; STOP — to'xtash chizig'ida to'liq to'xtash :: prio14.svg :: «Yo'l bering» belgisida asosiy yo'ldagilarni o'tkazib yuborasiz. STOP belgisida esa yo'l bo'sh bo'lsa ham to'liq to'xtaysiz.
+Taqiqlovchi belgilar :: Kirish taqiqlangan ;; Tezlik cheklovi ;; Quvib o'tish taqiqlangan ;; To'xtash taqiqlangan :: proh14.svg :: Taqiqlovchi belgilar muayyan harakatni man etadi: kirish, quvib o'tish, to'xtash yoki ma'lum tezlikdan oshish.
+Amal qilish zonasi :: O'rnatilgan joydan to yaqin chorrahagacha ;; Yoki «tugashi» belgisigacha ;; Aholi punkti oxirigacha :: sign-speedEnd.png :: Taqiqlovchi belgining amal qilish zonasi odatda eng yaqin chorrahagacha yoki «cheklov tugashi» belgisigacha davom etadi.
+Sirpanchiq yo'l :: Tezlik pastroq ;; Keskin tormoz yo'q ;; Masofa ikki barobar :: img/image17.webp :: «Sirpanchiq yo'l» belgisidan keyin keskin tormoz yoki rul burish avtomobilni boshqaruvsiz qoldiradi.
+Xato — oqibat :: «Yo'l bering»da o'tib ketish — yon tomondan urilish ;; Tezlik cheklovini buzish — kamera, jarima :: shot-yield.webp :: 3D missiyada «Yo'l bering» belgisida to'xtamasangiz, asosiy yo'ldagi avtomobil sizga uriladi.
+Mustahkamlash :: «Belgi — talab — oqibat» ;; 3D missiya :: :: Endi jadvalni to'ldirib, 3D missiyada sirpanchiq yo'l va «Yo'l bering» vaziyatlarini bajaramiz.
+
+@figs
+grid warn14.svg :: Ogohlantiruvchi belgilar va haydovchi harakati :: ⚠ | Sirpanchiq yo'l | Tezlikni pasaytiring, silliq boshqaring ;; ⚠ | Bolalar | Maktab hududi — tormozga tayyor turing ;; ⚠ | Piyodalar o'tish joyi | Piyodani o'tkazishga tayyorlaning ;; ⚠ | Temir yo'l | Shlagbaum va chiroqlarni kuzating
+grid prio14.svg :: Imtiyoz belgilari :: ◆ | Asosiy yo'l | Siz ustuvorsiz, lekin ehtiyotkor bo'ling ;; ▽ | Yo'l bering | Asosiy yo'ldagilarni o'tkazing ;; ⬣ | STOP | To'xtash chizig'ida to'liq to'xtang
+grid proh14.svg :: Taqiqlovchi belgilar :: ⛔ | Kirish taqiqlangan | Bu yo'nalishga kirmang ;; 40 | Tezlik cheklovi | Ko'rsatilgandan oshmang ;; ⊘ | Quvib o'tish taqiqlangan | Chap bo'lakka chiqmang ;; ✕ | To'xtash taqiqlangan | Hatto qisqa to'xtash ham mumkin emas
+sign-slippery.png :: «Sirpanchiq yo'l»
+sign-yield.png :: «Yo'l bering»
+sign-noEntry.png :: «Kirish taqiqlangan»
+img/image7.webp :: STOP belgisi va to'xtash chizig'i
+shot-yield.webp :: «Yo'l bering» belgisi bilan chorraha (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: «Belgi — talab — oqibat» jadvali va 3D missiya
+goal: Uch guruh belgilarining talabini aniqlash va 3D missiyada amalda bajarish.
+tools: Belgi kartochkalari, RTR, ish varag'i
+safety: Kompyuter bilan ishlash qoidalariga rioya qiling.
+Belgilarni tanlash :: Kartochkalar :: Har guruhdan 3 tadan belgi tanlang. :: 9 belgi tanlandi
+Talabni yozish :: Ish varag'i :: Har belgi uchun haydovchi talabini yozing. :: Talablar yozildi
+Oqibatni yozish :: Ish varag'i :: Talab buzilsa qanday xavf yuzaga kelishini yozing. :: Oqibatlar yozildi
+3D missiya :: RTR :: Missiyada «Sirpanchiq yo'l» va «Yo'l bering» belgilari talablarini bajaring. :: Missiya xatosiz
+Tahlil :: Ish varag'i :: Missiyadagi qarorlaringizni jadval bilan solishtiring. :: Xulosa yozildi
+check: 9 belgi tanlandi ;; Talablar to'g'ri ;; Oqibatlar asoslangan ;; 3D missiya bajarildi ;; Xulosa yozildi
+
+@quiz
+? Taqiqlovchi belgining amal qilish zonasi odatda qayergacha davom etadi?
++ Eng yaqin chorrahagacha yoki «tugashi» belgisigacha
+- 10 metr
+- Butun shahar bo'ylab
+- Faqat belgi ostida
+? «Asosiy yo'l» belgisi qanday shaklda?
+- Qizil doira
++ Sariq romb
+- Ko'k kvadrat
+- Teskari uchburchak
+
+@gloss
+Sirpanchiq yo'l belgisi :: Slippery road sign :: Shinalarning ilashishi kamaygan joy haqida ogohlantiruvchi belgi.
+Yo'l bering belgisi :: Give way sign :: Kesishuvchi asosiy yo'ldagi transportga yo'l berish shartini bildiruvchi belgi.
+STOP belgisi :: Stop sign :: To'xtash chizig'ida to'liq to'xtashni talab qiluvchi belgi.
+Asosiy yo'l belgisi :: Priority road sign :: Yo'lning ustuvor ekanini bildiruvchi sariq romb.
+Amal qilish zonasi :: Sign coverage zone :: Taqiqlovchi belgi talabi amal qiladigan yo'l qismi.
+Tezlik cheklovi :: Speed limit :: Ko'rsatilgan tezlikdan oshishni taqiqlovchi talab.
