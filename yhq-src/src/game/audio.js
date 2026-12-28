@@ -43,39 +43,70 @@ function noise(dur, vol = 0.4, freq = 900) {
 
 export const sfx = {
   crash() { noise(1.2, 0.9, 1400); sample("impact", 1); setTimeout(() => sample("hit", 0.8, 0.7), 120); setTimeout(() => noise(0.6, 0.35, 4000), 160); },
-  horn(dur = 0.5) { tone("square", 392, 392, dur, 0.08); tone("square", 494, 494, dur, 0.06); },
+  horn(dur = 0.5) { tone("sawtooth", 400, 398, dur, 0.06); tone("sawtooth", 502, 500, dur, 0.05); },
   siren(dur = 3) { for (let i = 0; i < dur / 0.6; i++) { tone("sawtooth", 700, 1300, 0.3, 0.05, i * 0.6); tone("sawtooth", 1300, 700, 0.3, 0.05, i * 0.6 + 0.3); } },
   train() { tone("sawtooth", 233, 233, 1.6, 0.09); tone("sawtooth", 294, 294, 1.6, 0.07); tone("sawtooth", 349, 349, 1.6, 0.05); },
   whistle() { for (let i = 0; i < 3; i++) tone("sine", 2800, 3000, 0.18, 0.12, i * 0.25); },
   shutter() { noise(0.08, 0.6, 6000); setTimeout(() => noise(0.06, 0.5, 5000), 90); },
-  tick() { tone("square", 1800, 1800, 0.02, 0.05); },
+  tick() { noise(0.012, 0.22, 2600); setTimeout(() => noise(0.01, 0.12, 1500), 330); },
   ding() { sample("coin", 0.8); },
   ok() { sample("confirm", 0.7); },
   win() { sample("level_up", 0.8); },
   ui() { sample("ui", 0.5); },
-  bell() { for (let i = 0; i < 2; i++) tone("triangle", 1250, 1250, 0.25, 0.08, i * 0.5); },
+  bell() { for (let i = 0; i < 2; i++) { tone("sine", 880, 880, 0.22, 0.06, i * 0.45); tone("sine", 1320, 1320, 0.16, 0.025, i * 0.45); } },
   phone() { for (let i = 0; i < 4; i++) { tone("sine", 1320, 1320, 0.08, 0.1, i * 0.16); } },
-  brakes() { noise(0.7, 0.18, 2500); }
+  bump() { noise(0.22, 0.6, 180); setTimeout(() => noise(0.18, 0.4, 160), 130); }
 };
+
+/* ---------- mashina ovozi ----------
+   Dvigatel: toʻrt silindrning ketma-ket yonish zarbalari bitta halqaga yoziladi va aylanishlar soniga qarab tezlashadi.
+   Alohida qatlamlar: shina shovqini, tormoz kolodkasi va keskin tormozda shina chiyillashi */
+let bufs = null;
+function carBuffers(c) {
+  if (bufs) return bufs;
+  const sr = c.sampleRate, f0 = 25, fires = 48, n = Math.round(sr / f0 * fires), e = c.createBuffer(1, n, sr), d = e.getChannelData(0), cyl = [1, 0.86, 0.95, 0.8];
+  for (let k = 0; k < fires; k++) {
+    const at = Math.round((k + (Math.random() - 0.5) * 0.03) * sr / f0), amp = cyl[k % 4] * (0.94 + Math.random() * 0.12);
+    for (let i = 0, L = sr * 0.11; i < L; i++) {
+      const t = i / sr, on = Math.min(1, t / 0.0025);
+      d[(at + i + n) % n] += amp * on * (Math.sin(6.283 * 52 * t) * Math.exp(-t / 0.03) * 0.75 + Math.sin(6.283 * 104 * t + 0.6) * Math.exp(-t / 0.018) * 0.4 + Math.sin(6.283 * 212 * t) * Math.exp(-t / 0.009) * 0.16 + (Math.random() - 0.5) * Math.exp(-t / 0.006) * 0.14);
+    }
+  }
+  let mx = 0; for (let i = 0; i < n; i++) mx = Math.max(mx, Math.abs(d[i])); for (let i = 0; i < n; i++) d[i] /= mx;
+  const m = sr * 3, x = sr * 0.25 | 0, w = c.createBuffer(1, m, sr), q = w.getChannelData(0); let b0 = 0, b1 = 0, b2 = 0; const raw = new Float32Array(m + x);
+  for (let i = 0; i < raw.length; i++) { const r = Math.random() * 2 - 1; b0 = 0.997 * b0 + r * 0.03; b1 = 0.963 * b1 + r * 0.075; b2 = 0.57 * b2 + r * 0.3; raw[i] = (b0 + b1 + b2 + r * 0.12) * 0.8; }
+  for (let i = 0; i < m; i++) q[i] = i < x ? raw[i] * (i / x) + raw[m + i] * (1 - i / x) : raw[i]; // halqa ulangan joyi eshitilmaydi
+  return (bufs = { e, w });
+}
+const loopOf = (c, buffer) => { const s = c.createBufferSource(); s.buffer = buffer; s.loop = true; return s; };
+const filt = (c, type, f, Q = 0.7) => { const b = c.createBiquadFilter(); b.type = type; b.frequency.value = f; b.Q.value = Q; return b; };
+const vol = c => { const g = c.createGain(); g.gain.value = 0; return g; };
 
 export function engineSound(on) {
   const c = audioCtx(); if (!c) return;
   if (on && !engine) {
-    const o = c.createOscillator(); o.type = "sawtooth"; o.frequency.value = 40;
-    const o2 = c.createOscillator(); o2.type = "triangle"; o2.frequency.value = 80;
-    const f = c.createBiquadFilter(); f.type = "lowpass"; f.frequency.value = 380;
-    const g = c.createGain(); g.gain.value = 0.0;
-    o.connect(f); o2.connect(f); f.connect(g); g.connect(master); o.start(); o2.start();
-    engine = { o, o2, g, f };
+    const { e, w } = carBuffers(c), out = c.createGain(); out.gain.value = 1; out.connect(master);
+    const m = loopOf(c, e), mf = filt(c, "lowpass", 420), mg = vol(c); m.connect(mf); mf.connect(mg); mg.connect(out);
+    const n = loopOf(c, w), rf = filt(c, "lowpass", 300), rg = vol(c); n.connect(rf); rf.connect(rg); rg.connect(out);
+    const pf = filt(c, "bandpass", 1900, 0.8), pg = vol(c); n.connect(pf); pf.connect(pg); pg.connect(out);
+    const s1 = filt(c, "bandpass", 820, 14), s2 = filt(c, "bandpass", 1240, 18), sg = vol(c); n.connect(s1); n.connect(s2); s1.connect(sg); s2.connect(sg); sg.connect(out);
+    m.start(); n.start(0, Math.random() * 2);
+    engine = { m, n, mf, mg, rf, rg, pg, s1, s2, sg, out, gear: 0, rpm: 780, dip: 0 };
   } else if (!on && engine) {
-    try { engine.o.stop(); engine.o2.stop(); } catch (e) { /* */ }
-    engine = null;
+    const e = engine; engine = null; e.out.gain.setTargetAtTime(0, c.currentTime, 0.06);
+    try { e.m.stop(c.currentTime + 0.4); e.n.stop(c.currentTime + 0.4); } catch { /* toʻxtagan */ }
   }
 }
-export function engineUpdate(speed, throttle) {
+const RATIO = [610, 345, 232, 172, 138]; // har uzatmada 1 m/s ga toʻgʻri keladigan aylanish
+/* speed — m/s, throttle va brake 0..1, slip — shina sirpanishi 0..1 */
+export function engineUpdate(speed, throttle, brake = 0, slip = 0) {
   if (!engine || !ctx) return;
-  const rpm = 38 + speed * 2.2 + throttle * 14;
-  engine.o.frequency.setTargetAtTime(rpm, ctx.currentTime, 0.08);
-  engine.o2.frequency.setTargetAtTime(rpm * 2, ctx.currentTime, 0.08);
-  engine.g.gain.setTargetAtTime(0.035 + throttle * 0.03 + Math.min(speed, 25) * 0.0012, ctx.currentTime, 0.1);
+  const E = engine, t = ctx.currentTime, up = 2300 + throttle * 900, set = (p, v, k = 0.08) => p.setTargetAtTime(v, t, k);
+  if (speed * RATIO[E.gear] > up && E.gear < 4) { E.gear++; E.dip = t + 0.22; } else if (E.gear && speed * RATIO[E.gear] < 1150) E.gear--;
+  const rpm = Math.max(780 + throttle * (speed < 2 ? 700 : 0), speed * RATIO[E.gear]), load = t < E.dip ? 0.15 : throttle;
+  set(E.m.playbackRate, Math.min(5, rpm / 750), 0.09); set(E.mf.frequency, 260 + rpm * 0.12 + load * 650); set(E.mg.gain, 0.13 + load * 0.13 + rpm / 60000);
+  set(E.rf.frequency, 160 + speed * 26); set(E.rg.gain, Math.min(0.32, speed * 0.013), 0.15);
+  set(E.pg.gain, brake * Math.min(1, speed / 5) * 0.022, 0.07);
+  const q = 0.86 + Math.min(speed, 20) * 0.009 + Math.sin(t * 31) * 0.012; set(E.s1.frequency, 820 * q, 0.03); set(E.s2.frequency, 1240 * q, 0.03); set(E.sg.gain, slip * 0.55, 0.06);
 }
+document.addEventListener("visibilitychange", () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });

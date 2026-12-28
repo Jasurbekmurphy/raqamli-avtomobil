@@ -122,6 +122,16 @@ def smooth(pts,n=10):
         for k in range(n):
             t=k/n; o.append(tuple(.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t**3) for j in(0,1)))
     return o+[pts[-1]]
+TRK=[]
+def burma(P,D=11.5):
+    """Burilgan tramvay izi: ikki to'g'ri bo'lak va ular orasida aylana yoyi. Qo'shni izlar bir markazli bo'ladi, shuning uchun kesishmaydi"""
+    if len(P)<4: return None
+    (x0,y0),(x1,y1),(x2,y2),(x3,y3)=P[0],P[1],P[-2],P[-1]; v0=abs(x1-x0)<abs(y1-y0); v1=abs(x3-x2)<abs(y3-y2)
+    if v0==v1: return None
+    cx,cy=(x0,y3) if v0 else (x3,y0); ex,ey=(x3,y0) if v0 else (x0,y3); sx=1 if ex>cx else -1; sy=1 if ey>cy else -1
+    R=(abs(sx*D-cx)+abs(sy*D-cy))/2; ox,oy=cx+sx*R,cy+sy*R; a0,a1=((-sx,0),(0,-sy)) if v0 else ((0,-sy),(-sx,0))
+    A=math.atan2(a0[1],a0[0]); B=math.atan2(a1[1],a1[0]); d=(B-A+math.pi)%(2*math.pi)-math.pi
+    return [P[0]]+[(ox+R*math.cos(A+d*i/28),oy+R*math.sin(A+d*i/28)) for i in range(29)]+[P[-1]]
 def along(ls,s):
     p=ls.interpolate(s); q=ls.interpolate(min(ls.length,s+.05)); r=ls.interpolate(max(0,s-.05)); return p.x,p.y,math.degrees(math.atan2(q.x-r.x,q.y-r.y))
 
@@ -472,8 +482,9 @@ def run(line,out):
                 x,y,z=P[round(t*N)] if not hd else (x0+(x1-x0)*t,y0+(y1-y0)*t,.55)
                 for e in(0,1): ox=.21*e; Vb=[(x+ux*(ox-.21)+uy*.03,y+uy*(ox-.21)-ux*.03,z+.02),(x+ux*ox+uy*.03,y+uy*ox-ux*.03,z+.02),(x+ux*ox+uy*.03,y+uy*ox-ux*.03,z-.4),(x+ux*(ox-.21)+uy*.03,y+uy*(ox-.21)-ux*.03,z-.4)]; mk("bay",Vb,[(0,1,2,3)],rd if e else wh)
         elif k=="izlar":   # tramvay izi / temir yo'l:  izlar [t] x,y x,y
-            sl=q[0]=="t"; ls=LineString(smooth([xy(p) for p in q[1 if sl else 0:]])); stl=newmat("rels",(.45,.43,.42),.3,.9)
-            for s in(-.76,.76): flat("rels",ls.offset_curve(s).buffer(.045,cap_style="flat"),.02 if not sl else .16,stl,.0 if not sl else .16,stl)
+            sl=q[0]=="t"; PT=[xy(p) for p in q[1 if sl else 0:]]; ls=LineString(burma(PT) or smooth(PT)); stl=newmat("rels",(.45,.43,.42),.3,.9)
+            if not sl: flat("izyol",ls.buffer(1.32,cap_style="flat"),.007+.0006*(len(TRK)%6),newmat("izyol",(.17,.17,.165),.9)); TRK.append(1)
+            for s in(-.76,.76): flat("rels",ls.offset_curve(s).buffer(.06,cap_style="flat"),.02 if not sl else .16,stl,.0 if not sl else .16,stl)
             if sl:
                 flat("sheb",ls.buffer(1.9,cap_style="flat").difference(U),-.0,ground("sheben","concrete",1.2,(.6,.56,.52),1)); s=0
                 while s<ls.length:
@@ -520,6 +531,7 @@ def run(line,out):
         for i,c_ in enumerate(cs):
             p="/tmp/w/belgi/"+c_.replace(":","_")+".png"; w_,h_=img(p).size; W=hh*w_/h_; o=mk("bt",[(-W/2,-hh/2,0),(W/2,-hh/2,0),(W/2,hh/2,0),(-W/2,hh/2,0)],[(0,1,2,3)],texmat("bt_"+c_,p,.55,.6),uv=[(0,0),(1,0),(1,1),(0,1)]); o.rotation_mode="QUATERNION"; o.rotation_quaternion=qq; o.location=Vector((x,y,z))+qq@Vector((X0+i*hh*1.08,0,0)); o.visible_shadow=False
     for t,x,y,z,s,c in LBL:
+        if len(t)==1: s=max(s,(Vector((x,y,z))-eye).length*math.tan(math.radians(kfov)/2)*2*.042)   # harf uzoqda ham o'qiladi
         cu=bpy.data.curves.new("t","FONT"); cu.body=t; cu.size=s*1.4; cu.align_x="CENTER"; cu.align_y="CENTER"; cu.font=bpy.data.fonts.load("/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",check_existing=True); o=link(bpy.data.objects.new("t",cu)); o.location=(x,y,z); o.rotation_euler=co.rotation_euler; col=dict(g=(.02,.75,.12),b=(.05,.25,1),w=(1,1,1),k=(.01,.01,.01),r=(.85,.01,.01),y=(1,.6,0))[c]; cu.materials.append(newmat("tx_"+c,col,.8,0,.9)); 
         ol=cu.copy(); ol.offset=.05*s; ol.materials.clear(); ol.materials.append(newmat("tx_"+("k" if c!="k" else "w"),(.01,.01,.01) if c!="k" else (1,1,1),.8,0,.9)); o2=link(bpy.data.objects.new("t2",ol)); o2.rotation_euler=o.rotation_euler; o2.location=o.location+(o.location-eye).normalized()*.04
     # yorug'lik

@@ -592,6 +592,7 @@ export class Game {
     dt *= this.timeScale;
     if (this.state === "drive" || this.state === "crash" || this.state === "decision") this.update(dt);
     else if (this.state === "ready") { this.peds.forEach(p => p.ud.mixer.update(dt)); }
+    if (this.state === "decision") engineUpdate(0, 0);
     this.updateCamera(Math.min(0.05, (now - (this.lastC || now)) / 1000)); this.lastC = now;
     this.render(Math.min(0.05, (now - (this.lastR || now)) / 1000)); this.lastR = now;
     this.adapt(now);
@@ -617,25 +618,30 @@ export class Game {
       const wet = this.features.some(f => f.type === "wet" && -p.z > f.d && -p.z < f.d + f.len);
       const bmax = GRIP[this.L.weather]?.[0] ?? (wet ? 3.6 : 7.5);
       const amax = p.v < 14 ? 3.2 : 2.0;
-      let a = thr * amax - brk * bmax - (0.25 + 0.0012 * p.v * p.v) * (thr ? 0.4 : 1);
+      // pedal birdan emas, bosib borilgan sari kuchayadi: qisqa bosish yengil sekinlatadi, ushlab turish toʻliq tormozlaydi
+      if (this.auto || this.state === "crash") { p.bp = brk; p.gp = thr; }
+      else { p.bp = brk ? Math.min(1, Math.max(p.bp || 0, 0.22) + dt * (p.bp > 0.6 ? 0.9 : 1.6)) : Math.max(0, (p.bp || 0) - dt * 6); p.gp = thr ? Math.min(1, (p.gp || 0) + dt * 2.6) : Math.max(0, (p.gp || 0) - dt * 5); }
+      const stop = brk && p.v < 1.6 && !this.auto ? 0.45 + 0.34 * p.v : 1; // toʻxtash oldidan tormoz yumshaydi
+      let a = p.gp * amax - p.bp * bmax * stop - (thr ? 0.1 + 0.0005 * p.v * p.v : 0.45 + 0.0012 * p.v * p.v);
+      const slip = p.bp > 0.8 && p.v > 5 ? Math.min(1, (p.bp - 0.8) * 5) * Math.min(1, (p.v - 5) / 5) : 0;
       // orqaga yurish: toʻxtab turganda tormoz qayta bosilsa
       if (!brk) p._br = 0; else if (!p._br) { p._br = 1; p._rev = p.v < 0.15 && this.state === "drive" && !this.auto; }
       if (p._rev && brk && !thr) { a = 0; p.back = Math.min(2.4, p.back + 1.8 * dt); } else p.back = Math.max(0, p.back - 6 * dt);
       if (p.back > 0) a = Math.min(a, 0);
-      p.v = clamp(p.v + a * dt, 0, (this.L.maxSpeed || 110) / KMH); p.acc = (p.acc || 0) + ((p.v > 0.1 ? a : 0) - (p.acc || 0)) * Math.min(1, dt * 6);
+      p.v = clamp(p.v + a * dt, 0, (this.L.maxSpeed || 110) / KMH); // kuzov osmada: tormozda burun choʻkadi, toʻxtaganda bir tebranib joyiga qaytadi
+      { const q = clamp((p.v > 0.05 ? a : 0) * 0.0042, -0.032, 0.014), h = Math.min(dt, 0.033); p.pw = (p.pw || 0) + ((q - (p.pit || 0)) * 95 - (p.pw || 0) * 9) * h; p.pit = (p.pit || 0) + p.pw * h; }
       p.braking = brk > 0.1;
-      if (brk > 0.5 && p.v > 12 && !p._sk) { p._sk = true; sfx.brakes(); } if (brk < 0.1) p._sk = false;
       if (thr || p.v > 0.3) { if (!this.belt && this.L.belt && !this._beltWarned && p.v > 1) { this._beltWarned = true; this.msg(MOBILE ? "🔔 Kamar taqilmagan!" : "🔔 Kamar taqilmagan! (B)", "warn", 4); sfx.bell(); } }
       if (!this.belt && this.L.belt && p.v > 1) this.unbelted = true;
       this.sideways(dt);
-      engineUpdate(p.v, thr);
+      engineUpdate(p.v || p.back, p.gp, p.bp, Math.max(slip, Math.abs(p.w * p.v) > 5 && p.v > 7 ? 0.35 : 0));
     } else {
       p.x += p.cvx * dt; p.z += p.cvz * dt; p.obj.rotation.y += p.spin * dt;
       p.cvx *= Math.pow(0.3, dt); p.cvz *= Math.pow(0.3, dt); p.spin *= Math.pow(0.35, dt);
       if (p.lift) { p.liftv = (p.liftv ?? p.lift) - 9.8 * dt; p.lifty = Math.max(0, (p.lifty || 0) + p.liftv * dt); p.obj.position.y = p.lifty; if (p.lifty > 0) p.obj.rotation.z += p.roll * dt; }
     }
     p.obj.position.x = p.x; p.obj.position.z = p.z;
-    if (!p.crashed) { p.obj.rotation.y = p.yaw; p.obj.rotation.z = clamp(-p.w * p.v * 0.008, -0.045, 0.045); p.obj.rotation.x = clamp(p.acc * 0.0035, -0.026, 0.014); p.front.forEach(w => { w.rotation.y = p.rul || 0; }); }
+    if (!p.crashed) { p.obj.rotation.y = p.yaw; p.obj.rotation.z = clamp(-p.w * p.v * 0.008, -0.045, 0.045); p.obj.rotation.x = p.pit || 0; p.front.forEach(w => { w.rotation.y = p.rul || 0; }); }
     p.wheels.forEach(w => { w.rotation.x -= (p.v - (p.crashed ? 0 : p.back)) * dt / 0.33; });
     p.brakeMat.emissiveIntensity = p.braking ? 5 : dark ? 1.1 : 0.22;
     if (this.salon) { const on = this.view === 2 && this.state !== "crash" && !p.crashed && !this.demo && this.state !== "decision"; this.salon.group.visible = on; p.obj.userData.pivot.visible = !on; p.obj.userData.beams?.forEach(b => { b.visible = !on; }); if (on !== this._in) { this._in = on; this.resize(); } if (on) this.salon.tick(p.v * KMH, this.limit, this.signal && Math.floor(this.t * 3) % 2 === 0 ? this.signal : 0, clamp((p.rul || 0) * 4, -1.6, 1.6)); }
@@ -1464,7 +1470,7 @@ const FEATURES = {
     update(dt) {
       const g = this.g, p = g.player, d = this.d, st = this.state; const pd = -p.z;
       if (!st.started && pd > d - (this.trigger || 90)) { st.started = true; st.t0 = g.t; }
-      if (st.started && g.t - st.t0 > this.seq[st.i].t) { st.i = (st.i + 1) % this.seq.length; st.t0 = g.t; sfx.whistle(); }
+      if (st.started && g.t - st.t0 > this.seq[st.i].t) { st.i = (st.i + 1) % this.seq.length; st.t0 = g.t; if (Math.abs(d - pd) < 60) sfx.whistle(); }
       const s = this.seq[st.i];
       const face = s.face === "side" ? Math.PI / 2 : s.face === "leftside" ? -Math.PI / 2 : Math.PI;
       this.cop.obj.rotation.y = THREE.MathUtils.lerp(this.cop.obj.rotation.y, face, 0.15);
@@ -1557,7 +1563,7 @@ const FEATURES = {
   hump: {
     hint: "Notekislik",
     async build() { const g = this.g; for (let x = -g.nL * W; x < g.nL * W; x += 0.7) { const b = box(0.7, 0.07, 0.9, Math.round(x / 0.7) % 2 ? yellowM() : darkM()); b.position.set(x + 0.35, 0.03, -this.d); g.scene.add(b); } },
-    update() { const g = this.g, p = g.player; if (!this.state.on && -p.z > this.d) { this.state.on = true; const v = p.v * KMH; if (v > 27 && !g.demo) { g.shake = 0.9; g.score -= 6; sfx.brakes(); g.msg(`Notekislikka ${Math.round(v)} km/soatda chiqdingiz: osma va shinalar zarar koʻrdi (−6)`, "bad", 4); } else g.msg("Notekislikdan silliq oʻtdingiz ✓", "good", 2.5); } },
+    update() { const g = this.g, p = g.player; if (!this.state.on && -p.z > this.d) { this.state.on = true; const v = p.v * KMH; if (v > 27 && !g.demo) { g.shake = 0.9; g.score -= 6; sfx.bump(); g.msg(`Notekislikka ${Math.round(v)} km/soatda chiqdingiz: osma va shinalar zarar koʻrdi (−6)`, "bad", 4); } else g.msg("Notekislikdan silliq oʻtdingiz ✓", "good", 2.5); } },
     slow: 22
   },
 
