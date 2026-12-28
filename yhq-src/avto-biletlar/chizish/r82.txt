@@ -1,0 +1,10 @@
+82.1 | orm | salon 1.75 -9 0 50 L qora | y 7.4 0,-120 0,150 ; car truck 1.75 6 0 oq L ; car truck 1.75 19 0 kumush ; b 3.21 5.6 6 0 k1.4
+82.2 | dala piy=2 | 7 -17 8.5 2.4 1 0.4 46 | may -7,-130 7.4,-130 7.4,2 3.9,11 3.9,150 -7,150 ; ch D 0,-130 0,1 ; ch d 3.6,-130 3.6,2 ; ch d -3.5,-130 -3.5,150 ; ch s 0,1 -0.4,9 ; ch s 0,1 0.9,9 ; shtr 0,1.5 0.9,9 -0.6,9 ; or 1.7 0.1,10 0.1,150 ; car hatch 1.8 -5.5 0 toqyashil ; car hatch 5.5 -6.5 0 sariq L ; arr y 1.8,-2.6 2.2,2 2.6,8 ; arr y 5.4,-3.6 4.6,1 2.9,7 ; b 4.2.2 0.1 10.6 0 t2.2
+82.3 | shahar uy=orta r=7 | salon 1.75 -12 0 44 toqsariq | chor 14 14 ; ped ypx 0.6 -4 270 idle 0.2 r=0,88 tayoq ; car sedan -1.75 13 180 kok ; car hatch -5.25 24 180 qora
+82.4 | dala | -11 -16 7 0 2 0.3 46 | y 7 0,-130 0,150 ; yt 6 -130,0 130,0 ; car hatch -9 -1.6 90 yashil ; car bortli -1.8 11 180 kumush ; uy house1 -26 32 -40
+82.5 | shahar uy=past r=7 | 1 -18 6.5 1.6 -2 0.3 44 | chor 8 8 ; b 2.5 6 -8.6 0 k1.2 ; chz w 0.2,-7.6 5.6,-7.6 ; chz w 0.2,-5.6 4.6,-5.6 ; chz w 0.2,-3.8 4.6,-3.8 ; tx А -0.7 -7.6 0.3 0.8 ; tx Б -0.7 -5.6 0.3 0.8 ; tx В -0.7 -3.8 0.3 0.8
+82.6 | shahar uy=baland r=8 | 9 -21 6.5 0.6 0 0.6 46 | chor 8 8 ; izlar -130,2 130,2 ; izlar -130,-2 130,-2 ; car suv 1.9 -8 0 qizil L ; car tirkama 1.9 -12.3 0 kok L ; car tramvay 13.5 2 270 yashil hl L ; car truck -10 -2 90 kok R ; b 2.1+psw 7 -8 0
+82.7 | shahar uy=orta r=8 | salon 1.75 -15.5 0 54 L toqsariq | tchor 8 8 S ; car sedan -9 -1.9 90 kulrang R ; car bus 14 1.9 270 yashil L ; b 2.1+psw-e 6 -8.6
+82.8 | dala daraxtsiz | 1 -15 17 0.5 2.4 0 46 | tchor 8 8 N ; car sedan -9.5 -1.9 90 yashil L ; car sedan -1.9 11 180 jigar L ; arr g -6.8,-1.9 -1,-1.9 1.9,1 1.9,9 ; arr y -1.9,8.4 -1.9,1 0,-1.9 8,-1.9 ; bt 2.1+psw-n -6.5 -6.6 0.6 1.7 ; bt 2.1+pse-w -8.6 9 0.6 1.7
+82.9 | dala piy=2 | -9 -14 10 0.8 -0.3 0 44 | chor 8 8 ; car suv 1.6 -3.6 5 kok L ; car truck 4.6 1.9 270 sariq L ; b 2.4+pne 6 -7.6 0 ; b 2.1+psw 7.8 6 270 ; b 2.1+psw -6 7.8 180
+82.10 | dala qor | -5.5 -14 3.6 0.3 3 0.8 48 | y 8 0,-120 0,0 6,30 24,70 40,100 ; car hatch 1.2 -5.5 0 kok ; car bus 2.1 9 8 sariq L ; car sedan 7 45 200 qora

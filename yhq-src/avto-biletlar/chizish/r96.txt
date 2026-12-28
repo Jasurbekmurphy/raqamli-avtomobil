@@ -1,0 +1,10 @@
+96.1 | shahar uy=orta r=7 | salon 1.75 -14.5 0 58 R toqsariq | y 8 -130,0 130,0 ; y 8 0,-130 0,0 ; car bortli -9.5 1.9 90 havorang ; b 5.7.1+2.4 5.9 -7 0 k1.2 ; dr -9 9 ; dr -4 9 ; dr 1 9.4 ; dr 6 9 ; dr 11 9.4
+96.2 | shahar uy=orta | salon 4.4 -16 0 58 toqsariq | y 18 0,-130 0,150 m=e/5.4d/-5.4d ; y 10 -130,0 130,0 ; or 2.4 0,-130 0,-8 ; or 2.4 0,8 0,130 ; izlar -130,1.4 130,1.4 ; izlar -130,-1.4 130,-1.4 ; car tramvay 15 1.4 270 qizil hl
+96.3 | shahar uy=orta | salon 1.75 -13 0 58 H L kok | chor 8 8 ; arr w 1.9,-8.4 1.7,-3 -0.6,-1.9 -9,-1.9 ; arr w 2.3,-8.4 2.3,-0.6 0,1.9 -9.6,1.9 ; tx А -7 -3.9 0.4 1.1 ; tx Б -6 3.6 0.5 1.1
+96.4 | shahar uy=baland | salon 1.75 -18 0 54 H binafsha | y 14 0,-130 0,150 ; y 10 -130,8 130,8 ; z 0 1 14 0 3.4 ; b 4.1.6 8 -2 0 k1.3
+96.5 | shahar uy=orta | 0 -20 5 0 6 0 50 | y 15 0,-130 0,150 m=e/0D/3.75d/-3.75d ; y 18 -130,0 130,0 m=e/5d/-5d ; or 2.4 -130,0 -12,0 ; or 2.4 12,0 130,0
+96.6 | shahar uy=orta r=5 | salon 1.75 -13 0 60 H L toqsariq | y 8 0,-130 0,150 ; y 6 -130,0 -3,0 m=- ; ped erkak1 -5.6 -4.4 0 walk .2 ; ped ayol1 -6.6 -3.6 0 walk .5 ; car velo -4.6 4 180 yashil
+96.7 | shahar uy=orta | salon 2.2 -16.5 0 56 toqsariq | y 12 0,-130 0,150 m=e/-2q/2q ; y 9 -130,0 130,0 ; bt revO -0.4 9 5.4 1.5 ; sv 7.6 -7.4 0 g
+96.8 | shahar uy=past r=6 | 9 -15 8 0 0 0 46 | y 8 0,-130 0,150 ; y 8 0,4 130,4 ; car hatch 1.9 -4 0 kok ; car moto 1.9 -9.4 0 qizil hh ; shat 1.9,-6.2 1.9,-8.2 ; arr w 1.9,-1 2.2,2 4.4,3 12,2.4 ; arr w 1.7,-1 1.7,14 ; bt 3.7 5.6 9.4 0.6 ; tx А 9 4.6 0.5 1.2 ; tx Б 0 12 0.5 1.3
+96.9 | shahar uy=orta | salon 1.75 -18 0 60 H L toqsariq | y 17 0,-130 0,150 m=e/0D/3.6s/-3.6d ; y 12 -130,0 130,0 ; bt dL-LT-TR 1 -3 6.2 1.7 ; arr w 1.3,-13 0.6,-8 0.6,-3 -2,0.8 -10,1.6 ; arr w 2,-13 2.4,-4 1.6,2 -2,3.6 -10,4.2 ; tx А -4.6 -1.4 0.5 1.1 ; tx Б 3.8 2.4 0.5 1.1
+96.10 | shahar uy=baland | 1 -14 2.8 1.4 5 1 48 | y 11 0,-130 0,150 m=- ; car minivan 5.1 10 0 qizil ; car sedan 4.4 -0.6 78 yashil ; b 5.15+pkYon 7.3 3 0 k1.35 ; tx А 3 8 0.5 1.1 ; tx Б 0.8 -2.4 0.5 1.1 ; tx 3т 4.9 7.2 2.2 0.6 w

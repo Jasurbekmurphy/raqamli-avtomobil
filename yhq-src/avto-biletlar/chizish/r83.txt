@@ -1,0 +1,10 @@
+83.1 | shahar uy=orta | salon 1.75 -16.5 0 54 toqsariq | chor 8 7 ; b 4.1.1 6 -8.5 0 k1.4 ; may -40,13 -3,13 -3,17.5 -40,17.5 ; arr w 1.75,-7 1.6,6 0,12.5 -8,15.2 ; ped erkak1 -7 -6.5 60 walk .2 ; ped yigit 8 8 200 idle .3
+83.2 | dala | -13 -17 8.5 1 -1.5 0 50 | y 14 0,-130 0,150 ; car sedan 5.25 -12 0 qora L ; car truck 5.25 0 0 kok L ; car traktor 5.25 11.5 0 qizil ; arr w 4.6,3.6 2.2,8 1.75,14 1.75,20 ; arr w 4.8,-9.4 2,-6 -1.6,-1 -1.8,8 1.4,18 1.75,25
+83.3 | shahar uy=orta | 3 -13 3 3.4 3 0.9 48 | y 14 0,-130 0,150 ; car truck 1.75 0 0 kok R ; car sedan 5.25 0.8 0 kok L ; panjara 9.6,-20 9.6,60
+83.4 | dala | -1.5 -16 21 -1 -0.6 0 48 | y 8 -130,2 130,2 m=e/0s ; y 7 -26,-34 -14,-15 -2,-3 10,0 26,2 ; car sedan -3.6 0.2 90 qizil br ; car sedan 1.6 1.3 250 kulrang L ; car sedan -8 -9.4 40 kok L ; may 0,0 0,1 1,0 ; bt 3.24:40+2.4+psw -12.6 -4.6 0.5 1.6 ; bt 2.1+psw+3.24:40 11 8.4 0.5 1.6
+83.5 | shahar uy=past piy=1.5 | -7.5 -8.5 3.4 0.8 1 0.5 48 | may -60,-60 60,-60 60,6 -60,6 ; ch s -7,1 -7,6 ; ch s -4,1 -4,6 ; ch s -1,1 -1,6 ; ch s 2,1 2,6 ; ch s 5,1 5,6 ; ch s 8,1 8,6 ; ch s -7,1 8,1 ; car sedan -5.5 3.4 0 qora ; car tirkama -2.5 3 0 kumush ; car hatch 1.9 3 -38 qizil ; b 5.15+7.4.3 0.5 7.3 0 ; arr g -6,-3 -2.9,1 ; arr g 7,-3.4 3,0.6
+83.6 | dala daraxtsiz | salon 1.75 -10 0 52 qora | y 14 0,-130 0,150 m=e/0d/3.5d/-3.5d ; b 5.1 9 7 0 k1.5
+83.7 | dala piy=2 | 7 -16 8 2 1 0.4 46 | may -7,-130 7.4,-130 7.4,0 3.9,10 3.9,150 -7,150 ; ch D 0,-130 0,150 ; ch d 3.6,-130 3.6,1 ; ch d -3.5,-130 -3.5,150 ; car sedan 1.8 -5 0 qizil ; car suv 5.5 -6.5 0 toqyashil ; arr y 1.8,-2.4 1.9,4 1.9,12 ; chz y 5.5,-3.6 5.2,1 2.2,8 ; b 5.8.5 9.4 1.5 0
+83.8 | shahar uy=past r=8 | salon 1.75 -15.5 0 54 L toqsariq | tchor 8 8 S ; car sedan -10 -1.9 90 kulrang ; car bus 13 1.9 270 qizil L ; b 2.1+psw-e 6 -8.6
+83.9 | orm | salon 1.75 -9 0 50 L qora | y 7.4 0,-130 0,150 ; car arava 1.75 5 0 ; b 3.20 5.7 4 0 k1.45 ; arr g 1.75,-4 -0.4,-1 -1.9,3 -1.8,9 0.4,14
+83.10 | shahar uy=orta r=8 | salon 1.75 -16.5 0 56 qora | chor 8 8 ; car bus -1.9 12 180 qizil L ; car minivan 9.5 1.9 270 oq L ; car moto -10 -1.9 90 kok ; b 2.4+pne 6.2 -8.4

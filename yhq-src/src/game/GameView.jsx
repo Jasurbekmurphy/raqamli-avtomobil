@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, useCallback, useMemo } from "react";
-import { Game } from "./Engine.js";
+import { Game, quality } from "./Engine.js";
 import { VIOL } from "./rules.js";
 import { FINES, BHM, som } from "../data/fines.js";
 import { sfx, setMuted, isMuted } from "./audio.js";
@@ -217,6 +217,7 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
           <div className="absolute left-3 top-[76px] flex flex-col gap-1">
             <button className="hud-btn !h-9 !w-9 text-base" onClick={() => { const m = !muted; setMuted(m); setMute(m); }} title="Ovoz">{muted ? "🔇" : "🔊"}</button>
             <button className="hud-btn !h-9 !w-9 text-base" onClick={goFull} title="Toʻliq ekran">⛶</button>
+            <button className="hud-btn !h-9 !w-9 text-[10px] font-bold" onClick={() => { const Q = ["auto", "2", "1", "0"], v = Q[(Q.indexOf(quality.get()) + 1) % 4], g = game.current; quality.set(v); g.setQuality(v); g.resize(); g.msg("Grafika sifati: " + { auto: "avtomatik", 2: "yuqori", 1: "oʻrta", 0: "past (tez)" }[v], "info", 3); }} title="Grafika sifati (avto, yuqori, oʻrta, past)">HD</button>
           </div>
         </>
       )}

@@ -18,24 +18,25 @@ export function cityFiles(L) {
 }
 
 /* Aks va yorugʻlik uchun panorama: pastki yarmi — toʻq yer (aks holda mashina tagi ham osmondek yarqiraydi) */
-function envCanvas(img, rain) {
+function envCanvas(img, w) {
   const c = document.createElement("canvas"); c.width = 1024; c.height = 512; const g = c.getContext("2d"); g.drawImage(img, 0, 0, 1024, 512);
-  const q = g.createLinearGradient(0, 250, 0, 300); q.addColorStop(0, "rgba(120,122,118,0)"); q.addColorStop(0.35, rain ? "#6d7175" : "#8a8a82"); q.addColorStop(1, rain ? "#3c3f42" : "#4d4b46"); g.fillStyle = q; g.fillRect(0, 250, 1024, 262);
+  const q = g.createLinearGradient(0, 250, 0, 300); q.addColorStop(0, w === "night" ? "rgba(20,21,27,0)" : "rgba(120,122,118,0)"); q.addColorStop(0.35, w === "rain" ? "#6d7175" : w === "night" ? "#15161c" : w === "dusk" ? "#6e5c50" : "#8a8a82"); q.addColorStop(1, w === "rain" ? "#3c3f42" : w === "night" ? "#0b0c10" : w === "dusk" ? "#3a322e" : "#4d4b46"); g.fillStyle = q; g.fillRect(0, 250, 1024, 262);
   const t = new THREE.CanvasTexture(c); t.mapping = THREE.EquirectangularReflectionMapping; t.colorSpace = THREE.SRGBColorSpace; return t;
 }
 const TURN = -0.62; // osmon burilishi: quyosh haydovchining chap orqasida, yoʻlga nur tushib turadi
 
 /* Osmon panoramasi, uning yorugʻligi (IBL) va quyosh */
 export async function setupSky(game) {
-  const { scene: sc, renderer: r } = game, rain = game.L.weather === "rain";
-  const t = await loadTex(rain ? "osmon2" : "osmon"); t.mapping = THREE.EquirectangularReflectionMapping; t.colorSpace = THREE.SRGBColorSpace;
-  const pm = new THREE.PMREMGenerator(r); game.envRT = pm.fromEquirectangular(envCanvas(t.image, rain)); pm.dispose();
+  const { scene: sc, renderer: r } = game, w = game.L.weather, rain = w === "rain", eve = w === "dusk", nig = w === "night";
+  const t = await loadTex(rain ? "osmon2" : eve ? "osmon3" : nig ? "osmon4" : "osmon"); t.mapping = THREE.EquirectangularReflectionMapping; t.colorSpace = THREE.SRGBColorSpace;
+  const pm = new THREE.PMREMGenerator(r); game.envRT = pm.fromEquirectangular(envCanvas(t.image, w)); pm.dispose();
   sc.background = t; sc.environment = game.envRT.texture; sc.environmentIntensity = rain ? 1.0 : 0.72; sc.backgroundIntensity = rain ? 0.85 : 1; game.skyTex = t; sc.backgroundRotation.y = sc.environmentRotation.y = -TURN;
   sc.fog = new THREE.Fog(new THREE.Color(rain ? "rgb(160,167,175)" : "rgb(214,227,239)"), rain ? 40 : 110, rain ? 260 : 520);
   const sun = game.sun = new THREE.DirectionalLight(0xfff0d8, rain ? 0.7 : 4.3); sun.castShadow = true;
   const S = MOBILE ? 1024 : 2048; sun.shadow.mapSize.set(S, S); const c = sun.shadow.camera, e = MOBILE ? 32 : 46; c.left = -e; c.right = e; c.top = e; c.bottom = -e; c.near = 1; c.far = 220;
-  sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.04; sun.shadow.radius = 2.5;
+  sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.05; sun.shadow.radius = MOBILE ? 5 : 11;
   game.sunDir = new THREE.Vector3(-0.861 * 0.68, 0.73, 0.509 * 0.68).normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), -TURN); // panoramadagi quyosh bilan bir joyda
+  if (eve) game.sunDir.set(0.42, 0.24, -0.91).normalize(); // kechki quyosh yoʻl oxirida, soyalar uzun
   sc.add(sun, sun.target);
 }
 export function moveSun(game, x, z) {
@@ -49,7 +50,7 @@ export async function buildCity(game, R) {
   const { scene: sc, roadHalf: H, length: len, cross, crossHalf: CH, rails } = game, L = game.L, P = plan(L), rain = L.weather === "rain";
   const end = len + 150, A = -90, SW = 4, GR = 3.2, B = new Batch(), z = (d) => -d;
   // asfalt
-  const mAs = cityMat("asphalt"); mAs.roughness = rain ? 0.45 : 1; mAs.color.setScalar(rain ? 1.1 : 2.1); game.roadMat = mAs;
+  game.roadMat = cityMat("asphalt");
   for (let d = A; d < end + 7; d += 60) B.top("ground" + Math.floor(d / 120), "asphalt", -H, H, z(Math.min(d + 60, end + 7)), z(d), 0, 5);
   const allCross = [...cross, end + CH];
   for (const c of allCross) for (const s of [1, -1]) B.top("ground" + Math.floor(c / 120), "asphalt", s > 0 ? H : -260, s > 0 ? 260 : -H, z(c + CH), z(c - CH), 0, 5);
@@ -103,7 +104,7 @@ export async function buildCity(game, R) {
   // koʻndalang yoʻl va temir yoʻl boʻylab ihota daraxtlari (ufq boʻsh qolmasin)
   for (const c of [...allCross, ...rails]) for (const s of [1, -1]) for (const w of [1, -1]) for (let u = 44; u < 230; u += MOBILE ? 16 : 9) T[u % 4 < 1 ? "chinor" : "terak"].push({ x: s * (u + R() * 3), y: 0, z: z(c + w * (CH + 3.5)), r: R() * 6.28, k: 0.8 + R() * 0.4, t: R() });
   await Promise.all(Object.entries(T).map(([n, l]) => scatter(sc, "d_" + n, l, n !== "buta" || !MOBILE)));
-  lampPosts(sc, lamps);
+  game.lamps = lamps; lampPosts(sc, lamps);
 }
 
 function lampPosts(sc, items) {

@@ -1,12 +1,21 @@
 // KM.17 3D yoʻl simulyatori: har bir xatoning oqibati koʻrsatiladi.
 // Koordinatalar: oʻyinchi -Z yoʻnalishida harakatlanadi, d = -z (start chizigʻidan masofa). Oʻng tomonlama harakat.
 import * as THREE from "three";
-import { makeVehicle, makePerson, preload, CARS, BIG, PEOPLE, KIDS, VEHICLE_FILES, MOBILE, tex } from "./assets.js";
+import { makeVehicle, makePerson, preload, CARS, BIG, PEOPLE, KIDS, VEHICLE_FILES, MOBILE, tex, setCarEnv } from "./assets.js";
 import { buildCity, cityFiles, setupSky, moveSun } from "./city.js";
 import { signTexture } from "./textures.js";
 import { sfx, engineSound, engineUpdate, audioCtx } from "./audio.js";
 import { applyMood, moodTick, headlights, GRIP } from "./mood.js";
 import { VIOL } from "./rules.js";
+import { Post, softShadows } from "./post.js";
+import { makeSalon } from "./salon.js";
+
+softShadows(MOBILE ? 8 : 14);
+/* Sifat: 2 — yuqori, 1 — oʻrta, 0 — past; "auto" kadr tezligiga qarab oʻzi moslashadi */
+export const quality = {
+  get() { try { return localStorage.getItem("yhq_sifat") || "auto"; } catch { return "auto"; } },
+  set(v) { try { localStorage.setItem("yhq_sifat", v); localStorage.removeItem("yhq_sifat_a"); } catch { /* xotira yopiq */ } }
+};
 
 const W = 3.5;               // boʻlak kengligi
 const KMH = 3.6;
@@ -53,9 +62,9 @@ export class Game {
   /* ---------- tayyorlash ---------- */
   async init(onProgress) {
     const r = this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: "high-performance" });
-    r.setPixelRatio(Math.min(window.devicePixelRatio, this.demo || MOBILE ? 1.5 : 2));
-    r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
-    r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.82;
+    r.setPixelRatio(Math.min(window.devicePixelRatio, this.demo || MOBILE ? 1.25 : 1.5));
+    r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap;
+    r.toneMapping = THREE.AgXToneMapping;
     r.outputColorSpace = THREE.SRGBColorSpace;
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(55, 1, 0.15, 1600);
@@ -64,7 +73,7 @@ export class Game {
     await preload([...VEHICLE_FILES, ...PEOPLE.map(n => "h_" + n), ...KIDS.map(n => "h_" + n), ...(cop ? ["h_ypx"] : []), ...cityFiles(this.L)], onProgress);
     if (this.disposed) return;
     await this.buildWorld();
-    applyMood(this, this.L.weather);
+    applyMood(this, this.L.weather); this.setQuality(quality.get());
     await this.buildFeatures();
     this.player = await this.makePlayer();
     this.resize();
@@ -72,7 +81,8 @@ export class Game {
     window.addEventListener("resize", this._onResize);
     this.state = this.demo ? "drive" : "ready";
     moveSun(this, this.player.x, 0);
-    await this.ambientPeds();
+    await this.ambientPeds(); if (this.disposed) return;
+    this.captureEnv();
     this.updateCamera(1, true);
     this.render();
     this.loop();
@@ -81,7 +91,19 @@ export class Game {
   resize() {
     const c = this.canvas; const w = c.clientWidth || 800, h = c.clientHeight || 450;
     this.renderer.setSize(w, h, false); this.camera.aspect = w / h;
-    this.camera.fov = w / h < 1 ? 70 : 54; this.camera.updateProjectionMatrix();
+    this.camera.fov = w / h < 1 ? 70 : this._in ? 66 : 54; this.camera.updateProjectionMatrix();
+  }
+
+  setQuality(q) {
+    const auto = q === "auto"; let v = +q; if (auto) { v = this.demo ? 1 : MOBILE ? 1 : 2; try { const a = localStorage.getItem("yhq_sifat_a"); if (a !== null) v = Math.min(v, +a); } catch { /* xotira yopiq */ } }
+    this.autoQ = auto; this.lv = v; this._q = 0; if (v > 0) { this.post = this.post || new Post(this, v); this.post.lv = v; this.post.wet = this.L.weather === "rain"; if (this.scene.fog) this.post.u.uSky.value.copy(this.scene.fog.color); this.post.u.uBloom.value = ["night", "dusk"].includes(this.L.weather) ? 0.075 : 0.035; } else if (this.post) { this.post.dispose(); this.post = null; }
+  }
+  /* Kuzov va oynalarda haqiqiy koʻcha aks etishi uchun shaharning 360° surati bir marta olinadi */
+  captureEnv() {
+    if (this.demo && MOBILE) return;
+    const r = this.renderer, rt = new THREE.WebGLCubeRenderTarget(MOBILE ? 128 : 256, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter }), cc = new THREE.CubeCamera(0.4, 700, rt); cc.position.set(this.laneX(0), 1.7, -(this.length * 0.12 + 8)); this.scene.add(cc);
+    const vis = [this.player.obj, ...this.npcs.map(n => n.obj)]; vis.forEach(o => { o.visible = false; }); const tm = r.toneMapping; r.toneMapping = THREE.NoToneMapping; cc.update(r, this.scene); r.toneMapping = tm; vis.forEach(o => { o.visible = true; }); this.scene.remove(cc);
+    const pm = new THREE.PMREMGenerator(r); this.carRT = pm.fromCubemap(rt.texture); pm.dispose(); rt.dispose(); setCarEnv(this.carRT.texture);
   }
 
   start() {
@@ -98,6 +120,7 @@ export class Game {
     if (this.renderer) {
       this.scene.traverse(o => { if (o.geometry) o.geometry.dispose(); });
       this.envRT && this.envRT.dispose(); this.skyTex && this.skyTex.dispose();
+      this.post && this.post.dispose(); this.carRT && this.carRT.dispose(); setCarEnv(null);
       this.renderer.dispose();
     }
   }
@@ -211,7 +234,7 @@ export class Game {
   async makePlayer() {
     const o = await makeVehicle(this.L.playerCar || "player");
     o.position.set(this.laneX(0), 0, 0);
-    this.scene.add(o); if (this.L.weather === "night") headlights(o, { beam: true });
+    this.scene.add(o); if (["night", "dusk", "rain", "fog", "snow"].includes(this.L.weather)) headlights(o, { beam: this.L.weather === "night", haze: { night: 0.13, fog: 0.16, rain: 0.09, dusk: 0.05, snow: 0.07 }[this.L.weather] });
     // burilish koʻrsatkichlari
     const sm = new THREE.MeshStandardMaterial({ color: 0x553300, emissive: 0xffa000, emissiveIntensity: 0 });
     const dims = o.userData.dims; const sig = [];
@@ -219,6 +242,7 @@ export class Game {
       const b = box(0.14, 0.1, 0.1, sx < 0 ? sm : sm.clone()); b.castShadow = false; b.visible = false;
       b.position.set(sx * dims.x * 0.40, dims.y * 0.43, sz * dims.z * 0.487); o.add(b); sig.push({ sx, m: b.material, b });
     }
+    if (!dims.z || dims.z < 6) { this.salon = makeSalon(o.userData.paint); this.salon.group.visible = false; o.add(this.salon.group); }
     const p = { obj: o, x: this.laneX(0), z: 0, v: (this.L.startSpeed || 0) / KMH, lane: 0, len: dims.z, wid: dims.x, dir: "N", sig, yaw: 0, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, player: true, signalUsed: 0, laneTimer: 0 };
     return p;
   }
@@ -275,7 +299,7 @@ export class Game {
     n.laneOff = laneOff;
     o.position.set(n.x, 0, n.z); o.rotation.y = HEAD[dir];
     this.scene.add(o); this.npcs.push(n);
-    if (this.L.weather === "night" && !opt.off) headlights(o, { high: opt.high });
+    if (["night", "dusk", "rain", "fog", "snow"].includes(this.L.weather) && !opt.off) headlights(o, { high: opt.high && this.L.weather === "night", haze: { night: 0.24, fog: 0.26, rain: 0.13, dusk: 0.08, snow: 0.1 }[this.L.weather] });
     if (opt.police) this.addPoliceLights(n);
     return n;
   }
@@ -480,25 +504,29 @@ export class Game {
     if (this.state === "drive" || this.state === "crash" || this.state === "decision") this.update(dt);
     else if (this.state === "ready") { this.peds.forEach(p => p.ud.mixer.update(dt)); }
     this.updateCamera(Math.min(0.05, (now - (this.lastC || now)) / 1000)); this.lastC = now;
-    this.render();
+    this.render(Math.min(0.05, (now - (this.lastR || now)) / 1000)); this.lastR = now;
     // sust qurilmada sifatni bosqichma-bosqich pasaytirish
     if (document.hidden) { this._fn = 0; return; }
     this._ft = (this._ft || 0) + Math.min(0.2, (now - (this._fp || now)) / 1000); this._fp = now;
     if (++this._fn >= 60) {
       const avg = this._ft / this._fn; this._fn = 0; this._ft = 0; this._q = this._q || 0;
-      if (avg > 1 / 30 && this._q < 3) {
-        const r = this.renderer; this._q++;
-        if (this._q === 1) r.setPixelRatio(Math.min(1, window.devicePixelRatio)); else if (this._q === 2) { r.setPixelRatio(0.75); this.peds.forEach(p => { if (p.ambient) p.obj.visible = false; }); } else { this.sun.castShadow = false; this.scene.fog.far = 260; }
+      if (avg > 1 / 34 && this.autoQ !== false && this._q < 5) {
+        const r = this.renderer, q = ++this._q, keep = (v) => { try { localStorage.setItem("yhq_sifat_a", v); } catch { /* xotira yopiq */ } };
+        if (q === 1) r.setPixelRatio(Math.min(1, window.devicePixelRatio));
+        else if (q === 2 && this.lv > 1) { this.lv = 1; this.post.lv = 1; keep(1); }
+        else if (q <= 3 && this.lv > 0) { this.lv = 0; this.post.dispose(); this.post = null; this._q = 3; keep(0); }
+        else if (q === 4) { r.setPixelRatio(0.75); this.peds.forEach(p => { if (p.ambient) p.obj.visible = false; }); }
+        else if (q === 5) { this.sun.castShadow = false; this.scene.fog.far = Math.min(this.scene.fog.far, 260); }
         this.resize();
       }
     } else this._fn = this._fn || 1;
   };
 
-  render() { this.renderer.render(this.scene, this.camera); }
+  render(dt) { if (this.post) this.post.render(dt); else { this.renderer.setRenderTarget(null); this.renderer.render(this.scene, this.camera); } }
 
   update(dt) {
     this.t += dt;
-    const p = this.player;
+    const p = this.player, dark = this.L.weather === "night" || this.L.weather === "dusk";
     if (this.state === "crash") {
       if (this.t - this.crashT > 0.6) this.timeScale = Math.min(1, this.timeScale + dt * 0.8);
     }
@@ -533,7 +561,8 @@ export class Game {
     p.obj.position.x = p.x; p.obj.position.z = p.z;
     if (!p.crashed) p.obj.rotation.y = p.yaw;
     p.wheels.forEach(w => { w.rotation.x -= p.v * dt / 0.33; });
-    p.brakeMat.emissiveIntensity = p.braking ? 2.4 : 0.15;
+    p.brakeMat.emissiveIntensity = p.braking ? 5 : dark ? 1.1 : 0.22;
+    if (this.salon) { const on = this.view === 2 && this.state !== "crash" && !p.crashed && !this.demo && this.state !== "decision"; this.salon.group.visible = on; p.obj.userData.pivot.visible = !on; p.obj.userData.beams?.forEach(b => { b.visible = !on; }); if (on !== this._in) { this._in = on; this.resize(); } if (on) this.salon.tick(p.v * KMH, this.limit, this.signal && Math.floor(this.t * 3) % 2 === 0 ? this.signal : 0, clamp(p.yaw * 5, -1.4, 1.4)); }
     const blink = Math.floor(this.t * 3) % 2 === 0;
     p.sig.forEach(s => { s.m.emissiveIntensity = this.signal && Math.sign(s.sx) === this.signal && blink ? 3 : 0; s.b.visible = s.m.emissiveIntensity > 0; });
     if (this.signal && blink !== this._blk) { this._blk = blink; if (blink) sfx.tick(); }
@@ -661,7 +690,7 @@ export class Game {
     } else {
       const v = this.view || 0;
       if (v === 1) { pos = new THREE.Vector3(p.x, 26, p.z + 14); look = new THREE.Vector3(p.x, 0, p.z - 14); }
-      else if (v === 2) { pos = new THREE.Vector3(p.x - 0.35, 1.25, p.z - 0.2); look = new THREE.Vector3(p.x - 0.35, 1.1, p.z - 20); }
+      else if (v === 2) { pos = new THREE.Vector3(p.x - 0.36, 1.19, p.z - 0.02); look = new THREE.Vector3(p.x - 0.36 - Math.sin(p.yaw) * 12, 0.62, p.z - 20); }
       else { pos = new THREE.Vector3(p.x * 0.85, 2.75, p.z + 7.4); look = new THREE.Vector3(p.x * 0.88, 1.35, p.z - 14); }
     }
     const k = snap ? 1 : 1 - Math.pow(0.0015, dt);
@@ -690,15 +719,16 @@ export class Game {
 
 /* ===================== Xususiyatlar ===================== */
 function trafficLightHead(states = 3) {
-  const g = new THREE.Group();
-  const housing = box(0.42, 1.25, 0.32, darkM()); housing.position.y = 0; g.add(housing);
-  const lamps = [];
-  const cols = [0xff2a2a, 0xffbb00, 0x22dd55];
+  const g = new THREE.Group(), H = 0.38 * states + 0.12, y0 = 0.38 - 0.19 * (states - 1);
+  const rr = (w, h, r) => { const s = new THREE.Shape(); s.moveTo(-w / 2 + r, -h / 2); s.lineTo(w / 2 - r, -h / 2); s.quadraticCurveTo(w / 2, -h / 2, w / 2, -h / 2 + r); s.lineTo(w / 2, h / 2 - r); s.quadraticCurveTo(w / 2, h / 2, w / 2 - r, h / 2); s.lineTo(-w / 2 + r, h / 2); s.quadraticCurveTo(-w / 2, h / 2, -w / 2, h / 2 - r); s.lineTo(-w / 2, -h / 2 + r); s.quadraticCurveTo(-w / 2, -h / 2, -w / 2 + r, -h / 2); return s; };
+  const plate = new THREE.Mesh(new THREE.ShapeGeometry(rr(0.66, H + 0.24, 0.09), 6), mat("tlrim", () => new THREE.MeshStandardMaterial({ color: 0xf2f3f2, roughness: 0.45, side: THREE.DoubleSide }))), plate2 = new THREE.Mesh(new THREE.ShapeGeometry(rr(0.6, H + 0.18, 0.07), 6), darkM());
+  plate.position.set(0, y0, 0.02); plate2.position.set(0, y0, 0.028); g.add(plate, plate2);
+  const housing = new THREE.Mesh(new THREE.ExtrudeGeometry(rr(0.42, H, 0.06), { depth: 0.24, bevelEnabled: true, bevelSize: 0.012, bevelThickness: 0.012, bevelSegments: 2, curveSegments: 5 }), darkM()); housing.position.set(0, y0, -0.1); housing.castShadow = true; g.add(housing);
+  const lamps = [], cols = [0xff2015, 0xffb000, 0x10e070], off = [0x3a0705, 0x3a2803, 0x04301a], hood = mat("tlhood", () => new THREE.MeshStandardMaterial({ color: 0x15171a, roughness: 0.7, side: THREE.DoubleSide }));
   for (let i = 0; i < states; i++) {
-    const m = new THREE.MeshStandardMaterial({ color: 0x111111, emissive: cols[i], emissiveIntensity: 0.05 });
-    const l = new THREE.Mesh(new THREE.CircleGeometry(0.15, 20), m);
-    l.position.set(0, 0.38 - i * 0.38, 0.165); g.add(l);
-    const visor = box(0.36, 0.04, 0.18, darkM()); visor.position.set(0, 0.55 - i * 0.38, 0.25); g.add(visor);
+    const y = 0.38 - i * 0.38, m = new THREE.MeshStandardMaterial({ name: "tlamp", color: off[i], emissive: cols[i], emissiveIntensity: 0.05, roughness: 0.2 });
+    const l = new THREE.Mesh(new THREE.SphereGeometry(0.34, 24, 8, 0, Math.PI * 2, 0, 0.456), m); l.rotation.x = Math.PI / 2; l.position.set(0, y, 0.165 - 0.305); g.add(l);
+    const v = new THREE.Mesh(new THREE.CylinderGeometry(0.168, 0.162, 0.17, 24, 1, true, Math.PI * 0.32, Math.PI * 1.36), hood); v.rotation.set(-Math.PI / 2, 0, 0); v.position.set(0, y, 0.235); v.castShadow = true; g.add(v);
     lamps.push(m);
   }
   return { g, lamps };
@@ -990,7 +1020,7 @@ const FEATURES = {
     update(dt) {
       const g = this.g, p = g.player, d = this.d, hw = g.crossHalf; const pd = -p.z;
       this.state.spawnT -= dt;
-      if (this.state.spawnT <= 0 && Math.abs(pd - d) < 150) { this.state.spawnT = this.gap || (1.6 + Math.random() * 3.2); crossSpawn(g, this, Math.random() < 0.55 ? "E" : "W").then((n) => { if (n) { n.ignore = true; n.v = n.vt = 12; } }); }
+      if (this.state.spawnT <= 0 && Math.abs(pd - d) < 150) { const k = this.state.k = (this.state.k || 0) + 1; this.state.spawnT = this.gap || (k % 4 ? 1.6 + Math.random() * 2.6 : 10); /* har 4 mashinadan keyin oʻtish uchun ochiq oraliq */ crossSpawn(g, this, Math.random() < 0.55 ? "E" : "W").then((n) => { if (n) { n.ignore = true; n.v = n.vt = 12; } }); }
       const line = d - hw - 0.6; const front = pd + p.len / 2;
       if (!this.state.passed && front > line + 0.4 && !p.crashed) {
         this.state.passed = true;
