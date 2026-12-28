@@ -21,4 +21,14 @@ window.FANLAR = [
     rasm: "fanlar/km17.webp",
     rang: "#f5b301",
   },
+  {
+    kod: "Avtotest",
+    nomi: "Haydovchilik imtihoniga tayyorgarlik",
+    kasb: "Hamma uchun",
+    izoh: "Biletlar, vaqtli imtihon, har bir xatoga izoh va xatolar ustida ishlash.",
+    raqamlar: ["1550 savol", "77 bilet"],
+    havola: "yhq/#/avtotest",
+    rasm: "fanlar/avtotest.webp",
+    rang: "#3fbf6f",
+  },
 ];

@@ -99,3 +99,30 @@ h1, h2, .font-display { font-family: var(--font-display); }
 /* RTR jadvallari */
 .table-wrap table { border-collapse: collapse; }
 .table-wrap th, .table-wrap td { border: 1px solid var(--color-line, #8884); padding: .55rem .75rem; vertical-align: top; text-align: left; }
+
+/* Avtotest */
+.avto-svg svg { display: block; width: 100%; height: auto; }
+.avto-pic { overflow: hidden; border-radius: 14px; margin-bottom: 1rem; }
+.avto-pic.sq { max-width: 440px; margin-inline: auto; }
+@media (min-width: 900px) { .avto-two { display: grid; grid-template-columns: 1.05fr 1fr; gap: 1.6rem; align-items: start; } .avto-two .avto-pic { margin: 0; } }
+.avto-opt { display: flex; align-items: flex-start; gap: .75rem; width: 100%; min-height: 48px; padding: .7rem .9rem; border-radius: 12px; border: 1.5px solid var(--line); text-align: left; transition: border-color .12s; }
+.avto-opt > b { flex: none; min-width: 1rem; color: var(--fg3); }
+.avto-opt:not(:disabled):hover, .avto-opt.sel { border-color: var(--acc); }
+.avto-opt.sel { background: var(--soft2); }
+.avto-opt.right { border-color: #16a34a; background: rgba(22,163,74,.14); }
+.avto-opt.wrong { border-color: #dc2626; background: rgba(220,38,38,.13); }
+.avto-opt.off { opacity: .72; }
+.avto-why { margin-top: 1rem; padding: 1rem 1.1rem; border-radius: 14px; }
+.avto-why.ok { background: rgba(22,163,74,.12); } .avto-why.bad { background: rgba(220,38,38,.1); }
+.avto-strip { position: relative; display: flex; gap: 6px; overflow-x: auto; margin-bottom: 1rem; padding: 4px 2px 8px; scrollbar-width: thin; }
+.avto-strip button { flex: none; width: 38px; height: 38px; border-radius: 9px; border: 1.5px solid var(--line); background: var(--card); font-weight: 700; font-variant-numeric: tabular-nums; }
+.avto-strip .sel { background: var(--soft2); }
+.avto-strip .right { background: #15803d; border-color: #15803d; color: #fff; } .avto-strip .wrong { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+.avto-strip .cur { outline: 2.5px solid var(--acc); outline-offset: 1px; }
+.avto-ticket { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 92px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--card); }
+.avto-ticket b { font-family: var(--font-display); font-size: 2rem; line-height: 1; font-weight: 800; } .avto-ticket span { margin-top: .3rem; font-size: .8rem; color: var(--fg3); }
+.avto-ticket:hover { border-color: var(--acc); }
+.avto-ticket.right { border-color: #16a34a; background: rgba(22,163,74,.14); } .avto-ticket.wrong { border-color: #dc2626; background: rgba(220,38,38,.12); }
+.avto-bar { height: 8px; border-radius: 99px; background: var(--soft2); overflow: hidden; } .avto-bar i { display: block; height: 100%; border-radius: 99px; background: var(--acc); }
+.avto-hero { display: grid; overflow: hidden; } .avto-hero-pic svg { height: 100%; min-height: 260px; }
+@media (min-width: 900px) { .avto-hero { grid-template-columns: 1.35fr 1fr; align-items: center; } .avto-hero-pic { height: 100%; } }

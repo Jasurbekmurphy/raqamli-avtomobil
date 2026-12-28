@@ -1,0 +1,141 @@
+#ishora
+45|Haydovchi burilish chirog'ini qachon yoqadi?|Harakatni boshlash, qayta tizilish, burilish, qayrilish va to'xtashdan oldin|Faqat chorrahada|Faqat orqada mashina bo'lsa|Burilib bo'lgandan keyin|Ishora manyovrdan oldinroq beriladi va tugagach darhol o'chiriladi.
+46|Burilish chirog'i yoqilgan. Bu haydovchiga imtiyoz beradimi?|Yo'q, ishora oldin o'tish huquqini bermaydi|Ha, hamma yo'l berishi kerak|Ha, faqat shaharda|Ha, agar 3 marta miltillasa|Ishora faqat ogohlantiradi, ehtiyot choralaridan ozod qilmaydi.
+46|Burilish ishorasi qachon o'chiriladi?|Manyovr tugagach darhol|1 km yurgandan keyin|Chorrahaga kirishda|Orqadagi mashina o'tgach|Yoniq qolgan ishora boshqalarni chalg'itadi.
+48|Aholi punktidan tashqarida tovushli ishora qaysi maqsadda ruxsat etiladi?|Quvib o'tish haqida boshqa haydovchini ogohlantirish uchun|Do'stini chaqirish uchun|Svetoforda shoshiltirish uchun|Salomlashish uchun|Shahar ichida esa faqat YTH ning oldini olish uchun.
+48|Aholi punktida tovushli ishoradan qachon foydalanish mumkin?|Faqat YTH ning oldini olish uchun|Quvib o'tishdan oldin har doim|Piyodani shoshiltirish uchun|Taksi yo'lovchisini chaqirish uchun|Aholi punktida signal faqat hodisaning oldini olish uchun.
+49|Quvib o'tishdan ogohlantirish uchun signal o'rniga nima qilish mumkin?|Fara chiroqlarini yoqib-o'chirish|Avariya chirog'ini yoqish|Eshikni ochish|Orqa chiroqni o'chirish|Fara chiroqlarini yoqib-o'chirib ham ogohlantirish mumkin.
+52|Shatakka olingan mashinada avariya ishorasi ishlamasa nima qilinadi?|Orqasiga avariya sababli to'xtash belgisi o'rnatiladi|Hech narsa|Uzoq chirog'i yoqiladi|Orqasiga oq mato bog'lanadi|52-band: belgi shatakka olingan transportning orqasiga o'rnatiladi.
+47|Yo'nalishni o'zgartirish ishorasini berishdan oldin nimaga ishonch hosil qilinadi?|Orqadagi transport quvib o'tishni boshlamaganiga|Yonilg'i yetarliligiga|Yo'lovchilar roziligiga|Oldinda belgi yo'qligiga|Orqadan o'tayotgan mashinaga xalaqit bermaslik uchun ko'zguga qarang.
+#manyovr
+53|Harakatni boshlash, qayta tizilish va burilishning umumiy sharti nima?|Boshqa ishtirokchilar harakatiga xavf tug'dirmaslik|Signal chalish|Tezlikni oshirish|Uzoq chiroqni yoqish|Har qanday manyovr xavfsiz bo'lishi kerak.
+54|Do'kon hovlisidan yo'lga chiqyapsiz. Kimga yo'l berasiz?|Yo'ldagi piyodalar va transport vositalariga|Hech kimga|Faqat o'ngdan kelganga|Faqat yuk mashinasiga|Yondosh hududdan chiqishda hammaga yo'l beriladi.
+54|Yo'ldan hovliga burilyapsiz. Kimga yo'l berasiz?|Yo'nalishimni kesib o'tayotgan piyoda va velosipedchilarga|Hech kimga|Faqat avtobusga|Faqat orqadagi mashinaga|Yo'ldan chiqishda kesib o'tilayotgan piyoda va velosipedchilar imtiyozli.
+55|Qayta tizilayotgan haydovchi kimga yo'l beradi?|O'z yo'nalishini o'zgartirmay ketayotgan yo'lakay transportga|Hech kimga|Faqat orqadagi avtobusga|Faqat chapdagiga|Tasmasida to'g'ri ketayotgan transport imtiyozli.
+55|Ikki avtomobil bir vaqtda bir-birining tasmasiga qayta tizilmoqda. Kim yo'l beradi?|O'ng tomonidagi mashinaga yo'l beriladi (chapdagi yo'l beradi)|O'ngdagi yo'l beradi|Tez ketayotgani yo'l beradi|Yengili yo'l beradi|Bir vaqtda qayta tizilishda “o'ng tomondagiga yo'l ber” qoidasi ishlaydi.
+56|Chapga burilishdan oldin qaysi holat egallanadi?|Shu yo'nalishga mo'ljallangan qatnov qismining eng chap holati|O'ng chet|O'rta tasma|Istalgan tasma|Burilishdan oldin tegishli chetki holat egallanadi.
+56|O'ngga burilishdan oldin qaysi tasma egallanadi?|Eng chetki o'ng|Eng chetki chap|O'rta|Istalgan|Belgi boshqacha ko'rsatmasa — eng o'ng holat.
+56|Aylanma harakatli chorrahaga qaysi tasmadan kirish mumkin?|Istalgan tasmadan (belgi bo'lmasa)|Faqat o'ngdan|Faqat chapdan|Faqat o'rtadan|Aylanma harakatga kirish uchun burilish 56-banddagi chetki holat talabidan istisno.
+57|O'ngga burilishda qatnov qismining qayerida yuriladi?|Iloji boricha o'ng chetiga yaqin|O'rtasida|Chap chetida|Farqi yo'q|O'ngga burilishda transport o'ng chetga yaqin harakatlanadi.
+57|Chapga burilib chorrahadan chiqayotganda nimaga yo'l qo'yilmaydi?|Qarama-qarshi harakat tomoniga chiqib ketishga|O'z tasmasiga tushishga|Sekinlashishga|Burilish chirog'ini yoqishga|Kesishmadan chiqishda qarshi tomonga o'tib ketmaslik kerak.
+59|Chorrahadan tashqarida chapga burilyapsiz. Kimga yo'l berasiz?|Qarshidan kelayotgan transport va bir yo'nalishdagi tramvayga|Hech kimga|Faqat orqadagi mashinaga|Faqat piyodaga|Relssiz transport qarshidagilarga va yo'lakay tramvayga yo'l beradi.
+59|Yo'l tor bo'lgani uchun o'ng chetdan qayrilib olyapsiz. Kimga yo'l berasiz?|Yo'lakay va qarama-qarshi transportning hammasiga|Faqat qarshidagiga|Faqat orqadagiga|Hech kimga|O'ng chetdan qayrilganda ikkala yo'nalishdagi transportga yo'l beriladi.
+60|Yo'nalishlar kesishdi, o'tish navbati Qoidada yozilmagan. Kim yo'l beradi?|Transport o'ng tomonidan yaqinlashayotgan haydovchi|Chap tomonidan yaqinlashayotgan haydovchi|Tezligi yuqori haydovchi|Yuk mashinasi haydovchisi|“O'ngdagiga yo'l ber” umumiy qoidasi.
+61|Yo'lda sekinlashish tasmasi bor, siz burilmoqchisiz. Tezlikni qayerda kamaytirasiz?|Sekinlashish tasmasiga o'tgandan keyin faqat o'sha tasmada|Asosiy tasmada|Burilish boshlanganda|Yo'l yoqasida|Asosiy oqimga xalaqit bermaslik uchun tezlik faqat qo'shimcha tasmada kamaytiriladi.
+61|Tezlashish tasmasidan yo'lga qo'shilyapsiz. Kim imtiyozli?|Qo'shni tasmadagi transport|Siz|Kim birinchi signal bersa|Orqadagi mashina|Tezlashish tasmasida tezlikni moslab, qo'shni tasmadagilarga yo'l berib qo'shilasiz.
+62|Qayerda qayrilib olish taqiqlanadi?|Piyodalar o'tish joyida|Keng ko'chada|Ruxsat berilgan chorrahada|Qayrilish joyi belgisi yonida|O'tish joyi, tunnel, ko'prik, temir yo'l kesishmasi, ko'rinish 100 m dan kam joylarda taqiq.
+62|Ko'rinish masofasi necha metrdan kam bo'lsa, qayrilib olish taqiqlanadi?|100 metr|50 metr|200 metr|300 metr|Yo'lning biror yo'nalishda ko'rinishi 100 m dan kam bo'lsa, qayrilish mumkin emas.
+62|Tunnelda qayrilib olish mumkinmi?|Yo'q|Ha, chiroq yoqib|Ha, tunda|Ha, yo'l bo'sh bo'lsa|Tunnelda qayrilish ham, orqaga yurish ham taqiqlangan.
+63|Orqaga harakatlanish qayerda taqiqlanadi?|Chorrahada va qayrilish taqiqlangan joylarda|Hovlida|Turargohda|Keng ko'chada|Chorraha hamda 62-bandda sanalgan joylarda orqaga yurish mumkin emas.
+63|Orqaga yurishda ko'rinish yomon. Nima qilasiz?|Boshqa odam yordamidan foydalanaman|Signal chalib tez yuraman|Avariya chirog'ini yoqib tez yuraman|Ko'zguga qaramayman|Zarurat bo'lsa, boshqa shaxs yordamidan foydalaniladi.
+64|Tasmalar soni belgilanmagan yo'lda uni kim aniqlaydi?|Haydovchilar yo'l kengligi, transport o'lchami va oraliqni hisobga olib o'zlari|Piyodalar|Yo'l xizmati telefon orqali|Hech kim|Bunda ikki tomonlama yo'lning chap yarmi qarshi harakat uchun hisoblanadi.
+65|Ikki tomonlama to'rt tasmali yo'lda qarama-qarshi tasmaga chiqish mumkinmi?|Taqiqlanadi|Quvib o'tish uchun mumkin|Tunda mumkin|Yo'l bo'sh bo'lsa mumkin|To'rt va undan ortiq tasmali yo'lda qarshi tomonga chiqish taqiqlangan.
+66|Ikki tomonlama uch tasmali yo'lda o'rta tasmaga qachon chiqiladi?|Faqat quvib o'tish, aylanib o'tish, chapga burilish va qayrilish uchun|Har doim|Tez yurish uchun|To'xtab turish uchun|O'rta tasma faqat manyovr uchun, chetki chap tasmaga chiqish taqiqlanadi.
+67|Aholi punktidan tashqarida o'ng tasma bo'sh. Qaysi tasmada yurasiz?|O'ng tasmada|Chap tasmada|O'rtada|Istaganimda|O'ng tasmalar bo'sh bo'lganda chap tasmani egallash taqiqlangan.
+67|Bir yo'nalishda uch tasmali yo'lda yuk avtomobili chetki chap tasmaga qachon chiqadi?|Faqat chapga burilish yoki qayrilib olish uchun|Quvib o'tish uchun|Tez yurish uchun|Hech qachon|Yuk avtomobillari chetki chap tasmada boshqa hollarda yura olmaydi.
+68|Tezligi 40 km/soatdan oshmaydigan transport qaysi tasmada yuradi?|Faqat chetki o'ng qatorda|Istalgan|O'rta|Chap|Aylanib o'tish, quvib o'tish, burilish va qayrilish bundan mustasno.
+69|Yo'lakay tramvay izidan yurish mumkinmi?|Ha, boshqa tasmalar band bo'lsa va tramvayga xalaqit bermasa|Yo'q, hech qachon|Ha, har doim|Faqat taksiga|Yo'lakay iz bir sathda bo'lib, boshqa tasmalar band bo'lsa mumkin. Qarama-qarshi izdan taqiqlanadi.
+69|Qarama-qarshi yo'nalishdagi tramvay izidan yurish mumkinmi?|Taqiqlanadi|Quvib o'tishda mumkin|Tirbandlikda mumkin|Tunda mumkin|Qarshi tramvay iziga chiqish taqiqlangan.
+71|Reversiv harakatli yo'lga burilib chiqdingiz. Dastlab qaysi tasmani egallaysiz?|Chetki o'ng|Chetki chap|O'rta|Istalgan|Boshqa tasmalarda harakat ruxsat etilganiga ishonch hosil qilgach qayta tizilish mumkin.
+72|Avtomobilda trotuarda harakatlanish mumkinmi?|Taqiqlanadi (xizmat va yuk olib kirish istisnolaridan tashqari)|Tirbandlikda mumkin|Piyoda bo'lmasa mumkin|Tunda mumkin|Trotuar, velosiped yo'lkasi va yashil hududda mexanik transport yurishi taqiqlangan.
+73|Oldingi avtomobilgacha qanday oraliq saqlanadi?|U keskin tormoz bersa ham to'qnashmaydigan|Doim 2 metr|Doim 5 metr|Bir avtomobil uzunligi|Oraliq tezlik, yo'l va ob-havoga qarab tanlanadi. Amalda “ikki soniya” qoidasi qulay.
+75|To'siq qarshi harakatni qiyinlashtirsa kim yo'l beradi?|To'siq o'z tomonida bo'lgan haydovchi|Qarshidan kelayotgan haydovchi|Yengil avtomobil|Kim kech kelgan bo'lsa|To'siq kimning tasmasida bo'lsa, o'sha yo'l beradi.
+76|Ikki tomonlama yo'ldagi xavfsizlik orolchasi qaysi tomondan aylanib o'tiladi?|O'ng tomondan|Chap tomondan|Istalgan tomondan|Ustidan|Belgi boshqacha ko'rsatmasa — o'ngdan.
+#tezlik
+77|Haydovchi tezlikni nimalarga qarab tanlaydi?|Harakat zichligi, yo'l va ob-havo, transport holati va ko'rinishga qarab, cheklovdan oshmay|Faqat belgiga qarab|Faqat o'z xohishiga qarab|Oldingi mashinaga qarab|Ruxsat etilgan tezlik — yuqori chegara, sharoit yomon bo'lsa undan ham past yuriladi.
+78|Toshkent va Nukus shaharlari, viloyat va tuman markazlarida ruxsat etilgan eng yuqori tezlik qancha?|60 km/soat|70 km/soat|50 km/soat|80 km/soat|Toshkent, Nukus, viloyat va tuman markazlari hamda shaharlar hududida — 60 km/soat.
+78|Shahar va tuman markazi bo'lmagan aholi punktida (qishloqda) eng yuqori tezlik qancha?|70 km/soat|60 km/soat|90 km/soat|50 km/soat|Umumiy chegara aholi punktlarida 70, shaharlar va tuman markazlarida 60 km/soat.
+78|Maktab belgisi o'rnatilgan yo'lda maktabdan 300 metrgacha masofada tezlik qancha?|30 km/soat|40 km/soat|50 km/soat|60 km/soat|Maktab va bog'chadan oldin va keyin 300 m doirasida 30 km/soat.
+78|Turar joy dahasida va hovlilarda eng yuqori tezlik qancha?|20 km/soat|30 km/soat|40 km/soat|10 km/soat|Turar joy dahalari va yondosh hududlarda 20 km/soat.
+79|Yengil avtomobil aholi punktidan tashqarida ko'pi bilan qancha tezlikda yuradi?|100 km/soat|90 km/soat|110 km/soat|120 km/soat|Yengil va 3,5 tonnagacha yuk avtomobillari — 100 km/soat.
+79|Tirkamali yengil avtomobil aholi punktidan tashqarida qancha tezlikda yurishi mumkin?|80 km/soat|100 km/soat|70 km/soat|90 km/soat|Tirkama bilan 80 km/soatdan oshmaydi.
+79|Shaharlararo avtobus aholi punktidan tashqarida qancha tezlikda yuradi?|90 km/soat|100 km/soat|80 km/soat|70 km/soat|Shaharlararo avtobus va mikroavtobus — 90 km/soat.
+79|To'liq vazni 8 tonna yuk avtomobili aholi punktidan tashqarida qancha tezlikda yuradi?|80 km/soat|90 km/soat|100 km/soat|60 km/soat|3,5 tonnadan ortiq yuk avtomobili — 80 km/soat.
+79|Tirkamali yuk avtomobiliga aholi punktidan tashqarida qancha tezlik ruxsat etiladi?|70 km/soat|80 km/soat|90 km/soat|60 km/soat|Tirkamali yuk avtomobili — 70 km/soat.
+79|Mototsikl aholi punktidan tashqarida ko'pi bilan qancha tezlikda yuradi?|80 km/soat|100 km/soat|90 km/soat|70 km/soat|Mototsikl va elektromototsikl — 80 km/soat.
+80|Bolalar guruhini tashkiliy tashiyotgan avtobusning eng yuqori tezligi qancha?|60 km/soat|80 km/soat|90 km/soat|70 km/soat|Har qanday yo'lda 60 km/soat.
+80|Mexanik transportni shatakka olgan avtomobil qancha tezlikda yuradi?|50 km/soat|60 km/soat|70 km/soat|40 km/soat|Shatakka olishda har qanday yo'lda 50 km/soatdan oshmaydi.
+80|Yukxonasida odam tashiyotgan yuk avtomobilining eng yuqori tezligi qancha?|60 km/soat|80 km/soat|50 km/soat|70 km/soat|Har qanday yo'lda 60 km/soat.
+81|Zaruratsiz juda past tezlikda yurish mumkinmi?|Yo'q, boshqalarga xalaqit bersa taqiqlanadi|Ha, har doim|Ha, chap tasmada|Ha, shaharda|Past tezlik ham boshqalarga xavf tug'diradi.
+81|Keskin tormoz berish qachon mumkin?|Faqat YTH ning oldini olish uchun|Svetofor uzoqda bo'lsa|Yo'lovchi so'rasa|Orqadagini qo'rqitish uchun|Zaruratsiz keskin tormozlash orqadagi mashina urilishiga olib keladi.
+77|Tezlik ikki barobar oshsa, tormoz yo'li taxminan necha barobar oshadi?|4 barobar|2 barobar|1,5 barobar|O'zgarmaydi|Tormoz yo'li tezlikning kvadratiga bog'liq: 60 da ~18 m bo'lsa, 120 da ~72 m (quruq asfalt).
+77|Ho'l asfaltda tormoz yo'li quruq asfaltga nisbatan qanday o'zgaradi?|Taxminan 1,5–2 barobar uzayadi|Qisqaradi|O'zgarmaydi|10 barobar uzayadi|Ilashish koeffitsiyenti quruqda ~0,7–0,8, ho'lda ~0,4–0,5.
+77|Haydovchining o'rtacha reaksiya vaqti qancha?|Taxminan 1 soniya|0,1 soniya|5 soniya|10 soniya|60 km/soatda 1 soniyada avtomobil ~17 metr yuradi.
+77|90 km/soat tezlikda avtomobil 1 soniyada necha metr yuradi?|25 metr|9 metr|15 metr|50 metr|90 : 3,6 = 25 m/s.
+77|72 km/soat tezlikda 1 soniyada bosib o'tiladigan masofa qancha?|20 metr|7 metr|36 metr|12 metr|72 : 3,6 = 20 m/s.
+77|Tumanda ko'rinish 30 metr. Tezlikni qanday tanlaysiz?|Ko'rinadigan masofada to'xtay oladigan tezlikni|Belgilangan eng yuqori tezlikni|Oldingi mashina chiroqlariga yopishib yuraman|60 km/soat|To'xtash yo'li ko'rinish masofasidan oshmasligi kerak.
+#quvib
+82|Quvib o'tishni boshlashdan oldin nimaga ishonch hosil qilinadi?|Qarshi tasma yetarli masofada bo'sh, orqadagi quvib o'tishni boshlamagan va qaytish joyi borligiga|Faqat o'z avtomobili kuchliligiga|Oldingi haydovchi roziligiga|Yo'lovchilar kamar taqqaniga|Bulardan tashqari, oldingi transport chapga burilish ishorasini bermayotgan bo'lishi kerak.
+82|Oldingi avtomobil chap burilish chirog'ini yoqdi. Uni quvib o'tish mumkinmi?|Yo'q|Ha, signal berib|Ha, tez o'tib|Ha, agar bitta tasma bo'lsa|U burilmoqchi yoki o'zi quvib o'tmoqchi — xavfli.
+83|Chapga burilish ishorasini berib burila boshlagan avtomobil qaysi tomondan o'zib ketiladi?|O'ng tomondan|Chap tomondan|Istalgan tomondan|O'zib ketish mumkin emas|Chapdan o'tish to'qnashuvga olib keladi.
+84|Sizni quvib o'tishyapti. Nima qilish taqiqlanadi?|Tezlikni oshirib to'sqinlik qilish|O'ngroqqa olish|Tezlikni saqlash|Sekinlashish|Quvib o'tilayotgan haydovchi tezlik oshirib xalaqit berishi mumkin emas.
+85|Quvib o'tishni tugatgach nima qilasiz?|Ilgarigi yo'nalishimga qaytaman|Chap tasmada davom etaman|Darhol to'xtayman|Yana bir mashinani kutaman|Quvib o'tish — o'z qatoriga qaytish bilan tugaydi.
+86|Tartibga solingan chorrahada quvib o'tish mumkinmi?|Taqiqlanadi|Yashil chiroqda mumkin|Asosiy yo'lda mumkin|Piyoda bo'lmasa mumkin|Tartibga solingan chorrahalarda quvib o'tish mutlaqo taqiqlangan.
+86|Tartibga solinmagan chorrahada quvib o'tish qachon mumkin?|Asosiy yo'lda harakatlanayotganda|Ikkinchi darajali yo'lda|Teng ahamiyatli chorrahada|Hech qachon|Asosiy hisoblanmagan yo'lda taqiq, asosiy yo'lda ruxsat.
+86|Temir yo'l kesishmasigacha necha metr qolganda quvib o'tish taqiqlanadi?|100 metrdan kam|50 metrdan kam|200 metrdan kam|10 metrdan kam|Kesishmada va ungacha 100 metrdan kam masofada taqiqlanadi.
+86|Ko'prik ustida quvib o'tish mumkinmi?|Taqiqlanadi|Mumkin|Faqat uzun ko'prikda mumkin|Faqat tunda taqiqlanadi|Ko'prik, yo'l o'tkazgich, estakada ustida va ostida taqiq.
+86|Oldingi mashina boshqa mashinani quvib o'tyapti. Siz ham uning orqasidan quvib o'tasizmi?|Yo'q, quvib o'tayotganni quvib o'tish taqiqlanadi|Ha, orqasidan|Ha, signal berib|Ha, keng yo'lda|“Qo'sh quvish” taqiqlangan.
+86|Tepalikning oxirida quvib o'tish nega taqiqlanadi?|Qarshidan kelayotgan transport ko'rinmaydi|Dvigatel qiziydi|Yonilg'i ko'p ketadi|Yo'l torayadi|Ko'rinishi cheklangan joyda quvib o'tish eng og'ir YTH larga olib keladi.
+87|Sekin yurayotgan katta yuk mashinasi orqasida tirbandlik bo'ldi. Uning haydovchisi nima qiladi?|O'ngga olib, zarur bo'lsa to'xtab orqadagilarni o'tkazadi|Tezlikni o'zgartirmaydi|Yo'l o'rtasidan yuradi|Avariya chirog'ini yoqib ketaveradi|87-band sekin va katta hajmli transportga shuni yuklaydi.
+#toxtash
+88|To'xtash uchun yo'lning qaysi tomoni ishlatiladi?|O'ng tomoni, yo'l yoqasi|Chap tomoni|O'rtasi|Trotuar|Yoqasi bo'lmasa — qatnov qismining o'ng cheti.
+88|Aholi punktida yo'lning chap tomonida qachon to'xtash mumkin?|Har yo'nalishda bittadan tasmali, tramvaysiz yo'lda va bir tomonlama yo'lda|Hech qachon|Har doim|Faqat to'rt tasmali yo'lda|Shu ikki holatda chapda to'xtash va to'xtab turishga ruxsat bor.
+89|Avtomobillar qatnov qismida qanday qo'yiladi?|Bir qator, chetga parallel|Ikki qator|Ko'ndalang|Istagancha|Kajavasiz ikki g'ildiraklilarni ikki qator qo'yish mumkin.
+90|Aholi punktidan tashqarida tunab qolish uchun qayerda to'xtaladi?|Maxsus maydonchada yoki yo'ldan tashqarida|Yo'l yoqasida|O'ng tasmada|Ko'prik ostida|Uzoq turish faqat maydonchada yoki yo'ldan tashqarida.
+91|Piyodalar o'tish joyidan oldin kamida necha metrda to'xtash mumkin?|10 metr|5 metr|3 metr|15 metr|O'tish joyida va undan oldin 10 metrdan kam masofada to'xtash taqiq.
+91|Kesishayotgan qatnov qismi chetidan kamida necha metr uzoqda to'xtaladi?|30 metr|5 metr|10 metr|15 metr|Chorraha chetiga 30 metrdan kam masofada to'xtash taqiqlangan.
+91|Avtobus bekati belgisidan kamida necha metr uzoqda to'xtaladi?|15 metr|5 metr|10 metr|30 metr|Yo'lovchini chiqarish-tushirish, xalaqit bermasa, bundan mustasno.
+91|To'xtagan avtomobil bilan sidirg'a chiziq orasida kamida necha metr qolishi kerak?|3 metr|2 metr|1 metr|5 metr|Aks holda boshqa mashinalar o'ta olmay, chiziqni bosadi.
+91|Tunnelda to'xtash mumkinmi?|Taqiqlanadi|Avariya chirog'i bilan mumkin|O'ng chetda mumkin|5 daqiqaga mumkin|Tunnel, temir yo'l kesishmasi, tor ko'priklarda to'xtash taqiq.
+91|Ko'prikda bir yo'nalishda nechta tasma bo'lsa, to'xtash mumkin?|Kamida uchta|Bitta|Ikkita|Hech qachon|Bir yo'nalishda uchtadan kam tasmali ko'prikda to'xtash taqiqlangan.
+91|Qayrilib olish joyidan kamida necha metr uzoqda to'xtaladi?|30 metr|10 metr|15 metr|50 metr|Qayrilish joyida va unga 30 metr yetmasdan yoki o'tib taqiqlanadi.
+92|Temir yo'l kesishmasidan necha metr yaqinda to'xtab turish taqiqlanadi?|50 metr|10 metr|100 metr|30 metr|Kesishmaning har ikki tomonida 50 m ichida to'xtab turish taqiq.
+92|Aholi punktidan tashqarida “Asosiy yo'l” belgili yo'lda to'xtab turish mumkinmi?|Qatnov qismida taqiqlanadi|Qatnov qismida mumkin|Faqat tunda mumkin|Faqat yuk avtomobiliga mumkin|2.1 belgili yo'lda faqat yo'l yoqasida turish mumkin.
+94|Avtomobil eshigini ochishdan oldin nima qilasiz?|Boshqalarga xavf va xalaqit yo'qligiga ishonch hosil qilaman|Darhol ochaman|Signal chalaman|Avariya chirog'ini yoqaman|Orqadan kelayotgan velosipedchi eshikka urilishi mumkin.
+95|Haydovchi mashinani qoldirib ketishdan oldin nima qiladi?|O'z-o'zidan yurib ketmasligi va begona foydalanmasligi choralarini ko'radi|Kalitni ichida qoldiradi|Dvigatelni ishlatib qo'yadi|Oynalarni ochib qo'yadi|Qo'l tormozi, uzatma, eshikni qulflash.
+93|To'xtash taqiqlangan joyda mashina buzildi. Haydovchi nima qiladi?|Chetga chiqarib, joydan olib ketish choralarini ko'radi|Qoldirib ketadi|Shu yerda ta'mirlab o'tiradi|Hech narsa|93-band: barcha choralarni ko'rish shart.
+#chorraha
+96|O'ngga burilyapsiz, kesishayotgan yo'lda piyoda o'tmoqda. Kim yo'l beradi?|Buriluvchi haydovchi|Piyoda|Kim shoshsa|Hech kim|Burilishda qatnov qismini kesib o'tayotgan piyoda va velosipedchilarga yo'l beriladi.
+97|Yashil chiroq yonib turibdi, lekin chorrahadan keyin tirbandlik. Nima qilasiz?|Chorrahaga kirmay, to'xtash chizig'ida kutaman|Chorrahaga kirib o'rtasida turaman|Signal chalaman|Qarshi tasmadan o'taman|Ko'ndalang harakatni to'sib qo'yadigan bo'lsa, kirish taqiqlangan.
+98|Svetofor sariq miltillab turibdi. Chorraha qanday hisoblanadi?|Tartibga solinmagan|Tartibga solingan|Yopiq|Aylanma|Imtiyoz belgilari va tartibga solinmagan chorraha qoidalariga amal qilinadi.
+98|Aylanma harakatli chorrahada kim imtiyozli?|Aylana ichida harakatlanayotgan transport|Aylanaga kirayotgan transport|O'ngdan kelayotgan transport|Katta transport|O'zbekistonda aylana ichidagilar kirib kelayotganlarga nisbatan ustun.
+99|Yashil chiroqda chapga burilyapsiz. Kimga yo'l berasiz?|Qarshidan to'g'riga va o'ngga ketayotganlarga|Hech kimga|Faqat orqadagiga|Faqat o'ngdagiga|Chapga buriluvchi va qayriluvchi qarshidagilarga yo'l beradi.
+100|Qizil bilan birga qo'shimcha tarmoqda yashil strelka yondi. Shu tomonga yurganda kimga yo'l berasiz?|Boshqa yo'nalishlardan kelayotgan transportga|Hech kimga|Faqat tramvayga|Faqat piyodaga|Qizil yoki sariq bilan birga yongan strelka imtiyoz bermaydi.
+101|Svetofor tramvay va avtomobilga bir vaqtda ruxsat berdi. Kim birinchi o'tadi?|Tramvay, yo'nalishidan qat'i nazar|Avtomobil|To'g'riga ketayotgani|O'ngdagi|Tramvay relssiz transportga nisbatan oldin o'tadi.
+102|Yashilda chorrahaga kirdingiz, chiqishda qizil yondi. Nima qilasiz?|Mo'ljallangan yo'nalishda chorrahadan chiqaman|Chorraha o'rtasida to'xtayman|Orqaga qaytaman|Yashilni kutaman|Yo'lda qo'shimcha to'xtash chizig'i bo'lmasa, harakat tugallanadi.
+103|Yashil yondi, chorrahada harakatni tugatayotgan mashina bor. Nima qilasiz?|Uning chiqib ketishiga yo'l beraman|Darhol yuraman|Signal chalaman|Uni aylanib o'taman|Harakatni tugallayotgan transport va piyodalarga yo'l beriladi.
+104|Ikkinchi darajali yo'ldan chiqyapsiz. Asosiy yo'ldagi mashina o'ngga burilmoqchi. Yo'l berasizmi?|Ha, uning keyingi yo'nalishidan qat'i nazar|Yo'q, u burilyapti|Faqat chapga burilsa|Faqat avtobus bo'lsa|Asosiy yo'ldagilarga har qanday yo'nalishda yo'l beriladi.
+105|Teng ahamiyatli chorrahada kimga yo'l berasiz?|O'ngdan yaqinlashayotgan transportga|Chapdan yaqinlashayotganga|Tezroq kelganga|Yuk mashinasiga|“O'ng qo'l” qoidasi.
+105|Teng ahamiyatli chorrahada chapdan tramvay kelmoqda, siz avtomobildasiz. Kim oldin o'tadi?|Tramvay|Avtomobil|O'ngga burilayotgani|Tezroq kelgani|Teng chorrahada tramvay har qanday yo'nalishda relssizga nisbatan ustun.
+106|Asosiy yo'l chorrahada buriladi. Asosiy yo'ldagi ikki mashina o'zaro qaysi qoidaga amal qiladi?|Teng ahamiyatli chorraha qoidasiga|Kim tez bo'lsa|Katta mashina birinchi|Signal bergan birinchi|Asosiy yo'ldagilar o'zaro, ikkinchi darajalilar ham o'zaro “o'ng qo'l” qoidasida.
+107|Teng chorrahada chapga burilyapsiz, qarshidan mashina to'g'riga kelmoqda. Kim yo'l beradi?|Chapga buriluvchi (siz)|Qarshidagi|O'ngdagi|Kim kech kelsa|Chapga va orqaga buriluvchi qarshidan to'g'ri va o'ngga ketayotganga yo'l beradi.
+108|Qorda yo'l qoplamasini aniqlay olmadingiz, belgi yo'q. O'zingizni qaysi yo'lda deb hisoblaysiz?|Ikkinchi darajali yo'lda|Asosiy yo'lda|Teng yo'lda|Bir tomonlama yo'lda|Shubha bo'lsa — yo'l bering.
+#temiryol
+116|Temir yo'lni qayerdan kesib o'tish mumkin?|Faqat temir yo'l kesishmasidan|Istagan joydan|Poyezd ko'rinmasa hamma joydan|Ko'prik yonidan|Kesishmadan tashqarida o'tish taqiqlangan.
+118|Shlagbaum yopila boshladi, svetofor hali yonmagan. Kesishmaga kirasizmi?|Yo'q|Ha, tez o'taman|Ha, signal berib|Ha, yengil mashinada|Svetofor ishorasidan qat'i nazar taqiqlanadi.
+118|Shlagbaum ochiq, svetofor qizil miltillayapti. Nima qilasiz?|To'xtayman|O'taman, chunki shlagbaum ochiq|Atrofga qarab o'taman|Navbatchini chaqiraman|Shlagbaum holatidan qat'i nazar taqiqlovchi ishorada to'xtaladi.
+118|Kesishmadan keyin tirbandlik bor. Kesishmaga kirasizmi?|Yo'q, u yerda to'xtab qolish xavfi bor|Ha, sekin|Ha, poyezd ko'rinmasa|Ha, avariya chirog'i bilan|Izda qolib ketish o'limga olib keladi.
+118|Kesishma oldidagi navbatdagi mashinalarni qarshi tomondan aylanib o'tish mumkinmi?|Taqiqlanadi|Shoshilinchda mumkin|Shlagbaum ochiq bo'lsa mumkin|Velosipedda mumkin|118-band buni aniq taqiqlaydi.
+118|Tezligi necha km/soatdan kam transport kesishmadan ruxsatsiz o'ta olmaydi?|8 km/soat|20 km/soat|15 km/soat|30 km/soat|Temir yo'l distansiyasi boshlig'i ruxsati kerak.
+119|Shlagbaumgacha kamida necha metr qoldirib to'xtaladi (to'xtash chizig'i yo'q)?|5 metr|1 metr|10 metr|20 metr|Shlagbaum bo'lmasa — birinchi izgacha 10 metr.
+119|Shlagbaum, belgi va svetofor yo'q. Birinchi izgacha necha metrda to'xtaysiz?|10 metr|5 metr|3 metr|50 metr|Shlagbaum bo'lmaganda birinchi izgacha kamida 10 metr.
+120|Mashina kesishmada to'xtab qoldi. Birinchi ish nima?|Odamlarni tushirib, kesishmani bo'shatish choralarini ko'rish|Kapotni ochish|Sug'urtaga qo'ng'iroq qilish|Mashinada kutish|Avval odamlar hayoti, keyin mashina.
+120|Kesishmada qolgan haydovchi umumiy xatar ishorasini qanday beradi?|Bir uzun va uchta qisqa tovushli ishora|Uzluksiz signal|Uchta uzun ishora|Fara bilan|Bitta uzun va uchta qisqa — umumiy xatar ishorasi.
+120|Poyezdga to'xtash ishorasi qanday beriladi?|Qo'lni (kunduzi yorqin mato, tunda chiroq bilan) gir aylantirib|Qo'lni silkitib|Hushtak chalib|Yo'lda turib|Aylana harakat — to'xtash ishorasi.
+120|Kesishmada qolganda yordamchi odamlar iz bo'ylab qancha masofaga yuboriladi?|1000 metr|100 metr|300 metr|50 metr|Ikki kishi bo'lsa ikki tomonga 1000 metrga.
+118|Kesishma navbatchisi yuzi yoki orqasi bilan turib, qo'llarini yonga uzatdi. Bu nimani anglatadi?|Kesishmaga kirish taqiqlanadi|O'tishga ruxsat|Tezlikni oshirish|Faqat o'ngga burilish|Jezl, qizil chiroq yoki bayroqcha ko'tarilganda ham taqiqlanadi.
+#magistral
+121|Avtomagistralda nima taqiqlanadi?|Orqaga harakatlanish|O'ng tasmada yurish|100 km/soat bilan yurish|Kamar taqish|Orqaga yurish, uzilish joyida qayrilish, belgisiz joyda to'xtash, o'rgatish taqiq.
+121|Avtomagistralda tezligi necha km/soatdan kam transport yurishi taqiqlanadi?|40 km/soat|60 km/soat|50 km/soat|30 km/soat|Texnik tavsifi yoki holatiga ko'ra 40 km/soatga yeta olmaydiganlarga taqiq.
+121|Avtomagistralda qayerda to'xtash mumkin?|5.15 yoki 6.11 belgili maxsus maydonchada|O'ng tasmada|Yo'l yoqasida istalgan joyda|Ajratuvchi mintaqada|Boshqa joylarda to'xtash taqiqlangan.
+121|Yuk avtomobili avtomagistralning chetki chap qatorida yurishi mumkinmi?|Taqiqlanadi|Mumkin|Quvib o'tishda mumkin|Tunda mumkin|121-band: chetki chap qator yuk avtomobiliga yopiq.
+121|Avtomagistralda haydashni o'rgatish mumkinmi?|Taqiqlanadi|Instruktor bilan mumkin|60 km/soatgacha mumkin|O'ng tasmada mumkin|O'rganish uchun boshqarish taqiqlangan.
+122|Avtomagistralda mashina buzildi. Qayerga chiqarasiz?|Chekka chiziqdan o'ngroqqa, to'xtash tasmasiga|Chap tasmaga|Joyida qoldiraman|Ajratuvchi mintaqaga|Avariya ishorasi va belgi bilan belgilab, chetga chiqariladi.
+123|Turar joy dahasida piyodalar qayerda yurishi mumkin?|Trotuarda ham, qatnov qismida ham|Faqat trotuarda|Faqat o'tish joyida|Faqat yo'l yoqasida|Ular imtiyozga ega, lekin asossiz xalaqit bermasligi kerak.
+124|Turar joy dahasida nima taqiqlanadi?|Dvigateli ishlab turgan holda to'xtab turish|20 km/soat bilan yurish|Yengil avtomobil qo'yish|Yo'lovchi tushirish|Turar joy dahasida dvigatelni ishlatib to'xtab turish, haydashni o'rgatish va 3,5 t dan ortiq yuk mashinasini belgisiz joyda qoldirish.
+126|Turar joy dahasidan chiqyapsiz. Kimga yo'l berasiz?|Barcha ishtirokchilarga|Hech kimga|O'ngdagiga|Faqat piyodaga|126-band: dahadan chiqishda hammaga yo'l beriladi.
+128|Tik qiyalikda to'siq bor. Kim yo'l beradi?|Pastga (nishablikka) tushayotgan haydovchi|Yuqoriga chiqayotgan haydovchi|Yengil avtomobil|Yuk avtomobili|Yuqoriga chiqayotgan mashinaga qayta qo'zg'alish qiyin.
+129|Tik nishablikda tormoz ishlamay qoldi. Mashinani qayerga yo'naltirasiz?|5.40 belgili avariya yo'liga|Qarshi tasmaga|Daraxtga|Jarlikka|Avariya holatlari uchun maxsus yo'l shu maqsadda quriladi.
+130|Tik nishablikda uzatmani ajratib (neytralda) tushish mumkinmi?|Taqiqlanadi|Yonilg'i tejash uchun mumkin|Tajribali haydovchiga mumkin|Quruq yo'lda mumkin|Dvigatel bilan tormozlash yo'qoladi, tormoz qizib ishlamay qoladi.
+132|“A” belgili ajratilgan tasmada yengil avtomobil yurishi mumkinmi?|Yo'q|Ha, bo'sh bo'lsa|Ha, tirbandlikda|Ha, taksi bo'lmasa|Yo'nalishli transport tasmasida boshqalarning yurishi va to'xtashi taqiq.
+115|Alohida ajratilgan avtobus tasmasidan yondosh hududga kirish uchun qancha masofada foydalanish mumkin?|50 metrgacha|200 metrgacha|10 metrgacha|Mumkin emas|115²-band: kirish joyidan 50 m masofadagi uzuq chiziqli joydan.

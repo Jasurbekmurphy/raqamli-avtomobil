@@ -1,0 +1,132 @@
+#yoritish
+134|Tunda harakatlanayotgan mexanik transportda qaysi chiroqlar yoqiladi?|Uzoqni yoki yaqinni yorituvchi fara|Faqat gabarit|Faqat tumanga qarshi|Salon chirog'i|Qorong'ida, tunnelda va yetarli ko'rinmaganda fara yoqiladi.
+134|Yoritilgan tunnelga kirdingiz. Faralarni yoqasizmi?|Ha, yoritilganidan qat'i nazar|Yo'q, tunnel yorug'|Faqat tunda|Faqat yuk mashinasida|Tunnelda fara yoqish har doim majburiy.
+134|Tunda shatakka olingan avtomobilda qaysi chiroq yonadi?|Gabarit chiroqlari|Uzoq chiroq|Hech qaysi|Tumanga qarshi|Tirkama va shatakdagi transportda gabaritlar yoqiladi.
+135|Qarshidagi transportgacha necha metr qolganda yaqin chiroqqa o'tiladi?|Kamida 150 metr|50 metr|30 metr|500 metr|Qarshidagi haydovchi fara miltillatsa, undan uzoqroqda ham.
+135|Yoritilgan ko'chada tunda qaysi fara yoqiladi?|Yaqinni yorituvchi|Uzoqni yorituvchi|Hech qaysi|Faqat gabarit|Yo'l yoritilgan bo'lsa, uzoq o'rniga yaqin chiroq.
+135|Oldingizda shu yo'nalishda mashina ketmoqda, tun. Uzoq chiroqni yoqish mumkinmi?|Yo'q, ko'zgu orqali ko'zini qamashtiradi|Ha|Faqat shaharda|Faqat yozda|Bir yo'nalishdagi haydovchini ham qamashtirmaslik kerak.
+136|Yoritilmagan yo'lda tunda to'xtab turibsiz. Qaysi chiroq yoniq bo'ladi?|Gabarit|Uzoq|Hech qaysi|Burilish|To'xtagan transport gabarit chiroqlari bilan belgilanadi.
+137|Tumanga qarshi old faralardan qachon foydalaniladi?|Yetarlicha ko'rinmaganda yoki yoritilmagan yo'lda yaqin/uzoq chiroq bilan birga|Har doim shaharda|Faqat quyoshli kunda|Hech qachon|Tuman, yomg'ir, qor va yoritilmagan yo'lda.
+138|Kunduzi qaysi holatda yaqin chiroq yoqiladi?|Kuchli yomg'ir yoki qorda|Quyoshli kunda shaharda|Turargohda|Yonilg'i quyganda|Jamlanmada, avtobusda, bolalar tashishda, shatakka olishda, mototsiklda ham.
+138|Mototsikl kunduzi qaysi chiroqni yoqib yuradi?|Yaqinni yorituvchi|Uzoqni yorituvchi|Hech qaysi|Faqat orqa gabarit|Kichik transport yaxshiroq ko'rinishi uchun majburiy.
+138|Shatakka olib ketayotgan mashina kunduzi qaysi chiroqni yoqadi?|Yaqinni yorituvchi farani|Avariya ishorasini|Uzoqni yorituvchi farani|Hech qaysi|Shatakchida yaqin chiroq, shatakdagida avariya ishorasi.
+140|Orqa tumanga qarshi chiroqni aniq ob-havoda tunda yoqish mumkinmi?|Yo'q, faqat yetarlicha ko'rinmaganda|Ha, har doim|Ha, shahar tashqarisida|Ha, stop-signal o'rniga|Yorqin qizil chiroq orqadagini qamashtiradi va stop-signalni yashiradi.
+140|Orqa tuman chirog'ini stop-signalga ulash mumkinmi?|Taqiqlanadi|Mumkin|Faqat yuk mashinasida|Ustaxonada mumkin|140-band buni aniq taqiqlaydi.
+139|Izlovchi faradan qayerda foydalanish mumkin?|Aholi punktidan tashqarida, qarshida transport bo'lmaganda|Shaharda|Tirbandlikda|Har doim|Aholi punktida faqat maxsus xizmatlarga ruxsat.
+#shatak
+142|Shatakka olingan mashina rulida haydovchi bo'lishi shartmi?|Ha, izidan yurishni ta'minlaydigan qattiq ulagich bundan mustasno|Yo'q|Faqat tunda|Faqat egiluvchan arqonda emas|Qattiq yoki egiluvchan ulagichda rulda haydovchi bo'ladi.
+144|Egiluvchan ulagichda (arqon) transportlar orasi qancha bo'ladi?|4–6 metr|1–2 metr|8–10 metr|10–15 metr|Qattiq ulagichda 4 metrdan oshmaydi.
+144|Qattiq ulagich bilan shatakka olishda oraliq ko'pi bilan qancha?|4 metr|6 metr|8 metr|2 metr|144-band.
+145|Yaxmalak yo'lda arqon bilan shatakka olish mumkinmi?|Taqiqlanadi|Mumkin, sekin|Mumkin, zanjir bilan|Faqat kunduzi mumkin|Orqadagi mashina to'xtay olmay oldingisiga uriladi.
+145|Rul boshqaruvi ishlamaydigan mashinani qanday shatakka olish mumkin?|Faqat qisman ortish usuli bilan|Arqon bilan|Qattiq ulagich bilan|Umuman mumkin emas|Rul ishlamasa, oldingi g'ildiraklar ko'tarilib olib ketiladi.
+145|Bir vaqtda ikki mashinani shatakka olish mumkinmi?|Taqiqlanadi|Mumkin|Faqat yuk mashinasi bilan mumkin|Faqat 30 km/soat bilan|Ikki va undan ortig'ini shatakka olish taqiq.
+145|Shatakdagi tarkibning umumiy uzunligi ko'pi bilan qancha?|20 metr|12 metr|25 metr|15 metr|Ulagich bilan birga 20 metrdan oshmaydi.
+145|Mototsikl bilan avtomobilni shatakka olish mumkinmi?|Taqiqlanadi|Mumkin|Kajavali bo'lsa har doim|Faqat hovlida|Ikki g'ildirakli mototsikl bilan ham, uni ham shatakka olish taqiqlangan.
+143|Egiluvchan ulagichda shatakdagi avtobusda yo'lovchi tashish mumkinmi?|Taqiqlanadi|Mumkin|5 kishigacha mumkin|O'tirgan holda mumkin|Shatakdagi avtobus, trolleybus va yuk mashinasi yukxonasida odam bo'lmaydi.
+177|Egiluvchan ulagich qanday belgilanadi?|Kamida ikkita 200×200 mm qizil-oq yo'lli bayroqcha yoki belgi bilan|Bitta oq latta bilan|Belgilanmaydi|Yashil bayroqcha bilan|Arqon boshqalarga ko'rinishi uchun.
+149|“B” toifasini olish uchun eng kichik yosh nechchi?|18|16|17|21|“A” — 16, “B”, “C” — 18, “BE”, “CE” — 19, “D”, “DE” — 21.
+149|“D” toifasini (avtobus) olish uchun eng kichik yosh nechchi?|21|18|19|25|Avtobus, tramvay va trolleybus uchun 21 yosh.
+149|“A” toifasi necha yoshdan beriladi?|16|14|18|21|Mototsikl uchun 16 yosh.
+149|“CE” toifasi uchun eng kichik yosh nechchi?|19|18|21|20|“BE” va “CE” — 19 yosh.
+146|Haydashni dastlabki o'rgatish qayerda o'tkaziladi?|Yopiq maydoncha yoki avtodromda|Markaziy ko'chada|Avtomagistralda|Turar joy dahasida|Boshlang'ich ko'nikma hosil bo'lgach yo'lga chiqiladi.
+150|O'quv avtomobili qanday jihozlanadi?|Qo'shimcha tepkilar, ko'zgu, taniqlik belgisi va GPS bilan|Faqat belgi bilan|Qizil mayoqcha bilan|Hech narsa bilan|Instruktor uchun qo'shimcha ulagich va tormoz tepkisi shart.
+153|Odam tashiladigan yuk avtomobili bortining balandligi kamida qancha?|1,3 metr|0,5 metr|1 metr|2 metr|O'rindiqlar yukxona tubidan 0,3–0,5 m balandlikda.
+152|Yuk avtomobilida odam tashish uchun haydovchi “C” toifasida kamida necha yil ishlagan bo'lishi kerak?|3 yil|1 yil|5 yil|10 yil|8 kishidan ortiq bo'lsa, “D” toifasi ham kerak.
+156|Bolalar guruhini tashishda avtobusda kim bo'lishi shart?|Katta yoshli kuzatib boruvchi|Shifokor|Politsiyachi|Ikki haydovchi har doim|Avtobus old va orqasiga “Bolalar guruhini tashish” belgisi qo'yiladi.
+159|12 yoshga to'lmagan bolani old o'rindiqda qanday tashish mumkin?|Faqat maxsus ushlab turuvchi qurilma bilan|Tizzada o'tkazib|Oddiy kamar bilan|Hech qanday cheklovsiz|Qurilmasiz old o'rindiqda taqiqlanadi.
+159|12 yoshga to'lmagan bolani mototsiklning orqa o'rindig'ida tashish mumkinmi?|Taqiqlanadi|Shlem bilan mumkin|Ota-onasi bilan mumkin|Sekin yursa mumkin|159-band aniq taqiqlaydi.
+158|Avtobus haydovchisi eshikni qachon ochadi?|To'liq to'xtagandan keyin|Bekatga yaqinlashganda|Istagan payt|Yo'lovchi so'raganda|To'liq to'xtamaguncha eshik ochilmaydi.
+162|Yengil avtomobil tomidagi yuk balandligi ko'pi bilan qancha?|1 metr|0,5 metr|2 metr|1,5 metr|Uzunligi esa gabaritdan 0,5 metrdan ortiq chiqmasligi kerak.
+163|Yuk orqaga necha metrdan ortiq chiqsa, “Katta o'lchamli yuk” belgisi qo'yiladi?|1 metr|0,4 metr|2 metr|0,5 metr|Yon tomonga esa 0,4 metrdan ortiq chiqsa.
+163|Yuk yon tomonga necha metrdan ortiq chiqsa belgilanadi?|0,4 metr|1 metr|0,2 metr|0,8 metr|Tunda oldi oq, orqasi qizil chiroq yoki yorug'lik qaytargich bilan.
+163|Tunda chiqib turgan yukning orqasi qanday chiroq bilan belgilanadi?|Qizil|Oq|Yashil|Ko'k|Oldi — oq, orqasi — qizil.
+164|Transportning kengligi necha metrdan oshsa, DYHXX bilan kelishiladi?|2,55 metr|2 metr|3 metr|3,5 metr|Balandlik — 4 m, uzunlik — 12 m (avtopoyezd 20 m).
+164|Yuk bilan balandlik yo'l sathidan necha metrdan oshsa, DYHXX ruxsati kerak?|4 metr|3 metr|3,5 metr|5 metr|Ko'prik va simlarga tegish xavfi bor.
+164|Yakka avtotransportning ruxsatsiz eng katta uzunligi qancha?|12 metr|20 metr|10 metr|15 metr|Tirkamali va yarim tirkamali avtopoyezd — 20 metr.
+162|Qum, shag'al tashiyotgan yuk avtomobili nima qilishi shart?|Yukni tent bilan to'liq yopib, mahkamlashi|Suv sepishi|Hech narsa|Tez yurishi|Sochiluvchan yuk tent bilan yopilib, bortdan oshmasligi kerak.
+161|Yukning holatini kim nazorat qiladi?|Haydovchi, yo'lga chiqishdan oldin va yo'lda|Yuk egasi|Yo'lovchi|Hech kim|Yuk tushib ketishi va xalaqit berishining oldini olish kerak.
+#nosozlik
+3-ilova 5.1|Yengil avtomobil shinasi protektorining eng kam chuqurligi qancha?|1,6 mm|1,0 mm|2,0 mm|0,8 mm|M1 va N1 — 1,6 mm; avtobus — 2,0; yuk — 1,0; mototsikl — 0,8 mm.
+3-ilova 5.1|Avtobus shinasi protektorining eng kam chuqurligi qancha?|2,0 mm|1,6 mm|1,0 mm|3,0 mm|M2 va M3 toifalar uchun 2,0 mm.
+3-ilova 5.1|Yuk avtomobili (N2, N3) shinasi protektori kamida qancha bo'lishi kerak?|1,0 mm|1,6 mm|2,0 mm|0,5 mm|N2, N3, O3, O4 — 1,0 mm.
+3-ilova 5.1|Mototsikl shinasi protektori kamida qancha bo'ladi?|0,8 mm|1,6 mm|1,0 mm|2,0 mm|Mototsikl, moped, skuter uchun 0,8 mm.
+3-ilova 5.5|Bitta o'qqa har xil naqshli shina o'rnatish mumkinmi?|Taqiqlanadi|Mumkin|Faqat orqa o'qqa mumkin|Faqat yozda mumkin|Ilashish har xil bo'lib, tormozlashda avtomobil buriladi.
+3-ilova 5.2|Shinada kord ko'rinib qolgan. Foydalanish mumkinmi?|Taqiqlanadi|60 km/soatgacha mumkin|Orqada bo'lsa mumkin|Bosimni kamaytirib mumkin|Kord ko'rinishi portlash xavfini bildiradi.
+3-ilova 2.1|Yengil avtomobil rulining yo'l qo'yilgan lyufti ko'pi bilan qancha?|10°|20°|25°|5°|M1 — 10°, M2, M3, N1 — 20°, N2, N3 — 25°.
+3-ilova 2.1|Yuk avtomobili (N2, N3) rulining lyufti ko'pi bilan qancha?|25°|10°|20°|30°|N2, N3 toifalar — 25°.
+3-ilova 2.1|Avtobus rulining yo'l qo'yilgan lyufti qancha?|20°|10°|25°|15°|M2, M3, N1 — 20°.
+3-ilova 1.6|Yengil avtomobilning to'xtab turish tormozi necha foiz qiyalikda ushlab turishi kerak?|25 foiz (jihozlangan holatda)|10 foiz|50 foiz|5 foiz|Jihozlangan yengil avtomobil va avtobus — 25%, yuk — 31%, to'liq yuklangan — 16%.
+3-ilova 1.3|Gidravlik tormoz tizimidan suyuqlik oqyapti. Harakatlanish mumkinmi?|Taqiqlanadi|Suyuqlik quyib yuraverish mumkin|Sekin mumkin|Qo'l tormozi bilan mumkin|Zichlik buzilsa, tormoz bir zumda ishlamay qoladi.
+3-ilova 7.4|Old va old yon oynalarning yorug'lik o'tkazuvchanligi kamida qancha bo'lishi kerak?|70 foiz|50 foiz|30 foiz|90 foiz|Ruxsatnomasiz qoraytirish taqiqlangan.
+3-ilova 7.10|Yengil avtomobil qaysi jihozlarga ega bo'lishi shart?|Tibbiyot qutichasi, o't o'chirgich, avariya belgisi, nur qaytargichli kamzul|Faqat o't o'chirgich|Faqat domkrat|Faqat tibbiyot qutichasi|M1 toifa uchun to'rttalasi ham majburiy.
+3-ilova 7.10|Avtobusda nechta o't o'chirgich bo'ladi?|2 ta: kabinada va salonda|1 ta|3 ta|Shart emas|M2, M3 toifa uchun, shuningdek oyna sindirgich bolg'acha.
+3-ilova 3.6|Old tumanga qarshi faralar qanday rangda bo'ladi?|Oq yoki sariq|Qizil|Ko'k|Yashil|Boshqa rang o'rnatish taqiqlanadi.
+3-ilova 3.6|Burilish chiroqlari qanday rangda bo'ladi?|Sariq yoki zarg'aldoq|Oq|Qizil|Ko'k|Old, orqa va yonda faqat sariq/zarg'aldoq.
+3-ilova 7.2|Tovushli ishorasi ishlamaydigan mashinadan foydalanish mumkinmi?|Taqiqlanadi|Mumkin|Shaharda mumkin|Kunduzi mumkin|3-ilova 7.2: signal ishlamasa, foydalanish taqiqlanadi.
+3-ilova 6.2|Yonilg'i tizimi zich emas, benzin hidi kelmoqda. Nima qilasiz?|Harakatlanmayman, nosozlikni bartaraf etaman|Oynani ochib ketaveraman|Sekin yuraman|Chekib ko'raman|Yong'in xavfi: 3-ilova 6.2 bo'yicha foydalanish taqiq.
+3-ilova 7.14|Xavfsizlik kamari tasmasi yirtilgan. Foydalanish mumkinmi?|Taqiqlanadi|Tugib qo'yib mumkin|Shaharda mumkin|Orqada bo'lsa mumkin|Yirtiq kamar zarbada uziladi.
+3-ilova 5.8|G'ildirakning bitta gaykasi yo'q. Harakatlanish mumkinmi?|Taqiqlanadi|Qolganlari qotirilgan bo'lsa mumkin|100 km gacha mumkin|Tirkamasiz mumkin|Bolt yoki gayka yetishmasa, foydalanish taqiqlangan.
+12|Yo'lda chiroqlar ishlamay qoldi, tun. Nima qilasiz?|To'xtab bartaraf etaman yoki evakuator chaqiraman|Avariya chirog'i bilan ketaveraman|Oldingi mashinaga ergashaman|Telefon chirog'i bilan yuraman|Tunda fara va orqa gabaritlar yonmasa, harakat taqiqlanadi.
+179|Texnik ko'rikdan o'tmagan avtomobildan foydalanish mumkinmi?|Taqiqlanadi|Mumkin|1 oygacha mumkin|Shahar ichida mumkin|179-band: belgilangan tartibda ko'rikdan o'tmagan transportdan foydalanish taqiq.
+176|“O'” harfli uchburchak belgi nimani bildiradi?|Boshqarishni o'rgatish avtomobili|Og'ir yuk|O't o'chirish mashinasi|Oziq-ovqat mashinasi|Old va orqa tomonga o'rnatiladi.
+176|“!” belgisi avtomobil orqasida nimani bildiradi?|Haydovchi staji 2 yildan kam|Xavfli yuk|Tormoz yo'q|Shifokor haydovchi|“Haydovchilikni endi boshlagan” belgisi, staj 2 yildan kam bo'lsa.
+176|“T” harfli qizil hoshiyali uchburchak nimani bildiradi?|Turumlangan (shipli) shina|Taksi|Traktor|Tirkama|Shipli shinada tormoz yo'li qisqaroq, orqadagi ehtiyot bo'lsin.
+176|“Uzun o'lchamli transport vositasi” belgisi necha metrdan uzun transportga qo'yiladi?|20 metr|12 metr|15 metr|10 metr|Orqasiga 1200×200 mm sariq belgi o'rnatiladi.
+#velosiped
+165|Yo'lda velosiped haydash necha yoshdan mumkin?|14 yoshdan|10 yoshdan|16 yoshdan|18 yoshdan|Individual harakatlanish vositasi (elektrosamokat) ham 14 yoshdan.
+165|Moped va skuterni necha yoshdan boshqarish mumkin?|16 yoshdan|14 yoshdan|18 yoshdan|12 yoshdan|Buning uchun “A1” toifasi kerak.
+166|Velosipedchi yo'lning qayerida yuradi?|Chetki o'ng bo'lakda, iloji boricha o'ngda, bir qator bo'lib|O'rtada|Chapda|Ikki qator bo'lib|Piyodaga xalaqit bermasa, yo'l yoqasida ham.
+168|Velosipedda orqaga odam mindirish mumkinmi?|Faqat 7 yoshgacha bolani oyoq qo'ygichli qo'shimcha o'rindiqda|Ha, har kimni|Ha, 14 yoshgacha|Umuman mumkin emas|Maxsus o'rindiq va oyoq qo'ygich shart.
+168|Bir yo'nalishda ikki tasmali yo'lda velosipedchi chapga burilishi mumkinmi?|Taqiqlanadi|Ishora berib mumkin|Tunda mumkin|Yashil chiroqda mumkin|Tramvayli yoki bir yo'nalishda bittadan ko'p tasmali yo'lda chapga burilish va qayrilish taqiq.
+168|Velosipedchi piyodalar o'tish joyidan qanday o'tadi?|Tushib, yetaklab|Minib, tez|Minib, sekin|O'ta olmaydi|Boshqarib o'tish taqiqlangan, yetaklasa piyoda hisoblanadi.
+168|Velosiped rulini bir qo'lda ushlab yurish mumkinmi?|Faqat manyovrdan oldin ishora berayotganda|Ha, har doim|Ha, telefonda gaplashib|Ha, yuk ushlab|Boshqa hollarda ikkala qo'l rulda bo'ladi.
+167|Tunda velosipedning oldida qanday chiroq bo'ladi?|Oq|Qizil|Yashil|Ko'k|Oldi oq, orqasi qizil, yonlari zarg'aldoq yoki qizil nur qaytargich.
+168|Velosipedda yuk eniga va bo'yiga ko'pi bilan qancha chiqishi mumkin?|0,5 metr|1 metr|0,2 metr|1,5 metr|Boshqarishga ham xalaqit bermasligi kerak.
+12²|Elektrosamokat trotuarda ko'pi bilan qancha tezlikda yuradi?|10 km/soat|20 km/soat|25 km/soat|5 km/soat|Trotuar bo'lmasa, yo'lning o'ng chetida 20 km/soatgacha.
+12²|Trotuar va velosiped yo'lkasi yo'q. Elektrosamokat yo'lning o'ng chetida qancha tezlikda yuradi?|20 km/soatgacha|10 km/soatgacha|40 km/soatgacha|Tezlik cheklanmagan|12²-band: yo'lning o'ng chetki qismida 20 km/soatdan oshmaydi.
+12¹|Elektrosamokatda ikki kishi yurishi mumkinmi?|Taqiqlanadi|Mumkin|Bola bo'lsa mumkin|Shlem bilan mumkin|Odam tashish 12¹-band bilan taqiqlangan.
+12¹|Elektrosamokatda piyodalar o'tish joyidan qanday o'tiladi?|Tushib, yetaklab|Minib, 10 km/soat bilan|Minib, signal chalib|O'tib bo'lmaydi|O'tish joyida haydab yurish taqiqlangan.
+12³|Elektrosamokatchi va piyoda yo'lkada uchrashdi. Kim imtiyozli?|Piyoda|Elektrosamokatchi|Kim tez bo'lsa|Kattasi|Barcha holatlarda piyoda ustun.
+169|Chorrahadan tashqarida velosiped yo'lkasi yo'lni kesib o'tadi (tartibga solinmagan). Kim yo'l beradi?|Velosipedchi yo'ldagi transportga|Avtomobil velosipedchiga|Yuk avtomobili|Hech kim|169-band: velosiped va individual vositalar yo'l beradi.
+169|Velosiped yo'lkasi trotuar bilan kesishdi. Kim yo'l beradi?|Velosipedchi piyodaga|Piyoda velosipedchiga|Kim kech kelsa|Hech kim|Piyoda ustunlikka ega.
+171|Podani yo'lda qachon haydash mumkin?|Asosan yorug' vaqtda|Tunda|Istagan vaqtda|Faqat bayramda|Iloji boricha yo'l yoqasida olib yuriladi.
+168|Velosipedni avtomobilga bog'lab shatakka olish mumkinmi?|Taqiqlanadi|Mumkin|Sekin mumkin|Tepalikda mumkin|Velosiped va individual vositalarni shatakka olish va ulardan shatakchi sifatida foydalanish taqiq.
+#svetofor
+31|Miltillovchi yashil ishora nimani bildiradi?|Ruxsat davom etadi, lekin vaqti tugayapti|Harakat taqiqlangan|Svetofor buzilgan|Faqat piyodalarga ruxsat|Tez orada taqiqlovchi ishora yonadi.
+31|Sariq ishora nimani bildiradi?|Harakatni taqiqlaydi va ishora almashuvini bildiradi|Tezlashib o'tishga undaydi|Ruxsat beradi|Hech narsani|Keskin tormozsiz to'xtay olmaydiganlargina davom etadi (42-band).
+31|Qizil va sariq birga yondi. Yurish mumkinmi?|Yo'q, tez orada yashil yonadi|Ha|Faqat o'ngga|Faqat chapga|Bu ham taqiqlovchi ishora.
+31|Miltillovchi sariq nimani bildiradi?|Ehtiyotkorlik bilan harakatga ruxsat, tartibga solinmagan chorraha|Harakat taqiqlangan|Tez orada qizil yonadi|Yo'l yopiq|Imtiyoz belgilari bo'yicha o'tiladi.
+31|Miltillovchi qizil ishora nimani bildiradi?|Harakatni taqiqlaydi|Ehtiyotkorlik bilan o'tish|Svetofor nosoz|Faqat tramvayga ruxsat|Temir yo'l kesishmalarida ko'p uchraydi.
+32|Chapga yo'naltirgich yashil yondi, qayrilish belgisi yo'q. Qayrilib olish mumkinmi?|Ha, ruxsat beriladi|Yo'q|Faqat tunda|Faqat taksiga|Chapga ruxsat beruvchi strelka, taqiqlovchi belgi bo'lmasa, qayrilishga ham ruxsat beradi.
+32|Qo'shimcha tarmoqdagi strelka o'chiq. U tomonga burilish mumkinmi?|Yo'q, taqiqlanadi|Ha, asosiy yashilda|Ha, ehtiyot bo'lib|Ha, piyoda bo'lmasa|O'chiq tarmoq shu yo'nalishni taqiqlaydi.
+33|Asosiy yashil ishorada qora strelka tasviri bor. Bu nimani bildiradi?|Qo'shimcha tarmoq borligini va asosiy yashilda ruxsat etilgan yo'nalishlarni|Svetofor buzilganini|Bir tomonlama yo'lni|Tramvay yo'nalishini|Boshqa yo'nalishga tarmoqdagi strelka yonganda yuriladi.
+34|Velosiped tasvirli yashil ishora kimga tegishli?|Velosipedchi va individual vositalarga|Hammaga|Piyodalarga|Mototsikllarga|Tasvir kimni ko'rsatsa, faqat o'shanga.
+35|Reversiv svetoforda X-simon qizil yondi. Bu nima?|Shu tasmada harakat taqiqlangan|Chorraha yaqin|Tezlikni kamaytirish|Tasma o'ngga buriladi|Pastga qaragan yashil strelka esa ruxsat beradi.
+35|1.9 chiziqli tasma ustidagi reversiv svetofor o'chiq. Tasmaga kirish mumkinmi?|Taqiqlanadi|Mumkin|Quvib o'tishda mumkin|Tunda mumkin|O'chiq reversiv svetofor kirishni taqiqlaydi.
+41|Qizil chiroqda qayerda to'xtaysiz?|To'xtash chizig'i oldida, uni bosmay|Chiziq ustida|Chorraha o'rtasida|Piyodalar o'tish joyida|Chiziq bo'lmasa — qatnov qismi kesishgan joy oldida, piyodaga xalaqit bermay.
+42|Sariq yondi, to'xtash uchun keskin tormoz kerak bo'ladi. Nima qilasiz?|Harakatni davom ettiraman|Keskin tormozlayman|Chorraha o'rtasida to'xtayman|Orqaga yuraman|42-band keskin tormozsiz to'xtay olmaganga ruxsat beradi.
+43|Svetofor yashil, tartibga soluvchi esa to'xtashni ko'rsatdi. Kimga bo'ysunasiz?|Tartibga soluvchiga|Svetoforga|Belgiga|Orqadagi haydovchiga|Tartibga soluvchi hammasidan ustun.
+43|Svetofor yashil, yo'lingizda “Yo'l bering” belgisi ham bor. Nimaga amal qilasiz?|Svetoforga|Belgiga|Ikkalasiga ham emas|O'ng qo'l qoidasiga|Svetofor imtiyoz belgilaridan ustun.
+43|To'g'ri ustuvorlik tartibini tanlang.|Tartibga soluvchi → svetofor → imtiyoz belgilari|Svetofor → tartibga soluvchi → belgilar|Belgilar → svetofor → tartibga soluvchi|Chiziqlar → belgilar → svetofor|Avval tartibga soluvchi, so'ng svetofor, keyin belgilar.
+2-ilova|Yo'l belgisi va yo'l chizig'i bir-biriga zid. Nimaga amal qilasiz?|Yo'l belgisiga|Chiziqqa|Hech qaysisiga|Orqadagilarga|Belgi chiziqdan ustun.
+1-ilova|Vaqtinchalik (ko'chma) belgi doimiy belgiga zid. Qaysi biri ustun?|Vaqtinchalik|Doimiy|Kattaroq belgi|Chapdagi|Vaqtincha belgilar sariq fonda bo'ladi va ustun turadi.
+2-ilova|Vaqtincha va doimiy yo'l chiziqlari zid kelsa, qaysi biriga amal qilinadi?|Vaqtinchalik chiziqqa|Doimiy chiziqqa|Hech qaysisiga|Oqiga|Ta'mirlash joylarida shunday bo'ladi.
+37|Temir yo'l kesishmasida oq chiroq miltillayapti. Bu nima?|Harakatga ruxsat|Harakat taqiqlangan|Poyezd yaqin|Svetofor nosoz|Oq miltillovchi — kesishma ochiq, baribir poyezd yo'qligiga ishonch hosil qiling.
+36|“T” shaklidagi to'rt oq chiroqli svetofor kim uchun?|Tramvay va ajratilgan tasmadagi yo'nalishli transport uchun|Yuk avtomobili uchun|Piyoda uchun|Taksi uchun|Pastki va yuqoridagi tegishli chiroq birga yonsa, ruxsat.
+43|Svetofor ishlamay qoldi. Chorrahadan qanday o'tasiz?|Ko'ndalang svetofor ham ishlamayotganiga ishonch hosil qilib, tartibga solinmagan chorraha qoidasida|Tez o'tib ketaman|Umuman o'tmayman|Signal chalib o'taman|43-band, 98-band.
+#belgi
+1-ilova|Ogohlantiruvchi belgilar aholi punktida xavfli joydan necha metr oldin qo'yiladi?|50–100 metr|150–300 metr|10–20 metr|500 metr|Aholi punktidan tashqarida 150–300 metr.
+1-ilova|Aholi punktidan tashqarida ogohlantiruvchi belgi necha metr oldin qo'yiladi?|150–300 metr|50–100 metr|20–30 metr|1 km|Tezlik yuqori bo'lgani uchun uzoqroqqa qo'yiladi.
+1-ilova|3.27 “To'xtash taqiqlangan” belgisi qayergacha amal qiladi?|Keyingi eng yaqin chorrahagacha|Faqat belgi yonida|10 metrgacha|Shahar oxirigacha har doim|Chorraha bo'lmasa — aholi punkti oxirigacha, yoki 7.2.2, 7.2.3 bilan aniqlanadi.
+1-ilova|3.24 “Tezlik cheklangan” belgisining ta'siri qayerda tugaydi?|Eng yaqin chorrahada yoki 3.25 belgisida|100 metrdan keyin|Hech qachon|Faqat 3.31 da|Yoki boshqa tezlikli 3.24 belgisi o'rnatilgan joyda.
+1-ilova|Yondosh hududdan chiqish joyi taqiqlovchi belgi ta'sirini to'xtatadimi?|Yo'q|Ha|Faqat tunda|Faqat 3.27 uchun|Bunday joylar chorraha hisoblanmaydi.
+1-ilova|3.28 belgisi taksometri ishlab turgan taksiga tegishlimi?|Yo'q|Ha|Faqat tunda|Faqat toq kunlarda|3.28–3.30 belgilari taksometri ishlab turgan taksiga taalluqli emas.
+1-ilova|3.29 va 3.30 belgilari yo'lning ikki tomonida turibdi. Qachon ikkala tomonda ham to'xtab turish mumkin?|Soat 19:00 dan 21:00 gacha|Tunda|Hech qachon|Dam olish kuni|Bu — joyni almashtirish vaqti.
+1-ilova|Chapga burilish taqiqlangan (3.18.2) joyda qayrilib olish mumkinmi?|Ha, agar 3.19 yoki boshqa taqiq bo'lmasa|Yo'q|Faqat tunda|Faqat avtobusga|3.18.2 faqat chapga burilishni taqiqlaydi.
+1-ilova|3.19 “Qayrilish taqiqlangan” belgisi chapga burilishni ham taqiqlaydimi?|Yo'q|Ha|Faqat chorrahada|Faqat yuk mashinasiga|Faqat qayrilib olish taqiqlanadi.
+1-ilova|4.1.3 “Harakatlanish chapga” belgisi qayrilib olishga ruxsat beradimi?|Ha|Yo'q|Faqat kunduzi|Faqat yengil mashinaga|Chapga ruxsat beruvchi 4.1 belgilar qayrilishga ham ruxsat beradi.
+1-ilova|Yo'nalishli avtobusga 3.1 “Kirish taqiqlangan” belgisi ta'sir qiladimi?|Yo'q|Ha|Faqat tunda|Faqat bo'sh bo'lsa|3.1–3.3, 3.18.1, 3.18.2, 3.19, 3.27 yo'nalishli transportga ta'sir qilmaydi.
+1-ilova|Vaqtincha yo'l belgilari qanday rangda bo'ladi?|Sariq fonda|Yashil fonda|Qora fonda|Oddiy belgilar kabi oq|Ta'mirlash joylarida sariq fonli belgilar qo'yiladi.
+1-ilova|“Radar” (5.43) belgisi nazorat joyidan necha metr oldin o'rnatiladi?|250–500 metr|50–100 metr|1000 metr|10 metr|Tezlikni avvalroq moslash uchun.
+1-ilova|3.20 belgisi ostida soatiga 30 km yurayotgan yakka traktorni quvib o'tish mumkinmi?|Ha, 40 km/soatdan sekin yakka transportni mumkin|Yo'q, hech kimni mumkin emas|Faqat avtobus quvib o'tadi|Faqat tunda|3.20 — 40 km/soatdan kam tezlikdagi yakka transport bundan mustasno.
+1-ilova|3.10, 3.27–3.30 belgilari yo'lning qaysi tomoniga ta'sir qiladi?|Faqat o'zi o'rnatilgan tomonga|Ikkala tomonga|Chap tomonga|O'rtaga|Qarama-qarshi tomonga ta'sir qilmaydi.
