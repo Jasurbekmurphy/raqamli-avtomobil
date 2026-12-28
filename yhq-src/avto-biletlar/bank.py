@@ -3,8 +3,10 @@ import json,re,os,collections,hashlib,sys
 from PIL import Image
 P='/tmp/w/pt/';OUT='/tmp/w/app/public/avto/';IMG=OUT+'img/';os.makedirs(IMG,exist_ok=True)
 MAXB=int(sys.argv[1]) if len(sys.argv)>1 else 79
+LOTIN=str.maketrans('аеорсухАВЕКМНОРСТХ','aeopcyxABEKMHOPCTX')
 def n(s):
     s=s.replace('ﬁ','fi').replace('ﬂ','fl').replace('ﬀ','ff').replace('ﬃ','ffi').replace('ﬄ','ffl')
+    s=re.sub(r"[\w'`‘’ʻʼ´]*[a-zA-Z][\w'`‘’ʻʼ´]*",lambda m:m[0].translate(LOTIN),s)   # lotin soʻz ichiga tushib qolgan kirill harfi
     s=re.sub(r"([oOgG])['`‘’ʻʼ´]",r"\1ʻ",s);s=re.sub(r"(?<=\w)['`‘’ʼ´](?=\w)","ʼ",s)
     return re.sub(r'\s+',' ',s).strip()
 raw=[x for x in json.load(open(P+'raw.json')) if x['b']<=MAXB]

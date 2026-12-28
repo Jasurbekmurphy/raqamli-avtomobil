@@ -142,7 +142,7 @@ export class Game {
     if (this.state !== "ready") return;
     audioCtx(); engineSound(true);
     this.state = "drive";
-    if (this.L.belt && !this.belt) this.msg("Avval xavfsizlik kamarini taqing — B tugmasi yoki 🔒 belgisi", "warn", 5);
+    if (this.L.belt && !this.belt) this.msg(MOBILE ? "Avval xavfsizlik kamarini taqing: «Kamar» tugmasi" : "Avval xavfsizlik kamarini taqing: B tugmasi", "warn", 5);
   }
 
   dispose() {
@@ -277,7 +277,8 @@ export class Game {
     if (!dims.z || dims.z < 6) { this.salon = makeSalon(o.userData.paint); this.salon.group.visible = false; o.add(this.salon.group); }
     const front = o.userData.wheels.filter(w => { let z = 0; for (let q = w; q && q !== o; q = q.parent) z += q.position.z; return z < 0; });
     front.forEach(w => { w.rotation.order = "YXZ"; });
-    const p = { front, vx: 0, rul: 0, obj: o, x: this.laneX(0), z: 0, v: (this.L.startSpeed || 0) / KMH, lane: 0, len: dims.z, wid: dims.x, dir: "N", sig, yaw: 0, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, player: true, signalUsed: 0, laneTimer: 0 };
+    o.rotation.order = "YXZ";
+    const p = { front, vx: 0, rul: 0, st: 0, w: 0, back: 0, obj: o, x: this.laneX(0), z: 0, v: (this.L.startSpeed || 0) / KMH, lane: 0, len: dims.z, wid: dims.x, dir: "N", sig, yaw: 0, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, player: true, signalUsed: 0, laneTimer: 0 };
     return p;
   }
 
@@ -295,29 +296,61 @@ export class Game {
     // bir xil yoʻnalishdagi boʻlaklar orasidagi uzluksiz chiziq
     if (this.L.laneSolid && from >= 0 && nl >= 0) this.addFine("oncomingFine", "marking");
   }
-  /* Yon harakat: tezlik va rulga qarab silliq burilish. Avtopilotda mashina oʻz boʻlagi oʻrtasini ushlaydi */
+  /* Haqiqiy avtomobil kabi burilish: rul oldingi gʻildiraklarni buradi, mashina yoy boʻylab yuradi.
+     Rul qoʻyib yuborilsa, burun yoʻl yoʻnalishiga oʻzi toʻgʻrilanadi. Avtopilot boʻlak oʻrtasini ushlaydi */
   sideways(dt) {
     const p = this.player, free = this.state === "drive" && !this.auto && !this.demo, r = free ? this.rul || 0 : 0;
-    const max = Math.min(p.v * 0.34, 3.6);              // yon tezlik chegarasi, m/s
-    const mid = this.laneX(p.lane) - p.x;
-    let want = r * max;
-    if (r) this._idle = 0; else {
+    const v = p.v - (p.back || 0), d = -p.z, H = this.roadHalf, CH = this.crossHalf;
+    const c = this.cross.find(q => Math.abs(q - d) < CH + 4), side = Math.abs(p.x) > H - 1;
+    const k = Math.sign(r - p.st) === Math.sign(r) && r ? 5.6 : 7;
+    p.st += clamp(r - p.st, -k * dt, k * dt);
+    const grip = (GRIP[this.L.weather]?.[0] ?? 7.5) / 7.5, curv = Math.min(0.62 / (p.len * 0.58), 5.4 * grip / Math.max(1, p.v * p.v));
+    let w = -p.st * curv * v;
+    if (!r && Math.abs(p.st) < 0.25) {
       this._idle = (this._idle || 0) + dt;
-      if (!free) want = clamp(mid * 1.6, -max, max);
-      else if (this._idle > 0.5) want = clamp(mid * 0.7, -0.55, 0.55) * Math.min(1, p.v / 6); // rul qoʻyilsa, asta boʻlak oʻrtasiga
-    }
-    const edge = this.nL * W - p.wid / 2 - 0.12, room = want > 0 ? edge - p.x : edge + p.x;
-    if (want) want = Math.sign(want) * Math.min(Math.abs(want), Math.max(0, room) * 2.4); // yoʻl chetida yumshoq toʻxtaydi
-    p.vx = (p.vx || 0) + (want - (p.vx || 0)) * (1 - Math.exp(-dt * (r ? 4.2 : 5.5)));
-    if (Math.abs(p.vx) > max) p.vx = Math.sign(p.vx) * max;
-    p.x = clamp(p.x + p.vx * dt, -edge, edge);
-    p.yaw += (-Math.atan2(p.vx, Math.max(p.v, 1.5)) - p.yaw) * (1 - Math.exp(-dt * 9));
-    p.rul = (p.rul || 0) + ((r ? -r * 0.42 / (1 + p.v * 0.045) : p.yaw * 0.9) - (p.rul || 0)) * (1 - Math.exp(-dt * 8));
-    if (free) {
+      const home = c != null || side ? Math.round(p.yaw / (Math.PI / 2)) * Math.PI / 2 : 0;
+      const mid = this.laneX(p.lane) - p.x, hold = home === 0 && !side && (!free || this._idle > 0.5);
+      const want = home - (hold ? clamp(Math.atan(mid / (8 + p.v * (free ? 2.2 : 1.1))), -0.3, 0.3) * (free ? 0.6 : 1) : 0);
+      if (!free || Math.abs(want - p.yaw) < 0.62) w += clamp((want - p.yaw) * (free ? 1.9 : 3), -curv * v, curv * v);
+    } else this._idle = 0;
+    p.w += (w - p.w) * (1 - Math.exp(-dt * 11));
+    p.yaw = clamp(p.yaw + p.w * dt, -1.9, 1.9);
+    p.vx = -Math.sin(p.yaw) * v; p.x += p.vx * dt; p.z -= Math.cos(p.yaw) * v * dt;
+    p.rul += (clamp(r || Math.abs(p.st) > 0.05 ? -p.st * 0.5 / (1 + p.v * 0.03) : p.w * 0.8 / Math.max(1, p.v * 0.4), -0.5, 0.5) - p.rul) * (1 - Math.exp(-dt * 12));
+    this.kerb(dt);
+    if (!free) return;
+    if (c == null || !this.inCross(-p.z)) {
       const at = clamp(Math.floor(p.x / W), -this.nL, this.nL - 1), line = W * Math.max(at, p.lane);
       if (at !== p.lane && Math.abs(p.x - line) > 0.12) this.crossLane(p.lane + Math.sign(at - p.lane));
+    } else if (Math.abs(p.yaw) > 0.55 && !p._turn) { // chorrahada burilish: ishora yoqilganmi
+      p._turn = true; const dir = -Math.sign(p.yaw);
+      if (!(this.signal === dir || (this.t - p.signalUsed < 6 && p.lastSignal === dir))) this.warn("noSignal");
     }
-    if (this._chg && this.signal && Math.abs(this.laneX(p.lane) - p.x) < 0.6 && Math.abs(p.vx) < 0.6) { this.signal = 0; this._chg = false; }
+    if (p._turn && Math.abs(p.yaw) < 0.2) { p._turn = false; this.signal = 0; }
+    if (this._chg && this.signal && Math.abs(this.laneX(p.lane) - p.x) < 0.7 && Math.abs(p.yaw) < 0.05) { this.signal = 0; this._chg = false; }
+    if (Math.abs(p.x) > H + 34) this.backToRoute(c ?? d);
+  }
+  /* Bordyur: mashina burchaklari qatnov qismidan chiqmaydi. Yonlama tegsa sirgʻalib toʻgʻrilanadi, tik urilsa toʻxtaydi */
+  kerb(dt) {
+    const p = this.player, H = this.roadHalf - 0.05, CH = this.crossHalf - 0.05, R = 3.2, s = Math.sin(p.yaw), co = Math.cos(p.yaw), L = p.len / 2 - 0.15, B = p.wid / 2; let hit = null;
+    for (const [f, q] of [[L, B], [L, -B], [-L, B], [-L, -B]]) {
+      const x = p.x - s * f + co * q, z = p.z - co * f - s * q, ux = Math.abs(x) - H; if (ux <= 0) continue;
+      const c = this.cross.reduce((a, b) => Math.abs(b + z) < Math.abs(a + z) ? b : a, 1e9), uz = Math.abs(c + z) - CH; if (uz <= 0) continue;
+      if (ux < R && uz < R && (R - ux) ** 2 + (R - uz) ** 2 >= R * R) continue; // chorraha burchagi yumaloq
+      if (ux <= uz) { p.x -= Math.sign(x) * ux; hit = { t: 0, n: Math.abs(s) }; }
+      else { p.z -= Math.sign(c + z) * uz; hit = { t: Math.PI / 2 * Math.sign(p.yaw), n: co }; }
+    }
+    if (!hit) return;
+    const e = hit.t - p.yaw; if (Math.abs(e) < 1.1 && p.v > 0.2) p.yaw += e * (1 - Math.exp(-dt * 9));
+    const v0 = p.v; p.v *= Math.max(0, 1 - hit.n ** 2 * dt * 9); p.back = (p.back || 0) * Math.max(0, 1 - hit.n * dt * 9);
+    if (v0 * hit.n > 1.2 && this.t - (this._kt || -9) > 2.5) { this._kt = this.t; this.shake = Math.max(this.shake, 0.3); this.msg("Bordyurga tegdingiz: rulni yoʻl tomonga buring", "warn", 2.5); }
+  }
+  /* Yon koʻchaga chiqib ketsa, topshiriq yoʻliga qaytariladi */
+  backToRoute(c) {
+    const p = this.player; let d = c + this.crossHalf + 9;
+    for (let i = 0; i < 6 && this.npcs.some(n => Math.abs(n.x - this.laneX(0)) < 2.4 && Math.abs(-n.z - d) < 9); i++) d += 9;
+    Object.assign(p, { x: this.laneX(0), z: -d, yaw: 0, w: 0, st: 0, vx: 0, rul: 0, v: Math.min(p.v, 4), back: 0, lane: 0, _turn: false }); this.signal = 0; this.rul = 0; this._cam = 0;
+    this.score -= 3; this.msg("Topshiriq yoʻli toʻgʻriga davom etadi. Sizni yoʻlga qaytardik", "info", 4);
   }
   toggleSignal(dir) {
     if (this.state !== "drive" && this.state !== "ready") return;
@@ -585,13 +618,16 @@ export class Game {
       const bmax = GRIP[this.L.weather]?.[0] ?? (wet ? 3.6 : 7.5);
       const amax = p.v < 14 ? 3.2 : 2.0;
       let a = thr * amax - brk * bmax - (0.25 + 0.0012 * p.v * p.v) * (thr ? 0.4 : 1);
-      p.v = clamp(p.v + a * dt, 0, (this.L.maxSpeed || 110) / KMH);
+      // orqaga yurish: toʻxtab turganda tormoz qayta bosilsa
+      if (!brk) p._br = 0; else if (!p._br) { p._br = 1; p._rev = p.v < 0.15 && this.state === "drive" && !this.auto; }
+      if (p._rev && brk && !thr) { a = 0; p.back = Math.min(2.4, p.back + 1.8 * dt); } else p.back = Math.max(0, p.back - 6 * dt);
+      if (p.back > 0) a = Math.min(a, 0);
+      p.v = clamp(p.v + a * dt, 0, (this.L.maxSpeed || 110) / KMH); p.acc = (p.acc || 0) + ((p.v > 0.1 ? a : 0) - (p.acc || 0)) * Math.min(1, dt * 6);
       p.braking = brk > 0.1;
       if (brk > 0.5 && p.v > 12 && !p._sk) { p._sk = true; sfx.brakes(); } if (brk < 0.1) p._sk = false;
-      if (thr || p.v > 0.3) { if (!this.belt && this.L.belt && !this._beltWarned && p.v > 1) { this._beltWarned = true; this.msg("🔔 Kamar taqilmagan! (B)", "warn", 4); sfx.bell(); } }
+      if (thr || p.v > 0.3) { if (!this.belt && this.L.belt && !this._beltWarned && p.v > 1) { this._beltWarned = true; this.msg(MOBILE ? "🔔 Kamar taqilmagan!" : "🔔 Kamar taqilmagan! (B)", "warn", 4); sfx.bell(); } }
       if (!this.belt && this.L.belt && p.v > 1) this.unbelted = true;
       this.sideways(dt);
-      p.z -= p.v * dt;
       engineUpdate(p.v, thr);
     } else {
       p.x += p.cvx * dt; p.z += p.cvz * dt; p.obj.rotation.y += p.spin * dt;
@@ -599,8 +635,8 @@ export class Game {
       if (p.lift) { p.liftv = (p.liftv ?? p.lift) - 9.8 * dt; p.lifty = Math.max(0, (p.lifty || 0) + p.liftv * dt); p.obj.position.y = p.lifty; if (p.lifty > 0) p.obj.rotation.z += p.roll * dt; }
     }
     p.obj.position.x = p.x; p.obj.position.z = p.z;
-    if (!p.crashed) { p.obj.rotation.y = p.yaw; p.obj.rotation.z = clamp((p.vx || 0) * p.v * 0.0004, -0.02, 0.02); p.front.forEach(w => { w.rotation.y = p.rul || 0; }); }
-    p.wheels.forEach(w => { w.rotation.x -= p.v * dt / 0.33; });
+    if (!p.crashed) { p.obj.rotation.y = p.yaw; p.obj.rotation.z = clamp(-p.w * p.v * 0.008, -0.045, 0.045); p.obj.rotation.x = clamp(p.acc * 0.0035, -0.026, 0.014); p.front.forEach(w => { w.rotation.y = p.rul || 0; }); }
+    p.wheels.forEach(w => { w.rotation.x -= (p.v - (p.crashed ? 0 : p.back)) * dt / 0.33; });
     p.brakeMat.emissiveIntensity = p.braking ? 5 : dark ? 1.1 : 0.22;
     if (this.salon) { const on = this.view === 2 && this.state !== "crash" && !p.crashed && !this.demo && this.state !== "decision"; this.salon.group.visible = on; p.obj.userData.pivot.visible = !on; p.obj.userData.beams?.forEach(b => { b.visible = !on; }); if (on !== this._in) { this._in = on; this.resize(); } if (on) this.salon.tick(p.v * KMH, this.limit, this.signal && Math.floor(this.t * 3) % 2 === 0 ? this.signal : 0, clamp((p.rul || 0) * 4, -1.6, 1.6)); }
     const blink = Math.floor(this.t * 3) % 2 === 0;
@@ -624,7 +660,8 @@ export class Game {
       }
       for (const ped of this.peds) {
         if (ped.dead || ped.safe) continue;
-        const hx = Math.abs(ped.x - p.x) < p.wid / 2 + 0.25, hz = Math.abs(ped.z - p.z) < p.len / 2 + 0.25;
+        const ex = ped.x - p.x, ez = ped.z - p.z, sy = Math.sin(p.yaw), cy = Math.cos(p.yaw);
+        const hx = Math.abs(ex * cy - ez * sy) < p.wid / 2 + 0.25, hz = Math.abs(ex * sy + ez * cy) < p.len / 2 + 0.25;
         if (hx && hz && p.v > 0.8) { this.crash(ped, "person"); break; }
       }
     }
@@ -642,11 +679,14 @@ export class Game {
     this.hud();
   }
 
+  /* Ikki mashina toʻqnashuvi: burilib turgan mashinalar uchun ham aniq (ajratuvchi oʻqlar usuli) */
   hitTest(a, b) {
-    const ad = a.player ? [0, -1] : [a.dx, a.dz], bd = [b.dx, b.dz];
-    const ahx = Math.abs(ad[0]) > 0.5 ? a.len / 2 : a.wid / 2, ahz = Math.abs(ad[0]) > 0.5 ? a.wid / 2 : a.len / 2;
-    const bhx = Math.abs(bd[0]) > 0.5 ? b.len / 2 : b.wid / 2, bhz = Math.abs(bd[0]) > 0.5 ? b.wid / 2 : b.len / 2;
-    return Math.abs(a.x - b.x) < ahx + bhx - 0.1 && Math.abs(a.z - b.z) < ahz + bhz - 0.1;
+    const dir = o => o.player ? [-Math.sin(o.yaw), -Math.cos(o.yaw)] : [o.dx, o.dz], A = dir(a), B = dir(b), dx = b.x - a.x, dz = b.z - a.z;
+    for (const [ux, uz] of [A, [-A[1], A[0]], B, [-B[1], B[0]]]) {
+      const ext = (o, D) => Math.abs(D[0] * ux + D[1] * uz) * o.len / 2 + Math.abs(-D[1] * ux + D[0] * uz) * o.wid / 2;
+      if (Math.abs(dx * ux + dz * uz) >= ext(a, A) + ext(b, B) - 0.1) return false;
+    }
+    return true;
   }
 
   updatePed(ped, dt) {
@@ -711,7 +751,7 @@ export class Game {
   updateCamera(dt, snap = false) {
     const p = this.player; if (!p || this.debugCam) return;
     const cam = this.camera;
-    let pos, look;
+    let pos, look, chase = 0;
     if (this.state === "crash" || (this.state === "done" && this.crashPoint)) {
       const a = (this.t - this.crashT) * 0.5 + 0.6;
       const c = this.crashPoint;
@@ -728,15 +768,19 @@ export class Game {
       pos = new THREE.Vector3(p.x - 3.5 + Math.sin(a) * 1.5, 5.2, p.z + 11);
       look = new THREE.Vector3(p.x + 1.5, 1, p.z - 18);
     } else {
-      const v = this.view || 0;
-      if (v === 1) { pos = new THREE.Vector3(p.x, 26, p.z + 14); look = new THREE.Vector3(p.x, 0, p.z - 14); }
-      else if (v === 2) { pos = new THREE.Vector3(p.x - 0.36, 1.19, p.z - 0.02); look = new THREE.Vector3(p.x - 0.36 - Math.sin(p.yaw) * 12, 0.62, p.z - 20); }
-      else { pos = new THREE.Vector3(p.x * 0.85, 2.75, p.z + 7.4); look = new THREE.Vector3(p.x * 0.88 - Math.sin(p.yaw) * 5, 1.35, p.z - 14); }
+      // kamera mashina ortidan ergashadi va burilganda silliq aylanadi
+      this._cam = (this._cam || 0) + (p.yaw - (this._cam || 0)) * (snap ? 1 : 1 - Math.exp(-dt * 4.2));
+      const v = this.view || 0, a = this._cam, S = Math.sin(a), C = Math.cos(a), at = (f, q, y) => new THREE.Vector3(p.x - S * f + C * q, y, p.z - C * f - S * q);
+      this._near = snap ? 1 : Math.min(1, (this._near || 0) + dt / 0.9); chase = v === 2 ? 1 : this._near ** 2;
+      if (v === 1) { pos = at(-14, 0, 26); look = at(14, 0, 0); }
+      else if (v === 2) { const s1 = Math.sin(p.yaw), c1 = Math.cos(p.yaw), q = -0.36; pos = new THREE.Vector3(p.x + c1 * q, 1.19, p.z - s1 * q); look = new THREE.Vector3(pos.x - s1 * 20, 0.62, pos.z - c1 * 20); }
+      else { const b = 7 + Math.min(1.5, p.v * 0.07); pos = at(-b, 0, 2.7); look = at(13, 0, 1.25); }
     }
-    const k = snap ? 1 : 1 - Math.pow(0.0015, dt);
-    cam.position.lerp(pos, (this.view === 2 && this.state === "drive") ? 1 : k);
+    if (!chase) this._near = 0;
+    let k = snap ? 1 : 1 - Math.pow(0.0015, dt); k += (1 - k) * chase;
+    cam.position.lerp(pos, k);
     if (this.shake > 0) cam.position.add(new THREE.Vector3((Math.random() - 0.5) * this.shake * 0.6, (Math.random() - 0.5) * this.shake * 0.6, 0));
-    this._look = this._look ? this._look.lerp(look, (this.view === 2 && this.state === "drive") ? 1 : k) : look;
+    this._look = this._look ? this._look.lerp(look, k) : look;
     cam.lookAt(this._look);
   }
 
@@ -756,7 +800,7 @@ export class Game {
     const ld = this.npcs.find(n => n.lead && !n.crashed);
     if (ld) { const gap = (-ld.z) - d - (ld.len + p.len) / 2; lead = { gap, sec: p.v > 1 ? gap / p.v : 9 }; }
     this.hooks.onHud({
-      speed: Math.round(p.v * KMH), limit: this.limit, d: Math.round(d), len: this.length, belt: this.belt, needBelt: !!this.L.belt,
+      speed: Math.round((p.v || p.back) * KMH), limit: this.limit, d: Math.round(d), len: this.length, belt: this.belt, needBelt: !!this.L.belt,
       signal: this.signal, msgs: this.msgs.map(m => ({ t: m.t, kind: m.kind })), fines: this.fines.length, score: this.score, state: this.state,
       next: next ? { t: next.hint, dist: Math.round(next.d - d) } : null, lead, flash: this.flash, sign: this.nearSign(), lane: p.lane, auto: !!this.auto && !this.demo
     });

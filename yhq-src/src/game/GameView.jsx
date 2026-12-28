@@ -43,17 +43,23 @@ function Pedal({ label, onDown, onUp, cls }) {
   );
 }
 
-/* Rul maydoni: barmoq oʻrtadan qancha uzoq boʻlsa, mashina shuncha koʻp buriladi. Barmoqni koʻtarmasdan chap-oʻngga surish mumkin */
+/* Rul: barmoq qayerga qoʻyilsa, oʻsha joy markaz boʻladi, chap-oʻngga surilsa mashina shuncha buriladi.
+   Telefonda ekranning butun chap yarmi rul vazifasini bajaradi */
 function SteerPad({ onSteer }) {
-  const [v, setV] = useState(0), id = useRef(null);
+  const [v, setV] = useState(0), [pt, setPt] = useState(null), id = useRef(null), x0 = useRef(0);
   const put = x => { setV(x); onSteer(x); };
-  const at = e => { const b = e.currentTarget.getBoundingClientRect(), k = (e.clientX - b.left - b.width / 2) / (b.width * 0.36); put(Math.abs(k) < 0.08 ? 0 : Math.sign(k) * Math.min(1, 0.3 + Math.abs(k) * 0.7)); };
-  const end = e => { if (id.current === e.pointerId) { id.current = null; put(0); } };
+  const move = e => {
+    const R = 74; let k = (e.clientX - x0.current) / R; if (Math.abs(k) > 1) { x0.current = e.clientX - Math.sign(k) * R; k = Math.sign(k); }
+    const m = Math.max(0, Math.abs(k) - 0.05) / 0.95; put(Math.sign(k) * m ** 1.35);
+  };
+  const end = e => { if (id.current === e.pointerId) { id.current = null; setPt(null); put(0); } };
   return (
-    <div className="steer-pad" role="slider" aria-label="Rul" aria-valuemin={-1} aria-valuemax={1} aria-valuenow={v}
-      onPointerDown={e => { e.preventDefault(); if (id.current != null) return; id.current = e.pointerId; e.currentTarget.setPointerCapture?.(e.pointerId); at(e); }}
-      onPointerMove={e => { if (id.current === e.pointerId) at(e); }} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={end} onContextMenu={e => e.preventDefault()}>
-      <i className={v < 0 ? "on" : ""}><Ic d="m15 5-8 7 8 7" /></i><b style={{ transform: `translateX(${v * 34}%) rotate(${v * 70}deg)` }}><Ic d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18M12 14v7M10 12H3M14 12h7M12 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4" /></b><i className={v > 0 ? "on" : ""}><Ic d="m9 5 8 7-8 7" /></i>
+    <div className="steer-zone" role="slider" aria-label="Rul" aria-valuemin={-1} aria-valuemax={1} aria-valuenow={+v.toFixed(2)}
+      onPointerDown={e => { e.preventDefault(); if (id.current != null) return; id.current = e.pointerId; e.currentTarget.setPointerCapture?.(e.pointerId); const b = e.currentTarget.getBoundingClientRect(); x0.current = e.clientX; setPt([Math.max(100, e.clientX - b.left), Math.min(e.clientY - b.top, b.height - 60)]); }}
+      onPointerMove={e => { if (id.current === e.pointerId) move(e); }} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={end} onContextMenu={e => e.preventDefault()}>
+      <div className={`steer-pad ${pt ? "on" : ""}`} style={pt ? { left: pt[0], top: pt[1], bottom: "auto" } : undefined}>
+        <i className={v < -0.05 ? "on" : ""}><Ic d="m15 5-8 7 8 7" /></i><b style={{ transform: `rotate(${v * 110}deg)` }}><Ic d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18M12 14v7M10 12H3M14 12h7M12 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4" /></b><i className={v > 0.05 ? "on" : ""}><Ic d="m9 5 8 7-8 7" /></i>
+      </div>
     </div>
   );
 }
@@ -229,15 +235,13 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
             <button className="hud-btn text-xs font-extrabold" onClick={() => { const Q = ["auto", "2", "1", "0"], v = Q[(Q.indexOf(quality.get()) + 1) % 4], g = game.current; quality.set(v); g.setQuality(v); g.resize(); g.msg("Grafika sifati: " + { auto: "avtomatik", 2: "yuqori", 1: "oʻrta", 0: "past (tez)" }[v], "info", 3); }} title="Grafika sifati (avto, yuqori, oʻrta, past)">HD</button>
           </div>
           {/* boshqaruv */}
-          <div className="hud-left">
-            <div className="flex justify-between gap-2">
+          <SteerPad onSteer={x => game.current.steer(x)} />
+          <div className="hud-right">
+            {hud.needBelt && <button className={`hud-belt ${hud.belt ? "on" : ""}`} onClick={() => game.current.toggleBelt()} title="Xavfsizlik kamari (B)"><Ic d={IC.belt} />{hud.belt ? "Kamar ✓" : "Kamar"}</button>}
+            <div className="hud-row">
               <button className={`hud-sig ${hud.signal === -1 ? "on" : ""}`} onClick={() => game.current.toggleSignal(-1)} title="Chap burilish chirogʻi (←)" aria-label="Chap burilish chirogʻi"><Ic fill d={IC.left} /></button>
               <button className={`hud-sig ${hud.signal === 1 ? "on" : ""}`} onClick={() => game.current.toggleSignal(1)} title="Oʻng burilish chirogʻi (→)" aria-label="Oʻng burilish chirogʻi"><Ic fill d={IC.right} /></button>
             </div>
-            <SteerPad onSteer={x => game.current.steer(x)} />
-          </div>
-          <div className="hud-right">
-            {hud.needBelt && <button className={`hud-belt ${hud.belt ? "on" : ""}`} onClick={() => game.current.toggleBelt()} title="Xavfsizlik kamari (B)"><Ic d={IC.belt} />{hud.belt ? "Kamar ✓" : "Kamar"}</button>}
             <div className="flex items-end gap-2">
               <Pedal label="Tormoz" cls="brake" onDown={() => game.current.setKey("brake", 1)} onUp={() => game.current.setKey("brake", 0)} />
               <Pedal label="Gaz" cls="gas" onDown={() => game.current.setKey("gas", 1)} onUp={() => game.current.setKey("gas", 0)} />
