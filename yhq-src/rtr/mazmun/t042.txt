@@ -1,0 +1,73 @@
+@meta
+goal: Temir yo'l kesishmalarining turlari, jihozlari va xavfli omillarini, poyezd harakatining o'ziga xosligini o'rgatish.
+natija: Kesishma turlarini va jihozlarini farqlaydi ;; Ogohlantiruvchi belgilarni tushuntiradi ;; Poyezdning tormoz yo'li nega uzunligini asoslaydi ;; Kesishmadagi xavf omillarini aniqlaydi
+warm: «Yuk poyezdi va avtomobil 80 km/soatda ketmoqda. Qaysi biri necha metrda to'xtaydi?» || Taxminini yozadi.
+method: «Kesishma jihozi» || Jihoz va belgilar vazifasini eslab qolish || 15 daqiqa || Doskada bo'sh kesishma sxemasi bor ;; Guruhlar kartochkadagi jihozni o'z joyiga yopishtiradi ;; Har jihoz ishlamay qolsa nima bo'lishini aytadi || Sxema to'liq jihozlanadi
+home: Shlagbaumli va shlagbaumsiz kesishma uchun taqqoslash jadvalini tuzing.
+task: Kesishma jihozlarining vazifasini jadvalga yozing.
+task: Poyezd 90 km/soatda 500 metr masofada. U kesishmaga necha soniyada keladi, hisoblang.
+@maruza
+### Kesishma turlari
+[slide: Qo'riqlanadigan — navbatchi bor ;; Qo'riqlanmaydigan ;; Shlagbaumli va shlagbaumsiz ;; Bir va ko'p izli | shot-rail.webp]
+Temir yo'l kesishmasi — avtomobil yo'li bilan temir yo'lning bir sathda kesishgan joyi. Navbatchi xodim bo'lgan kesishma qo'riqlanadigan deyiladi.
+Shlagbaum bo'lmagan kesishmada xavfsizlik deyarli to'liq haydovchining diqqatiga bog'liq bo'ladi.
+### Jihozlar va belgilar
+[slide: Ikki qizil chiroq ;; Shlagbaum yoki to'siq ;; Tovush ishorasi ;; X shaklidagi belgi ;; Masofa taxtachalari | rail_top.svg]
+Kesishmaga yaqinlashishda avval ogohlantiruvchi belgi, keyin qiya qizil chiziqli taxtachalar keladi. X shaklidagi belgi temir yo'lning o'zini bildiradi, qo'shaloq bo'lsa izlar bir nechta ekanini ko'rsatadi.
+Navbatma-navbat miltillovchi ikki qizil chiroq va tovush ishorasi poyezd yaqinlashayotganini bildiradi. Shlagbaum hali ko'tarilgan bo'lsa ham kesishmaga kirib bo'lmaydi.
+[fig: scene rail_top.svg :: Shlagbaumli kesishma :: rail_top]
+| Belgi | Ma'nosi |
+| Uchburchakda panjara | Shlagbaumli kesishma oldinda |
+| Uchburchakda parovoz | Shlagbaumsiz kesishma oldinda |
+| X shakl | Kesishma joyi, bir izli |
+| Qo'shaloq X | Ko'p izli kesishma |
+### Poyezd nega to'xtay olmaydi?
+[slide: Massasi ming tonnalab ;; Po'lat g'ildirak kam tishlashadi ;; Tormoz yo'li 800–1000 m ;; Yo'nalishini o'zgartira olmaydi | train42.svg]
+Yuk poyezdining massasi ming tonnadan oshadi, po'lat g'ildirak esa po'lat relsda rezina shinaga qaraganda ancha kam tishlashadi. Shuning uchun poyezdning shoshilinch tormoz yo'li odatda 800–1000 metrga boradi.
+Mashinist avtomobilni ko'rganida ham ko'pincha to'xtashga ulgurmaydi. Uzoqdan kelayotgan katta jism sekin tuyuladi, bu ko'z aldanishidir.
+[fig: bars train42.svg :: 80 km/soatdan to'xtash masofasi (taxminan) :: Yengil avtomobil|58|m ;; Yuk avtomobili|80|m ;; Poyezd|900|m]
+### Xavfli omillar
+[slide: Shoshilish va odatlanish ;; Ikkinchi poyezd ;; Relsda o'chib qolish ;; Yomon ko'rinish ;; Tirbandlik | shot-train.webp]
+Har kuni o'tadigan haydovchi «bu vaqtda poyezd yurmaydi» deb odatlanadi. Birinchi poyezd o'tib bo'lgach, qarama-qarshi izdan ikkinchisi chiqishi ham mumkin.
+Relslar notekis, past avtomobil osilib qolishi, dvigatel o'chishi ehtimoli bor. Shuning uchun kesishma ustida vites almashtirilmaydi va to'xtalmaydi.
+### Mashg'ulot hisobi
+[slide: 72 km/soat = 20 m/s ;; 400 m — 20 soniya ;; Uzun avtopoyezdga ko'proq vaqt kerak]
+Poyezd 72 km/soat, ya'ni 20 m/s tezlikda kelmoqda. 400 metrdan kesishmaga 20 soniyada yetib keladi.
+Uzunligi 18 metrli avtopoyezd joyidan qo'zg'alib, relslarni bo'shatishi uchun 12–15 soniya kerak bo'lishi mumkin. Ko'rinish 300 metrdan kam bo'lsa, zaxira deyarli qolmaydi.
+@vaziyat
+Ikkinchi poyezd :: Birinchi poyezd o'tdi, qizil chiroqlar hali miltillayapti. :: Ishora davom etsa, boshqa izda ham poyezd kelayotgan bo'lishi mumkin. :: Chiroqlar o'chib, shlagbaum to'liq ko'tarilguncha kutiladi.
+Chiroqlar ishlamayapti :: Kesishmada svetofor o'chgan, shlagbaum ko'tarilgan. :: Jihozga ishonib bo'lmaydi, u nosoz bo'lishi mumkin. :: To'xtab, ikki tomonga qarab, tinglab, keyin o'tiladi.
+@savol
+Kesishmaning qanday turlari bor?
+Qo'shaloq X belgisi nimani bildiradi?
+Poyezdning tormoz yo'li nega uzun?
+Kesishma ustida nega vites almashtirilmaydi?
+Birinchi poyezd o'tgach nega darhol yurilmaydi?
+@xulosa
+Temir yo'l kesishmasi eng og'ir oqibatli joylardan biri, chunki poyezd to'xtay ham, burila ham olmaydi. Jihozlar haydovchini ogohlantiradi, lekin oxirgi qaror uning diqqatiga bog'liq.
+@xarita
+title: Temir yo'l kesishmasi sxemasini jihozlash
+goal: Kesishma jihozlarini to'g'ri joylash va poyezd kelish vaqtini hisoblash.
+tools: Bo'sh sxema, jihoz kartochkalari, kalkulyator, ish varag'i
+Turini tanlash :: Kartochka :: Shlagbaumli yoki shlagbaumsiz kesishmani oling. :: Tur aniqlandi
+Belgilar :: Sxema :: Ogohlantiruvchi va X belgini joylang. :: Belgilar joyida
+Faol jihozlar :: Sxema :: Chiroq, shlagbaum va to'xtash chizig'ini qo'ying. :: Jihozlar joyida
+Hisob :: Kalkulyator :: 500 m va 90 km/soat uchun vaqtni toping. :: 20 soniya
+Xavflar :: Ish varag'i :: Uchta xavf va chorasini yozing. :: Xavflar yozildi
+@quiz
+? Poyezdning shoshilinch tormoz yo'li taxminan qancha? | 800–1000 m | 50 m | 100 m | 10 km
+? Navbatma-navbat miltillovchi ikki qizil chiroq nimani bildiradi? | Poyezd yaqinlashmoqda, kirish taqiqlangan | Tez o'tish kerak | Yo'l ta'mirda | Bekat bor
+? Qo'shaloq X shaklidagi belgi? | Ko'p izli temir yo'l | Yo'l yopiq | To'xtash joyi | Bir izli
+? Shlagbaum ko'tarilgan, qizil miltillayapti. | To'xtayman | O'taman | Tezlashaman | Signal chalib o'taman
+? Poyezd 72 km/soatda 400 m masofada. Necha soniyada keladi? | 20 s | 5 s | 60 s | 2 daqiqa
+? Shlagbaumsiz kesishmada xavfsizlik asosan nimaga bog'liq? | Haydovchining diqqatiga | Avtomobil rangiga | Yoqilg'iga | Kun tartibiga
+? Birinchi poyezd o'tdi, chiroq hali miltillayapti. | Kutaman, ikkinchisi bo'lishi mumkin | O'taman | Shlagbaumni ko'taraman | Relsga chiqib qarayman
+? Kesishma ustida nega vites almashtirilmaydi? | Dvigatel o'chib qolishi mumkin | Taqiqlangan ovoz | Yoqilg'i isrofi | Shina eskiradi
+? Qo'riqlanadigan kesishmada kim bor? | Navbatchi xodim | Sotuvchi | Yo'lovchi | Hech kim
+? Uzoqdan kelayotgan poyezd qanday tuyuladi? | Aslidan sekinroq | Aslidan tezroq | Ko'rinmaydi | To'xtab turgandek va xavfsiz
+@gloss
+Temir yo'l kesishmasi :: Level crossing :: Avtomobil yo'li va temir yo'lning bir sathda kesishgan joyi.
+Shlagbaum :: Barrier :: Kesishma oldida yo'lni to'suvchi ko'tarma to'siq.
+Rels izi :: Railway track :: Poyezd harakatlanadigan ikki rels.
+Navbatchi :: Crossing attendant :: Qo'riqlanadigan kesishma xodimi.
+Tormoz yo'li :: Braking distance :: Tormoz ishlay boshlagandan to'xtaguncha bosilgan yo'l.

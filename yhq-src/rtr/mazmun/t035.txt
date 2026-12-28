@@ -1,0 +1,68 @@
+@meta
+goal: Tartibga solinadigan va tartibga solinmaydigan chorrahalarda yaqinlashish, kirish, burilish va chiqish tartibini o'rgatish.
+natija: Chorrahaga yaqinlashish algoritmini bajaradi ;; Svetoforli chorrahada to'g'riga va burilib harakatlanish tartibini tushuntiradi ;; Tartibga solinmaydigan chorrahada ustuvorlikni aniqlaydi ;; Tirband chorrahaga kirmaslik sababini asoslaydi
+warm: «Yashil yondi, lekin chorrahadan narida tirbandlik. Yurasizmi?» savoli bilan boshlaydi. || Javobini asoslaydi.
+method: «Ikki chorraha» || Bir xil harakatni ikki turdagi chorrahada solishtirish || 15 daqiqa || Guruhga svetoforli va belgili chorraha sxemasi beriladi ;; Chapga burilish har ikkisida bosqichma-bosqich yoziladi ;; O'xshash va farqli bosqichlar ajratiladi || O'quvchi chorraha turiga mos tartibni qo'llaydi
+home: Har kuni o'tadigan svetoforli chorrahangizda chapga burilish tartibini yozing va chizing.
+task: Chorrahaga yaqinlashishning besh qadamini misol bilan yozing.
+task: Svetoforli chorrahada chapga burilish sxemasini chizing.
+@maruza
+### Chorrahaga yaqinlashish
+[slide: Belgi va svetoforni o'qish ;; To'g'ri bo'lakni oldindan olish ;; Ko'zgu va ishora ;; Tezlikni pasaytirish ;; Chap-o'ng-chap | app35.svg]
+Xavfsiz o'tish chorraha ichida emas, undan ancha oldin boshlanadi. Haydovchi belgi, svetofor va bo'lak strelkalarini o'qib, kerakli bo'lakni oldindan egallaydi.
+O'ngga burilish odatda eng o'ng, chapga burilish va qayrilish eng chap holatdan bajariladi. Chorraha ichida bo'lak almashtirish xavfli.
+[fig: chain app35.svg :: Chorrahaga yaqinlashish :: O'qi | Belgi, svetofor, strelka ;; Joylash | Kerakli bo'lak ;; Bildir | Burilish ishorasi ;; Sekinla | Tormozga tayyor ;; Tekshir | Piyoda, chap, o'ng]
+### Svetoforli chorrahada
+[slide: Yashilda yuriladi, avval ichkaridagilar chiqadi ;; O'ngga: piyodaga yo'l ;; Chapga: qarshidagilarga yo'l ;; Strelka: faqat shu yo'nalish | left_turn.svg]
+Yashil yonganda ham chorrahada qolgan transportga harakatni tugatish va piyodalarga o'tishni yakunlash imkoni beriladi.
+Yashil doira ishorada chapga burilayotgan yoki qayrilayotgan haydovchi qarshidan to'g'riga va o'ngga ketayotganlarga yo'l beradi. Burilishdan keyin yo'lni kesayotgan piyoda va velosipedchilar ham o'tkazib yuboriladi.
+Qizil yoki sariq bilan birga qo'shimcha seksiyada strelka yonsa, o'sha yo'nalishda boshqa tomondan kelayotganlarga yo'l berib yuriladi.
+[fig: scene left_turn.svg :: Yashilda chapga burilish :: left_turn]
+### Tartibga solinmaydigan chorrahada
+[slide: Belgi bormi? — asosiy yo'l ustun ;; Belgi yo'qmi? — o'ngdagi ustun ;; STOP — to'liq to'xtash | intersection_main.svg]
+Imtiyoz belgilari bo'lsa, ikkinchi darajali yo'ldagi haydovchi asosiy yo'ldagilarga yo'l beradi. Belgilar bo'lmasa va yo'llar teng ahamiyatli bo'lsa, o'ngdan yaqinlashayotgan transport ustun.
+«To'xtamasdan harakatlanish taqiqlangan» belgisida yo'l bo'sh ko'rinsa ham g'ildirak to'liq to'xtaydi.
+[fig: scene intersection_main.svg :: Asosiy va ikkinchi darajali yo'l :: intersection_main]
+### Tirband chorraha
+[slide: Oldinda joy bo'lmasa — kirmang ;; Yashil huquq beradi, majburlamaydi ;; Chorrahani to'sish butun oqimni to'xtatadi]
+Oldinda tirbandlik bo'lib, haydovchi chorrahada to'xtab qolishga majbur bo'lsa, unga kirish taqiqlanadi, hatto yashil yongan bo'lsa ham.
+Bitta avtomobil chorrahani to'sib qo'ysa, kesishuvchi yo'nalish ham to'xtaydi va tez yordam o'tolmay qoladi.
+### Tartib buzilsa
+[slide: Qizilda o'tish — 2 BHM ;; Yon zarba — eng xavfli ;; Shoshilish 1–2 daqiqa tejaydi | shot-crash.webp]
+Chorrahadagi og'ir hodisalar ko'pincha qizilda o'tish, chapga burilishda yo'l bermaslik va piyodani payqamaslikdan yuz beradi. Yon eshik bilan yo'lovchi orasida himoya zonasi juda kichik.
+@vaziyat
+Yashil, oldinda tiqilinch :: Yashil yongan, lekin chorrahadan keyin avtomobillar turibdi. :: Kirsangiz, qizil yonganda kesishuvchi yo'lni to'sasiz. :: To'xtash chizig'i oldida bo'sh joy ochilishini kuting.
+Strelkada chapga :: Asosiy svetofor qizil, chap strelka yashil. :: Strelka faqat chapga ruxsat beradi, boshqa yo'nalishdagilarga yo'l beriladi. :: Yo'l bo'shligini tekshirib, piyodani o'tkazib burilasiz.
+@savol
+Chorrahaga yaqinlashishning besh qadamini ayting.
+Yashilda chapga burilayotgan haydovchi kimga yo'l beradi?
+Belgisiz teng chorrahada kim ustun?
+Tirband chorrahaga nega kirilmaydi?
+STOP belgisida yo'l bo'sh bo'lsa ham nima qilinadi?
+@xulosa
+Chorraha turi aniqlangach, tartib tanlanadi: svetoforli joyda ishoraga, belgili joyda asosiy yo'lga, belgisiz joyda o'ngdagi transportga amal qilinadi. Piyodaga yo'l berish har ikki holatda ham shart.
+@xarita
+title: Ikki turdagi chorrahadan o'tish tartibi
+goal: Bir manevrni svetoforli va svetoforsiz chorrahada bosqichma-bosqich bajarish.
+Sxemalar :: Chorraha maketi :: Ikki sxemani tayyorlang. :: Sxemalar tayyor
+Yaqinlashish :: O'yinchoq avtomobil :: Bo'lakni tanlab, ishorani ayting. :: Bo'lak to'g'ri
+Svetoforli o'tish :: Maket :: Chapga burilishda yo'l berishni ko'rsating. :: Yo'l berildi
+Belgili o'tish :: Maket :: Shu burilishni ikkinchi darajali yo'ldan bajaring. :: Ustuvorlik saqlandi
+Taqqoslash :: Ish varag'i :: Uch o'xshashlik va uch farq yozing. :: Jadval to'ldirildi
+@quiz
+? Yashil yondi, oldinda tirbandlik. | Chorrahaga kirmayman | Kirib to'xtayman | Signal chalib kiraman | Qarshi bo'lakka o'taman
+? Yashil doirada chapga burilayotgan haydovchi kimga yo'l beradi? | Qarshidan to'g'riga va o'ngga ketayotganga | Orqadagiga | Hech kimga | Faqat avtobusga
+? Belgisiz teng yo'llar chorrahasida kimga yo'l beriladi? | O'ngdan kelayotganga | Chapdan kelayotganga | Tez kelayotganga | Hech kimga
+? O'ngga burilish odatda qaysi holatdan bajariladi? | Eng o'ngdan | Eng chapdan | O'rtadan | Trotuardan
+? «STOP» belgisida yo'l bo'sh. Haydovchi: | To'liq to'xtaydi | Sekinlab o'tadi | Tezlashadi | Signal chaladi
+? Qizil bilan birga yashil strelka yondi. | Strelka yo'nalishida yo'l berib yuraman | Hamma tomonga yuraman | Yurish taqiqlangan | Ustuvorman
+? Yashil yonganda chorrahada qolgan transport bo'lsa? | U chiqib ketguncha kutaman | Uni siqaman | Yonidan o'taman | Orqaga yuraman
+? Bo'lakni qachon tanlash kerak? | Chorrahadan ancha oldin | Chorraha ichida | Burilgandan keyin | Qizil yonganda
+? Chorrahadagi yon zarba nega xavfli? | Himoya zonasi juda kichik | Oyna katta | Yostiqcha ko'p | Tezlik nol
+? O'ngga burilgandan keyin zebrada piyoda bor. | Yo'l beraman | O'tib ketaman | Signal chalaman | Chetlab o'taman
+@gloss
+To'xtash chizig'i :: Stop line :: Transport to'xtashi shart bo'lgan joyni ko'rsatuvchi ko'ndalang chiziq.
+Asosiy yo'l :: Priority road :: Belgi yoki qoplama turiga ko'ra ustuvor yo'l.
+Ikkinchi darajali yo'l :: Minor road :: Asosiy yo'lga nisbatan yo'l berishi shart bo'lgan yo'l.
+Manevr :: Manoeuvre :: Burilish, qayrilish yoki bo'lak almashtirish harakati.
+Tirband chorraha :: Blocked junction :: Chiqish tomonida bo'sh joy yo'q chorraha.

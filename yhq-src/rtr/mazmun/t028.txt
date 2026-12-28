@@ -1,0 +1,75 @@
+@meta
+goal: Haydovchining safardan oldingi, harakat davomidagi va YTH sodir bo'lgandagi asosiy majburiyatlarini tizimli o'rgatish hamda ularni bajarish mas'uliyatini shakllantirish.
+natija: Haydovchi olib yurishi shart bo'lgan hujjatlarni sanaydi ;; Safardan oldin va harakat davomidagi majburiyatlarni farqlaydi ;; Haydovchiga taqiqlangan harakatlarni nomlaydi ;; YTH sodir bo'lganda bajariladigan ishlar ketma-ketligini tushuntiradi
+warm: «Dvigatelni ishga tushirishdan oldin haydovchi nimalarni bajarishi shart?» degan savol bilan ro'yxat tuzdiradi. || Juftlikda ro'yxat tuzadi va o'qib beradi.
+method: «Uch quti» || Majburiyatlarni bosqichlar bo'yicha ajratish || 15 daqiqa || Doskaga «Safardan oldin», «Yo'lda», «Hodisada» qutilari chiziladi ;; Guruhlar 15 ta majburiyat kartochkasini qutilarga joylaydi ;; Noto'g'ri joylangan kartochka birga muhokama qilinadi || O'quvchi har bosqichdagi majburiyatni aniq aytadi
+home: Oilangizdagi yoki tanish haydovchi uchun safardan oldingi 8 banddan iborat nazorat ro'yxatini tuzing.
+task: Haydovchining hujjatlar ro'yxatini tuzib, har birining vazifasini yozing.
+task: YTH joyidagi harakatlar ketma-ketligini 6 bosqichda yozing.
+@maruza
+### Safardan oldingi majburiyatlar
+[slide: Hujjatlar yonida ;; Transport soz ;; Haydovchi hushyor ;; Kamar taqilgan | duty28.svg]
+Haydovchi yo'lga chiqishdan oldin transport vositasining texnik holati va jihozlanishini tekshirishi, yo'lovchilar joylashib, eshiklar yopilganiga ishonch hosil qilishi shart.
+Yonida haydovchilik guvohnomasi, transport vositasini qayd etish guvohnomasi va sug'urta polisi bo'lishi kerak. Ayrim hujjatlar elektron shaklda ham tekshiriladi, lekin talab qilinganda ko'rsatish haydovchining vazifasi bo'lib qoladi.
+Charchagan, kasal yoki ta'sir qiluvchi dori ichgan haydovchi rulga o'tirmaydi.
+[fig: grid duty28.svg :: Haydovchining majburiyatlari :: 1 | Hujjat | Guvohnoma, qayd guvohnomasi, polis ;; 2 | Texnik holat | Tormoz, rul, chiroq, shina ;; 3 | Kamar | O'zi va yo'lovchilar ;; 4 | Hushyorlik | Mast, charchagan holda emas ;; 5 | Diqqat | Telefon qo'lda emas ;; 6 | Itoat | Belgi, ishora, inspektor talabi]
+### Harakat davomidagi majburiyatlar
+[slide: Tezlik va masofani tanlash ;; Piyoda va bolalarga ehtiyot bo'lish ;; Belgi va ishoraga bo'ysunish ;; Nosozlikni kuzatish | shot-traffic.webp]
+Yo'lda haydovchi tezlik va masofani sharoitga moslaydi, belgi, chiziq va svetoforga amal qiladi, piyodalar, bolalar, keksalar va velosipedchilarga alohida ehtiyotkorlik bilan munosabatda bo'ladi.
+Safar davomida nosozlik paydo bo'lsa, uni joyida bartaraf etadi, imkoni bo'lmasa ehtiyot choralari bilan ta'mirlash joyiga boradi. Tormoz yoki rul ishlamasa harakatni davom ettirmaydi.
+Qorong'ida qatnov qismiga tushsa, nur qaytaruvchi nimcha kiyadi.
+### Haydovchiga taqiqlangan harakatlar
+[slide: Mast holda boshqarish ;; Telefonni qo'lda ushlash ;; Rulni huquqi yo'q odamga berish ;; Tashkillangan kolonnaga kirish]
+Haydovchiga alkogol, giyohvandlik yoki psixotrop modda ta'sirida transport boshqarish qat'iyan taqiqlanadi. Mast holda boshqarish jarimasi 25 BHM bo'lib, haydovchi bir yarim yildan uch yilgacha huquqidan mahrum etiladi.
+Shuningdek quyidagilar taqiqlanadi:
+- telefon yoki videoekranni qo'lda ushlab foydalanish;
+- boshqaruvni mast yoki guvohnomasi yo'q shaxsga berish;
+- avariya holatini yaratadigan keskin manevr qilish;
+- tashkil etilgan transport yoki piyodalar kolonnasini kesib o'tish.
+### Inspektor va maxsus transport oldidagi majburiyat
+[slide: Talab bo'yicha to'xtash ;; Hujjat ko'rsatish ;; Tibbiy ko'rikdan o'tish ;; Tez yordamga yo'l berish | shot-police.webp]
+Inspektor ishorasi bo'yicha haydovchi xavfsiz joyda to'xtaydi, hujjatlarni ko'rsatadi, talab qilinganda mastlik holatini tekshirishdan o'tadi.
+Ko'k chirog'i va sirenasi yoqilgan maxsus transport yaqinlashsa, o'ng tomonga o'tib, kerak bo'lsa to'xtab yo'l beradi.
+### YTH sodir bo'lganda
+[slide: Darhol to'xtash ;; Avariya ishorasi va belgi ;; Jabrlanganga yordam ;; 103 va 102 ga xabar ;; Izlarni saqlash | triangle_place.svg]
+YTHga aloqador haydovchi darhol to'xtaydi, avariya ishorasini yoqadi va avariya belgisini aholi punktida kamida 15 metr, undan tashqarida kamida 30 metr narida qo'yadi.
+Keyin jabrlanganlarga yordam beradi, tez yordam va YPXni chaqiradi, transport va izlarni joyidan siljitmaydi, guvohlarni yozib oladi. Hodisa joyini tark etish alohida va og'ir qoidabuzarlikdir.
+[fig: scene triangle_place.svg :: Avariya belgisini qo'yish :: triangle_place]
+@vaziyat
+Bir og'iz aroqdan keyin :: Haydovchi to'ydan so'ng «ozgina ichdim» deb rulga o'tirmoqchi. :: Mastlikning xavfsiz miqdori yo'q: reaksiya sekinlashadi, masofa noto'g'ri baholanadi. :: Taksi chaqirish yoki hushyor haydovchidan yordam so'rash kerak.
+Tormoz pedali yumshadi :: Yo'lda tormoz pedali odatdagidan chuqur botdi. :: Bu tormoz tizimida nosozlik belgisi, harakatni davom ettirish taqiqlanadi. :: Xavfsiz joyda to'xtab, evakuator chaqiriladi.
+Do'sti rul so'radi :: Guvohnomasi yo'q do'sti bo'sh yo'lda haydab ko'rmoqchi. :: Boshqaruvni huquqi yo'q shaxsga berish taqiqlanadi, ikkalasi ham javobgar bo'ladi. :: Rad etish yagona to'g'ri qaror.
+@savol
+Haydovchi yonida qanday hujjatlar bo'lishi kerak?
+Safardan oldin nimalar tekshiriladi?
+Haydovchiga taqiqlangan to'rtta harakatni ayting.
+Avariya belgisi qanday masofaga qo'yiladi?
+YTH joyida birinchi uchta harakat qaysi?
+@xulosa
+Haydovchining majburiyatlari safardan oldin boshlanadi va hodisa joyida ham davom etadi. Hujjat, soz transport, hushyorlik va diqqat har safarda shart. YTHda haydovchi to'xtaydi, belgilaydi, yordam beradi va xabar qiladi.
+@xarita
+title: Haydovchi majburiyatlari bo'yicha nazorat varag'i
+goal: Safar bosqichlari bo'yicha majburiyatlar ro'yxatini tuzish va vaziyatda qo'llash.
+Bosqichlar :: Ish varag'i :: Uch ustun chizing: oldin, yo'lda, hodisada. :: Jadval tayyor
+Kartochkalar :: 15 ta kartochka :: Majburiyatlarni ustunlarga joylang. :: Hammasi joylandi
+Taqiqlar :: YHQ matni :: Har bosqichga bittadan taqiq qo'shing. :: Uch taqiq yozildi
+YTH mashqi :: Maket :: Belgini to'g'ri masofaga qo'yib, harakatlar tartibini ko'rsating. :: Tartib to'g'ri bajarildi
+Nazorat ro'yxati :: Ish varag'i :: 8 bandli shaxsiy ro'yxat tuzing. :: Ro'yxat tayyor
+@quiz
+? Haydovchi yonida qaysi hujjat bo'lishi shart? | Haydovchilik guvohnomasi | Diplom | Mehnat daftarchasi | Tug'ilganlik guvohnomasi
+? Tormoz tizimi ishlamay qolsa haydovchi nima qiladi? | Harakatni to'xtatadi | Sekin davom etadi | Avariya chirog'i bilan uyiga boradi | Faqat qo'l tormozida yuradi
+? Boshqaruvni kimga berish mumkin emas? | Mast yoki guvohnomasiz shaxsga | Toifasi mos haydovchiga | Polisda ko'rsatilgan haydovchiga | Hushyor turmush o'rtog'iga, huquqi bo'lsa
+? Avariya belgisi aholi punktida eng kamida qancha masofaga qo'yiladi? | 15 m | 3 m | 5 m | 100 m
+? Aholi punktidan tashqarida bu masofa kamida qancha? | 30 m | 10 m | 15 m | 5 m
+? Sirena va ko'k chiroqli tez yordam yaqinlashdi. | Yo'l beraman | Tezlashaman | Uning ortidan ergashaman | E'tibor bermayman
+? Telefondan qanday foydalanish mumkin? | Qo'lsiz qurilma orqali | Qo'lda, sekin yurganda | Qo'lda, bo'sh yo'lda | Xabar yozib
+? YTHdan keyin haydovchining birinchi harakati? | Darhol to'xtash | Avtomobilni yuvish | Joyni tark etish | Aybdorni izlash
+? Kuchli uyqu kelgan haydovchi nima qilishi kerak? | Xavfsiz joyda dam olish | Oynani ochib tezlashish | Musiqani balandlatib ketish | Oldingi mashinaga yaqin yurish
+? Qorong'ida yo'l chetida to'xtab, tushayotgan haydovchi nimani kiyadi? | Nur qaytaruvchi nimcha | Qora palto | Dubulg'a | Hech narsa
+@gloss
+Haydovchi :: Driver :: Transport vositasini boshqarayotgan shaxs.
+Qayd guvohnomasi :: Vehicle registration certificate :: Transport vositasi ro'yxatdan o'tganini tasdiqlovchi hujjat.
+Avariya to'xtash belgisi :: Warning triangle :: Majburiy to'xtagan transportni bildiruvchi uchburchak belgi.
+Maxsus transport vositasi :: Emergency vehicle :: Ko'k chiroq va tovush ishorasi bilan xizmat vazifasini bajarayotgan transport.
+Nur qaytaruvchi nimcha :: Reflective vest :: Qorong'ida odamni ko'rinarli qiladigan kiyim.
+Mahrum qilish :: Licence suspension :: Haydash huquqini belgilangan muddatga bekor qilish.

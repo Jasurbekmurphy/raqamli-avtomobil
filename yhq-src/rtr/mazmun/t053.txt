@@ -1,0 +1,76 @@
+@meta
+goal: «To'xtash», «to'xtab turish» va «majburiy to'xtash» tushunchalarini farqlash, tegishli belgilar va haydovchi harakatlarini o'rgatish.
+natija: To'xtash va to'xtab turishni vaqt va maqsad bo'yicha farqlaydi ;; Majburiy to'xtashni tushuntiradi ;; Tegishli taqiqlovchi belgilarni taniydi ;; Avtomobilni qoldirishda bajariladigan ishlarni sanaydi
+warm: «Yo'lovchini tushirish uchun 1 daqiqa turdim — bu to'xtashmi yoki to'xtab turishmi?» || Javobini asoslaydi.
+method: «Uch savat» || Holatlarni tushuncha bo'yicha ajratish || 15 daqiqa || Doskada «to'xtash», «to'xtab turish», «majburiy to'xtash» yozuvlari ;; O'quvchi kartochkadagi holatni mos joyga yopishtiradi ;; Bahsli holatlar vaqt va maqsad bo'yicha hal qilinadi || Holatlar xatosiz ajratiladi
+home: Ko'changizdagi to'xtash bilan bog'liq belgilarni kuzatib, nomi va ma'nosini yozing.
+task: Uch tushunchani jadvalda taqqoslang: vaqt, maqsad, misol.
+task: Avtomobilni nishablikda qoldirish tartibini yozing.
+@maruza
+### Uch tushuncha
+[slide: To'xtash: 10 daqiqagacha ;; To'xtab turish: 10 daqiqadan ko'p ;; Majburiy to'xtash: nosozlik yoki xavf | terms53.svg]
+To'xtash — transport harakatini 10 daqiqagacha ataylab to'xtatish, yo'lovchi chiqarish-tushirish yoki yuk ortish-tushirish zarur bo'lsa, undan ko'proq vaqtga ham.
+To'xtab turish — 10 daqiqadan ko'p vaqtga, yo'lovchi yoki yuk bilan bog'liq bo'lmagan sababga ko'ra ataylab to'xtatish.
+Majburiy to'xtash haydovchining xohishiga bog'liq emas: nosozlik, yuk xavfi, haydovchi ahvoli yoki yo'ldagi to'siq tufayli yuz beradi.
+[fig: grid terms53.svg :: Uch tushunchaning farqi :: 1 | To'xtash | 10 daqiqagacha yoki yo'lovchi, yuk uchun ;; 2 | To'xtab turish | 10 daqiqadan ko'p, boshqa sabab bilan ;; 3 | Majburiy to'xtash | Nosozlik, xavf, to'siq]
+### Misollar bilan farqlash
+[slide: Taksi yo'lovchi kutmoqda ;; Do'kondan yuk ortish ;; Ishxona oldida kun bo'yi ;; Shina yorildi]
+| Holat | Tushuncha |
+| Yo'lovchini tushirib, 1 daqiqada ketish | To'xtash |
+| 25 daqiqa yuk ortish | To'xtash |
+| Do'stini 20 daqiqa kutish | To'xtab turish |
+| Dvigatel qizib ketdi | Majburiy to'xtash |
+| Svetoforda kutish | Ishoraga bo'ysunish, bu tushunchalarga kirmaydi |
+Asosiy savol ikkita: qancha vaqt va nima maqsadda.
+### Tegishli belgilar
+[slide: «To'xtash taqiqlangan»: ko'k doira, qizil X ;; «To'xtab turish taqiqlangan»: bitta qiya chiziq ;; Ko'k «P» — turargoh ;; Tablichka: vaqt va yo'nalish | sign-noStopping.png]
+«To'xtash taqiqlangan» belgisi to'xtashni ham, to'xtab turishni ham man etadi. «To'xtab turish taqiqlangan» belgisi yonida esa yo'lovchini tushirish mumkin.
+Belgilar faqat o'zi o'rnatilgan tomonga tegishli va eng yaqin chorrahagacha amal qiladi. Tablichka masofa, vaqt yoki avtomobil turini aniqlashtiradi.
+### Majburiy to'xtaganda
+[slide: Avariya ishorasi ;; Yo'l chetiga chiqarish ;; Avariya belgisi 15/30 m ;; Nimcha ;; Yo'lovchilar xavfsiz joyga | triangle_place.svg]
+Transport to'xtash taqiqlangan joyda qolib ketsa, haydovchi uni u yerdan olib chiqishning barcha choralarini ko'radi. Avariya ishorasi yoqilib, belgi aholi punktida 15 metr, tashqarida 30 metr naridan kam bo'lmagan masofaga qo'yiladi.
+Trassada yo'lovchilar avtomobil ichida yoki orqasida emas, to'siq ortida, yo'ldan chetda kutadi.
+[fig: scene triangle_place.svg :: Majburiy to'xtaganda :: triangle_place]
+### Avtomobilni qoldirish
+[slide: Qo'l tormozi ;; Uzatma yoki «P» ;; G'ildirakni burish ;; Eshikni qarab ochish ;; Qulflash | leave53.svg]
+Haydovchi avtomobil o'z-o'zidan yurib ketmasligi uchun chora ko'rmaguncha uni tashlab ketmaydi. Qo'l tormozi tortiladi, mexanik uzatmada birinchi yoki orqaga vites, avtomatda «P» qo'yiladi.
+Nishablikda old g'ildirak bordyur tomonga buriladi: avtomobil siljisa ham bordyurga taqaladi.
+[fig: chain leave53.svg :: Avtomobilni qoldirish tartibi :: To'xta | O'ng chetga, parallel ;; Tormozla | Qo'l tormozi ;; Uzatma | 1, R yoki P ;; G'ildirak | Bordyur tomonga ;; Tekshir | Ko'zgu, eshik, qulf]
+@vaziyat
+Besh daqiqa va X belgi :: Haydovchi «To'xtash taqiqlangan» belgisi ostida yo'lovchini kutib turibdi. :: Bu belgi qisqa to'xtashni ham taqiqlaydi. :: Belgining amal qilish hududidan tashqariga o'tiladi.
+Nishablikda qo'l tormozi :: Usta avtomobilni nishabda faqat qo'l tormozida qoldirdi, tros bo'shagan edi. :: Bitta vosita ishonchli emas. :: Uzatma, g'ildirak burilishi va tirgak birga qo'llanadi.
+@savol
+To'xtash bilan to'xtab turishning farqi nimada?
+25 daqiqa yuk ortish qaysi tushunchaga kiradi?
+X belgi va bitta chiziqli belgi farqi nima?
+Majburiy to'xtaganda nimalar qilinadi?
+Nishablikda avtomobil qanday qoldiriladi?
+@xulosa
+To'xtash va to'xtab turish vaqt hamda maqsad bilan farqlanadi, majburiy to'xtash esa nosozlik yoki xavf sababli bo'ladi. Avtomobil qoldirilganda uning o'z-o'zidan siljishiga yo'l qo'yilmaydi.
+@xarita
+title: To'xtash holatlarini farqlash
+goal: Berilgan holatlarni tushunchalarga ajratish va avtomobilni xavfsiz qoldirish.
+tools: Kartochkalar, belgi rasmlari, o'quv avtomobili, g'ildirak tirgagi
+Ajratish :: Kartochkalar :: 12 holatni uch guruhga ajrating. :: Xatosiz ajratildi
+Belgilar :: Rasmlar :: Har belgiga ruxsat va taqiqni yozing. :: Ma'nolar to'g'ri
+Qoldirish :: O'quv avtomobili :: Qo'l tormozi, uzatma, g'ildirak burilishini bajaring. :: Avtomobil siljimaydi
+Majburiy to'xtash :: Avariya belgisi :: Belgini to'g'ri masofaga qo'ying. :: Masofa to'g'ri
+Xulosa :: Ish varag'i :: Uch qoidani yozing. :: Xulosa yozildi
+@quiz
+? To'xtash necha daqiqagacha hisoblanadi (yo'lovchi va yuksiz)? | 10 | 1 | 30 | 60
+? 25 daqiqa yuk ortish nima deyiladi? | To'xtash | To'xtab turish | Majburiy to'xtash | Aylanib o'tish
+? Do'stini 20 daqiqa kutgan haydovchi: | To'xtab turibdi | To'xtadi | Majburiy to'xtadi | Harakatlanmoqda
+? Qizil X tasvirlangan ko'k belgi? | To'xtash taqiqlangan | To'xtab turish taqiqlangan | Turargoh | Yo'l yopiq
+? Bitta qiya chiziqli ko'k belgi yonida yo'lovchini tushirish mumkinmi? | Ha | Yo'q | Faqat tunda | Faqat taksiga
+? Dvigatel qizib yo'lda qolish? | Majburiy to'xtash | To'xtab turish | To'xtash | Qoidabuzarlik
+? Pastga nishabda bordyur yonida old g'ildirak qayerga buriladi? | Bordyur tomonga | Yo'l tomonga | To'g'riga | Ahamiyatsiz
+? Trassada buzilgan avtomobil yo'lovchilari qayerda kutadi? | Yo'ldan chetda, to'siq ortida | Salonda | Avtomobil orqasida | Yo'l o'rtasida
+? To'xtash belgisi odatda qayergacha amal qiladi? | Yaqin chorrahagacha | Butun shaharga | 5 metr | 10 km
+? Avtomat uzatmada avtomobil qaysi holatda qoldiriladi? | P va qo'l tormozi | D | N | R
+@gloss
+To'xtash :: Stopping :: Harakatni 10 daqiqagacha yoki yo'lovchi, yuk uchun ataylab to'xtatish.
+To'xtab turish :: Parking :: 10 daqiqadan ko'p vaqtga boshqa sabab bilan to'xtatish.
+Majburiy to'xtash :: Forced stop :: Nosozlik, xavf yoki to'siq tufayli to'xtash.
+Turargoh :: Car park :: Transport vositalari to'xtab turishi uchun ajratilgan joy.
+Qo'l tormozi :: Parking brake :: Turgan avtomobilni ushlab turuvchi tormoz.
+G'ildirak tirgagi :: Wheel chock :: G'ildirak ostiga qo'yiladigan pona.

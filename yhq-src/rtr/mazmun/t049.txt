@@ -1,0 +1,72 @@
+@meta
+goal: Quvib o'tish, o'zib ketish va aylanib o'tish tushunchalarini farqlash, quvib o'tishning shartlari va bosqichlarini o'rgatish.
+natija: Quvib o'tish va o'zib ketishni farqlaydi ;; Quvib o'tishdan oldingi tekshiruvlarni sanaydi ;; Manevr bosqichlarini tartib bilan aytadi ;; Quvib o'tish yo'lini taxminiy hisoblaydi
+warm: «Qo'shni bo'lakdagi avtomobildan tezroq ketish quvib o'tishmi?» savolini beradi. || Farqini taxmin qiladi.
+method: «Yashil chiroq» || Quvib o'tish shartlarini tekshirish || 15 daqiqa || Oltita shart kartochkasi doskaga teriladi ;; Vaziyat o'qiladi, har shartga «ha» yoki «yo'q» deyiladi ;; Bitta «yo'q» bo'lsa, manevr bekor qilinadi || O'quvchi hamma shart bajarilgandagina rozi bo'ladi
+home: 90 km/soatda 70 km/soatdagi yuk avtomobilini quvib o'tish uchun qancha vaqt ketishini hisoblang.
+task: Uch tushunchani (quvib o'tish, o'zib ketish, aylanib o'tish) sxema bilan tushuntiring.
+task: Quvib o'tishdan oldingi oltita shartni yozing.
+@maruza
+### Uch tushuncha
+[slide: O'zib ketish: tezroq ketish ;; Quvib o'tish: qarshi bo'lakka chiqib o'zish ;; Aylanib o'tish: harakatsiz to'siqni | terms49.svg]
+O'zib ketish — boshqa transportdan tezroq harakatlanish, u o'z bo'lagida ham bo'lishi mumkin. Quvib o'tish esa o'zib ketishning turi: haydovchi qarama-qarshi harakat bo'lagiga chiqadi va keyin o'z bo'lagiga qaytadi.
+To'xtab turgan avtomobil yoki to'siqni chetlab o'tish aylanib o'tish deyiladi. Shu uch harakatning qoidalari turlicha.
+[fig: grid terms49.svg :: Uch tushuncha :: 1 | O'zib ketish | Tezroq ketish, qarshi bo'lak shart emas ;; 2 | Quvib o'tish | Qarama-qarshi bo'lakka chiqib o'zish va qaytish ;; 3 | Aylanib o'tish | Harakatsiz to'siqni chetlash]
+### Quvib o'tish shartlari
+[slide: Belgi va chiziq ruxsat beradi ;; Qarshi bo'lak yetarli masofada bo'sh ;; Orqadan hech kim quvmayapti ;; Oldingi chapga ishora bermagan ;; Qaytishga joy bor ;; Tezlik chegarasi oshmaydi | cond49.svg]
+Quvib o'tishdan oldin haydovchi chiqmoqchi bo'lgan bo'lagi yetarli masofada bo'sh ekaniga ishonch hosil qiladi. Orqadagi transport ham quvib o'ta boshlagan bo'lsa yoki oldingisi chapga ishora bergan bo'lsa, manevr boshlanmaydi.
+Eng muhim shart: manevr tugagach, quvib o'tilgan transportga xalaqit bermay o'z bo'lagiga qaytish mumkin bo'lsin.
+[fig: grid cond49.svg :: Quvib o'tishning olti sharti :: 1 | Ruxsat | Belgi va chiziq ;; 2 | Qarshi oqim | Yetarli masofada bo'sh ;; 3 | Orqa | Meni hech kim quvmayapti ;; 4 | Oldingi | Chapga ishorasi yo'q ;; 5 | Qaytish joyi | Oldida oraliq bor ;; 6 | Tezlik | Chegaradan oshmaydi]
+### Manevr bosqichlari
+[slide: Masofani saqla ;; Ko'zgu, ishora ;; Chapga chiq ;; Tez o'z ;; Ko'zguda ko'rin — qayt | overtake_ok.svg]
+Quvib o'tish yaqin borib emas, orada masofa saqlab boshlanadi: shunda qarshi yo'l yaxshi ko'rinadi. Yon oraliq kamida bir-bir yarim metr bo'lishi kerak.
+Quvib o'tilgan avtomobilning ikkala farasi ichki ko'zguda to'liq ko'ringanda o'ng ishora bilan silliq qaytiladi.
+[fig: scene overtake_ok.svg :: Uzlukli chiziq orqali quvib o'tish :: overtake_ok]
+### Vaqt va masofa hisobi
+[slide: Tezliklar farqi hal qiladi ;; 90 va 70 km/soat: farq 5,6 m/s ;; 60 m farqni yopish — 11 s ;; Yo'l — 270 m | calc49.svg]
+90 km/soatdagi haydovchi 70 km/soatdagi yuk avtomobilini quvib o'tmoqda. Farq 20 km/soat, ya'ni sekundiga 5,6 metr.
+Oldindagi va keyingi oraliqlar hamda avtomobillar uzunligi bilan nisbiy yo'l taxminan 60 metr bo'lsa, manevr 11 soniya davom etadi. Shu vaqtda haydovchi 270 metr yo'l bosadi, qarshidan 90 km/soatda kelayotgan ham 270 metr yuradi.
+Demak kamida 540 metr bo'sh yo'l va qo'shimcha zaxira kerak.
+[fig: bars calc49.svg :: Quvib o'tishga ketadigan vaqt (nisbiy yo'l 60 m) :: Farq 10 km/soat|22|s ;; Farq 20 km/soat|11|s ;; Farq 30 km/soat|7|s]
+### Quvib o'tilayotgan haydovchi
+[slide: Tezlikni oshirmaydi ;; O'ngga yaqinlashadi ;; Qaytishiga joy beradi]
+Quvib o'tilayotgan haydovchiga tezlikni oshirish yoki boshqa harakat bilan xalaqit berish taqiqlanadi. Aqlli haydovchi hatto gazni biroz qo'yib yuboradi, shunda manevr tezroq tugaydi.
+Sekin yoki yirik transport haydovchisi tor yo'lda ortida to'planganlarni o'tkazib yuborish uchun o'ngga yaqinlashadi yoki to'xtaydi.
+@vaziyat
+Ikki kishi bir vaqtda :: Siz yuk avtomobilini quvmoqchisiz, ko'zguda orqadagi avtomobil allaqachon chapga chiqqan. :: U manevrni boshlagan, siz chiqsangiz to'qnashasiz. :: Uni o'tkazib yuborib, keyin tekshiruvni qayta boshlaysiz.
+Tezligini oshirdi :: Quvib o'tayotganingizda yondagi haydovchi ham tezlashdi. :: Manevr cho'zilib, qarshi bo'lakda qolish vaqti ortadi. :: Tormozlab, orqaga qaytish xavfsizroq.
+@savol
+Quvib o'tish o'zib ketishdan nimasi bilan farq qiladi?
+Olti shartni sanang.
+Nega oldingi transportga juda yaqin borilmaydi?
+Qachon o'z bo'lagingizga qaytasiz?
+Quvib o'tilayotgan haydovchi nima qiladi?
+@xulosa
+Quvib o'tish qarama-qarshi bo'lakka chiqish bilan bog'liq eng xavfli manevrlardan biri. U olti shart bajarilgandagina boshlanadi va yetarli tezlik farqi bilan tez tugatiladi. Bitta shubha bo'lsa ham manevr bekor qilinadi.
+@xarita
+title: Quvib o'tish imkoniyatini baholash
+goal: Shartlar va hisob asosida quvib o'tish mumkinligini aniqlash.
+tools: Vaziyat sxemalari, kalkulyator, ish varag'i
+Shartlar :: Sxema :: Olti shartni birma-bir tekshiring. :: Har shart belgilandi
+Tezlik farqi :: Kalkulyator :: Farqni m/s ga o'tkazing. :: Farq topildi
+Vaqt :: Kalkulyator :: 60 m ni farqqa bo'ling. :: Vaqt topildi
+Kerakli yo'l :: Kalkulyator :: O'z va qarshi transport yo'lini qo'shing. :: Masofa topildi
+Qaror :: Ish varag'i :: Mumkin yoki mumkin emasligini asoslang. :: Qaror asoslandi
+@quiz
+? Quvib o'tish o'zib ketishdan nimasi bilan farqlanadi? | Qarama-qarshi bo'lakka chiqish va qaytish bilan | Signal bilan | Tezlik bilan | Hech nimasi bilan
+? To'xtab turgan avtomobilni chetlash nima deyiladi? | Aylanib o'tish | Quvib o'tish | Qayrilish | O'zib ketish
+? Farq 20 km/soat taxminan necha m/s? | 5,6 | 20 | 2 | 50
+? Orqadagi avtomobil sizni quvib o'ta boshladi. | O'z bo'lagimda qolaman | Men ham chapga chiqaman | Tezlashaman | Tormozni keskin bosaman
+? O'z bo'lagiga qachon qaytiladi? | Quvilgan avtomobil ichki ko'zguda to'liq ko'ringanda | Uning yonida turganda | Darhol | Signal chalgach
+? Quvib o'tilayotgan haydovchiga nima taqiqlanadi? | Tezlikni oshirib xalaqit berish | O'ngga siljish | Gazni kamaytirish | Yaqin chiroqda yurish
+? Quvib o'tishdan oldin nega masofa saqlanadi? | Qarshi yo'lni ko'rish uchun | Yoqilg'i uchun | Tezlikni kamaytirish uchun | Sababi yo'q
+? Manevr 11 s davom etsa, ikki avtomobil 90 km/soatda jami necha metr yuradi? | 550 m atrofida | 90 m | 100 m | 200 m
+? Oldingi avtomobil chapga ishora berdi. | Quvib o'tmayman | Tezda chapdan o'taman | Signal chalib o'taman | O'ng yo'l chetidan o'taman
+? Oltita shartdan bittasi bajarilmasa? | Manevr bekor qilinadi | Tezroq o'tiladi | Avariya chirog'i yoqiladi | Signal bilan o'tiladi
+@gloss
+Quvib o'tish :: Overtaking :: Qarama-qarshi bo'lakka chiqib, oldingi transportdan o'zish va qaytish.
+O'zib ketish :: Passing, advancing :: Boshqa transportdan tezroq harakatlanib oldinga o'tish.
+Aylanib o'tish :: Bypassing an obstacle :: Harakatsiz to'siqni chetlab o'tish.
+Tezliklar farqi :: Speed difference :: Ikki transport tezligi orasidagi farq.
+Yon oraliq :: Lateral clearance :: Yonma-yon transportlar orasidagi masofa.
+Qarama-qarshi bo'lak :: Oncoming lane :: Teskari yo'nalishdagi harakat uchun bo'lak.

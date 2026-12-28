@@ -1,0 +1,72 @@
+@meta
+goal: Piyoda, yo'lovchi, velosipedchi va boshqa ishtirokchilarning majburiyatlarini hamda ularni bajarmaslikning xavfli oqibatlarini o'rgatish.
+natija: Piyodaning yo'l bo'ylab va yo'lni kesib o'tishdagi majburiyatlarini aytadi ;; Yo'lovchining majburiyatlarini tushuntiradi ;; Velosiped va elektr samokat foydalanuvchisi talablarini biladi ;; Qorong'ida ko'rinib turishning ahamiyatini asoslaydi
+warm: «Trotuar bo'lmasa, piyoda yo'lning qaysi tomonidan yuradi va nega?» savolini beradi. || Taxminini aytadi va sababini izohlaydi.
+method: «Majburiyat zanjiri» || Bitta buzilishning oqibatini ketma-ket ko'rish || 15 daqiqa || Guruh bitta buzilgan majburiyatni oladi ;; «Buning natijasida nima bo'ladi?» savoliga to'rt marta javob beriladi ;; Zanjir qaysi bo'g'inda uzilishi mumkinligi topiladi || O'quvchi kichik qoidabuzarlik YTHga olib kelishini ko'radi
+home: Kechqurun ko'chada 10 nafar piyodani trotuardan kuzating, nechtasida nur qaytaruvchi element borligini yozing.
+task: Piyoda uchun «Yo'lni kesib o'tishning 5 qadami» eslatmasini tayyorlang.
+task: Velosiped va elektr samokat uchun umumiy talablar jadvalini tuzing.
+@maruza
+### Piyodaning yo'l bo'ylab yurishi
+[slide: Trotuar yoki yo'lkadan ;; Trotuar bo'lmasa yo'l chetidan ;; Transportga qarama-qarshi yo'nalishda ;; Qorong'ida nur qaytargich]
+Piyoda trotuar yoki piyodalar yo'lkasidan yuradi, ular bo'lmasa yo'l chetidan boradi. Aholi punktidan tashqarida qatnov qismi chetidan yurganda transport oqimiga qarama-qarshi yo'nalishda harakatlanadi.
+Shunda piyoda yaqinlashayotgan avtomobilni ko'radi va chetga chiqishga ulguradi. Orqadan kelayotgan mashinani esa u ko'rmaydi.
+### Yo'lni kesib o'tish
+[slide: O'tish joyini toping ;; To'xtang ;; Chapga, o'ngga, yana chapga qarang ;; Haydovchi to'xtaganiga ishoning ;; To'g'ri va tez o'ting | cross29.svg]
+Piyoda yo'lni piyodalar o'tish joyidan, yer osti yoki yer usti o'tkazgichidan kesib o'tadi. Ko'rinadigan masofada o'tish joyi bo'lmasa, chorrahada yoki yo'l ikki tomonga yaxshi ko'rinadigan joyda to'g'ri burchak ostida o'tiladi.
+Qatnov qismida to'xtash, yugurish, telefon ko'rish va to'xtab turgan transport ortidan kutilmaganda chiqish taqiqlanadi.
+[fig: chain cross29.svg :: Yo'lni xavfsiz kesib o'tish :: To'xta | Yo'l chetida, trotuarda ;; Qara | Chapga, o'ngga, yana chapga ;; Tingla | Telefon va naushnikni oling ;; Ishon | Haydovchi to'xtadimi? ;; O't | To'g'ri chiziq bo'ylab]
+### Qorong'ida ko'rinish
+[slide: Qora kiyim: 25–30 m ;; Oq kiyim: 50–60 m ;; Nur qaytargich: 130–150 m ;; 60 km/soatda to'xtash 37 m | vis29.svg]
+Yaqin chiroqda qora kiyimli piyoda haydovchiga taxminan 25–30 metrdan ko'rinadi. Soatiga 60 kilometr tezlikda to'xtash uchun esa quruq yo'lda taxminan 37 metr kerak.
+Demak qora kiyimdagi piyodani ko'rgan haydovchi to'xtashga ulgurmaydi. Nur qaytaruvchi element masofani bir necha barobar oshiradi.
+[fig: bars vis29.svg :: Piyoda yaqin chiroqda necha metrdan ko'rinadi (taxminan) :: Qora kiyim|28|m ;; Oq kiyim|55|m ;; Nur qaytargich|140|m]
+### Yo'lovchining majburiyatlari
+[slide: Kamar taqish ;; Haydovchini chalg'itmaslik ;; To'liq to'xtaganda chiqish ;; Trotuar tomonga tushish]
+Yo'lovchi kamar bilan jihozlangan o'rindiqda kamarini taqadi, mototsiklda esa dubulg'a kiyadi. Orqa o'rindiqdagi yo'lovchiga ham bu talab tegishli.
+Harakat vaqtida eshikni ochish, haydovchini chalg'itish, yuk ustida yoki yuk kuzovida taqiqlangan holda ketish mumkin emas. Transport to'liq to'xtagach, trotuar tomonga tushiladi.
+> Eshikni ochishdan oldin ko'zguga va orqaga qarang: velosipedchi yoki avtomobil urilishi mumkin.
+### Velosiped va elektr samokat
+[slide: Bittadan qator bo'lib ;; O'ng chetdan ;; Qorong'ida chiroq va nimcha ;; Trotuarda samokat 10 km/soatgacha | shot-crosswalk.webp]
+Velosipedchi velosiped yo'lkasidan, u bo'lmasa qatnov qismining o'ng chetidan yuradi. Qorong'ida nur qaytaruvchi nimcha yoki elementli kiyim talab etiladi. Yo'lni zebradan kesmoqchi bo'lsa, velosipeddan tushib yetaklab o'tadi.
+Individual elektr vositasi, masalan samokat trotuarda soatiga 10 kilometrdan, qatnov qismi chetida esa 20 kilometrdan oshmasligi kerak. Bir samokatda ikki kishi yurishi muvozanatni buzadi.
+### Boshqa shaxslar
+[slide: Hayvonni yo'lda nazorat qilish ;; Yo'l ishlarida belgi qo'yish ;; Yo'lga buyum tashlamaslik]
+Hayvon haydovchi podani yo'lda qarovsiz qoldirmaydi va belgilangan joydan, yorug' vaqtda o'tkazadi. Yo'l ishlarini bajaruvchi tashkilot esa joyni belgi va to'siqlar bilan ajratadi.
+Har kim yo'lga harakatga xalaqit beruvchi buyum tashlamasligi, zarar ko'rgan belgi yoki chuqur haqida xabar berishi kerak.
+@vaziyat
+Naushnikdagi piyoda :: Piyoda naushnikda musiqa tinglab, zebradan qaramasdan o'tmoqda. :: U ustuvor, lekin yaqinlashayotgan mashinani eshitmaydi va haydovchi to'xtaganini tekshirmadi. :: Yo'lni kesishdan oldin naushnik olinadi va ko'z bilan aloqa o'rnatiladi.
+Samokatda ikki kishi :: Ikki o'smir bitta samokatda qatnov qismida 25 km/soat bilan ketmoqda. :: Tezlik cheklovi va yo'lovchi tashish talabi buzilgan, tormoz yo'li uzaygan. :: Bir kishi, past tezlik va dubulg'a — xavfsiz yechim.
+@savol
+Piyoda nega oqimga qarama-qarshi yuradi?
+Yo'lni kesib o'tishning besh qadamini ayting.
+Nur qaytargich ko'rinish masofasini necha barobar oshiradi?
+Yo'lovchi transportdan qanday tushadi?
+Velosipedchi zebradan qanday o'tadi?
+@xulosa
+Piyoda, yo'lovchi va velosipedchining majburiyatlari ularning o'z hayotini himoya qiladi. O'tish joyi, kamar, dubulg'a va nur qaytargich eng oddiy, lekin eng samarali choralardir.
+@xarita
+title: Piyoda va yo'lovchi majburiyatlari bo'yicha eslatma tayyorlash
+goal: Kichik yoshdagi o'quvchilar uchun tushunarli xavfsizlik eslatmasini ishlab chiqish.
+Auditoriya :: Suhbat :: Eslatma kim uchun ekanini tanlang: piyoda, yo'lovchi yoki velosipedchi. :: Auditoriya tanlandi
+Majburiyatlar :: YHQ matni :: Beshta asosiy majburiyatni tanlang. :: Beshta band yozildi
+Oqibat :: Ish varag'i :: Har bandga buzilish oqibatini qo'shing. :: Oqibatlar yozildi
+Dizayn :: Qog'oz, qalam :: Rasm va qisqa matn bilan plakat chizing. :: Plakat tayyor
+Taqdimot :: Doska :: 2 daqiqada himoya qiling. :: Plakat himoya qilindi
+@quiz
+? Aholi punktidan tashqarida qatnov qismi chetidan yurgan piyoda qaysi yo'nalishda boradi? | Transport oqimiga qarama-qarshi | Oqim bilan bir xil | Farqi yo'q | Yo'l o'rtasidan
+? Piyoda to'xtab turgan avtobus ortidan chiqishi nega xavfli? | Haydovchi va piyoda bir-birini ko'rmaydi | Avtobus iflos | Yo'l uzayadi | Jarima yo'q
+? Qora kiyimli piyoda yaqin chiroqda taxminan necha metrdan ko'rinadi? | 25–30 m | 150 m | 300 m | 500 m
+? Orqa o'rindiqdagi yo'lovchi kamar taqadimi? | Ha | Yo'q | Faqat bolalar | Faqat trassada
+? Avtomobil eshigini ochishdan oldin nima qilinadi? | Orqadan kelayotganlar tekshiriladi | Tez ochiladi | Signal chalinadi | Hech narsa
+? Samokat trotuarda qaysi tezlikdan oshmasligi kerak? | 10 km/soat | 25 km/soat | 40 km/soat | 60 km/soat
+? Velosipedchi zebradan qanday o'tadi? | Velosipedni yetaklab | Tez minib | Qo'lini qo'yib | Yo'lovchi bilan
+? Piyoda o'tish vaqtida nima qilmasligi kerak? | Telefon ko'rish | To'g'ri chiziqda yurish | Yon tomonga qarash | Haydovchini kuzatish
+? Mototsikl yo'lovchisining majburiyati qaysi? | Dubulg'a kiyish | Rulni ushlash | Tikka turish | Oyog'ini osiltirish
+? Yo'lda ochiq quduqni ko'rgan fuqaro nima qilgani ma'qul? | Tegishli xizmatga xabar beradi | Indamay ketadi | Ichiga tosh tashlaydi | Qopqoqni olib ketadi
+@gloss
+Piyodalar yo'lkasi :: Footpath :: Piyodalar harakati uchun ajratilgan yo'l qismi.
+Nur qaytargich :: Retroreflector :: Tushgan yorug'likni manbaga qaytaruvchi element.
+Individual harakatlanish vositasi :: Personal mobility device :: Elektr samokat, giroskuter kabi bir kishilik vosita.
+Dubulg'a :: Helmet :: Boshni jarohatdan himoya qiluvchi qattiq bosh kiyim.
+Ko'z bilan aloqa :: Eye contact :: Piyoda va haydovchi bir-birini ko'rganiga ishonch hosil qilish.

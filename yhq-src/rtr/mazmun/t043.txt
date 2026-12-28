@@ -1,0 +1,73 @@
+@meta
+goal: Temir yo'l kesishmasi oldida to'xtash masofalari, o'tish tartibi, taqiqlar va relsda majburiy to'xtab qolgandagi harakatlarni o'rgatish.
+natija: To'xtash nuqtasini to'g'ri belgilaydi ;; Kesishmaga kirish taqiqlangan holatlarni sanaydi ;; Xavfsiz o'tish ketma-ketligini aytadi ;; Relsda qolganda harakat tartibini tushuntiradi
+warm: «Avtomobil relsda o'chib qoldi. Birinchi navbatda kimni yoki nimani qutqarasiz?» || Tartibni aytadi.
+method: «60 soniya» || Relsda qolgandagi harakatlarni avtomatlashtirish || 15 daqiqa || Vaqt belgilanadi: poyezdgacha 60 soniya ;; Guruh harakatlar kartochkasini to'g'ri tartibda teradi ;; Tartib muhokama qilinib, qayta bajariladi || Birinchi harakat odamlarni chiqarish ekani eslab qolinadi
+home: Relsda avtomobil o'chib qolganda bajariladigan 6 bosqichli eslatmani tayyorlang.
+task: To'xtash masofalarini sxemada belgilang: shlagbaumli va shlagbaumsiz.
+task: Kesishmada taqiqlangan beshta harakatni yozib, sababini ko'rsating.
+@maruza
+### Qayerda to'xtash kerak?
+[slide: To'xtash chizig'i yoki belgisi oldida ;; Shlagbaumga kamida 5 m ;; Shlagbaum yo'q: yaqin relsga kamida 10 m | rail_stop.svg]
+To'xtash zarur bo'lsa, haydovchi to'xtash chizig'i, svetofor yoki «STOP» belgisi oldida to'xtaydi. Ular bo'lmasa shlagbaumgacha kamida 5 metr, shlagbaum ham bo'lmasa eng yaqin relsgacha kamida 10 metr qoldiradi.
+Poyezd vagonlari relsdan tashqariga chiqib turadi va havo oqimi hosil qiladi, shuning uchun bu masofa zarur.
+[fig: scene rail_stop.svg :: Kesishma oldida to'xtash masofalari :: rail_stop]
+### Kirish taqiqlangan holatlar
+[slide: Shlagbaum yopiq yoki yopilmoqda ;; Qizil chiroq ;; Navbatchi taqiqlasa ;; Poyezd ko'rinsa ;; Ortida joy yo'q]
+Quyidagi holatlarda kesishmaga kirish taqiqlanadi:
+- shlagbaum yopiq yoki yopila boshlagan bo'lsa, svetofordan qat'i nazar;
+- svetofor taqiqlovchi ishora berayotgan bo'lsa, shlagbaum holatidan qat'i nazar;
+- navbatchi qo'l yoki tayoqcha bilan to'xtatayotgan bo'lsa;
+- ko'rinadigan masofada poyezd yaqinlashayotgan bo'lsa;
+- kesishma ortida tirbandlik bo'lib, relsda to'xtab qolish xavfi bo'lsa.
+### Xavfsiz o'tish ketma-ketligi
+[slide: Sekinla ;; Oynani tushir, tingla ;; Ikki tomonga qara ;; Past vitesda o't ;; To'xtama | pass43.svg]
+Musiqani o'chirib, oynani tushirish poyezd signalini eshitishga yordam beradi. Past vites kesishma ustida dvigatel tortishini saqlaydi.
+Kesishmada va unga 100 metr qolganda quvib o'tish, 50 metr qolganda to'xtab turish taqiqlangan.
+[fig: chain pass43.svg :: Kesishmadan xavfsiz o'tish :: Sekinla | Belgi ko'rinishi bilan ;; Tingla | Oyna ochiq, musiqa o'chiq ;; Qara | Ikki tomonga, svetoforga ;; Joy bormi? | Narigi tomon bo'sh ;; O't | Past vites, to'xtovsiz]
+### Relsda qolib ketsangiz
+[slide: 1. Yo'lovchilarni chiqarish ;; 2. Avtomobilni siljitish ;; 3. Ikki tomonga odam yuborish ;; 4. Umumiy xavf signali | stuck43.svg]
+Avval barcha odamlar darhol tushiriladi. Avtomobilni joyidan qo'zg'atib bo'lmasa, imkon bo'lsa ikki kishi rels bo'ylab ikki tomonga taxminan 1000 metrga yuboriladi, bitta odam bo'lsa yo'l yomon ko'rinadigan tomonga boradi.
+Haydovchi umumiy xavf signalini beradi: bitta uzun va uchta qisqa tovush. Poyezd ko'rinsa, mashinistga qarab qo'lni aylantirib ishora qilinadi, kechasi chiroq yoki yonib turgan narsa ishlatiladi.
+> Avtomobil almashtiriladi, inson esa yo'q. Poyezd yaqin bo'lsa, avtomobilni tashlab, relsdan uzoqlashing.
+[fig: chain stuck43.svg :: Relsda qolganda :: Odamlar | Darhol tushirish ;; Siljitish | Itarish, starter yordamida ;; Ogohlantirish | 1000 m ga odam ;; Signal | 1 uzun, 3 qisqa ;; Uzoqlashish | Poyezd ko'rinsa]
+### Qo'shimcha taqiqlar
+[slide: Shlagbaumni aylanib o'tish ;; Shlagbaumni o'zboshimcha ko'tarish ;; Yotiq holatdagi texnikani olib o'tish ;; Sekin mashinani ruxsatsiz o'tkazish]
+Yopiq shlagbaumni aylanib o'tish haydovchining eng og'ir xatolaridan. Yuk mashinasida qishloq xo'jaligi, yo'l va qurilish mashinalari transport holatiga keltirilmasdan o'tkazilmaydi.
+Tezligi 8 km/soatdan past bo'lgan yoki juda katta va og'ir transport temir yo'l xizmati ruxsati bilan o'tadi.
+@vaziyat
+Oldinda joy yo'q :: Kesishma ochiq, lekin narigi tomonda avtomobillar turibdi. :: Kirsangiz relsda qolasiz, poyezd kelsa chiqolmaysiz. :: Kamida bir avtomobil sig'adigan joy ochilguncha kutiladi.
+Dvigatel relsda o'chdi :: Salonda uch yo'lovchi bor, chiroq hali yonmagan. :: Avval yo'lovchilar chiqariladi, keyin avtomobil neytralda itariladi. :: Vaqtni starterga sarflashdan oldin odamlar xavfsiz joyda bo'lishi kerak.
+@savol
+Shlagbaumsiz kesishmada relsgacha necha metr qoldiriladi?
+Kesishmaga kirish taqiqlangan to'rt holatni ayting.
+Nega oyna tushiriladi?
+Relsda qolganda birinchi harakat qaysi?
+Umumiy xavf signali qanday beriladi?
+@xulosa
+Haydovchi shlagbaumga 5, yaqin relsga 10 metr qolganda to'xtaydi. Kesishmaga faqat ishora ruxsat bersa, poyezd ko'rinmasa va narigi tomon bo'sh bo'lsa kiradi. Relsda qolsa, avval odamlarni qutqaradi.
+@xarita
+title: Kesishma oldida to'xtash va favqulodda harakat
+goal: To'xtash nuqtasini aniqlash va relsda qolgandagi tartibni bajarish.
+To'xtash nuqtasi :: Maket, chizg'ich :: 5 va 10 metrlik nuqtalarni masshtabda qo'ying. :: Nuqtalar to'g'ri
+Taqiqlar :: Kartochkalar :: Kirish mumkin va mumkin emas holatlarni ajrating. :: Xatosiz ajratildi
+O'tish :: Avtomobil modeli :: Besh qadamni ovoz chiqarib bajaring. :: Ketma-ketlik saqlandi
+Favqulodda holat :: Taymer :: 60 soniyada harakatlar tartibini tering. :: Odamlar birinchi
+Signal :: Hushtak :: Bir uzun va uch qisqa signal bering. :: Signal to'g'ri
+@quiz
+? Shlagbaum bo'lmagan kesishmada yaqin relsgacha kamida necha metr qoldiriladi? | 10 m | 1 m | 3 m | 100 m
+? Shlagbaumgacha eng kam masofa? | 5 m | 1 m | 15 m | 50 m
+? Kesishma ochiq, narigi tomonda tirbandlik. | Kirmay kutaman | Kiraman | Relsda to'xtayman | Aylanib o'taman
+? Avtomobil relsda o'chdi. Birinchi harakat? | Yo'lovchilarni chiqarish | Kapotni ochish | Telefonga olish | Yuklarni tushirish
+? Umumiy xavf signali qanday? | 1 uzun va 3 qisqa | 3 uzun | 1 qisqa | Tinimsiz uzun
+? Kesishmagacha necha metr qolganda quvib o'tish taqiqlanadi? | 100 m | 10 m | 30 m | 500 m
+? To'xtab turish kesishmaga necha metrdan yaqin taqiqlangan? | 50 m | 5 m | 10 m | 200 m
+? Shlagbaum yopila boshladi, siz 20 metrdasiz. | To'xtayman | Tezlashaman | Ostidan o'taman | Aylanib o'taman
+? Oynani tushirish nimaga kerak? | Poyezd signalini eshitishga | Havoga | Chekishga | Pul berishga
+? Relsda qolganda ogohlantirish uchun odam taxminan qancha masofaga yuboriladi? | 1000 m | 10 m | 50 m | 100 m
+@gloss
+Taqiqlovchi ishora :: Prohibitory signal :: Harakatlanishni man etuvchi chiroq yoki qo'l ishorasi.
+Umumiy xavf signali :: General alarm signal :: Bir uzun va uch qisqa tovushdan iborat signal.
+Mashinist :: Train driver :: Poyezdni boshqaruvchi mutaxassis.
+Majburiy to'xtash :: Forced stop :: Nosozlik yoki xavf tufayli harakatning to'xtashi.
+Past vites :: Low gear :: Tortish kuchi katta, tezligi kichik uzatma.

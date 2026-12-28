@@ -1,0 +1,73 @@
+@meta
+goal: To'xtash va to'xtab turish uchun ruxsat etilgan joyni belgi, chiziq va masofa bo'yicha aniqlash hamda avtomobilni to'g'ri qo'yish ko'nikmasini shakllantirish.
+natija: Ko'cha sxemasida ruxsat etilgan joyni topadi ;; Masofalarni o'lchab tekshiradi ;; Belgi va tablichkani birga o'qiydi ;; Joy tanlash qarorini asoslaydi
+warm: Ko'cha fotosuratini ko'rsatib, «Qayerga qo'yasiz?» deb so'raydi, har kim barmoq bilan ko'rsatadi. || Tanlovini aytadi.
+method: «Parkovkachi» || Ruxsat etilgan joyni tez topish || 25 daqiqa || Har guruhga ko'cha maketi va 5 ta avtomobil beriladi ;; 5 daqiqada hammasini qoidaga mos joylash kerak ;; Boshqa guruh inspektor bo'lib chizg'ich bilan tekshiradi || Beshtasidan kamida to'rttasi to'g'ri joylangan
+home: Texnikum yaqinidagi xavfsiz to'xtash joylari sxemasini chizing.
+task: Sxemadagi 8 nuqta uchun «to'xtash / to'xtab turish mumkinmi?» jadvalini to'ldiring.
+task: Bitta noto'g'ri joylangan avtomobil tufayli yuz berishi mumkin bo'lgan YTHni tasvirlang.
+@maruza
+### Tekshirish ketma-ketligi
+[slide: Belgi ;; Chiziq ;; 5–15–30–50 masofalar ;; 3 metr ;; Ko'rinish | alg55.svg]
+Joyni tanlashda avval belgi, keyin chiziq, so'ng masofalar va oxirida ko'rinish tekshiriladi. Barchasi ruxsat bersa, joy yaroqli.
+[fig: chain alg55.svg :: Joyni tekshirish tartibi :: Belgi | Taqiq yoki P ;; Chiziq | Sariq, uzluksiz ;; Masofa | 5, 15, 30, 50 m ;; 3 metr | Boshqalar o'tadimi? ;; Ko'rinish | Kimni to'syapman?]
+### Sxemadagi sakkiz nuqta
+[slide: Guruh jadvalni to'ldiradi ;; Chizg'ich bilan o'lchaydi ;; Sabab yozadi | stop_cross.svg]
+| Nuqta | Joylashuvi | To'xtash | To'xtab turish |
+| 1 | Zebradan 3 m oldin | Yo'q | Yo'q |
+| 2 | Chorrahadan 12 m | Ha | Ha |
+| 3 | Bekatdan 10 m | Yo'q | Yo'q |
+| 4 | Relsdan 40 m | Ha | Yo'q |
+| 5 | Bitta qiya chiziqli belgi ostida | Ha | Yo'q |
+| 6 | «P» belgili turargoh | Ha | Ha |
+| 7 | Tepalik oxiri, ko'rinish 60 m | Yo'q | Yo'q |
+| 8 | Uzluksiz chiziqqacha 2,5 m | Yo'q | Yo'q |
+To'rtinchi va beshinchi nuqtalar to'xtash bilan to'xtab turish farqini yaxshi ko'rsatadi.
+[fig: scene stop_cross.svg :: 1-nuqta: zebra yonida :: stop_cross]
+### Tablichkali belgilar
+[slide: Strelka — amal qilish yo'nalishi ;; Vaqt — soat va kunlar ;; Avtomobil turi ;; Qo'yish usuli | sign-parking.png]
+Belgi ostidagi tablichka uning ma'nosini o'zgartiradi. Pastga qaragan strelka taqiq tugashini, yuqoriga qaragani boshlanishini, ikki tomonlamasi davom etishini bildiradi.
+Turargohda esa tablichka avtomobilni bordyurga parallel yoki burchak ostida qo'yish usulini ko'rsatadi.
+### Avtomobilni joylash
+[slide: Ishora va ko'zgu ;; Parallel yoki orqa bilan ;; Bordyurga 20–30 sm ;; Oldingi-orqadagiga 1 m | stop_bus.svg]
+Parallel qo'yishda oldingi avtomobil bilan yonma-yon turib, orqaga sekin yuriladi va rul bosqichma-bosqich buriladi. Bordyurgacha 20–30 santimetr qoldiriladi.
+Boshqa haydovchi chiqib keta olishi uchun old va orqada taxminan bir metrdan joy bo'lishi kerak. Turargohdan orqa bilan kirib, old bilan chiqish xavfsizroq.
+[fig: scene stop_bus.svg :: 3-nuqta: bekat yonida :: stop_bus]
+### Yakuniy tekshiruv
+[slide: Boshqalar o'ta oladimi? ;; Zebra, chorraha ochiqmi? ;; Avtomobil siljimaydimi? ;; Eshik xavfsiz ochiladimi?]
+Avtomobildan chiqqach, bir marta orqaga qarab, to'rt savolga javob beriladi. Bittasiga «yo'q» desangiz, joy almashtiriladi.
+@vaziyat
+Relsdan 40 metr :: Haydovchi temir yo'l kesishmasidan 40 metrda yo'lovchini tushirmoqchi. :: To'xtash mumkin, ammo to'xtab turish 50 metrgacha taqiqlangan. :: Yo'lovchini tushirib, darhol ketiladi.
+Bo'sh joy, lekin darvoza :: Yagona bo'sh joy hovli darvozasi oldida. :: Boshqa transportning chiqishi to'siladi. :: Uzoqroqda qo'yib, piyoda kelinadi.
+@savol
+Joy qanday ketma-ketlikda tekshiriladi?
+Relsdan 40 metrda nima mumkin, nima mumkin emas?
+Strelkali tablichkalar nimani bildiradi?
+Bordyurgacha qancha joy qoldiriladi?
+@xulosa
+Ruxsat etilgan joy belgi, chiziq, masofa va ko'rinish birga tekshirilganda topiladi. Shubhali joyda uzoqroq qo'yib, piyoda yurish eng arzon va xavfsiz yechim.
+@xarita
+title: Ruxsat etilgan to'xtash joylarini aniqlash
+goal: Ko'cha maketida beshta avtomobilni qoidaga mos joylash.
+tools: Ko'cha maketi (1:100), 5 ta avtomobil modeli, chizg'ich, belgilar to'plami
+Maketni o'rganish :: Maket :: Belgi, zebra, bekat va relsni toping. :: Ob'ektlar aniq
+O'lchash :: Chizg'ich :: Taqiqlangan masofalarni belgilang. :: 5, 15, 50 m belgilandi
+Joylash :: Modellar :: Besh avtomobilni qo'ying. :: Kamida 4 tasi to'g'ri
+Inspektor tekshiruvi :: Nazorat varag'i :: Boshqa guruh ishini tekshiring. :: Kamchiliklar yozildi
+Asoslash :: Doska :: Har joyga bitta asos ayting. :: Asoslar to'g'ri
+@quiz
+? Joyni tekshirish nimadan boshlanadi? | Belgidan | Narxdan | Avtomobil rangidan | Ob-havodan
+? Relsdan 40 metrda yo'lovchini tushirib ketish: | Mumkin | Taqiqlangan | Faqat kechasi | Faqat avtobusga
+? Chorraha chetidan 12 metrda to'xtash: | Mumkin | Mumkin emas | Faqat 1 daqiqa | Faqat taksi
+? Bekatdan 10 metrda to'xtab turish: | Mumkin emas | Mumkin | Avariya chirog'i bilan | Yomg'irda mumkin
+? Tepalik oxirida ko'rinish 60 metr. | To'xtash taqiqlangan | Ruxsat | Faqat to'xtab turish mumkin | Belgi bo'lmasa mumkin
+? Belgi ostidagi pastga strelka nimani bildiradi? | Belgi ta'siri tugashini | Boshlanishini | Yer osti turargohini | Tezlikni
+? Bordyurgacha qancha qoldirish qulay? | 20–30 sm | 1,5 m | 0 sm | 3 m
+? Turargohga orqa bilan kirishning afzalligi? | Chiqishda ko'rinish yaxshi | Tezroq | Arzon | Shina kam yeyiladi
+? Yagona bo'sh joy darvoza oldida. | Boshqa joy izlayman | Qo'yaman | Telefon raqam qoldirib qo'yaman | Yarmini to'saman
+? Uzluksiz chiziqqacha 2,5 metr qoldi. | To'xtab bo'lmaydi | Mumkin | Yengil avtomobilga mumkin | Tunda mumkin
+@gloss
+Parallel qo'yish :: Parallel parking :: Avtomobilni bordyurga yondosh, qator bo'ylab joylash.
+Amal qilish yo'nalishi :: Direction of validity :: Belgi talabi tarqaladigan tomon.
+Turargoh belgisi :: Parking sign :: Ko'k fonda «P» harfi tasvirlangan belgi.
+Nazorat o'lchovi :: Check measurement :: Masofani talab bilan solishtirish uchun o'lchash.

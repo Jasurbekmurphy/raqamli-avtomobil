@@ -16,7 +16,7 @@ Yo'l harakati qoidalarini kundalik harakat vaziyatlari misolida izohlash :: 3-ma
 Dars rejasi :: Chorrahalar ;; Piyodalar o'tish joylari ;; Svetofor ;; Tirbandlik va ob-havo ;; Burilish va texnik holat :: :: Chorrahalar, piyodalar o'tish joylari, svetofor, tirbandlik, noqulay ob-havo va burilish vaziyatlarini ko'rib chiqamiz.
 Chorrahada :: Oldindan tezlikni pasaytirish ;; Belgi va svetoforni o'qish ;; Burilishda piyodaga yo'l berish :: img/image5.webp :: Chorrahaga yaqinlashganda tezlikni oldindan pasaytiring, belgi va svetoforni o'qing. Burilayotganda yo'lni kesib o'tayotgan piyodalarga yo'l bering.
 Piyodalar o'tish joyida :: Piyoda — ustuvor ;; O'tish joyi oldida quvib o'tmaslik ;; Turgan avtobus ortidan ehtiyot bo'lish :: img/image3.webp :: Tartibga solinmagan piyodalar o'tish joyida piyoda ustuvor. Haydovchi uni o'tkazib yuborishi, o'tish joyi oldida quvib o'tmasligi kerak.
-Maktab yonida :: Tezlik 40 km/soatgacha ;; To'p ortidan bola chiqadi ;; Turgan avtomobillar — ko'rinishni to'sadi :: shot-school.webp :: Maktab yonida bolalar kutilmaganda yo'lga chiqishi mumkin. Yo'lga to'p chiqsa, uning ortidan albatta bola keladi deb tormozlang.
+Maktab yonida :: Tezlik 30 km/soatgacha ;; To'p ortidan bola chiqadi ;; Turgan avtomobillar — ko'rinishni to'sadi :: shot-school.webp :: Maktab yonida bolalar kutilmaganda yo'lga chiqishi mumkin. Yo'lga to'p chiqsa, uning ortidan albatta bola keladi deb tormozlang.
 Svetofor va tirbandlik :: Sariqda to'xtash ;; Chorrahaga tirbandlikda kirmaslik ;; Bo'laklarni tez-tez almashtirmaslik :: img/image28.webp :: Sariq ishora to'xtashga tayyorlanishni bildiradi. Tirbandlikda chorrahaga kirmang, aks holda boshqa yo'nalishni to'sib qo'yasiz.
 Yomg'ir va tuman :: Tezlikni pasaytirish ;; Masofani 2 barobar oshirish ;; Yaqin chiroqlarni yoqish :: img/image4.webp :: Yomg'irda shinalarning yo'l bilan ilashishi kamayadi. Tezlikni pasaytiring, masofani ikki barobar oshiring va yaqin chiroqlarni yoqing.
 Xatoning oqibati :: Bolani ko'rmaslik — og'ir jarohat ;; Piyodaga yo'l bermaslik — 0,5 BHM va javobgarlik :: shot-crosswalk.webp :: 3D missiyada bolani ko'rmay tezlikni pasaytirmasangiz, oqibatni ko'rasiz. Real hayotda piyodaga yo'l bermaslik jarimaga va og'ir javobgarlikka olib keladi.
@@ -55,7 +55,7 @@ check: Sxema aniq chizildi ;; Xavfli joylar belgilandi ;; Har biriga qoida yozil
 ? Maktab hududida odatda qanday tezlik cheklovi qo'yiladi?
 - 90 km/soat
 - 70 km/soat
-+ 40 km/soat (belgi bilan)
++ 30 km/soat (300 m radiusda)
 - Cheklov bo'lmaydi
 
 @gloss

@@ -1,0 +1,71 @@
+@meta
+goal: Quvib o'tish taqiqlangan joy va holatlarni, ularning sabablarini hamda buzish oqibatlarini o'rgatish.
+natija: Quvib o'tish taqiqlangan joylarni sanaydi ;; Har bir taqiqning sababini ko'rinish va masofa bilan tushuntiradi ;; Belgi va chiziqlar bo'yicha taqiqni aniqlaydi ;; Xavfli vaziyatdan chiqish yo'lini tanlaydi
+warm: Tepalikka chiqayotgan yo'l rasmini ko'rsatib, «Cho'qqi ortida nima bor?» deb so'raydi. || Ko'rinmasligini aytadi.
+method: «Taqiqning sababi» || Qoidani tushunib eslab qolish || 15 daqiqa || Guruh taqiqlangan joy kartochkasini oladi ;; Sxemada qayerdan xavf chiqishini chizadi ;; Boshqa guruh taqiqni sxemadan topadi || O'quvchi har taqiqning sababini aytadi
+home: Biror yo'lda «Quvib o'tish taqiqlangan» belgisi qayerda va nega qo'yilganini kuzatib yozing.
+task: Quvib o'tish taqiqlangan joylar jadvalini sabab ustuni bilan tuzing.
+task: Belgi, chiziq va joy bo'yicha taqiqqa bittadan misol chizing.
+@maruza
+### Taqiqlangan joylar
+[slide: Chorrahalar (belgilangan hollarda) ;; Piyodalar bor zebra ;; Temir yo'l: kesishma va 100 m oldin ;; Balandlik oxiri, burilish ;; Quvayotganni quvish | ban50.svg]
+Qoidalar quvib o'tishni quyidagi joylarda taqiqlaydi:
+- tartibga solinadigan chorrahada qarama-qarshi bo'lakka chiqib;
+- tartibga solinmaydigan chorrahada asosiy bo'lmagan yo'lda ketayotganda;
+- piyodalar bor o'tish joyida;
+- temir yo'l kesishmasida va unga 100 metr qolganda;
+- quvib yoki aylanib o'tayotgan transportni;
+- balandlik oxirida, xavfli burilishda va ko'rinish cheklangan boshqa joyda qarama-qarshi bo'lakka chiqib.
+[fig: grid ban50.svg :: Quvib o'tish taqiqlangan joylar :: 1 | Chorraha | Kesishuvchi oqim kutilmaganda chiqadi ;; 2 | Zebra | Oldingi transport piyodani to'sadi ;; 3 | Temir yo'l | 100 m oldindan ;; 4 | Balandlik oxiri | Qarshi yo'l ko'rinmaydi ;; 5 | Xavfli burilish | Ko'rinish qisqa ;; 6 | Ikki kishilik quvish | Qaytishga joy yo'q]
+### Belgi va chiziqlar
+[slide: 3.20 «Quvib o'tish taqiqlangan» ;; 3.22 yuk avtomobillari uchun ;; Uzluksiz chiziq ;; Aralash chiziqning uzluksiz tomoni | sign-noOvertake.png]
+«Quvib o'tish taqiqlangan» belgisi o'zi turgan joydan eng yaqin chorrahagacha yoki taqiqni bekor qiluvchi belgigacha amal qiladi. Belgi bilan chiziq zid kelsa, belgiga amal qilinadi.
+Uzluksiz chiziqni kesib quvib o'tib bo'lmaydi, chunki u ko'rinish yoki yo'l torligi sababli chizilgan.
+### Ko'rinish nega hal qiladi?
+[slide: 540 m kerak ;; Burilishda 100–150 m ko'rinadi ;; Bashorat qilib bo'lmaydi | overtake_bad.svg]
+Oldingi mavzuda 90 km/soatda quvib o'tish uchun kamida 540 metr bo'sh yo'l kerakligini hisobladik. Burilish yoki tepalikda esa 100–150 metr ko'rinadi, xolos.
+Haydovchi «ehtimol hech kim yo'q» deb chiqsa, qaroringizni ma'lumot emas, omad boshqaradi.
+[fig: scene overtake_bad.svg :: Qarshi avtomobil yaqin bo'lganda quvib o'tish :: overtake_bad]
+### Boshqa xavfli holatlar
+[slide: Yomg'ir, tuman, qorong'i ;; Avtobus yoki uzun avtopoyezd ;; Ketma-ket ikki-uch avtomobil ;; Oldingi sababsiz sekinladi]
+Taqiq belgisi bo'lmasa ham ayrim holatlarda quvib o'tish xavfli. Tunda faralargacha bo'lgan masofani baholash qiyin, yomg'irda esa yuk avtomobili ko'targan suv oynani yopadi.
+Oldingi avtomobil sababsiz sekinlashsa, uning oldida piyoda, hayvon yoki burilayotgan transport bo'lishi mumkin.
+### Oqibat va javobgarlik
+[slide: Qarshi bo'lakka chiqish — 10 BHM ;; Peshonama-peshona zarba ;; Noto'g'ri boshlasang — orqaga qayt | shot-solid.webp]
+Qarama-qarshi bo'lakka taqiqlangan joyda chiqish jarimasi 10 BHM, ya'ni 4 400 000 so'm. Biroq asosiy xavf peshonama-peshona to'qnashuvdir.
+Xato boshlangan manevrni to'xtatish uyat emas: gazni qo'yib, tormozlab, avvalgi joyga qaytish kerak.
+@vaziyat
+Tepalikdagi yuk avtomobili :: Yuk avtomobili tepalikka 30 km/soatda chiqmoqda, uzlukli chiziq bor. :: Balandlik oxirida qarshi yo'l ko'rinmaydi, chiziq uzlukli bo'lsa ham quvib o'tish taqiqlanadi. :: Tepalikdan o'tib, ko'rinish ochilguncha kutiladi.
+Sekinlashgan avtomobil :: Oldingi avtomobil zebraga yaqin joyda sekinladi. :: U piyodani o'tkazayotgan bo'lishi mumkin. :: Quvib o'tilmaydi, orqada to'xtaladi.
+@savol
+Quvib o'tish taqiqlangan beshta joyni ayting.
+Temir yo'l kesishmasiga necha metr qolganda taqiq boshlanadi?
+Tepalikda nega taqiqlanadi?
+Belgi va chiziq zid kelsa nimaga amal qilinadi?
+Manevr noto'g'ri boshlansa nima qilasiz?
+@xulosa
+Quvib o'tish ko'rinish cheklangan, oqimlar kesishadigan va piyoda chiqishi mumkin bo'lgan joylarda taqiqlanadi. Taqiq belgisi bo'lmasa ham shubhali vaziyatda manevr bajarilmaydi.
+@xarita
+title: Taqiqlangan joylarni sxemada aniqlash
+goal: Yo'l sxemasida quvib o'tish taqiqlangan uchastkalarni belgilash.
+Yo'l sxemasi :: Sxema varag'i :: 2 km yo'ldagi chorraha, zebra, tepalik va relsni toping. :: Ob'ektlar topildi
+Taqiqlar :: Qizil qalam :: Taqiqlangan uchastkalarni bo'yang. :: Uchastkalar belgilandi
+Sabab :: Ish varag'i :: Har biriga sabab yozing. :: Sabablar yozildi
+Ruxsat joyi :: Yashil qalam :: Quvib o'tish mumkin bo'lgan qismini toping. :: Joy asoslandi
+Tekshirish :: Juftlik :: Sxemani almashib tekshiring. :: Xatolar tuzatildi
+@quiz
+? Temir yo'l kesishmasiga necha metr qolganda quvib o'tish taqiqlanadi? | 100 m | 10 m | 30 m | 1 km
+? Balandlik oxirida nega quvib o'tilmaydi? | Qarshidan kelayotgan ko'rinmaydi | Yo'l issiq | Dvigatel qiziydi | Belgi yo'q
+? Oldingi avtomobil boshqasini quvib o'tmoqda. Siz uni: | Quvib o'tmayman | Quvib o'taman | Chapidan o'taman | Siqaman
+? Belgi taqiqlaydi, chiziq uzlukli. | Belgiga amal qilaman | Chiziqqa amal qilaman | Ixtiyoriy | Tez o'taman
+? «Quvib o'tish taqiqlangan» belgisi qayergacha amal qiladi? | Yaqin chorraha yoki bekor qiluvchi belgigacha | 1 km | Shahar oxirigacha | 10 m
+? Taqiqlangan joyda qarshi bo'lakka chiqish jarimasi? | 10 BHM | 0,5 BHM | 1 BHM | 25 BHM
+? Manevrni boshladingiz, qarshidan avtomobil chiqdi. | Tormozlab orqaga qaytaman | Tezlashib ulguraman | Ko'zimni yumaman | Chapga yo'l chetiga chiqaman
+? Aralash chiziqda sizning tomoningiz uzluksiz. | Kesib o'tmayman | Kesib o'taman | Faqat tunda kesaman | Signal bilan kesaman
+? Oldingi avtomobil sababsiz sekinladi. | Uning oldida xavf bor deb o'ylayman | Darhol quvib o'taman | Signal chalaman | Yaqinlashaman
+? Piyodalar o'tayotgan zebrada quvib o'tish: | Taqiqlanadi | Ruxsat | Faqat sekin | Faqat chapdan
+@gloss
+Cheklangan ko'rinish :: Restricted visibility :: Yo'l geometriyasi, ob-havo yoki to'siq sabab kam ko'rinish.
+Balandlik oxiri :: Crest of a hill :: Ko'tarilishning eng yuqori, ortini ko'rib bo'lmaydigan qismi.
+Taqiqning amal qilish hududi :: Zone of validity :: Belgi talabi kuchda bo'lgan yo'l qismi.
+Uzluksiz chiziq :: Solid line :: Kesib o'tish taqiqlangan chiziq.

@@ -1,0 +1,67 @@
+@meta
+goal: Yo'l harakati ishtirokchilarining majburiyatlarini hayotiy vaziyatlarda aniqlash, buzilgan majburiyatni nomlash va uning oqibatini baholash ko'nikmasini hosil qilish.
+natija: Vaziyatda har bir ishtirokchining majburiyatini aniqlaydi ;; Buzilgan majburiyatni qoidaga bog'laydi ;; Buzilishning ehtimoliy oqibatini baholaydi ;; To'g'ri xatti-harakatni amalda ko'rsatadi
+warm: Doskada uchta rasm: zebra, avtobus bekati, chorraha. «Har birida kim nimaga majbur?» deb so'raydi. || Rasmlar bo'yicha majburiyatlarni aytadi.
+method: «Stansiyalar» || Turli vaziyatlarda majburiyatni tez aniqlash || 25 daqiqa || Xonada 4 ta stansiya tashkil etiladi: piyoda, haydovchi, yo'lovchi, velosipedchi ;; Guruh har stansiyada 6 daqiqa ishlaydi ;; Har stansiyada oldingi guruh javobiga izoh qo'shiladi || Har guruh to'rt rol bo'yicha javob beradi
+home: Ko'chada olingan bitta fotosurat (o'zingiz trotuardan olgan) bo'yicha uch ishtirokchining majburiyatini yozing.
+task: 6 ta vaziyat bo'yicha «kim — majburiyat — buzildimi — oqibat» jadvalini to'ldiring.
+task: Eng xavfli deb hisoblagan vaziyatingizni tanlab, asoslang.
+@maruza
+### Topshiriqni bajarish tartibi
+[slide: Vaziyatni o'qish ;; Majburiyatni topish ;; Buzilganini belgilash ;; Oqibat va to'g'ri harakat | steps30.svg]
+Har bir vaziyatda ishtirokchining nima qilishi shart bo'lganini aniqlaymiz va amalda nima qilgani bilan solishtiramiz.
+[fig: chain steps30.svg :: Majburiyatni aniqlash bosqichlari :: Vaziyat | Kim, qayerda? ;; Majburiyat | Nima qilishi shart? ;; Solishtirish | Bajardimi? ;; Oqibat | Nima bo'lishi mumkin? ;; Yechim | To'g'ri harakat]
+### Haydovchi stansiyasi
+[slide: Zebrada tezlikni pasaytirish ;; Yonma-yon to'xtaganni quvib o'tmaslik ;; Telefonni qo'yish | shot-crosswalk.webp]
+Birinchi vaziyatda qo'shni bo'lakdagi avtomobil zebra oldida to'xtadi, haydovchi esa o'z bo'lagida to'xtamay ketdi. U to'xtagan transport oldida piyoda yo'qligiga ishonch hosil qilib, keyingina yurishi shart edi.
+Ikkinchi vaziyatda haydovchi svetoforda telefondan xabar yozmoqda. Telefonni qo'lda ishlatish jarimasi 3 BHM, eng yomoni esa yashil yonganini va piyodani payqamaslikdir.
+### Piyoda va velosipedchi stansiyasi
+[slide: O'tish joyidan foydalanish ;; Qorong'ida nur qaytargich ;; Velosipedni yetaklash ;; Yo'lga kutilmaganda chiqmaslik | vis29.svg]
+Piyoda qorong'ida qora kiyimda yo'l chetidan oqim yo'nalishi bo'yicha ketmoqda. U ikki majburiyatni buzdi: qarama-qarshi yo'nalishda yurmadi va ko'rinib turish choralarini ko'rmadi.
+Velosipedchi zebrani tez minib kesdi. Haydovchi uni kutilmaganda ko'rdi, chunki velosiped piyodadan uch-to'rt barobar tez harakatlanadi.
+### Yo'lovchi stansiyasi
+[slide: Kamar ;; Eshikni qarab ochish ;; To'xtagandan keyin tushish ;; Haydovchini chalg'itmaslik]
+Yo'lovchi chap eshikni qaramasdan ochdi va velosipedchi unga urildi. Eshikni ochishdan oldin xavf yo'qligiga ishonch hosil qilish yo'lovchining ham, haydovchining ham vazifasi.
+Kamarsiz orqa yo'lovchi 50 km/soatdagi to'qnashuvda o'z og'irligidan o'nlab barobar katta kuch bilan oldingi o'rindiqqa uriladi.
+### Natijalar jadvali
+[slide: Buzilish ;; Mas'ul shaxs ;; Oqibat ;; To'g'ri harakat]
+| Vaziyat | Kim buzdi | Majburiyat | To'g'ri harakat |
+| Zebra oldida to'xtagan avtomobil yonidan o'tish | Haydovchi | Piyoda yo'qligiga ishonch hosil qilish | To'xtash |
+| Oqim bo'ylab qorong'ida yurish | Piyoda | Qarama-qarshi yo'nalish, nur qaytargich | Chap chetdan, nimchada |
+| Eshikni qaramay ochish | Yo'lovchi | Xavfni tekshirish | Ko'zgu, orqaga qarash |
+| Zebradan minib o'tish | Velosipedchi | Tushib yetaklash | Yetaklab o'tish |
+Guruhlar jadvalni o'z misollari bilan davom ettiradi.
+@vaziyat
+Ikki bo'lakli zebra :: O'ng bo'lakdagi avtobus zebra oldida to'xtadi, chap bo'lakdagi avtomobil 50 km/soatda kelmoqda. :: Avtobus piyodani to'sib turibdi, haydovchi sababini taxmin qilishi kerak edi. :: Qo'shni transport to'xtasa, siz ham to'xtang.
+Bekatda shoshilish :: Yo'lovchi avtobus to'xtamay turib eshikdan sakradi. :: To'liq to'xtagandan keyin tushish majburiyati buzildi, yiqilish xavfi katta. :: Eshik oldida kutib, to'liq to'xtagach tushiladi.
+@savol
+Qo'shni bo'lakda transport zebra oldida to'xtasa nima qilasiz?
+Yo'lovchi eshikni qanday ochadi?
+Velosipedchining zebradagi majburiyati nima?
+Qaysi vaziyat sizningcha eng xavfli va nega?
+@xulosa
+Majburiyatni aniqlash uchun shart bo'lgan harakat amaldagi harakat bilan solishtiriladi. Ko'p hodisalar bitta emas, ikki ishtirokchining kichik xatolari qo'shilganda yuz beradi.
+@xarita
+title: Majburiyatlar stansiyalari
+goal: To'rt rol bo'yicha majburiyatlarni aniqlash va buzilishlarni tahlil qilish.
+Guruhga bo'linish :: Kartochkalar :: 4 guruh tuzing, sardor tanlang. :: Guruhlar tayyor
+Stansiyada ishlash :: Vaziyat varag'i :: 6 daqiqada bitta rol vaziyatlarini tahlil qiling. :: Har stansiyada javob yozildi
+Almashish :: Taymer :: Keyingi stansiyaga o'tib, oldingi javobni to'ldiring. :: To'rt stansiya bajarildi
+Umumlashtirish :: Ish varag'i :: Yakuniy jadvalni to'ldiring. :: Jadval to'liq
+Rolli ko'rsatish :: Sinf maketi :: Eshikni xavfsiz ochish va yo'l kesishni ko'rsating. :: Harakat to'g'ri ko'rsatildi
+@quiz
+? Qo'shni bo'lakdagi avtomobil zebra oldida to'xtadi. Siz nima qilasiz? | To'xtab, piyoda yo'qligiga ishonch hosil qilaman | Tezda o'tib ketaman | Signal chalaman | Uni chapdan aylanaman
+? Yo'lovchi eshikni ochishdan oldin nimani tekshiradi? | Orqadan kelayotgan transportni | Ob-havoni | Telefonini | Yoqilg'ini
+? Trotuarsiz trassada piyoda qaysi tomondan yuradi? | Transportga yuzma-yuz | Transportga orqa o'girib | Yo'l o'rtasidan | Faqat o'ngdan
+? Svetoforda turganda telefonni qo'lda ishlatish mumkinmi? | Yo'q, haydovchi harakat jarayonida | Ha, doim | Faqat xabar yozish | Faqat kechasi
+? Velosipedchi zebradan minib o'tsa, haydovchi uchun xavf nimada? | U kutilmaganda tez paydo bo'ladi | U sekin | U yorqin | Xavf yo'q
+? YTH ko'pincha qanday yuz beradi? | Bir necha xatoning qo'shilishidan | Faqat taqdirdan | Faqat yo'ldan | Faqat tunda
+? Avtobus bekatda, eshik ochiq, lekin u hali yurmoqda. Yo'lovchi: | To'liq to'xtashini kutadi | Sakraydi | Eshikni ushlab osiladi | Haydovchini turtadi
+? Majburiyat buzilganini qanday aniqlaymiz? | Shart harakatni amaldagisi bilan solishtirib | Taxmin qilib | Ovoz berib | Avtomobil narxiga qarab
+? Kamarsiz orqa yo'lovchi kimga xavfli? | O'ziga va oldindagilarga | Hech kimga | Faqat piyodaga | Faqat velosipedchiga
+? Haydovchi hovlidan orqaga chiqmoqda, bola velosipedda o'tmoqda. Kim yo'l beradi? | Haydovchi | Bola | Ikkalasi ham emas | Kim kattaroq bo'lsa
+@gloss
+Oqibat :: Consequence :: Xatti-harakat natijasida yuzaga keladigan holat.
+Qo'shni bo'lak :: Adjacent lane :: Transport harakatlanayotgan bo'lakka yondosh bo'lak.
+Eshikni xavfsiz ochish :: Safe door opening :: Orqadagi transport tekshirilgandan keyin eshik ochish usuli.
+Mas'ul shaxs :: Responsible person :: Majburiyat bajarilishi uchun javob beradigan ishtirokchi.

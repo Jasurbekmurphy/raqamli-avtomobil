@@ -1,0 +1,70 @@
+@meta
+goal: Yo'l harakati qoidalariga rioya qilish inson hayoti, sog'lig'i va mol-mulkini qanday himoya qilishini aniq misol va hisoblar bilan tushuntirish.
+natija: Qoidalarning xavfsizlik zanjiridagi o'rnini tushuntiradi ;; Tezlik, kamar va masofa bo'yicha oddiy hisob bajaradi ;; Qoidaga rioya qilishning foydasini misollar bilan asoslaydi ;; O'z xatti-harakatini tanqidiy baholaydi
+warm: «Svetofor bo'lmagan shaharda bir soat ichida nima yuz beradi?» deb tasavvur qildiradi. || Oqibatlarni birma-bir aytadi.
+method: «Nega aynan shunday?» || Qoida ortidagi fizik va insoniy sababni topish || 15 daqiqa || Har guruhga bitta qoida beriladi ;; Guruh «nega?» savoliga uch marta ketma-ket javob beradi ;; Topilgan asosiy sabab plakatga yoziladi || O'quvchi qoidani yodlamaydi, mohiyatini tushunadi
+home: 60 va 90 km/soat tezlikda avtomobil 1 soniyada necha metr yurishini hisoblab, xulosa yozing.
+task: Uchta qoidani tanlab, ularning har biri qaysi xavfning oldini olishini yozing.
+task: Kamar taqishning foydasi haqida 5 gapdan iborat tushuntirish tayyorlang.
+@maruza
+### Qoida nima uchun kerak?
+[slide: Harakatni oldindan bilish mumkin ;; Ziddiyat kamayadi ;; Xatoga zaxira qoladi | why31.svg]
+Yo'l harakati qoidalari notanish odamlarga bir-birining harakatini oldindan bilish imkonini beradi. Yashilda ketayotgan haydovchi kesishuvchi yo'ldagi avtomobil to'xtashiga ishonadi.
+Qoida uch vazifani bajaradi: oqimlarni ajratadi, tezliklar farqini kamaytiradi va xato qilgan odamga vaqt zaxirasini qoldiradi.
+[fig: grid why31.svg :: Qoidalar qanday himoya qiladi? :: 1 | Ajratadi | Oqimlar vaqt va joy bo'yicha bo'linadi ;; 2 | Sekinlatadi | Zarba energiyasi kamayadi ;; 3 | Ogohlantiradi | Xavf oldindan ma'lum bo'ladi ;; 4 | Himoyalaydi | Kamar, dubulg'a, bolalar o'rindig'i]
+### Tezlik va zarba energiyasi
+[slide: Tezlik 2 marta oshsa, energiya 4 marta ;; 60 km/soat: 17 m/s ;; 90 km/soat: 25 m/s | fall31.svg]
+Harakat energiyasi tezlikning kvadratiga bog'liq. Tezlik ikki barobar oshsa, zarba energiyasi va tormoz yo'li to'rt barobar oshadi.
+Buni balandlikdan yiqilish bilan solishtirsak tushunarli bo'ladi: 50 km/soatdagi to'qnashuv taxminan 10 metr balandlikdan yiqilishga, 100 km/soatdagisi esa qariyb 40 metrdan yiqilishga teng.
+[fig: bars fall31.svg :: To'qnashuv tezligi qaysi balandlikdan yiqilishga teng :: 30 km/soat|3.5|m ;; 50 km/soat|10|m ;; 70 km/soat|19|m ;; 100 km/soat|39|m]
+Maktab atrofida 30 km/soat chegarasi shu sababli qo'yilgan: past tezlikda haydovchi to'xtashga ulguradi, urilish yuz bersa ham jarohat yengilroq bo'ladi.
+### Kamar va dubulg'a
+[slide: Tanani kuzov bilan birga ushlaydi ;; Old o'rindiqda o'lim xavfini 45–50% kamaytiradi ;; Yostiqcha kamar bilan ishlaydi]
+Avtomobil to'siqqa urilganda to'xtaydi, kamarsiz odam esa avvalgi tezlikda oldinga harakatini davom ettiradi. Kamar uni kuzov bilan birga sekinlashtiradi.
+Jahon sog'liqni saqlash tashkiloti ma'lumotiga ko'ra kamar old o'rindiqdagilarning halok bo'lish xavfini 45–50 foiz kamaytiradi. Mototsiklda sifatli dubulg'a o'lim xavfini olti baravardan ortiq pasaytirishi mumkin.
+### Masofa va diqqat
+[slide: Reaksiya vaqti 1 soniya atrofida ;; 60 km/soatda 17 m yo'l ;; 2 soniya qoidasi | follow_2s.svg]
+Hushyor haydovchining reaksiyasi o'rtacha bir soniya. Soatiga 60 kilometr tezlikda avtomobil shu vaqtda 17 metr yo'l bosadi, tormoz esa hali bosilmagan bo'ladi.
+Shuning uchun masofa saqlash qoidasi rasmiyatchilik emas: u haydovchining sekinligi uchun ajratilgan joydir.
+[fig: scene follow_2s.svg :: Ikki soniya qoidasi :: follow_2s]
+### Qoidaga rioya qilish madaniyati
+[slide: Kamera uchun emas, hayot uchun ;; Bolalarga namuna ;; Kasbiy halollik]
+Qoidani faqat inspektor yoki kamera oldida bajaradigan haydovchi xavfni kamaytirmaydi, faqat jarimani chetlab o'tadi. Haqiqiy madaniyat hech kim ko'rmayotganda ham bir xil haydashdir.
+Avtoservis ustasi uchun ham shunday: tormozni sifatli ta'mirlash qoidaga rioya qilishning bir qismi.
+@vaziyat
+Besh daqiqa tejash :: Haydovchi 10 km yo'lni 60 o'rniga 80 km/soatda bosib o'tdi. :: 60 da 10 daqiqa, 80 da 7,5 daqiqa. Tejalgan 2,5 daqiqa evaziga to'xtash masofasi 37 metrdan 58 metrga uzaydi. :: Tejash juda kichik, xavf esa katta.
+Bo'sh yo'ldagi qizil :: Yarim tunda chorraha bo'sh, qizil yonib turibdi. :: Kesishuvchi yo'ldagi haydovchi yashilga ishonib, tez kelayotgan bo'lishi mumkin. :: Qizil ishora yo'l bo'shligiga bog'liq emas.
+@savol
+Qoidalar xavfsizlikka qaysi uch yo'l bilan xizmat qiladi?
+Tezlik ikki marta oshsa, tormoz yo'li qancha o'zgaradi?
+Kamar to'qnashuvda nima qiladi?
+Bir soniyada 60 km/soat tezlikda necha metr yuriladi?
+Nega qoidaga kamerasiz joyda ham rioya qilinadi?
+@xulosa
+Qoidalar harakatni oldindan bilish, zarba kuchini kamaytirish va xatoga zaxira qoldirish uchun yaratilgan. Tezlik, masofa, kamar va diqqatga rioya qilish hayotni saqlab qoladi.
+@xarita
+title: Qoidaga rioya qilish foydasini hisoblash
+goal: Tezlik, vaqt va masofa bo'yicha oddiy hisoblar orqali qoidaning ahamiyatini isbotlash.
+tools: Kalkulyator, ish varag'i, RTR sxemalari
+Birlikni o'tkazish :: Kalkulyator :: km/soat qiymatini 3,6 ga bo'lib, m/s ni toping. :: 40, 60, 90 uchun natija
+Reaksiya yo'li :: Kalkulyator :: 1 soniyalik yo'lni yozing. :: Uch qiymat yozildi
+To'xtash masofasi :: RTR diagrammasi :: Reaksiya va tormoz yo'lini qo'shing. :: Masofalar topildi
+Vaqtni solishtirish :: Kalkulyator :: 10 km uchun 60 va 80 km/soat vaqtini hisoblang. :: Farq 2,5 daqiqa
+Xulosa :: Ish varag'i :: Tejalgan vaqt va xavfni taqqoslab xulosa yozing. :: Xulosa asoslandi
+@quiz
+? Tezlik 2 marta oshsa, zarba energiyasi necha marta oshadi? | 4 marta | 2 marta | 3 marta | O'zgarmaydi
+? 60 km/soat taxminan necha m/s? | 17 | 6 | 30 | 60
+? Hushyor haydovchining o'rtacha reaksiya vaqti? | 1 soniya | 5 soniya | 0,01 soniya | 10 soniya
+? Kamar old o'rindiqda o'lim xavfini qanchaga kamaytiradi? | 45–50% | 5% | 10% | 100%
+? 50 km/soatdagi zarba taxminan necha metrdan yiqilishga teng? | 10 m | 1 m | 2 m | 50 m
+? Maktab yonida 30 km/soat cheklovining asosiy sababi? | To'xtash masofasini va jarohatni kamaytirish | Yoqilg'i tejash | Shovqin | Yo'lni asrash
+? 10 km yo'lda 60 o'rniga 80 km/soat yurish qancha vaqt tejaydi? | 2,5 daqiqa | 30 daqiqa | 15 daqiqa | 1 soat
+? Kechasi bo'sh chorrahada qizil yonmoqda. Haydovchi: | To'xtaydi | O'tadi | Sekin o'tadi | Signal chalib o'tadi
+? Xavfsizlik yostiqchasi qachon samarali? | Kamar taqilganda | Kamarsiz | Faqat orqada | Oyna ochiqda
+? Harakat madaniyati nimada ko'rinadi? | Nazoratsiz joyda ham qoidaga rioya qilishda | Tez haydashda | Baland musiqada | Ko'p signal chalishda
+@gloss
+Harakat energiyasi :: Kinetic energy :: Harakatdagi jismning massasi va tezligiga bog'liq energiya.
+Reaksiya vaqti :: Reaction time :: Xavfni sezish va harakat boshlash orasidagi vaqt.
+Passiv xavfsizlik :: Passive safety :: To'qnashuv oqibatini yengillashtiruvchi vositalar: kamar, yostiqcha.
+Xavfsizlik madaniyati :: Safety culture :: Qoidaga ichki ishonch bilan rioya qilish odati.
+Zaxira masofa :: Safety margin :: Kutilmagan holat uchun qoldirilgan qo'shimcha masofa.

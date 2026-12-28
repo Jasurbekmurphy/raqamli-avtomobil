@@ -1,0 +1,79 @@
+@meta
+goal: To'xtash va to'xtab turish uchun joy tanlash talablarini, taqiqlangan joylar va masofalarni hamda ularning sabablarini o'rgatish.
+natija: Ruxsat etilgan joylar va joylashish tartibini tushuntiradi ;; Asosiy masofa talablarini (3, 5, 15, 30, 50 m) aytadi ;; Har bir taqiq sababini asoslaydi ;; Noto'g'ri to'xtash oqibatini baholaydi
+warm: Doskaga «3, 5, 15, 30, 50» raqamlarini yozib, «Bu to'xtash bilan qanday bog'liq?» deb so'raydi. || Taxminlarini aytadi.
+method: «Raqamlar ovi» || Masofalarni sababi bilan eslab qolish || 15 daqiqa || Har guruh bitta raqam oladi ;; Shu masofa qaysi joyga tegishli va nega ekanini sxema bilan ko'rsatadi ;; Guruhlar bir-biriga savol beradi || Beshta raqamning ma'nosi aytiladi
+home: Mahallangizda noto'g'ri to'xtagan uch avtomobil holatini (raqamini yozmasdan) tasvirlab, qaysi talab buzilganini yozing.
+task: Masofalar jadvalini tuzing: joy, masofa, sabab.
+task: Do'kon oldidagi to'xtash joyi uchun xavfsiz sxema taklif qiling.
+@maruza
+### Qayerda va qanday to'xtash mumkin?
+[slide: Yo'lning o'ng tomonida ;; Yo'l yoqasida, bo'lmasa chetida ;; Bir qatorda, parallel ;; Turargohda — belgiga ko'ra | place54.svg]
+Transport yo'lning o'ng tomonida, yo'l yoqasida to'xtaydi, yoqa bo'lmasa qatnov qismining chetiga taqab qo'yiladi. Odatda bir qatorda, chetga parallel turiladi.
+Aholi punktidan tashqarida uzoq dam olish uchun faqat maxsus maydoncha yoki yo'ldan tashqari joy tanlanadi. Trotuarga chiqib turish faqat belgi ruxsat bergan joyda mumkin.
+[fig: compare place54.svg :: Joy tanlash :: To'g'ri | Noto'g'ri :: O'ng chet, parallel ;; Belgili turargoh ;; Yaxshi ko'rinadigan joy ;; Boshqalarga chiqish ochiq :: Trotuar va zebra ;; Ikkinchi qator ;; Burilish va tepalik ;; Darvoza oldi]
+### 5 metr: zebra va chorraha
+[slide: Zebrada va 5 m oldin ;; Chorrahada va chetidan 5 m ;; Sabab: ko'rinish uchburchagi | stop_cross.svg]
+Piyodalar o'tish joyida va unga 5 metr qolganda, chorrahada va kesishuvchi qatnov qismi chetidan 5 metrdan yaqin joyda to'xtash taqiqlanadi.
+Bu masofa haydovchi va piyodaga bir-birini ko'rish imkonini beradi. Chorraha burchagida turgan bitta furgon butun chorrahani «ko'r» qilib qo'yadi.
+[fig: scene stop_cross.svg :: Zebra yonidagi 5 metr :: stop_cross]
+[fig: scene stop_inter.svg :: Chorraha yonidagi 5 metr :: stop_inter]
+### 15 metr: bekat, 3 metr: o'tish joyi
+[slide: Bekat ko'rsatkichidan 15 m ;; Yo'lovchini tushirish — xalaqit bermasa ;; Uzluksiz chiziqqacha 3 m qolsin | stop_bus.svg]
+Yo'nalishli transport bekatida, belgilangan maydon bo'lmasa, bekat ko'rsatkichidan 15 metrdan yaqin joyda to'xtash taqiqlangan. Avtobus bekatga kira olmasa, yo'lovchilar yo'l o'rtasida tushadi.
+To'xtagan transport bilan uzluksiz chiziq, ajratuvchi bo'lak yoki qarama-qarshi chet orasida kamida 3 metr qolishi kerak, aks holda boshqalar chiziqni bosishga majbur bo'ladi.
+[fig: scene stop_bus.svg :: Bekat yonidagi 15 metr :: stop_bus]
+[fig: scene stop_3m.svg :: 3 metr qoidasi :: stop_3m]
+### 30 va 50 metr hamda boshqa joylar
+[slide: Qayrilish joyi va 30 m oldin ;; Temir yo'l: 50 m ichida to'xtab turmang ;; Ko'prik, estakada, tunnel ;; Balandlik oxiri, ko'rinish 100 m dan kam]
+Qayrilish joylarida va ularga 30 metr qolganda to'xtash 2022-yilgi qoidalar bilan taqiqlangan. Temir yo'l kesishmasidan 50 metrdan yaqin joyda to'xtab turish mumkin emas.
+Shuningdek temir yo'l kesishmasida, tunnelda, bir yo'nalishda uch bo'lakdan kam bo'lgan ko'prik va estakadada, bir yo'nalishda ko'rinish 100 metrdan kam bo'lgan burilish va balandlik oxirida to'xtash taqiqlanadi.
+| Joy | Masofa |
+| Piyodalar o'tish joyi | 5 m oldin |
+| Chorraha cheti | 5 m |
+| Bekat ko'rsatkichi | 15 m |
+| Qayrilish joyi | 30 m oldin |
+| Temir yo'l kesishmasi (to'xtab turish) | 50 m |
+| Uzluksiz chiziqqacha bo'sh joy | kamida 3 m |
+### Oqibat
+[slide: Jarima 2 BHM ;; Evakuator ;; Ko'rinish to'siladi ;; Tez yordam o'tolmaydi]
+Taqiqlangan joyda to'xtash jarimasi 2 BHM, ya'ni 880 000 so'm, avtomobil evakuator bilan olib ketilishi ham mumkin.
+Undan muhimi, hovli yoki yong'in kranini to'sgan avtomobil tufayli tez yordam va o't o'chiruvchilar bebaho daqiqalarni yo'qotadi.
+@vaziyat
+Zebra oldidagi furgon :: Yuk tushirayotgan furgon zebraga 2 metr qolganda turibdi. :: U zebraga kirayotgan bolani boshqa haydovchilardan yashiradi. :: Furgon kamida 5 metr oldinda to'xtashi kerak.
+Tor ko'cha :: Avtomobil uzluksiz chiziqqacha 2 metr joy qoldirib turibdi. :: Boshqa transport qarshi bo'lakka chiqishga majbur. :: Kengroq joy topiladi.
+@savol
+3, 5, 15, 30 va 50 metr qaysi joylarga tegishli?
+Chorraha burchagida turish nega xavfli?
+Ikkinchi qatorda to'xtash nega xavfli?
+Trotuarda qachon turish mumkin?
+Taqiqlangan joyda to'xtash jarimasi qancha?
+@xulosa
+Joy tanlashda ikki narsa hal qiladi: boshqalar xavfni ko'ra oladimi va o'ta oladimi. 3, 5, 15, 30 va 50 metrlik talablar aynan shu maqsadda belgilangan.
+@xarita
+title: To'xtash joyini tanlash
+goal: Ko'cha sxemasida ruxsat etilgan va taqiqlangan qismlarni masofa bilan belgilash.
+tools: Ko'cha sxemasi, chizg'ich, rangli qalam
+Ob'ektlar :: Sxema :: Zebra, chorraha, bekat, relsni toping. :: Ob'ektlar belgilandi
+Taqiqlangan qismlar :: Qizil qalam, chizg'ich :: Masofalarni masshtabda o'lchab bo'yang. :: Masofalar to'g'ri
+Ruxsat joylari :: Yashil qalam :: Qolgan xavfsiz qismni bo'yang. :: Joylar topildi
+3 metr sinovi :: Kalkulyator :: Yo'l kengligidan avtomobil enini ayiring. :: Qoldiq hisoblandi
+Asoslash :: Ish varag'i :: Har taqiqqa sabab yozing. :: Sabablar yozildi
+@quiz
+? Zebraga kamida necha metr qolganda to'xtash mumkin? | 5 | 1 | 2 | 3
+? Bekat ko'rsatkichidan necha metrdan yaqin to'xtash taqiqlangan? | 15 | 3 | 5 | 100
+? Temir yo'l kesishmasidan necha metrdan yaqin to'xtab turilmaydi? | 50 | 5 | 10 | 15
+? Uzluksiz chiziq bilan to'xtagan avtomobil orasida kamida qancha joy qolishi kerak? | 3 m | 1 m | 2 m | 10 m
+? Qayrilish joyiga necha metr qolganda to'xtash taqiqlangan? | 30 | 5 | 100 | 1
+? Chorraha burchagida turgan furgonning asosiy xavfi? | Ko'rinishni to'sadi | Shovqin | Yoqilg'i | Soya
+? Taqiqlangan joyda to'xtash jarimasi? | 2 BHM | 0,1 BHM | 25 BHM | Jarima yo'q
+? Ikkinchi qatorda to'xtash: | Oqimni toraytirib xavf tug'diradi | Ruxsat etilgan | Tavsiya etiladi | Faqat kunduzi mumkin
+? Tunnelda to'xtash: | Taqiqlangan | 10 daqiqagacha mumkin | Avariya chirog'i bilan mumkin | Kechasi mumkin
+? Trotuarda turish qachon mumkin? | Belgi ruxsat berganda | Har doim | Kechasi | Do'kon yaqin bo'lsa
+@gloss
+Ko'rinish uchburchagi :: Sight triangle :: Chorrahada haydovchilar bir-birini ko'rishi uchun ochiq bo'lishi kerak bo'lgan hudud.
+Evakuator :: Tow truck :: Transport vositasini yuklab olib ketuvchi maxsus avtomobil.
+Bekat :: Bus stop :: Yo'nalishli transport yo'lovchilarni chiqarib-tushiradigan joy.
+Ikkinchi qator :: Double parking :: To'xtagan avtomobil yoniga yana bir qator bo'lib to'xtash.
+Bordyur :: Kerb :: Qatnov qismi bilan trotuarni ajratuvchi chet tosh.
+Estakada :: Overpass, viaduct :: Boshqa yo'l ustidan o'tgan ko'prik inshoot.

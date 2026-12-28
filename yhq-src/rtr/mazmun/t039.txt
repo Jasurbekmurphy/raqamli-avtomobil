@@ -1,0 +1,67 @@
+@meta
+goal: Haydovchining piyodalar o'tish joyiga yaqinlashish, yo'l berish va undan o'tish tartibini o'rgatish hamda piyodani oldindan payqash ko'nikmasini shakllantirish.
+natija: O'tish joyiga yaqinlashish tartibini bosqichma-bosqich aytadi ;; Tartibga solinadigan va solinmaydigan joydagi majburiyatni farqlaydi ;; Zebrada taqiqlangan harakatlarni sanaydi ;; Tezlik va jarohat og'irligi bog'liqligini tushuntiradi
+warm: «Zebraga 30 metr qoldi, chetda odam turibdi, hali tushmadi. Siz haydovchisiz. Nima qilasiz?» || Qarorini va sababini aytadi.
+method: «Piyoda nima demoqchi?» || Piyoda niyatini tana harakatidan o'qish || 10 daqiqa || O'quvchi piyoda holatini ko'rsatadi: qarayapti, telefonda, shoshyapti ;; Sinf haydovchi qarorini aytadi ;; Eng xavfli holatlar ro'yxati tuziladi || O'quvchi noaniq vaziyatda ham sekinlashni tanlaydi
+home: Haydovchi uchun «Zebra oldida 5 harakat» eslatmasini tuzing.
+task: 30, 50 va 60 km/soatda to'xtash masofasini hisoblab, zebra oldidagi xulosani yozing.
+task: Zebrada taqiqlangan beshta harakatni yozing.
+@maruza
+### Yaqinlashish tartibi
+[slide: Belgini oldindan ko'rish ;; Gazni qo'yish ;; Chetlarga qarash ;; Tormozga tayyorlik ;; Yo'l berish | zebra39.svg]
+Haydovchi belgini ko'rgan zahoti gazni qo'yib yuboradi va trotuarni ikki tomondan kuzatadi. Piyoda hali tushmagan bo'lsa ham, oyoq tormoz pedali ustida turadi.
+Orqadagi haydovchi uchun tormoz pedaliga bir-ikki marta yengil bosish foydali: stop-chiroq uni oldindan ogohlantiradi.
+[fig: chain zebra39.svg :: Zebraga yaqinlashish :: Ko'r | Belgi va trotuar ;; Qo'y | Gazni qo'yib yubor ;; Tayyor | Oyoq tormozda ;; To'xta | Chiziq oldida ;; Kut | Piyoda o'tib bo'lguncha]
+### Tartibga solinmaydigan o'tish joyi
+[slide: Piyoda qatnov qismida — yo'l bering ;; Qo'shni transport to'xtadi — siz ham ;; Tirbandlikda zebraga kirmang | crosswalk_top.svg]
+Haydovchi qatnov qismida o'tayotgan piyodaga yo'l berish uchun sekinlashishi yoki to'xtashi shart. Qo'shni bo'lakdagi transport to'xtagan yoki sekinlagan bo'lsa, oldida piyoda yo'qligiga ishonch hosil qilib, keyingina yuriladi.
+Zebra ortida tirbandlik bo'lsa va haydovchi zebra ustida to'xtab qolsa, unga kirish taqiqlanadi.
+[fig: scene crosswalk_top.svg :: Zebra oldida to'xtash :: crosswalk_top]
+### Svetoforli o'tish joyi
+[slide: Yashil yonsa ham piyoda o'tib bo'lsin ;; Burilishda zebra tekshiriladi ;; Qizilda chiziq oldida | shot-light.webp]
+Haydovchiga yashil yonganda piyodalar hali yo'lda bo'lsa, ularga o'tishni tugatish imkoni beriladi. Yashil — yurish majburiyati emas, ruxsatdir.
+O'ngga yoki chapga burilgandan keyin kesib o'tiladigan zebrada piyodaga ham ko'pincha yashil yonadi.
+### Tezlik va omon qolish
+[slide: 30 km/soat: xavf ancha past ;; 50 km/soat: og'ir jarohat ;; 60 km/soat: 37 m to'xtash masofasi | stop39.svg]
+Bir soniyalik reaksiya bilan quruq asfaltda 30 km/soatdan taxminan 13 metrda, 50 km/soatdan 28 metrda, 60 km/soatdan 37 metrda to'xtaladi.
+Piyoda 20 metr oldinda paydo bo'lsa, 30 km/soatdagi haydovchi to'xtaydi, 50 km/soatdagisi esa uni hali katta tezlikda uradi.
+[fig: bars stop39.svg :: To'xtash masofasi (quruq asfalt, reaksiya 1 s) :: 30 km/soat|13|m ;; 40 km/soat|20|m ;; 50 km/soat|28|m ;; 60 km/soat|37|m]
+### Taqiqlangan harakatlar
+[slide: Piyoda bor zebrada quvib o'tish ;; Zebra ustida va 5 m yaqinida to'xtash ;; Orqaga yurish ;; Signal bilan haydash]
+O'tish joyida piyodalar bo'lsa quvib o'tish, zebra ustida to'xtash, qayrilish va orqaga yurish taqiqlanadi. Piyodaga yo'l bermaslik jarimasi 0,5 BHM, ya'ni 220 000 so'm, lekin urib yuborish oqibati jinoiy javobgarlikkacha boradi.
+Keksa yoki nogironligi bor odamni shoshiltirish ham mumkin emas.
+@vaziyat
+Chetdagi noaniq odam :: Zebra yonida odam telefonda gaplashib turibdi. :: U kutayotgan ham, birdan yurib ketishi ham mumkin. :: Sekinlab, ko'z bilan aloqa qilinadi; belgi bersa yo'l beriladi.
+Qo'shni avtobus :: O'ng bo'lakdagi avtobus zebra oldida sekinladi. :: U piyodani ko'rgan bo'lishi ehtimoli katta. :: Siz ham to'xtash darajasigacha sekinlaysiz.
+@savol
+Zebraga yaqinlashishning besh harakatini ayting.
+Qo'shni transport to'xtasa nega to'xtaysiz?
+Yashil yonganda piyoda yo'lda bo'lsa-chi?
+50 km/soatda taxminan necha metrda to'xtaladi?
+Zebrada nimalar taqiqlanadi?
+@xulosa
+Haydovchi zebraga har doim piyoda bor deb yaqinlashadi. Qo'shni transport to'xtasa, u ham to'xtaydi. Past tezlik piyodaning hayotini saqlab qoladigan eng ishonchli vosita.
+@xarita
+title: Zebraga yaqinlashish mashqi
+goal: Piyodalar o'tish joyida haydovchining harakatlar ketma-ketligini to'g'ri bajarish.
+Hisob :: Kalkulyator :: 30 va 50 km/soat uchun to'xtash masofasini toping. :: 13 va 28 metr
+Belgilash :: Maket :: Gazni qo'yish va tormoz nuqtalarini qo'ying. :: Nuqtalar to'g'ri
+Yo'l berish :: Piyoda figurasi :: Piyoda chiqqanda to'xtashni ko'rsating. :: Chiziq oldida to'xtadi
+Ikki bo'lak :: Avtobus modeli :: Ko'rinish to'silganda harakatni ko'rsating. :: Piyoda payqaldi
+Tahlil :: RTR :: Shahar missiyasidagi zebrada bajarib ko'ring. :: Xatosiz o'tildi
+@quiz
+? Zebra belgisini ko'rgan haydovchining birinchi harakati? | Gazni qo'yib yuborish | Signal chalish | Tezlashish | Chapga o'tish
+? Qo'shni bo'lakdagi avtobus zebra oldida to'xtadi. | Men ham to'xtayman | Quvib o'taman | Signal chalaman | Chiroq bilan ogohlantiraman
+? 50 km/soatdan quruq asfaltda taxminan necha metrda to'xtaladi? | 28 m | 5 m | 10 m | 90 m
+? Zebra ortida tirbandlik bor. | Zebradan oldin kutaman | Zebra ustida turaman | Trotuarga chiqaman | Orqaga yuraman
+? Yashil yondi, keksa piyoda yo'l o'rtasida. | Kutaman | Sekin aylanib o'taman | Signal chalaman | Yaqinroq boraman
+? Piyodaga yo'l bermaslik jarimasi? | 0,5 BHM | 25 BHM | 10 BHM | Jarima yo'q
+? Zebrada qaysi harakat taqiqlangan? | Orqaga yurish | To'g'riga sekin o'tish | Piyodani kutish | Yaqin chiroqda yurish
+? Piyoda 20 m oldinda chiqdi. Qaysi tezlikda ulgurib to'xtaysiz? | 30 km/soat | 50 km/soat | 60 km/soat | 70 km/soat
+? O'ngga burilgandan keyin zebrada ko'pincha nima bo'ladi? | Piyodaga ham yashil yonadi | Piyoda bo'lmaydi | Yo'l tugaydi | Quvib o'tish ruxsat
+? Tormozga yengil bosib qo'yish nimaga kerak? | Orqadagini stop-chiroq bilan ogohlantirish | Tormozni sovitish | Yoqilg'i tejash | Ovoz chiqarish
+@gloss
+Yo'l berish majburiyati :: Duty to yield :: Piyoda yoki transportga birinchi o'tish imkonini berish sharti.
+Stop-chiroq :: Brake light :: Tormoz bosilganda orqada yonadigan qizil chiroq.
+Ko'rinishni to'sish :: Sight obstruction :: Transport yoki buyum tufayli xavf ko'rinmay qolishi.
+To'xtash masofasi :: Stopping distance :: Reaksiya va tormoz yo'llarining yig'indisi.

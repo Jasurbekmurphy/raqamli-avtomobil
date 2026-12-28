@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """KM.17 RTR: src/tNNN.txt -> app/public/rtr/tNNN.json (+ index.json)"""
-import json, os, re, sys, glob
+import json, os, re, sys, glob, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import figs as FG
 SRC = os.environ.get("SRC", "/mnt/project-files/km17-yhq/rtr/src")
@@ -35,6 +35,57 @@ def block_of(n):
     return 0
 
 def split(s, sep): return [x.strip() for x in s.split(sep)]
+
+def expand(S, M, n, title, tur):
+    """Qisqa format: @maruza ichidagi [slide:] va [fig: generator] qatorlaridan slayd va rasmlar ro'yxatini tuzadi."""
+    body, slides, figs, heads = [], [], [], []
+    head, first, cur = None, [], None
+    def close():
+        if cur is not None: cur["say"] = first[0] if first else cur["t"] + "."
+    allf = " ".join(S.get("maruza", []))
+    def addfig():  # slayddagi rasm ma'ruzada alohida berilmagan bo'lsa, bo'lim oxiriga qo'shiladi
+        f = cur and cur.get("fig")
+        if f and "scene " + f not in allf and " " + f + " ::" not in allf and f not in [g["src"] for g in figs]:
+            figs.append({"src": f, "title": head}); body.append(f"[fig:{f}|{head}]")
+    for ln in S.get("maruza", []):
+        t = ln.strip()
+        if t.startswith("### "):
+            close(); addfig(); head, first, cur = t[4:].strip(), [], None; heads.append(head); body.append(ln); continue
+        m = re.match(r"^\[slide:(.*)\]$", t)
+        if m:
+            b, _, f = m.group(1).partition("|")
+            cur = {"t": head, "b": [x for x in split(b, ";;") if x]}
+            if f.strip(): cur["fig"] = f.strip()
+            slides.append(cur); continue
+        m = re.match(r"^\[fig:\s*(.*)\]$", t)
+        if m:
+            g = FG.from_line(m.group(1)) if "::" in m.group(1) else None
+            if g is None: a = split(m.group(1), "|") + [""]; g = {"src": a[0], "title": a[1]}
+            figs.append(g); body.append(f"[fig:{g['src']}|{g['title']}]")
+            if cur is not None and "fig" not in cur: cur["fig"] = g["src"]
+            continue
+        if t and t[0] not in "|>[#-" and not re.match(r"^\d+\. ", t):
+            first.append(re.sub(r"\*\*", "", t))
+        body.append(ln)
+    close(); addfig()
+    S["maruza"] = body
+    low = lambda x: x[0].lower() + x[1:] if x[:2] != x[:2].upper() else x
+    am = tur == "Amaliy"
+    ml = [split(m, "||") + ["", "", "", ""] for m in M.get("method", [])]
+    names = ", ".join(a[0] for a in ml)
+    M.setdefault("form", "Amaliy mashg'ulot: kichik guruhlarda vaziyatli topshiriqlar" if am else "Ma'ruza, vaziyatli tahlil, kichik guruhlarda ishlash")
+    M.setdefault("methods", "Namoyish, amaliy mashq, " + names if am else "Aqliy hujum, muammoli bayon, " + names)
+    M.setdefault("tools", "RTR, vaziyat kartochkalari, ish varag'i, proyektor" if am else "Taqdimot, RTR (sxemalar, test), proyektor, YHQ matni (lex.uz)")
+    nt = split(M.get("natija", ""), ";;")
+    M.setdefault("result", "O'quvchi " + "; ".join(low(x) for x in nt[:3]) + ".")
+    M.setdefault("main", ("Topshiriqlarni bosqichma-bosqich tushuntiradi va kuzatib boradi: " if am else "Taqdimot va sxemalar yordamida tushuntiradi: ") + "; ".join(low(h) for h in heads) + ".")
+    if ml: M.setdefault("fix", f"{ml[0][0]} metodini o'tkazadi. " + " ".join(x if x[-1:] in ".!?»" else x + "." for x in split(ml[0][3], ";;")) + " || Guruhda ishlaydi, javobini asoslaydi.")
+    for k in ("form", "methods", "tools", "result", "main", "fix"): M[k] = uz(M.get(k, ""))
+    cover = {"t": title, "b": [f"{n}-mavzu"], "say": f"Mavzu: {title}."}
+    plan = {"t": "Ish tartibi" if am else "Dars rejasi", "b": heads[:7], "say": M.get("goal", "")}
+    x = " ".join(S.get("xulosa", [])).strip()
+    end = [{"t": "Xulosa", "b": [y.strip() for y in re.split(r"(?<=[.!?])\s+", x) if y.strip()], "say": x}] if x else []
+    return [cover, plan] + slides + end, figs
 
 def parse_body(lines):
     """markdown-ish lines -> blocks"""
@@ -129,6 +180,7 @@ def build(n):
     p = f"{SRC}/t{n:03d}.txt"
     S = parse_file(p) if os.path.exists(p) else {}
     M = kv(S.get("meta", []))
+    auto = expand(S, M, n, title, tur) if any(l.strip().startswith("[slide:") for l in S.get("maruza", [])) else None
     gloss = []
     for ln in S.get("gloss", []):
         if "::" in ln:
@@ -180,6 +232,10 @@ def build(n):
     cur = None
     for ln in S.get("quiz", []):
         s = ln.strip()
+        if s.startswith("? ") and s.count("|") >= 2:
+            a = split(s[2:], "|"); right = a[1]; o = a[1:]
+            random.Random(a[0]).shuffle(o); cur = None
+            quiz.append({"q": a[0], "o": o, "a": o.index(right)}); continue
         if s.startswith("? "): cur = {"q": s[2:], "o": [], "a": 0}; quiz.append(cur)
         elif s.startswith("+ ") and cur: cur["a"] = len(cur["o"]); cur["o"].append(s[2:])
         elif s.startswith("- ") and cur: cur["o"].append(s[2:])
@@ -196,8 +252,13 @@ def build(n):
         if "::" not in ln: continue
         g = FG.from_line(ln)
         figs.append(g if g else dict(zip(("src", "title"), split(ln, "::")[:2])))
+    if auto: slides, figs = auto[0] + slides, auto[1] + figs
     X = kv([l for l in S.get("xarita", []) if "::" not in l])
     steps = [split(l, "::") for l in S.get("xarita", []) if "::" in l]
+    if auto and steps:
+        X.setdefault("check", ";;".join(a[3] for a in steps if len(a) > 3))
+        X.setdefault("safety", uz("Kompyuter va jihozlar bilan ishlash qoidalariga rioya qiling; yo'ldagi vaziyatlarni faqat trotuardan, o'qituvchi rahbarligida kuzating."))
+        X.setdefault("tools", uz("RTR, vaziyat kartochkalari, ish varag'i"))
     methods = []
     for m in M.get("method", []):
         a = split(m, "||") + ["", "", "", "", ""]

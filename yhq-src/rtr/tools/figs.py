@@ -177,7 +177,14 @@ def caption(W, H, txt):
     return f'<rect x="0" y="{H-46}" width="{W}" height="46" fill="#ffffff" opacity=".93"/>' + T(W / 2, H - 16, txt, 18, "bold", anchor="middle")[0]
 
 SCENES = {}
-SCENE_T = {"light_types": "Svetofor turlari", "light_phases": "Transport svetofori ishoralari", "crosswalk_top": "To'xtash chizig'i va piyodalar o'tish joyi",
+SCENE_T = {"main_bend": "Asosiy yo'l buriladigan chorraha", "follow_2s": "Ikki soniya qoidasi", "blind_spot": "Ko'r zona", "lane_change": "Qatorni o'zgartirish",
+    "overtake_bad": "Xavfli quvib o'tish", "closing": "Yaqinlashish tezligi", "stop_cross": "Piyodalar o'tish joyi yonida to'xtash", "stop_inter": "Chorraha yonida to'xtash",
+    "stop_bus": "Bekat yonida to'xtash", "stop_3m": "3 metr qoidasi", "rail_stop": "Temir yo'l kesishmasi oldida to'xtash", "night_beam": "Yaqin va uzoq chiroq masofasi",
+    "dazzle": "Ko'z qamashishi", "curve_line": "Burilishda harakatlanish", "skid": "Sirpanishdan chiqish", "tyre": "Shina protektori chuqurligi",
+    "triangle_place": "Avariya belgisini qo'yish", "bus_child": "Avtobus ortidagi xavf", "roundabout": "Aylanma harakatli chorraha", "slope": "Nishablikda yo'l berish",
+    "recovery": "Xavfsiz yon holat",
+    "surfaces": "60 km/soatdan tormoz yo'li (reaksiyasiz)", "cpr": "Yurak-o'pka reanimatsiyasi: 30 : 2",
+    "light_types": "Svetofor turlari", "light_phases": "Transport svetofori ishoralari", "crosswalk_top": "To'xtash chizig'i va piyodalar o'tish joyi",
     "line_solid": "Uzluksiz chiziq", "line_dash": "Uzlukli chiziq", "line_mixed": "Qo'sh aralash chiziq", "line_double": "Qo'sh uzluksiz chiziq",
     "regulator": "Tartibga soluvchi ishoralari", "intersection_equal": "Teng ahamiyatli yo'llar chorrahasi", "intersection_main": "Asosiy va ikkinchi darajali yo'l",
     "left_turn": "Chapga burilish", "overtake_ok": "Quvib o'tish", "rail_top": "Temir yo'l kesishmasi", "stopping_dist": "To'xtash masofasi"}
@@ -306,8 +313,8 @@ def overtake_ok(t):
 @scene
 def stopping_dist(t):
     W, H = 1000, 420
-    data = [(40, 8.3, 8.0), (60, 12.5, 18.0), (80, 16.7, 32.0), (100, 20.8, 50.0)]
-    mx = 75; b = ""
+    data = [(40, 11.1, 9.0), (60, 16.7, 20.2), (80, 22.2, 36.0), (100, 27.8, 56.2)]
+    mx = 90; b = ""
     for i, (v, r, br) in enumerate(data):
         yy = 110 + i * 70; sc = (W - 300) / mx
         b += T(150, yy + 28, f"{v} km/soat", 20, "bold", anchor="end")[0]
@@ -374,3 +381,125 @@ def regulator(t):
         x = 170 + i * 330
         b += officer(x, 190, p) + T(x, 420, nm, 19, "bold", anchor="middle")[0] + T(x, 448, d, 16, fill=C["mut"], anchor="middle", width=30)[0]
     return W, H, b
+
+
+# ---------- qo'shimcha sahnalar (26–105 mavzular) ----------
+GRY, BLU, RED, GRN, AMB = "#475569", "#1f6fd1", "#d7262e", "#1f9d55", "#f5a700"
+def _road(note, body, center="dash", W=900, H=420):
+    b, y, rw = straight_road(W, H, center=center)
+    return W, H, b + body + caption(W, H, note)
+def dim(x1, x2, y, txt, col="#1b2230"):
+    return f'<path d="M{x1} {y-10} v20 M{x2} {y-10} v20 M{x1} {y} H{x2}" stroke="{col}" stroke-width="3" fill="none"/>' + T((x1 + x2) / 2, y - 12, txt, 17, "bold", col, "middle")[0]
+def tri(x, y, s=24): return f'<path d="M{x} {y-s} L{x+s} {y+s*.8} L{x-s} {y+s*.8} Z" fill="#fff" stroke="{RED}" stroke-width="7" stroke-linejoin="round"/>'
+def zone(x, y, w, h, col, op=.35): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{col}" opacity="{op}"/>'
+UP, LO = 207, 283
+
+@scene
+def follow_2s(t): return _road("Oldingi avtomobil belgi yonidan o'tgach «bir ming bir, bir ming ikki» deb sanang", car(220, LO, 0, BLU, "A") + car(640, LO, 0, GRY, "B") + dim(255, 605, 366, "quruq yo'lda 2 s, ho'lda 4 s, muzda 8–10 s"))
+@scene
+def blind_spot(t): return _road("Oynada ko'rinmaydigan zona: manevrdan oldin boshni burib tekshiring", f'<path d="M470 {LO-14} L300 {UP-34} L250 {UP+30} L440 {LO-14} Z" fill="{RED}" opacity=".45"/>' + car(470, LO, 0, BLU, "A") + car(330, UP, 0, GRY, "B") + f'<path d="M455 {LO+16} L150 {LO+38} L150 {LO-20} Z" fill="{GRN}" opacity=".3"/>' + T(160, 130, "Yashil — oynada ko'rinadi, qizil — ko'r zona", 17, "bold")[0])
+@scene
+def lane_change(t): return _road("Ko'zgu — ishora — yelka osha qarash — silliq o'tish", car(180, LO, 0, BLU, "A") + car(420, LO, 0, GRY, "B") + arrow(f"M215 {LO} C 290 {LO}, 300 {UP}, 400 {UP} L 620 {UP}", GRN, 6, True) + car(740, UP, 0, GRY, "C"))
+@scene
+def overtake_bad(t): return _road("Qarshi avtomobil yaqin — quvib o'tish peshonama-peshona to'qnashuvga olib keladi", car(180, LO, 0, BLU, "A") + car(340, LO, 0, GRY, "B", 80, 32) + car(690, UP, 180, RED, "C") + arrow(f"M215 {LO} C 260 {LO}, 260 {UP}, 330 {UP} L 500 {UP}", RED, 6, True) + arrow(f"M655 {UP} L560 {UP}", RED) + T(530, UP - 50, "Xavfli zona", 19, "bold", RED, "middle")[0])
+@scene
+def closing(t): return _road("90 + 90 km/soat: yaqinlashish tezligi 180 km/soat = 50 m/s", car(150, UP, 0, BLU, "A") + car(750, UP, 180, RED, "B") + arrow(f"M190 {UP} L300 {UP}", BLU) + arrow(f"M710 {UP} L600 {UP}", RED) + dim(180, 720, 140, "300 m masofa 6 soniyada yo'qoladi"))
+@scene
+def stop_cross(t):
+    b = zebra(560, 170, 60, 150) + zone(430, LO - 37, 130, 74, RED) + car(330, LO + 18, 0, GRN, "P") + dim(430, 560, 366, "5 m") + sign_img("crosswalk", 640, 130, 50)
+    return _road("Piyodalar o'tish joyida va unga 5 m qolganda to'xtash taqiqlanadi", b)
+@scene
+def stop_inter(t):
+    b, y, rw, *_ = (cross_road() + (0,))[:4] if isinstance(cross_road(), tuple) else (cross_road(), 0, 0)
+    b += zone(230, 332, 145, 73, RED) + dim(230, 375, 470, "5 m") + car(150, 384, 0, GRN, "P")
+    return 900, 620, b + caption(900, 620, "Kesishuvchi qatnov qismi chetidan 5 m ichida to'xtash taqiqlanadi")
+@scene
+def stop_bus(t):
+    b = f'<rect x="420" y="325" width="150" height="22" rx="4" fill="#1f6fd1"/>' + T(495, 342, "BEKAT", 15, "bold", "#fff", "middle")[0]
+    b += zone(255, LO - 37, 165, 74, RED) + zone(570, LO - 37, 165, 74, RED) + car(495, LO + 14, 0, AMB, "", 110, 34) + dim(255, 420, 140, "15 m") + dim(570, 735, 140, "15 m")
+    return _road("Bekatdan 15 m masofada to'xtash taqiqlanadi (faqat yo'lovchi chiqarish-tushirish mumkin)", b)
+@scene
+def stop_3m(t): return _road("To'xtagan avtomobil va uzluksiz chiziq orasida 3 m dan kam joy qolsa — to'xtash taqiqlanadi", car(450, LO + 18, 0, RED, "P") + car(200, LO, 0, BLU, "A") + arrow(f"M235 {LO} C 330 {LO}, 330 222, 450 222 L 580 222", RED, 5, True) + T(450, 130, "O'tib ketish uchun uzluksiz chiziqni bosishga majbur", 18, "bold", RED, "middle")[0], "solid")
+@scene
+def rail_stop(t):
+    b = f'<rect x="640" y="70" width="60" height="304" fill="#8d7b68"/><rect x="652" y="70" width="6" height="304" fill="#d1d5db"/><rect x="684" y="70" width="6" height="304" fill="#d1d5db"/><rect x="520" y="235" width="9" height="95" fill="{RED}"/>'
+    b += car(330, LO, 0, BLU, "A") + dim(365, 520, 366, "shlagbaumga 5 m") + dim(365, 640, 130, "shlagbaum bo'lmasa: relsga 10 m")
+    return _road("Kesishma oldida to'xtash masofalari", b)
+@scene
+def night_beam(t):
+    def beam(x, w, col, op): return f'<path d="M{x} {LO-10} L{x+w} {LO-45} L{x+w} {LO+45} L{x} {LO+10} Z" fill="{col}" opacity="{op}"/>'
+    b = '<rect x="0" y="70" width="900" height="350" fill="#0b1220" opacity=".62"/>' + beam(150, 640, "#fde68a", .35) + beam(150, 260, "#fff7cc", .6) + car(120, LO, 0, BLU, "A") + person(560, LO + 24, "#cbd5e1") + person(330, LO + 24, "#f8fafc")
+    b += T(280, 130, "Yaqin chiroq: 40–60 m", 18, "bold", "#fff", "middle")[0] + T(640, 130, "Uzoq chiroq: 100–150 m", 18, "bold", "#fde68a", "middle")[0]
+    return _road("To'xtash masofasi yoritilgan masofadan oshmasligi kerak", b)
+@scene
+def dazzle(t):
+    b = '<rect x="0" y="70" width="900" height="350" fill="#0b1220" opacity=".55"/>' + car(140, LO, 0, BLU, "A") + car(760, UP, 180, RED, "B") + f'<path d="M725 {UP-8} L250 {UP-20} L250 {LO+20} L725 {UP+10} Z" fill="#fde68a" opacity=".35"/>' + dim(175, 725, 140, "kamida 150 m qolganda yaqin chiroqqa o'ting", "#ffffff")
+    return _road("Ko'z qamashsa: avariya chirog'ini yoqing, bo'lakni almashtirmay sekinlab to'xtang", b)
+@scene
+def curve_line(t):
+    W, H = 900, 520
+    b = f'<rect x="0" y="70" width="{W}" height="{H-70}" fill="{C["grass"]}"/><path d="M200 520 L200 420 Q200 200 420 200 L900 200" stroke="{C["road"]}" stroke-width="150" fill="none"/><path d="M200 520 L200 420 Q200 200 420 200 L900 200" stroke="#fff" stroke-width="3" stroke-dasharray="22 16" fill="none"/>'
+    b += arrow("M240 470 L240 410 Q250 244 420 240 L700 240", GRN, 6, True) + car(240, 440, -90, BLU, "A")
+    b += T(640, 105, "1. Kirishdan oldin tormoz", 18, "bold")[0] + T(300, 420, "2. Burilishda bir tekis tezlik, 3. Chiqishda silliq gaz", 18, "bold")[0]
+    return W, H, b + caption(W, H, "Burilishga sekin kiriladi, tormoz burilish ichida emas, undan oldin bosiladi")
+@scene
+def skid(t):
+    b = f'<path d="M120 {LO} C 260 {LO}, 330 {LO-10}, 430 {LO-30}" stroke="#94a3b8" stroke-width="5" stroke-dasharray="10 8" fill="none"/>' + car(470, LO - 34, 25, RED, "A") + arrow(f"M510 {LO-22} C 580 {LO}, 640 {LO}, 740 {LO}", GRN, 6, True) + zone(300, LO - 37, 260, 74, "#bae6fd", .35) + T(430, 130, "Orqa qism sirpansa — rulni sirpanish tomonga buring", 18, "bold", None, "middle")[0]
+    return _road("Gazni qo'yib yuboring, keskin tormoz bosmang, rulni silliq to'g'rilang", b)
+@scene
+def tyre(t):
+    W, H = 1000, 420; b = ""
+    for i, (h, col, nm, d) in enumerate([(60, GRN, "Yangi: 7–8 mm", "Suvni yaxshi chiqaradi"), (30, AMB, "3 mm", "Ho'l yo'lda tormoz yo'li uzayadi"), (12, RED, "1,6 mm", "Yengil avtomobil uchun eng past chegara")]):
+        x = 60 + i * 320
+        b += f'<rect x="{x}" y="200" width="240" height="60" fill="#1f2937"/>'
+        for k in range(5): b += f'<rect x="{x+k*52}" y="{200-h}" width="32" height="{h}" fill="#1f2937"/>'
+        b += f'<path d="M{x+42} {200-h} V200" stroke="{col}" stroke-width="6"/>' + T(x + 120, 300, nm, 20, "bold", col, "middle")[0] + T(x + 120, 328, d, 16, fill=C["mut"], anchor="middle", width=26)[0]
+    return W, H, b
+@scene
+def triangle_place(t): return _road("Avariya belgisi: aholi punktida 15 m, undan tashqarida 30 m dan kam bo'lmagan masofada", car(640, LO + 14, 0, RED, "!") + tri(300, LO + 14, 20) + dim(300, 605, 366, "≥15 m (aholi punkti) / ≥30 m (tashqarida)") + car(110, LO, 0, BLU, "A"))
+@scene
+def bus_child(t): return _road("To'xtagan avtobus ortidan bola chiqishi mumkin — sekinlang, tormozga tayyor turing", car(470, LO + 16, 0, AMB, "", 130, 36) + person(560, LO - 14, RED) + arrow(f"M560 {LO-30} L560 {UP}", RED, 4, True) + car(180, LO - 8, 0, BLU, "A") + f'<path d="M215 {LO-8} L560 {LO-60} L760 {LO-60} L760 {LO-20} Z" fill="#fff" opacity=".18"/>')
+@scene
+def roundabout(t):
+    import math
+    W, H = 900, 620; cx, cy = 450, 325
+    b = f'<rect x="0" y="70" width="{W}" height="{H-70}" fill="{C["grass"]}"/><rect x="0" y="{cy-60}" width="{W}" height="120" fill="{C["road"]}"/><rect x="{cx-60}" y="70" width="120" height="{H-70}" fill="{C["road"]}"/><circle cx="{cx}" cy="{cy}" r="190" fill="{C["road"]}"/><circle cx="{cx}" cy="{cy}" r="85" fill="{C["grass"]}" stroke="#fff" stroke-width="4"/>'
+    b += arrow("M555 415 A 138 138 0 0 0 555 235", GRN) + arrow("M345 235 A 138 138 0 0 0 345 415", GRN) + car(480, 545, -90, BLU, "A") + car(585, 300, -80, RED, "B")
+    return W, H, b + caption(W, H, "Aylanma harakat soat miliga teskari; ustuvorlikni belgi ko'rsatadi")
+@scene
+def slope(t):
+    W, H = 900, 460
+    b = f'<rect x="0" y="70" width="{W}" height="{H-70}" fill="#dbeafe"/><path d="M0 400 L900 170 L900 460 L0 460 Z" fill="{C["grass"]}"/><path d="M0 400 L900 170" stroke="{C["road"]}" stroke-width="22"/>'
+    b += '<g transform="rotate(-14.3)">' + "" + '</g>'
+    def side(x, y, col, flip, lab): return f'<g transform="translate({x} {y}) rotate(-14.3) scale({flip} 1)"><path d="M-46 0 v-18 h16 l12 -18 h34 l14 18 h16 v18 Z" fill="{col}" stroke="#111"/><circle cx="-26" cy="2" r="9" fill="#111"/><circle cx="28" cy="2" r="9" fill="#111"/></g>' + T(x, y - 50, lab, 18, "bold", col, "middle")[0]
+    b += side(250, 325, BLU, 1, "A yuqoriga") + side(620, 230, RED, -1, "B pastga")
+    return W, H, b + caption(W, H, "Tor nishablikda to'siq bo'lsa, pastga tushayotgan B yo'l beradi")
+@scene
+def recovery(t):
+    W, H = 900, 420
+    b = f'<ellipse cx="180" cy="230" rx="26" ry="28" fill="#f1c27d"/><path d="M206 215 Q300 190 420 215 L640 235 Q700 240 760 262 L760 285 L620 285 Q500 290 420 285 L206 265 Z" fill="{BLU}"/><path d="M470 250 Q520 160 590 200 L640 285" stroke="#1e3a8a" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M280 240 Q230 290 190 268" stroke="#1e40af" stroke-width="18" fill="none" stroke-linecap="round"/><rect x="60" y="300" width="780" height="8" fill="{GRY}"/>'
+    b += T(180, 160, "Bosh orqaga engashgan, og'iz pastga", 17, "bold", None, "middle")[0] + T(620, 130, "Yuqoridagi tizza bukilgan — tayanch", 17, "bold", None, "middle")[0]
+    return W, H, b + caption(W, H, "Hushsiz, lekin nafas olayotgan jabrlanuvchi yon tomonga yotqiziladi")
+@scene
+def cpr(t):
+    W, H = 1000, 420; b = ""
+    for i, (a, nm, d, col) in enumerate([("30", "Bosish", "Ko'krak markaziga, 5–6 sm chuqurlikda", RED), ("2", "Sun'iy nafas", "Har biri 1 soniya, ko'krak ko'tarilsin", BLU), ("100–120", "Daqiqasiga", "Bosish sur'ati, to'xtovsiz", GRN)]):
+        x = 180 + i * 320
+        b += f'<circle cx="{x}" cy="185" r="78" fill="{col}"/>' + T(x, 200, a, 44 if len(a) < 4 else 32, "bold", "#fff", "middle")[0] + T(x, 310, nm, 22, "bold", None, "middle")[0] + T(x, 340, d, 17, fill=C["mut"], anchor="middle", width=28)[0]
+    return W, H, b
+@scene
+def surfaces(t):
+    W, H = 1000, 440; b = ""
+    for i, (nm, d, col) in enumerate([("Quruq asfalt", 20, GRN), ("Ho'l asfalt", 35, AMB), ("Qor", 57, "#0891b2"), ("Muz", 95, RED)]):
+        y = 100 + i * 78
+        b += T(190, y + 30, nm, 20, "bold", anchor="end")[0] + f'<rect x="210" y="{y+4}" width="{d*6.4}" height="42" rx="8" fill="{col}"/>' + T(222 + d * 6.4, y + 33, f"≈{d} m", 20, "bold")[0]
+    return W, H, b
+
+@scene
+def main_bend(t):
+    b, cx, cy, rw = cross_road()
+    b += f'<path d="M{cx+38} 600 L{cx+38} {cy+60} Q{cx+38} {cy+38} {cx-20} {cy+38} L20 {cy+38}" stroke="#f5b301" stroke-width="10" opacity=".55" fill="none"/>'
+    b += car(cx + 38, 520, -90, BLU, "A") + arrow(f"M{cx+38} 485 L{cx+38} {cy+20} Q{cx+38} {cy-38} {cx-20} {cy-38} L{cx-180} {cy-38}", BLU)
+    b += car(170, cy + 38, 0, RED, "B") + arrow(f"M205 {cy+38} L{cx+230} {cy+38}", RED, 6, True) + car(cx - 38, 130, 90, GRY, "C")
+    b += sign_img("main", cx + 105, 470, 50) + sign_img("yield", cx - 160, 100, 50)
+    return 900, 620, b + caption(900, 620, "Asosiy yo'l pastdan chapga buriladi: A va B asosiy yo'lda, C eng oxirida")
