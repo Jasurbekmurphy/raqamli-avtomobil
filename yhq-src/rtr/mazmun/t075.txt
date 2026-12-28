@@ -1,0 +1,72 @@
+@meta
+goal: Turli ob-havo vaziyatlarida tezlik, masofa, chiroq va boshqaruv usulini tanlash hamda natijasini simulyatsiyada tekshirish ko'nikmasini shakllantirish.
+natija: Ob-havo xavfini 30 soniyada baholaydi ;; Tezlik va masofani jadval bilan tanlaydi ;; Chiroqlarni to'g'ri tanlaydi ;; Favqulodda vaziyatda to'g'ri harakat qiladi
+warm: To'rt ob-havo ovozini tinglatib yoki tasvirlab, xavfni so'raydi. || Ob-havo va xavfni aytadi.
+method: «Bosqichli safar» || Sharoit o'zgarishiga moslashish || 45 daqiqa || Guruh 60 km lik safar xaritasini oladi ;; Har 10 km da ob-havo kartochkasi ochiladi ;; Guruh yangi tezlik, masofa, chiroqni yozadi, xato uchun jarima vaqti qo'shiladi || Safar hodisasiz tugaydi
+home: Haftalik ob-havo prognozi bo'yicha xavfli kunlarni belgilang.
+task: Olti bosqichli safar varaqasini to'ldiring.
+task: Bir bosqichda safarni to'xtatish kerakligini asoslang.
+@maruza
+### Topshiriq
+[slide: 60 km yo'l ;; Olti bosqich ;; Har bosqichda yangi ob-havo ;; Uch qaror: tezlik, masofa, chiroq | trip75.svg]
+Guruh bitta yo'lda ketma-ket olti xil sharoitga duch keladi. Maqsad tez yetish emas, har o'zgarishga o'z vaqtida moslashishdir.
+[fig: chain trip75.svg :: Olti bosqichli safar :: Quruq | Oddiy tartib ;; Yomg'ir | 4 soniya ;; Tuman | Ko'rinishga mos ;; Qor | 8–10 soniya ;; Muz, shamol | Eng past tezlik]
+### Tanlash jadvali
+[slide: Quruq: 2 s ;; Ho'l: 4 s ;; Qor, muz: 8–10 s ;; Ko'rinish < 300 m: yaqin va tuman faralari | choose75.svg]
+| Sharoit | Tezlik (chegara 70 bo'lsa) | Masofa | Chiroq |
+| Quruq, ochiq | 70 gacha | 2 s | Kunduzgi |
+| Yomg'ir | 50–60 | 4 s | Yaqin |
+| Tuman, 40 m | 40 gacha | 4 s va ko'proq | Yaqin + tuman |
+| Zich qor | 30–40 | 8 s | Yaqin |
+| Muz | 20–30 | 10 s | Yaqin |
+| Yon shamol | 50 | 3–4 s | Yaqin |
+[fig: bars choose75.svg :: Oldingi avtomobilgacha masofa :: Quruq|2|s ;; Ho'l|4|s ;; Zich qor|8|s ;; Muz|10|s]
+### Favqulodda kartochkalar
+[slide: Akvaplaning ;; Orqa sirpanish ;; Ko'rinish birdan yo'qoldi ;; Tozalagich to'xtadi | skid.svg]
+Safar davomida o'qituvchi favqulodda kartochka ochadi. Guruh besh soniyada birinchi harakatni aytishi kerak, chunki yo'lda o'ylashga vaqt bo'lmaydi.
+| Kartochka | Birinchi harakat |
+| Akvaplaning | Gazni qo'yib yubor, rul to'g'ri |
+| Orqa sirpanish | Sirpanish tomonga yumshoq rul |
+| Ko'rinish yo'qoldi | Sekinlab yo'ldan tashqariga |
+| Tozalagich to'xtadi | Avariya chirog'i, chetga chiqish |
+[fig: scene skid.svg :: Sirpanishda rul harakati :: skid]
+### Safarni to'xtatish qarori
+[slide: Kechikish — xavf emas ;; Yaqinlarga xabar ber ;; To'xtash joyi: yoqilg'i shoxobchasi, turargoh ;; Yo'l yoqasida uxlama]
+Kuchli bo'ron yoki yaxmalakda eng to'g'ri qaror safarni qoldirishdir. To'xtash uchun yo'l yoqasi emas, turargoh yoki yoqilg'i shoxobchasi tanlanadi.
+Qorda uzoq turib qolinsa, dvigatel ishlaganda chiqindi trubasi qordan tozalanadi va oyna ozgina ochiladi: is gazi hidsiz va o'ldiradi.
+@vaziyat
+Qorda qolib ketish :: Dovonda qor sabab yo'l yopildi, oila avtomobilda. :: Trubani qor bossa, is gazi salonga kiradi. :: Truba tozalanadi, dvigatel vaqti-vaqti bilan yoqiladi, oyna ochiladi, 101 ga xabar beriladi.
+Prognoz va reja :: Kechki prognozda yaxmalak, uchrashuv ertalab 8 da. :: Tezlik bilan ulgurish xavfli. :: Uchrashuv kechiktiriladi yoki jamoat transporti tanlanadi.
+@savol
+Qaysi bosqichda tezlik eng past bo'ldi va nega?
+Ko'rinish birdan yo'qolsa nima qilasiz?
+Qachon safar to'xtatiladi?
+Qorda turgan avtomobilda is gazidan qanday saqlanasiz?
+@xulosa
+Ob-havo o'zgarsa, haydovchi ham o'zgaradi: tezlik, masofa va chiroq har bosqichda qayta tanlanadi. Safarni o'z vaqtida to'xtatish ham professional qarordir.
+@xarita
+title: Olti bosqichli ob-havo safari
+goal: Har sharoitda tezlik, masofa va chiroqni to'g'ri tanlash.
+tools: Safar xaritasi, ob-havo kartochkalari, jadval, sekundomer
+Boshlash :: Xarita :: Rollarni bo'ling: haydovchi, shturman, kuzatuvchi. :: Rollar aniq
+Moslash :: Ob-havo kartochkasi :: Uch qarorni 1 daqiqada yozing. :: Qarorlar yozildi
+Favqulodda :: Kartochka :: Birinchi harakatni 5 soniyada ayting. :: To'g'ri harakat
+To'xtash :: Xarita :: Xavfsiz to'xtash joyini tanlang. :: Joy asoslandi
+Hisobot :: Varaqa :: Xatolarni tahlil qiling. :: Xulosa yozildi
+@quiz
+? Yomg'irda oldingi avtomobilgacha masofa? | 4 soniya | 1 soniya | 2 metr | 0,5 soniya
+? Tuman, ko'rinish 40 m. Chiroq? | Yaqin va tumanga qarshi | Uzoq | O'chiq | Salon
+? Muzli yo'lda tezlik? | 20–30 km/soat | 70 km/soat | 60 km/soat | 90 km/soat
+? Qorda turib qolinganda is gazidan saqlanish? | Trubani tozalash, oynani ochish | Oynani yopish | Trubani berkitish | Gazni bosish
+? Tozalagich yomg'irda to'xtadi. | Avariya chirog'i bilan chetga chiqish | Davom etish | Tezlashish | Boshni chiqarish
+? Bo'ronda to'xtash uchun yaxshi joy? | Turargoh | Bo'lak o'rtasi | Burilish | Ko'prik
+? Is gazining xavfi nimada? | Hidsiz va zaharli | Yorqin rangli | Faqat hidi yomon | Xavfsiz
+? Sharoit har o'zgarganda nima qilinadi? | Tezlik, masofa, chiroq qayta tanlanadi | Hech narsa | Faqat radio | Yoqilg'i quyiladi
+? Yaxmalak prognozi bor, uchrashuv 8 da. | Rejani o'zgartiraman | Tez haydayman | Kamarsiz ketaman | Tunda uxlamayman
+? Favqulodda harakat nega oldindan mashq qilinadi? | Yo'lda o'ylashga vaqt yo'q | Baho uchun | Qiziq uchun | Shart emas
+@gloss
+Prognoz :: Forecast :: Ob-havoni oldindan aytib berish.
+Is gazi :: Carbon monoxide :: Yoqilg'i chala yonganda chiqadigan hidsiz zaharli gaz.
+Moslashish :: Adaptation :: O'zgargan sharoitga harakatni to'g'rilash.
+Shturman :: Navigator :: Haydovchiga yo'l ma'lumotini aytib turuvchi sherik.
+Bo'ron :: Storm :: Kuchli shamol va yog'inli ob-havo.

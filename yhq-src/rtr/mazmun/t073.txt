@@ -1,0 +1,70 @@
+@meta
+goal: Sirpanchiq yo'lda tormozlanish usullarini, sirpanish turlarini va boshqaruvni tiklash harakatlarini o'rgatish.
+natija: ABS bor va yo'q avtomobilda tormozlanishni farqlaydi ;; Old va orqa sirpanishni ajratadi ;; Boshqaruvni tiklash tartibini aytadi ;; Sirpanishning oldini oladi
+warm: «Muzda tormoz bosdingiz, avtomobil to'g'ri ketyapti, rul ishlamayapti. Nega?» || Bloklanishni tushuntiradi.
+method: «Harakatni ko'rsat» || Mushak xotirasini shakllantirish || 15 daqiqa || O'quvchi stulda rul maketini ushlaydi ;; O'qituvchi «orqa chapga ketdi» deydi ;; O'quvchi nigoh, rul, pedal harakatini ko'rsatadi || 10 buyruqdan 9 tasi to'g'ri
+home: Sirpanishda qilinadigan va qilinmaydigan harakatlar plakatini chizing.
+task: Old va orqa sirpanish uchun harakatlar jadvalini tuzing.
+task: ABS bilan va ABSsiz tormozlanishni taqqoslang.
+@maruza
+### Nega avtomobil sirpanadi?
+[slide: Talab qilingan kuch tishlashishdan oshadi ;; Keskin gaz, tormoz yoki rul ;; Bir shina — bitta «byudjet» | budget73.svg]
+Shinaning tishlashishi cheklangan byudjetga o'xshaydi: uning bir qismi tormozga, bir qismi burilishga ketadi. Ikkalasi birga ko'p talab qilinsa, byudjet tugab, avtomobil sirpanadi.
+Shuning uchun sirpanchiq yo'lda bir vaqtda bitta ish qilinadi: avval sekinlash, keyin burilish.
+[fig: compare budget73.svg :: Tishlashish byudjeti :: To'g'ri | Xato :: Avval tormoz ;; Keyin rul ;; Yumshoq harakat ;; Bitta ish birvarakay :: Tormoz va rul birga ;; Keskin gaz ;; Keskin rul ;; Vahima bilan bosish]
+### ABSli va ABSsiz tormozlanish
+[slide: ABS bor: qattiq bos, ushlab tur, boshqar ;; ABS yo'q: bos–qo'yib yubor ;; Pedal titrashi — me'yoriy | abs73.svg]
+ABS bor avtomobilda favqulodda tormoz pedali qattiq bosilib, to'xtaguncha qo'yib yuborilmaydi. Pedalning titrashi tizim ishlayotganini bildiradi, qo'rqib oyoqni olish xato.
+ABS bo'lmasa, g'ildirak qulflanishi bilan pedal biroz bo'shatilib, yana bosiladi. Qulflangan old g'ildirak rulga bo'ysunmaydi.
+[fig: compare abs73.svg :: Favqulodda tormozlanish :: ABS bor | ABS yo'q :: Pedalni qattiq bos ;; To'xtaguncha ushla ;; Titrashdan qo'rqma ;; Rul bilan aylan :: Bosib, bo'shat ;; Qulflanishga yo'l qo'yma ;; Takrorla ;; Rul uchun bo'shat]
+### Orqa g'ildirak sirpanishi
+[slide: Orqa qism chetga ketadi ;; Rulni sirpanish tomonga bur ;; Gazni qo'yib yubor ;; Tormoz bosma ;; Kerakli yo'nalishga qara | skid.svg]
+Orqa qism, masalan, o'ngga ketsa, rul ham o'ngga, ya'ni sirpanish tomonga yumshoq buriladi. Nigoh borish kerak bo'lgan yo'nalishda qoladi.
+Avtomobil to'g'rilana boshlashi bilan rul darhol qaytariladi, aks holda u qarama-qarshi tomonga sirpanadi.
+[fig: scene skid.svg :: Orqa sirpanishni to'g'rilash :: skid]
+### Old g'ildirak sirpanishi
+[slide: Rul burilgan, avtomobil to'g'ri ketadi ;; Rulni ko'proq burma ;; Gazni qo'yib yubor ;; Rulni ozgina qaytar | recovery.svg]
+Bunda haydovchi rulni yana ko'proq burgisi keladi, bu esa vaziyatni yomonlashtiradi. Gaz qo'yib yuborilib, rul biroz to'g'rilanadi, shina yo'lni «tutgach» qaytadan yumshoq buriladi.
+[fig: scene recovery.svg :: Yo'nalishni tiklash :: recovery]
+### Oldini olish
+[slide: Tezlik oldindan past ;; Masofa 8–10 soniya ;; Dvigatel bilan sekinlash ;; Kruiz-nazoratni o'chir ;; Shina soz]
+Eng yaxshi sirpanish — bo'lmagan sirpanish. Muzda tezlik ikki barobar pasaytirilsa, tormoz yo'li to'rt barobar qisqaradi.
+Sirpanchiq yo'lda kruiz-nazorat ishlatilmaydi, chunki u g'ildirak aylanib ketganda ham gaz berishi mumkin. Boshqaruvni tiklash faqat maxsus maydonda, o'qituvchi bilan mashq qilinadi.
+@vaziyat
+Chorraha oldida muz :: Haydovchi 40 km/soatda tormoz bosdi, ABS titradi, avtomobil sekin to'xtamoqda. :: ABS ishlayapti, pedalni qo'yib yuborish yo'lni uzaytiradi. :: Pedal bosib turiladi, rul bilan bo'sh joyga yo'naltiriladi.
+Orqa qism chapga ketdi :: Qorli burilishda avtomobil orqasi chapga sirpandi. :: Orqa o'q tishlashni yo'qotdi. :: Gaz qo'yib yuboriladi, rul chapga yumshoq burilib, darhol qaytariladi.
+@savol
+Tishlashish byudjeti nima?
+ABS bor avtomobilda favqulodda tormoz qanday?
+Orqa qism o'ngga ketsa, rul qayoqqa buriladi?
+Old g'ildirak sirpanganda qanday xato qilinadi?
+Nega kruiz-nazorat ishlatilmaydi?
+@xulosa
+Sirpanishda kerakli yo'nalishga qara, gazni qo'yib yubor, rulni yumshoq to'g'rila. ABS bor bo'lsa pedalni bosib tur. Eng ishonchli himoya esa past tezlik va katta masofadir.
+@xarita
+title: Sirpanishda boshqaruv harakatlarini mashq qilish
+goal: Old va orqa sirpanishda to'g'ri harakatni avtomatlashtirish.
+tools: Rul maketi, buyruq kartochkalari, sekundomer
+safety: Mashq faqat maket yoki simulyatorda. Haqiqiy yo'lda sirpanish ataylab hosil qilinmaydi.
+Holatni tanish :: Kartochka :: Old yoki orqa sirpanishni ayting. :: 2 soniyada
+Nigoh :: Maket :: Kerakli yo'nalishga qarang. :: Nigoh to'g'ri
+Rul va gaz :: Rul maketi :: Harakatni ko'rsating. :: Yo'nalish to'g'ri
+Tormoz :: Pedal maketi :: ABSli va ABSsiz usulni bajaring. :: Ikki usul to'g'ri
+Baholash :: Sekundomer :: 10 buyruqni ketma-ket bajaring. :: ≥9 to'g'ri
+@quiz
+? ABS bor avtomobilda favqulodda tormoz? | Qattiq bosib, to'xtaguncha ushlash | Yengil tegib qo'yish | Faqat qo'l tormozi | Tez-tez bosib qo'yish
+? Pedalning titrashi nimani bildiradi? | ABS ishlayapti | Tormoz sindi | Shina yorildi | Yoqilg'i tugadi
+? Orqa qism o'ngga sirpandi. Rul: | O'ngga yumshoq | Chapga keskin | Joyida qulf | Tez aylantiriladi
+? Rul burilgan, avtomobil to'g'ri ketyapti. Bu: | Old sirpanish | Orqa sirpanish | Akkumulyator nosozligi | Me'yoriy
+? Old sirpanishda xato harakat? | Rulni yana ko'proq burish | Gazni qo'yib yuborish | Rulni biroz qaytarish | Nigohni yo'lga qaratish
+? Sirpanchiq burilishda to'g'ri tartib? | Avval sekinlash, keyin burish | Burilishda tormoz | Burilishda gaz | Birga keskin
+? Muzda tezlik ikki barobar pasaysa, tormoz yo'li: | 4 barobar qisqaradi | 2 barobar uzayadi | O'zgarmaydi | 10 % qisqaradi
+? Kruiz-nazorat muzda: | Ishlatilmaydi | Majburiy | Foydali | Tormozni kuchaytiradi
+? Sirpanishda nigoh qayerda? | Borish kerak bo'lgan tomonda | To'siqda | Pedalda | Ko'zguda
+? Sirpanishni qayerda mashq qilish mumkin? | Maxsus maydonda o'qituvchi bilan | Umumiy yo'lda | Hovlida yolg'iz | Muzlagan daryoda
+@gloss
+Sirpanish :: Skid :: Shinaning yo'lga nisbatan siljishi.
+Old sirpanish :: Understeer :: Old g'ildirak tishlashni yo'qotib, avtomobil burilmasligi.
+Orqa sirpanish :: Oversteer :: Orqa qismning chetga chiqib ketishi.
+G'ildirak bloklanishi :: Wheel lock-up :: Tormozda g'ildirakning aylanmay qolishi.
+Kruiz-nazorat :: Cruise control :: Tezlikni avtomatik ushlab turuvchi tizim.

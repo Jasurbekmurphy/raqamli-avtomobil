@@ -1,0 +1,67 @@
+@meta
+goal: Xavfsiz oldingi va yon masofani tanlash, uni soniya usulida o'lchash hamda keskin manevrlarning oldini olishni o'rgatish.
+natija: Ikki soniya usulini bajaradi ;; Masofani sharoitga moslaydi ;; Yon oraliqni tanlaydi ;; Keskin manevr sabablarini aytadi
+warm: «60 km/soatda ikki soniya necha metr?» || Hisoblaydi: taxminan 33 metr.
+method: «Mingta bir, mingta ikki» || Soniya usulini o'rgatish || 10 daqiqa || Video yoki maketda oldingi avtomobil belgidan o'tadi ;; O'quvchilar «mingta bir, mingta ikki» deb sanaydi ;; Sanoq tugamay belgiga yetgan avtomobil juda yaqin deb topiladi || O'quvchi masofani soniyada aniqlaydi
+home: Yo'lovchi sifatida soniya usulida beshta masofani o'lchab yozing.
+task: Uch tezlik va uch sharoit uchun masofani metrda hisoblang.
+task: Keskin manevrga olib keladigan beshta sababni yozing.
+@maruza
+### Nega metr emas, soniya?
+[slide: Tezlik oshsa, metr ham oshadi ;; Soniya o'zgarmaydi ;; Quruqda 2 soniya, ho'lda 4 soniya | gap77.svg]
+Masofani metrda chamalash qiyin, soniya bilan esa oson. Oldingi avtomobil ustundan o'tganda sanoq boshlanadi va siz o'sha ustunga ikki soniyadan erta yetmasligingiz kerak.
+Tezlik oshsa, ikki soniyaga to'g'ri keladigan metr ham o'zi oshadi.
+[fig: bars gap77.svg :: Ikki soniyalik masofa :: 40 km/soat|22|m ;; 60 km/soat|33|m ;; 80 km/soat|44|m ;; 100 km/soat|56|m]
+### Masofani qachon oshirish kerak?
+[slide: Ho'l yo'l: 4 soniya ;; Qor, muz: 8–10 soniya ;; Katta avtomobil ortida: +1–2 ;; Orqangizdagi yaqin: +1 | follow_2s.svg]
+Yuk mashinasi ortida yo'l ko'rinmaydi, shuning uchun masofa oshiriladi. Orqangizdagi haydovchi juda yaqin bo'lsa ham, siz oldinga masofani oshirasiz: shunda yumshoqroq tormozlab, uni ham saqlaysiz.
+[fig: scene follow_2s.svg :: Ikki soniya usuli :: follow_2s]
+### Yon oraliq
+[slide: Velosiped, piyoda: 1–1,5 m ;; Turgan avtomobil: 1 m ;; Yuk mashinasi: shamolga zaxira ;; Tezlik oshsa — oraliq ham | side77.svg]
+Yon oraliq ham tezlikka bog'liq. Velosipedchi chuqurni aylanib, birdan yarim metr siljishi mumkin, shu sababli undan kamida bir-bir yarim metr narida o'tiladi.
+[fig: grid side77.svg :: Yon oraliq (tavsiya) :: 1 | Turgan avtomobil | Taxminan 1 m, eshik ochilishi ;; 2 | Velosipedchi | 1–1,5 m, siljishi mumkin ;; 3 | Piyoda chetda | 1,5 m va sekinroq ;; 4 | Yuk mashinasi | Shamol zarbasiga zaxira]
+### Keskin manevr
+[slide: Kech ko'rish ;; Yaqin masofa ;; Kutilmagan qator almashtirish ;; Burilishni o'tkazib yuborish | cut77.svg]
+Keskin tormoz yoki rul harakati deyarli har doim oldingi xatoning natijasi. Haydovchi kech ko'rgan, yaqin yurgan yoki rejasini kech o'zgartirgan bo'ladi.
+Burilishni o'tkazib yuborsangiz, orqaga qaytmang yoki qatorni kesmang. Keyingi burilishgacha boring, bu bir necha daqiqa, avariya esa bir umrlik.
+[fig: chain cut77.svg :: Keskin manevr qanday tug'iladi? :: Chalg'ish | Telefon, suhbat ;; Kech ko'rish | Reaksiya kechikadi ;; Vahima | Keskin rul, tormoz ;; Sirpanish | Boshqaruv yo'qoladi ;; To'qnashuv | Orqa yoki yon]
+### «Kesib kirish»ga javob
+[slide: Jahl qilma ;; Gazni qo'yib yubor ;; Masofani qayta tikla ;; Poyga qilma]
+Oldingizga kimdir kirib olsa, masofa buziladi. Gaz qo'yib yuborilib, ikki soniya qayta tiklanadi. Jazolash uchun yaqinlashish yoki qarshi tormoz bosish xavfli va qoidaga zid.
+@vaziyat
+Orqadagi «yopishib» kelmoqda :: Trassada orqangizdagi avtomobil 5 metr masofada. :: Siz keskin tormozlasangiz, u uradi. :: Oldinga masofani oshirib, imkon bo'lganda o'ngga o'tib yo'l berasiz.
+O'tib ketgan burilish :: Haydovchi kerakli chiqishni 20 metr o'tkazib yubordi. :: Orqaga yurish yoki keskin burilish katta tezlikda o'limga olib keladi. :: Keyingi chiqishgacha davom etiladi.
+@savol
+Ikki soniya usuli qanday bajariladi?
+60 km/soatda ikki soniya necha metr?
+Yuk mashinasi ortida nega masofa oshiriladi?
+Keskin manevrning asl sababi nima?
+Oldingizga kesib kirishsa nima qilasiz?
+@xulosa
+Masofa soniyada o'lchanadi: quruqda 2, ho'lda 4, muzda 8–10. Yetarli masofa haydovchiga vaqt beradi, vaqt esa keskin manevrni keraksiz qiladi.
+@xarita
+title: Xavfsiz masofani o'lchash va tanlash
+goal: Soniya usulida masofani baholab, sharoitga moslash.
+tools: Yo'l videosi yoki maket, sekundomer, kalkulyator
+Belgi :: Video :: Ustun yoki belgini tanlang. :: Belgi tanlandi
+Sanoq :: Sekundomer :: Ikki avtomobil orasini soniyada o'lchang. :: Soniya yozildi
+Metr :: Kalkulyator :: Soniyani metrga aylantiring. :: Metr topildi
+Moslash :: Sharoit kartochkasi :: Yomg'ir va muz uchun oshiring. :: Yangi masofa
+Xulosa :: Ish varag'i :: Uch xavfli holatni yozing. :: Yozildi
+@quiz
+? 60 km/soatda 2 soniya taxminan? | 33 m | 12 m | 60 m | 120 m
+? Quruq yo'lda eng kam masofa? | 2 soniya | 0,5 soniya | 10 soniya | 5 metr
+? Orqangizdagi juda yaqin. Siz: | Oldinga masofani oshiraman | Keskin tormoz bosaman | Tezlashib qochaman | Chiroqni o'chiraman
+? Velosipedchidan kamida qancha oraliq? | 1–1,5 m | 20 cm | 10 m | Oraliq kerak emas
+? Burilishni o'tkazib yubordingiz. | Keyingisigacha boraman | Orqaga yuraman | Qatorni kesaman | Joyida to'xtayman
+? Keskin manevrning asosiy sababi? | Xavfni kech ko'rish | Yangi shina | Yaxshi yo'l | Past tezlik
+? Yuk mashinasi ortida masofa: | Oshiriladi | Kamaytiriladi | Farqi yo'q | 1 metr
+? Oldingizga kesib kirishdi. | Masofani qayta tiklayman | Uni jazolayman | Yopishib yuraman | Poyga qilaman
+? Muzda masofa? | 8–10 soniya | 2 soniya | 3 soniya | 1 soniya
+? Nega soniya usuli qulay? | Tezlikka o'zi moslashadi | Metrdan qisqa | Belgi kerak emas | Faqat tunda ishlaydi
+@gloss
+Oldingi masofa :: Following distance :: Oldinda ketayotgan transportgacha oraliq.
+Yon oraliq :: Lateral distance :: Yondagi obyektgacha masofa.
+Ikki soniya qoidasi :: Two-second rule :: Masofani vaqt bilan o'lchash usuli.
+Keskin manevr :: Abrupt manoeuvre :: Kutilmagan tormoz yoki burilish.
+Kesib kirish :: Cutting in :: Oldinga yaqin masofada birdan qator almashtirib kirish.

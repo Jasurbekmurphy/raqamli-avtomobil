@@ -1,0 +1,75 @@
+@meta
+goal: Tezlik, reaksiya vaqti, tormoz yo'li va to'xtash yo'li orasidagi bog'liqlikni formula, jadval va grafik orqali o'rgatish.
+natija: To'xtash yo'lining tarkibini aytadi ;; Formula bilan hisoblaydi ;; Reaksiya vaqtining ta'sirini ko'rsatadi ;; Natijani amaliy qarorga aylantiradi
+warm: «Tezlik ikki barobar oshsa, tormoz yo'li necha barobar oshadi?» || Taxmin qiladi.
+method: «Jonli grafik» || Bog'liqlikni ko'rish || 15 daqiqa || Guruhlar 30, 40, 50, 60, 80 km/soat uchun hisoblaydi ;; Natija qadamlar bilan yo'lakda belgilanadi ;; Chiziqlar egri o'sishini kuzatadilar || O'quvchi kvadratik o'sishni tushuntiradi
+home: Telefon chizg'ichi testida reaksiya vaqtingizni o'lchab, 60 km/soatdagi yo'lga aylantiring.
+task: Besh tezlik uchun to'xtash yo'lini hisoblang.
+task: Reaksiya vaqti 1 va 2 soniya bo'lganda 60 km/soatdagi farqni toping.
+@maruza
+### Uch qismli yo'l
+[slide: Ko'rish va anglash ;; Reaksiya ;; Tormozlanish ;; Jami = to'xtash yo'li | stopping_dist.svg]
+Xavf paydo bo'lganda avtomobil darhol sekinlashmaydi. Avval ko'z ko'radi, miya qaror qiladi, oyoq pedalga o'tadi. Shu vaqtda avtomobil avvalgi tezlikda ketaveradi.
+To'xtash yo'li reaksiya yo'li bilan tormoz yo'lining yig'indisi.
+[fig: scene stopping_dist.svg :: To'xtash yo'li tarkibi :: stopping_dist]
+### Hisoblash
+[slide: S reaksiya = v ÷ 3,6 × t ;; S tormoz = v² ÷ (254 × μ) ;; v — km/soat, t — soniya | table81.svg]
+| Tezlik | Reaksiya (1 s) | Tormoz, quruq | Jami quruq | Jami ho'l |
+| 30 | 8 m | 5 m | 13 m | 17 m |
+| 40 | 11 m | 9 m | 20 m | 27 m |
+| 50 | 14 m | 14 m | 28 m | 38 m |
+| 60 | 17 m | 20 m | 37 m | 52 m |
+| 80 | 22 m | 36 m | 58 m | 85 m |
+| 100 | 28 m | 56 m | 84 m | 126 m |
+Jadval quruq asfalt uchun 0,7, ho'l asfalt uchun 0,4 tishlashish koeffitsiyenti bilan hisoblangan. Haqiqiy natija shina, yuk va nishablikka qarab o'zgaradi.
+[fig: bars table81.svg :: Quruq asfaltda jami to'xtash yo'li :: 30 km/soat|13|m ;; 50 km/soat|28|m ;; 60 km/soat|37|m ;; 80 km/soat|58|m ;; 100 km/soat|84|m]
+### Kvadrat qonuni
+[slide: Tezlik 2× — tormoz yo'li 4× ;; Tezlik 3× — tormoz yo'li 9× ;; Reaksiya yo'li esa chiziqli o'sadi | law81.svg]
+Reaksiya yo'li tezlikka to'g'ri proporsional, tormoz yo'li esa kvadratiga. 50 dan 100 km/soatga o'tganda reaksiya yo'li 14 dan 28 metrga, tormoz yo'li 14 dan 56 metrga oshadi.
+[fig: compare law81.svg :: 50 va 100 km/soat :: 50 km/soat | 100 km/soat :: Reaksiya 14 m ;; Tormoz 14 m ;; Jami 28 m ;; Energiya 1× :: Reaksiya 28 m ;; Tormoz 56 m ;; Jami 84 m ;; Energiya 4×]
+### Reaksiya vaqti
+[slide: Hushyor: 0,8–1 s ;; Charchagan: 1,5–2 s ;; Telefon bilan: 2 s va ko'proq ;; Alkogol: uzayadi | react81.svg]
+Reaksiya bir soniyaga kechiksa, 60 km/soatda to'xtash yo'li 17 metrga uzayadi. Bu piyodalar o'tish joyining bu yog'idan narigi yog'igacha bo'lgan masofadan ham uzun.
+[fig: bars react81.svg :: 60 km/soatda reaksiya yo'li :: Hushyor, 1 s|17|m ;; Charchagan, 1,5 s|25|m ;; Telefonda, 2 s|33|m ;; Uyqusiragan, 3 s|50|m]
+### Oxirgi metrdagi tezlik
+[slide: 50 da to'xtagan joyda ;; 60 da kelgan hali 43 km/soatda ;; Ozgina oshirish — katta oqibat]
+Ikki avtomobil yonma-yon ketmoqda: biri 50, biri 60 km/soatda. 28 metr oldinda bola chiqdi. Birinchisi unga yetganda to'xtaydi, ikkinchisi esa shu nuqtada hali taxminan 40 km/soat tezlikda bo'ladi.
+Atigi 10 km/soat farq bolaning hayotini hal qiladi.
+@vaziyat
+Bola va koptok :: 60 km/soatda ketayotganda 30 metr oldinga koptok chiqdi. :: To'xtash yo'li 37 metr, koptok ortidan bola chiqadi. :: Hovli va maktab yonida oldindan 30 va undan past yuriladi.
+Telefondagi xabar :: Haydovchi 2 soniya ekranga qaradi, tezlik 60. :: 33 metr yo'l ko'r-ko'rona bosildi. :: Telefon safar vaqtida qo'lga olinmaydi.
+@savol
+To'xtash yo'li nimalardan iborat?
+Tezlik 2 barobar oshsa, tormoz yo'li-chi?
+60 km/soatda jami to'xtash yo'li qancha?
+Reaksiya 1 soniya kechiksa, necha metr qo'shiladi?
+Ho'l yo'lda qaysi qism uzayadi?
+@xulosa
+To'xtash yo'li reaksiya va tormoz yo'lidan iborat. Reaksiya yo'li tezlikka, tormoz yo'li tezlik kvadratiga bog'liq. Shuning uchun ozgina tezlik oshishi katta masofaga aylanadi.
+@xarita
+title: To'xtash yo'lini hisoblash va belgilash
+goal: Tezlik va masofa bog'liqligini yo'lakda metrda ko'rsatish.
+tools: Kalkulyator, 30 m ruletka, bo'r, konuslar
+safety: O'lchov faqat hovli yoki yopiq maydonda bajariladi.
+Reaksiya :: Chizg'ich testi :: Reaksiya vaqtini uch marta o'lchang. :: O'rtacha topildi
+Hisob :: Kalkulyator :: 30, 50, 60 km/soat uchun hisoblang. :: Uch natija
+Belgilash :: Ruletka, bo'r :: Reaksiya va tormoz yo'lini belgilang. :: Chiziqlar chizildi
+Solishtirish :: Konus :: Ho'l yo'l nuqtasini qo'ying. :: Farq ko'rindi
+Xulosa :: Ish varag'i :: Bir jumlali qoida yozing. :: Qoida tayyor
+@quiz
+? To'xtash yo'li nimadan iborat? | Reaksiya va tormoz yo'li | Faqat tormoz yo'li | Faqat reaksiya | Tezlanish yo'li
+? Tezlik 2 barobar oshsa, tormoz yo'li: | 4 barobar | 2 barobar | O'zgarmaydi | 8 barobar
+? 60 km/soat, quruq asfalt, jami? | 37 m | 13 m | 58 m | 84 m
+? 60 km/soat, ho'l asfalt, jami? | 52 m | 37 m | 20 m | 126 m
+? Reaksiya 1 soniyaga kechiksa, 60 da qo'shiladi: | 17 m | 5 m | 60 m | 1 m
+? Tezlik 3 barobar oshsa, tormoz yo'li: | 9 barobar | 3 barobar | 6 barobar | 1 barobar
+? Reaksiya yo'li tezlikka qanday bog'liq? | To'g'ri proporsional | Kvadratik | Bog'liq emas | Teskari
+? 100 km/soatda quruqda jami? | 84 m | 28 m | 40 m | 200 m
+? Hushyor haydovchining o'rtacha reaksiya vaqti? | Taxminan 1 s | 5 s | 0,05 s | 10 s
+? Oldinda 30 m da to'siq, tezlik 60, quruq. | To'xtab ulgurmayman | Bemalol to'xtayman | Yo'l bor 17 m | Ahamiyatsiz
+@gloss
+Reaksiya vaqti :: Reaction time :: Xavfni sezishdan harakat boshlanguncha o'tgan vaqt.
+Tormoz yo'li :: Braking distance :: Tormoz ishlay boshlagandan to'xtaguncha yo'l.
+To'xtash yo'li :: Stopping distance :: Xavf ko'ringandan to'liq to'xtaguncha yo'l.
+Kvadratik bog'liqlik :: Quadratic dependence :: Kattalikning kvadratiga mos o'zgarish.
+Sekinlanish :: Deceleration :: Tezlikning vaqt bo'yicha kamayishi.

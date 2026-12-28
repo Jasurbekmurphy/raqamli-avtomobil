@@ -1,0 +1,75 @@
+@meta
+goal: Yo'l qoplamasi turlari va yo'l geometriyasining (reja, bo'ylama va ko'ndalang kesim) harakat xavfsizligiga ta'sirini o'rgatish.
+natija: Qoplama turlarini tishlashish bo'yicha solishtiradi ;; Yo'l geometriyasi elementlarini aytadi ;; Virajning vazifasini tushuntiradi ;; Yo'l holatiga ko'ra tezlikni moslaydi
+warm: «Bir xil avtomobil asfaltda 37 metrda to'xtadi, shag'alda-chi?» || Taxmin aytib, sababini izlaydi.
+method: «Yo'l pasporti» || Yo'l bo'lagini tahlil qilish || 15 daqiqa || Guruh yo'l bo'lagining rasmini oladi ;; Qoplama, kenglik, burilish, nishablik va nuqsonni yozadi ;; Xavfsiz tezlikni taklif qiladi || Yo'l pasporti to'ldiriladi
+home: Kollejga keladigan yo'lingizdagi uchta xavfli joyni va sababini yozing.
+task: Besh xil qoplama uchun tishlashish va xavfsiz harakat jadvalini tuzing.
+task: Yo'l pasportini berilgan bo'lak uchun to'ldiring.
+@maruza
+### Qoplama va tishlashish
+[slide: Quruq asfalt — eng yaxshi ;; Ho'l asfalt — deyarli ikki barobar past ;; Shag'al va tuproq — sirpanadi ;; Muz — eng xavfli | surfaces.svg]
+Avtomobilni yo'lda shina bilan qoplama orasidagi ishqalanish ushlab turadi. Uning o'lchovi tishlashish koeffitsiyenti: qancha katta bo'lsa, avtomobil shuncha qisqa masofada to'xtaydi.
+Bir xil avtomobil, bir xil haydovchi, lekin qoplama boshqa bo'lsa, natija keskin farqlanadi.
+[fig: scene surfaces.svg :: Qoplama turlari va tishlashish :: surfaces]
+| Qoplama | Tishlashish (taxminan) | 60 km/soatda faqat tormoz yo'li |
+| Quruq asfalt | 0,7 | 20 m |
+| Ho'l asfalt | 0,4 | 35 m |
+| Zichlangan qor | 0,25 | 57 m |
+| Muz | 0,15 | 95 m |
+### Qoplama nuqsonlari
+[slide: Chuqur: shina va osmani uradi ;; To'lqin: g'ildirak sakraydi ;; G'ildirak izi: suv to'planadi ;; Yangi bitum: yozda sirpanchiq | defect68.svg]
+Chuqurga keskin tormoz bilan kirish xato: osma siqilib, zarba kuchayadi. Chuqurdan oldin sekinlab, g'ildirak tushayotganda tormoz qo'yib yuboriladi.
+Yo'ldagi g'ildirak izlarida yomg'ir suvi to'planib, akvaplaning boshlanishi oson. Jazirama kunda yumshagan bitum ham sirpanchiq bo'ladi.
+[fig: grid defect68.svg :: Qoplama nuqsonlari va xavfi :: 1 | Chuqur | Shina, disk, rul zarbasi ;; 2 | To'lqin | G'ildirak yo'ldan uziladi ;; 3 | G'ildirak izi | Suv to'planadi, akvaplaning ;; 4 | Erigan bitum | Tormoz yo'li uzayadi]
+### Yo'l geometriyasi
+[slide: Reja: to'g'ri va burilish ;; Bo'ylama kesim: nishablik ;; Ko'ndalang kesim: kenglik, yelka, viraj | geo68.svg]
+Yo'l geometriyasi uch ko'rinishda o'rganiladi. Rejada to'g'ri qism va burilish radiusi, bo'ylama kesimda ko'tarilish va tushish, ko'ndalang kesimda bo'lak kengligi, yo'l yoqasi va qiyalik ko'rinadi.
+[fig: grid geo68.svg :: Yo'l geometriyasining uch ko'rinishi :: R | Reja | Burilish radiusi, chorraha ;; B | Bo'ylama kesim | Nishablik foizi, ko'rinish ;; K | Ko'ndalang kesim | Kenglik, yo'l yoqasi, viraj]
+### Viraj va radius
+[slide: Viraj burilish ichiga qiya ;; Kichik radius — katta markazdan qochma kuch ;; Tezlik 2 barobar — kuch 4 barobar | curve_line.svg]
+Viraj — burilishda qoplamaning ichkariga qiya qilinishi, u avtomobilni yo'lda ushlab turishga yordam beradi. Markazdan qochma kuch tezlik kvadratiga bog'liq: 40 o'rniga 80 km/soatda kirilsa, kuch to'rt barobar oshadi.
+Radius qancha kichik bo'lsa, xavfsiz tezlik shuncha past bo'ladi.
+[fig: scene curve_line.svg :: Burilishda harakat chizig'i :: curve_line]
+### Yo'lni «o'qish»
+[slide: Rang: yaltiroq — ho'l yoki muz ;; Daraxt soyasi — muz qoladi ;; Ko'prik tez muzlaydi ;; Belgilarga ishon]
+Tajribali haydovchi yo'lni 12–15 soniya oldinga qarab o'qiydi. Yaltiroq joy, qorong'i soya, ko'prik va yo'l ta'miri belgilari sekinlash uchun ishoradir.
+Ko'prik ostidan sovuq havo o'tgani sababli oddiy yo'ldan oldin muzlaydi.
+@vaziyat
+Asfaltdan shag'alga :: Haydovchi 80 km/soatda asfaltdan shag'al yo'lga chiqdi. :: Tishlashish birdan pasaydi, keskin rul avtomobilni aylantiradi. :: Asfaltda sekinlab, shag'alda rul va tormoz yumshoq ishlatiladi.
+Soyadagi muz :: Fevral kuni yo'l quruq, daraxt soyasida yaltiroq dog'. :: Quyosh tushmagan joyda muz qolgan. :: Tezlik oldindan pasaytiriladi, muz ustida tormoz bosilmaydi.
+@savol
+Tishlashish koeffitsiyenti nimani bildiradi?
+Chuqurdan qanday o'tiladi?
+Viraj nima uchun kerak?
+Nega ko'prik tezroq muzlaydi?
+Yo'l geometriyasining uch ko'rinishini ayting.
+@xulosa
+Qoplama tishlashishni, geometriya esa avtomobilga ta'sir qiluvchi kuchlarni belgilaydi. Yo'lni oldindan o'qigan haydovchi tezlikni xavfli joyga yetmasdan moslaydi.
+@xarita
+title: Yo'l pasportini tuzish
+goal: Yo'l bo'lagining qoplamasi, geometriyasi va xavfini baholash.
+tools: Yo'l bo'lagi rasmi, lineyka, qoplama jadvali, ish varag'i
+Qoplama :: Rasm, jadval :: Turini va tishlashishni yozing. :: Koeffitsiyent tanlandi
+Geometriya :: Lineyka :: Burilish, nishablik, kenglikni belgilang. :: Uch ko'rinish
+Nuqson :: Rasm :: Chuqur, iz, suv joyini toping. :: Nuqsonlar belgilandi
+Tezlik :: Jadval :: Xavfsiz tezlikni asoslang. :: Tezlik yozildi
+Himoya :: Doska :: Pasportni tushuntiring. :: Qabul qilindi
+@quiz
+? Qaysi qoplamada tormoz yo'li eng uzun? | Muz | Quruq asfalt | Ho'l asfalt | Beton
+? Ho'l asfaltda tishlashish quruqqa nisbatan: | Ancha past | Yuqori | Bir xil | Nol
+? Chuqurga kirishda tormoz: | Oldin bosilib, chuqurda qo'yib yuboriladi | Chuqur ichida keskin bosiladi | Umuman ishlatilmaydi | Qo'l tormozi tortiladi
+? Tezlik 2 barobar oshsa, markazdan qochma kuch: | 4 barobar oshadi | 2 barobar oshadi | O'zgarmaydi | Kamayadi
+? Viraj nima? | Burilishda qoplamaning ichkariga qiyaligi | Yo'l chizig'i | Ko'tarilish | To'xtash joyi
+? Qishda qaysi joy birinchi muzlaydi? | Ko'prik | Shahar markazi | Tunnel ichi | Garaj
+? G'ildirak izida suv to'plansa: | Akvaplaning xavfi bor | Tishlashish oshadi | Xavf yo'q | Shina qiziydi
+? Bo'ylama kesim nimani ko'rsatadi? | Nishablikni | Burilish radiusini | Belgilarni | Qoplama rangini
+? Shag'al yo'lga chiqishdan oldin: | Asfaltda sekinlanadi | Tezlashiladi | Keskin buriladi | Neytral qo'yiladi
+? Jaziramada yumshagan bitum: | Sirpanchiq | Tishlashishni oshiradi | Xavfsiz | Tez muzlaydi
+@gloss
+Tishlashish koeffitsiyenti :: Friction coefficient :: Shina va yo'l orasidagi ishqalanish o'lchovi.
+Viraj :: Superelevation :: Burilishda qoplamaning ichkariga qiyaligi.
+Nishablik :: Gradient :: Yo'lning ko'tarilish yoki tushish foizi.
+Yo'l yoqasi :: Shoulder :: Qatnov qismiga tutash chet tasma.
+Burilish radiusi :: Curve radius :: Burilish yoyining radiusi.
+Qoplama :: Pavement :: Yo'lning g'ildirak tegadigan ustki qatlami.

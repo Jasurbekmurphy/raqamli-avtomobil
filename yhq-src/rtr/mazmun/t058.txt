@@ -1,0 +1,74 @@
+@meta
+goal: Transport vositasini yo'lga chiqishdan oldin tekshirish tartibini, tekshiruv nuqtalarini va hujjatlashtirishni o'rgatish.
+natija: Safar oldi tekshiruvining ketma-ketligini aytadi ;; Dvigatel bo'linmasidagi suyuqliklarni tekshirishni biladi ;; Panel ogohlantirish chiroqlarini ranglari bo'yicha farqlaydi ;; Natijani varaqaga yozadi
+warm: «Samolyot uchuvchisi har parvozdan oldin tekshiruv qiladi. Haydovchi-chi?» || Taqqoslab javob beradi.
+method: «Aylana bo'ylab» || Tekshirish yo'lini avtomatlashtirish || 15 daqiqa || Avtomobil sxemasi polga chiziladi ;; O'quvchi uning atrofini soat mili bo'yicha aylanib, har nuqtada nima ko'rishini aytadi ;; Unutilgan nuqtani sinf eslatadi || Barcha 10 nuqta ketma-ket aytiladi
+home: Telefoningizga qo'yish uchun 10 bandli safar oldi nazorat ro'yxatini tayyorlang.
+task: Safar oldi tekshiruvining nuqtalarini avtomobil sxemasida raqamlab chiqing.
+task: Qizil, sariq va yashil panel chiroqlariga uchtadan misol yozing.
+@maruza
+### Nega har safar oldidan?
+[slide: Tunda shina tushishi mumkin ;; Suyuqlik sizgan bo'lishi mumkin ;; Bola yoki mushuk g'ildirak yonida ;; 5 daqiqa yetarli | walk58.svg]
+Kechqurun soz qoldirilgan avtomobil ertalab ham soz bo'lishiga kafolat yo'q. Shina mix tufayli tushgan, tormoz suyuqligi sizgan yoki akkumulyator zaiflashgan bo'lishi mumkin.
+Haydovchi safardan oldin texnik holatni tekshirishga majbur. Kundalik ko'rik bor-yo'g'i besh daqiqa oladi.
+[fig: chain walk58.svg :: Aylana bo'ylab ko'rik :: Chap old | Shina, fara, sizish ;; Old | Raqam, oyna, kapot ;; O'ng tomon | Shinalar, ko'zgu ;; Orqa | Chiroq, raqam, yuk ;; Salon | Pedal, rul, kamar]
+### Tashqi ko'rik
+[slide: Shina va gaykalar ;; Avtomobil osti: dog' bormi? ;; Chiroq va raqam belgisi toza ;; Oyna va ko'zgular | tyre.svg]
+Haydovchi avtomobil atrofini aylanib, shina bosimi va kesiklarini, g'ildirak gaykalarini, chiroqlar butunligini ko'radi. Yerdagi dog' rangi sizayotgan suyuqlikni bildiradi.
+| Dog' | Ehtimoliy suyuqlik |
+| Jigarrang yoki qora, yog'li | Motor moyi |
+| Yashil, pushti yoki ko'k, suvsimon | Sovitish suyuqligi |
+| Sarg'ish, g'ildirak yonida | Tormoz suyuqligi |
+| Toza suv | Konditsionerdan, me'yoriy holat |
+[fig: scene tyre.svg :: Shina protektorini baholash :: tyre]
+### Kapot ostida
+[slide: Motor moyi — shchup bilan ;; Sovitish suyuqligi — sovuq holatda ;; Tormoz suyuqligi ;; Yuvgich suvi ;; Tasma va klemmalar]
+Motor moyi tekis joyda, dvigatel o'chirilgandan bir necha daqiqa o'tib tekshiriladi. Sath shchupdagi MIN va MAX orasida bo'lishi kerak.
+> Issiq dvigatelda radiator qopqog'i ochilmaydi: bosim ostidagi qaynoq suyuqlik og'ir kuydiradi.
+### Salon va panel
+[slide: Qizil — to'xta ;; Sariq — ehtiyot bo'l, servisga ;; Yashil, ko'k — ishlayapti ;; Pedal, rul, kamar, signal | panel58.svg]
+O'rindiq, ko'zgu va rul harakatdan oldin sozlanadi. Kontakt yoqilganda ogohlantirish chiroqlari yonib, dvigatel ishga tushgach o'chishi kerak.
+Qizil chiroq, masalan moy bosimi, tormoz yoki harorat, darhol to'xtashni bildiradi. Sariq rang nosozlikni tez orada tekshirishni talab qiladi.
+[fig: grid panel58.svg :: Panel chiroqlari ranglari :: Q | Qizil: to'xta | Moy bosimi, tormoz, harorat, zaryad ;; S | Sariq: tekshir | ABS, dvigatel, shina bosimi ;; Y | Yashil, ko'k: ma'lumot | Yaqin chiroq, burilish, uzoq chiroq]
+### Majburiy jihozlar va yozuv
+[slide: Aptechka ;; O't o'chirgich ;; Avariya belgisi ;; Nur qaytaruvchi nimcha ;; Yozma qayd]
+Avtomobilda aptechka, o't o'chirgich, avariya to'xtash belgisi va nur qaytaruvchi nimcha bo'lishi kerak. Ularning yo'qligi uchun 0,5 BHM jarima belgilangan, muhimi esa hodisada ular hayotni saqlaydi.
+Tashkilot avtomobilida mexanik va haydovchi natijani yo'l varaqasiga imzo bilan qayd etadi.
+@vaziyat
+Pushti dog' :: Ertalab avtomobil ostida pushti suvsimon dog' ko'rindi. :: Sovitish suyuqligi sizayotgan bo'lishi mumkin, dvigatel qizib ketadi. :: Sath tekshiriladi, sabab topilmaguncha uzoq safarga chiqilmaydi.
+Qizil moydon chirog'i :: Yo'lda qizil moy bosimi chirog'i yondi. :: Moy bosimi yo'q, dvigatel bir necha daqiqada ishdan chiqadi. :: Darhol xavfsiz to'xtab, dvigatel o'chiriladi.
+@savol
+Safar oldi ko'rigi nega har safar kerak?
+Yerdagi pushti dog' nimani bildirishi mumkin?
+Moy sathi qanday tekshiriladi?
+Qizil va sariq panel chiroqlari farqi nima?
+Avtomobilda qaysi majburiy jihozlar bo'ladi?
+@xulosa
+Besh daqiqalik aylana ko'rik shina, suyuqlik, chiroq, panel va jihozlarni qamrab oladi. Qizil chiroq yonsa yurilmaydi. Natija yozib borilsa, nosozlik rivojlanishini oldindan ko'rish mumkin.
+@xarita
+title: Safar oldi nazorat ro'yxatini tuzish
+goal: 10 nuqtali aylana ko'rik yo'lini ishlab chiqish.
+tools: Avtomobil sxemasi, rangli qalam, ish varag'i
+Yo'lni chizish :: Sxema :: Chap old eshikdan boshlab aylana yo'l chizing. :: Yo'l chizildi
+Nuqtalar :: Raqamli stiker :: 10 nuqtani belgilang. :: Nuqtalar joyida
+Me'yor :: Ish varag'i :: Har nuqtaga soz holat belgisini yozing. :: Me'yorlar yozildi
+Qaror :: Ish varag'i :: «Yuradi», «servis», «yurmaydi» ustunini qo'shing. :: Ustunlar tayyor
+Sinov :: Juftlik :: Ro'yxat bo'yicha quruq mashq qiling. :: 5 daqiqada bajarildi
+@quiz
+? Panelda qizil moy bosimi chirog'i yondi. | Darhol to'xtab dvigatelni o'chiraman | Servisgacha tez boraman | E'tibor bermayman | Moyni ertaga quyaman
+? Moy sathi qayerda bo'lishi kerak? | MIN va MAX orasida | MAX dan yuqori | MIN dan past | Ahamiyatsiz
+? Issiq dvigatelda radiator qopqog'i: | Ochilmaydi | Darhol ochiladi | Bolg'a bilan uriladi | Sovuq suv quyiladi
+? Yoz kuni avtomobil ostida toza suv. | Konditsioner suvi bo'lishi mumkin | Moy sizdi | Benzin sizdi | Tormoz suyuqligi
+? Sariq panel chirog'i nimani anglatadi? | Tez orada tekshirish kerak | Darhol portlaydi | Hammasi joyida | Bezak
+? Kundalik ko'rik taxminan qancha vaqt oladi? | 5 daqiqa | 5 soat | 1 soniya | 1 kun
+? G'ildirak yonidagi sarg'ish dog' nimadan darak berishi mumkin? | Tormoz suyuqligi sizishi | Yuvgich suvi | Yomg'ir | Bo'yoq
+? Qaysi jihoz majburiy? | Avariya to'xtash belgisi | Kamera | Navigator | Muzlatkich
+? Kontakt yoqilganda ogohlantirish chiroqlari yonib, keyin: | O'chishi kerak | Doim yonishi kerak | Umuman yonmasin | Miltillashi kerak
+? Ko'rik natijasi nega yoziladi? | Nosozlik rivojini kuzatish uchun | Qog'oz sarflash uchun | Majburiyat emas | Bezak uchun
+@gloss
+Safar oldi tekshiruvi :: Pre-trip inspection :: Yo'lga chiqishdan oldingi texnik ko'rik.
+Shchup :: Dipstick :: Motor moyi sathini o'lchaydigan metall tasma.
+Yo'l varaqasi :: Waybill, trip sheet :: Tashkilot transportining safari qayd etiladigan hujjat.
+Ogohlantirish chirog'i :: Warning light :: Nosozlik yoki holatni bildiruvchi panel chirog'i.
+Sizish :: Leak :: Suyuqlikning tirqishdan chiqishi.
+Aptechka :: First-aid kit :: Birinchi yordam vositalari to'plami.

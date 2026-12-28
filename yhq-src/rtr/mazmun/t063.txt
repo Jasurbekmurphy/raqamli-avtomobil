@@ -1,0 +1,69 @@
+@meta
+goal: Tormoz, rul, shina va yoritish tizimidagi nosozliklarni o'quv avtomobilida belgilar, ko'rik va o'lchov orqali aniqlash ko'nikmasini shakllantirish.
+natija: Belgidan tekshiruvga izchil o'tadi ;; To'rt tizimni o'lchov bilan tekshiradi ;; Topilgan nosozlikni xavf darajasi bo'yicha baholaydi ;; Defekt varaqasini to'g'ri to'ldiradi
+warm: To'rt belgini aytadi, o'quvchilar tizimini topadi. || Tizimni aytib, sababini taxmin qiladi.
+method: «Yashirin nosozlik» || Amaliy diagnostika || 50 daqiqa || O'qituvchi o'quv avtomobilida to'rtta xavfsiz nosozlik tayyorlaydi ;; Guruh faqat belgi yozilgan varaqani oladi ;; 40 daqiqada nosozlik topilib, defekt varaqasi himoya qilinadi || Kamida uch nosozlik to'g'ri topiladi
+home: Defekt varaqasi asosida mijozga tushuntirish matnini yozing.
+task: To'rt tizim uchun defekt varaqasini to'ldiring.
+task: Topilgan nosozliklarni ta'mirlash ustuvorligi bo'yicha joylang.
+@maruza
+### Ish tartibi
+[slide: Belgini aniqlashtirish ;; Ko'rik ;; O'lchov ;; Xulosa ;; Qayta nazorat | diag63.svg]
+Diagnostika oddiydan murakkabga boradi: avval so'rash va ko'rish, keyin o'lchash, eng oxirida qismni yechish. Ko'p nosozlik asbobsiz, diqqat bilan ko'rilganda topiladi.
+[fig: chain diag63.svg :: Diagnostika bosqichlari :: So'rash | Qachon, qanday? ;; Ko'rish | Sizish, yeyilish ;; O'lchash | Me'yor bilan solishtirish ;; Xulosa | Sabab va xavf ;; Nazorat | Qayta tekshirish]
+### Tormoz va rulni tekshirish
+[slide: Pedal yo'li va qattiqligi ;; Shlang va naychalar ;; Kolodka qalinligi ;; Rul lyufti ≤10° ;; Uchlik va changliklar | shot-brake.webp]
+Tormoz shlanglarida yoriq, shish va nam iz qidiriladi. Kolodka qoldig'i ko'pincha disk teshiklari orasidan ko'rinadi, ko'p ishlab chiqaruvchi 2–3 millimetrda almashtirishni tavsiya qiladi.
+Rul uchligini tekshirishda yordamchi rulni ozgina chapga-o'ngga qimirlatadi, usta esa sharnirda tirqish bor-yo'qligini kuzatadi.
+> Domkratga ko'tarilgan avtomobil ostiga tayanch qo'yilmaguncha kirilmaydi.
+### Shina va yoritishni tekshirish
+[slide: Bosim, protektor, yon devor ;; Ishlab chiqarilgan sana ;; Barcha chiroqlar yordamchi bilan ;; Fara nuri balandligi | tyre.svg]
+Shina yonidagi to'rt raqamli kod hafta va yilni bildiradi: 2523 — 2023-yilning 25-haftasi. Yon devordagi shish kord uzilganidan darak, shina yorilishi mumkin.
+Yoritishda yaqin, uzoq, gabarit, burilish, tormoz, orqaga yurish va raqam chirog'i ketma-ket yoqiladi. Fara nurining balandligi tekis devor oldida solishtiriladi.
+[fig: scene tyre.svg :: Yeyilish izini o'qish :: tyre]
+### Defekt varaqasi
+[slide: Belgi ;; Topilgan holat ;; Me'yor ;; Xavf ;; Tavsiya | defect63.svg]
+| Tizim | Belgi | O'lchov | Me'yor | Xavf | Tavsiya |
+| Tormoz | G'ijirlaydi | Kolodka 1,5 mm | ≥2–3 mm | Qizil | Darhol almashtirish |
+| Rul | Lyuft | 14° | ≤10° | Qizil | Uchlikni tekshirish |
+| Shina | Tortadi | 1,7 bar | 2,2 bar | Sariq | Damlash, sabab izlash |
+| Yoritish | Bitta tormoz chirog'i | Yonmaydi | Yonishi kerak | Qizil | Lampa almashtirish |
+[fig: grid defect63.svg :: Ustuvorlik darajalari :: 1 | Darhol | Tormoz, rul, shina kordi ;; 2 | Bugun | Tashqi chiroq, bosim ;; 3 | Rejali | Salon chirog'i, filtr]
+@vaziyat
+Ikki belgi, bir sabab :: Rul o'ngga tortadi va o'ng old shina cheti yeyilgan. :: Bosim va g'ildirak burchaklari bir-biriga bog'liq. :: Avval bosim tenglashtiriladi, keyin burchaklar o'lchanadi.
+Usta shoshildi :: Usta lampani almashtirdi, lekin chiroq yonmadi. :: Saqlagich yoki sim tekshirilmagan. :: Zanjir ketma-ket tekshiriladi: saqlagich, patron, massa.
+@savol
+Diagnostika nega so'rashdan boshlanadi?
+Shinadagi 2523 kodi nimani bildiradi?
+Yon devordagi shish nega xavfli?
+Lampa almashtirilgach yonmasa nima tekshiriladi?
+@xulosa
+Diagnostika so'rash, ko'rish, o'lchash va xulosadan iborat. Har topilma me'yor bilan solishtirilib, xavf darajasi bilan defekt varaqasiga yoziladi va ta'mirdan keyin qayta tekshiriladi.
+@xarita
+title: To'rt tizimda yashirin nosozlikni topish
+goal: O'quv avtomobilida tormoz, rul, shina va yoritish nosozliklarini aniqlash.
+tools: O'quv avtomobili, manometr, protektor o'lchagich, fonar, multimetr, defekt varaqasi
+safety: Tirgak va tayanchsiz avtomobil ostiga kirilmaydi. Dvigatel o'chirilgan. Tormoz qismlariga moyli qo'l tegmasin.
+Belgi :: Varaqa :: Berilgan belgini o'qib, taxmin yozing. :: Tizim aniqlandi
+Tormoz va rul :: Fonar, chizg'ich :: Sizish, kolodka, lyuftni tekshiring. :: O'lchov yozildi
+Shina :: Manometr, o'lchagich :: Bosim, protektor, yon devorni ko'ring. :: O'lchov yozildi
+Yoritish :: Yordamchi, multimetr :: Chiroqlar va saqlagichni tekshiring. :: Nosoz zanjir topildi
+Xulosa :: Defekt varaqasi :: Xavf va tavsiyani yozib himoya qiling. :: Varaqa qabul qilindi
+@quiz
+? Diagnostikaning birinchi bosqichi? | So'rash va ko'rish | Qismni yechish | Bo'yash | Almashtirish
+? Shinadagi 2523 kodi? | 2023-yil 25-hafta | 2025-yil 23-mart | Bosim | Narx
+? Kolodka 1,5 mm qolgan. | Darhol almashtiriladi | Yana 2 yil yuradi | Me'yoriy | Moylanadi
+? Shina yon devorida shish bor. | Shina almashtiriladi | Bosim oshiriladi | Yelim surtiladi | Orqaga qo'yiladi
+? Domkratdagi avtomobil ostiga qachon kiriladi? | Tayanch qo'yilgach | Darhol | Ikki kishi ushlasa | Hech qanday shartsiz
+? Lampa yangi, lekin yonmaydi. Keyingi qadam? | Saqlagichni tekshirish | Farani tashlash | Shinani ko'rish | Moy quyish
+? Rul lyufti 14°, yengil avtomobil. | Me'yordan oshgan | Me'yorda | Juda kichik | Ahamiyatsiz
+? Tormoz shlangida shish bor. | Shlang almashtiriladi | Lenta o'raladi | E'tiborsiz | Qisib qo'yiladi
+? Ustuvorlikda birinchi bo'lib: | Tormoz nosozligi | Salon chirog'i | Radio | Gilamcha
+? Ta'mirdan keyin nima qilinadi? | Qayta nazorat | Hech narsa | Varaqa yirtiladi | Bo'yaladi
+@gloss
+Defekt varaqasi :: Defect report :: Topilgan nosozliklar va tavsiyalar yoziladigan hujjat.
+Multimetr :: Multimeter :: Kuchlanish, tok va qarshilikni o'lchash asbobi.
+Saqlagich :: Fuse :: Ortiqcha tokda zanjirni uzuvchi element.
+Rul uchligi :: Tie rod end :: Rul tortqisi bilan g'ildirakni bog'lovchi sharnir.
+Tayanch :: Jack stand :: Ko'tarilgan avtomobilni ushlab turuvchi moslama.
+Yon devor :: Sidewall :: Shinaning protektor va bort orasidagi qismi.

@@ -1,0 +1,74 @@
+@meta
+goal: Nosozliklarning harakat xavfsizligiga ta'sirini, ularni ovoz, hid, tebranish va avtomobil xulqi orqali aniqlash belgilarini o'rgatish.
+natija: Nosozlik belgilarini sezgi organlari bo'yicha guruhlaydi ;; Har belgining ehtimoliy sababini aytadi ;; Belgining xavf darajasini baholaydi ;; Harakat paytida paydo bo'lgan belgiga to'g'ri javob beradi
+warm: Metall ishqalanish ovozini tasvirlab, «Bu nima bo'lishi mumkin?» deb so'raydi. || Taxmin aytadi.
+method: «Besh sezgi» || Belgi orqali nosozlikni topish || 15 daqiqa || Guruh «ko'rdim», «eshitdim», «hid keldi», «sezdim» kartochkasini oladi ;; Unga mos sabab va xavf darajasini topadi ;; Guruhlar kartochkani almashtiradi || O'quvchi kamida sakkiz belgining sababini aytadi
+home: Avtomobilda yurganda eshitilgan uchta ovozni tasvirlab, sababini taxmin qiling.
+task: Belgi — sabab — xavf — harakat jadvalini 8 qatorda to'ldiring.
+task: «Avtomobil tormozda o'ngga tortadi» degan shikoyat uchun uch ehtimoliy sabab yozing.
+@maruza
+### Avtomobil haydovchi bilan «gaplashadi»
+[slide: Ko'rish: dog', tutun, chiroq ;; Eshitish: g'ijirlash, taqillash ;; Hid: kuygan, benzin ;; Sezish: tebranish, tortish | sense61.svg]
+Ko'p nosozliklar ishdan chiqishdan oldin belgi beradi. Tajribali haydovchi yangi ovoz, hid yoki tebranishni darhol payqaydi.
+Baland musiqa bilan yurgan haydovchi esa g'ildirak podshipnigining guvillashini haftalab eshitmaydi.
+[fig: grid sense61.svg :: Nosozlik belgilari :: K | Ko'rish | Dog', tutun, panel chirog'i ;; E | Eshitish | G'ijirlash, taqillash, guvillash ;; H | Hid | Kuygan kolodka, benzin, sim ;; S | Sezish | Tebranish, tortish, yumshoq pedal]
+### Tormoz va rul belgilari
+[slide: G'ijirlash: kolodka yeyilgan ;; Pedal titraydi: disk qiyshaygan ;; Bir tomonga tortadi: notekis tormoz ;; Rul titraydi: balans | shot-brake.webp]
+| Belgi | Ehtimoliy sabab | Xavf |
+| Tormozda metall tovush | Kolodka tugagan | Yuqori |
+| Pedal titraydi | Disk notekis yeyilgan | O'rta |
+| Tormozda bir tomonga tortadi | Support qotgan, moy tekkan | Yuqori |
+| 80–100 km/soatda rul titraydi | G'ildirak balansi | O'rta |
+| To'g'ri yo'lda tortadi | Shina bosimi, burchaklar | O'rta |
+Tormozda bir tomonga tortish ho'l yo'lda avtomobilni aylantirib yuborishi mumkin.
+### Dvigatel va elektr belgilari
+[slide: Oq quyuq tutun: sovitish suyuqligi ;; Ko'k tutun: moy yonmoqda ;; Qora tutun: boy aralashma ;; Harorat strelkasi qizilda | smoke61.svg]
+Chiqindi gaz rangi dvigatel holatini ko'rsatadi. Sovuqda ozgina oq bug' me'yoriy, doimiy quyuq oq tutun esa sovitish suyuqligi silindrga tushayotganini bildirishi mumkin.
+Harorat strelkasi qizil chegaraga chiqsa, isitgich eng kuchli holatga qo'yiladi, xavfsiz joyda to'xtab dvigatel o'chiriladi.
+[fig: grid smoke61.svg :: Tutun rangi nimani bildiradi? :: O | Oq, quyuq | Sovitish suyuqligi yonmoqda ;; K | Ko'k | Moy yonmoqda ;; Q | Qora | Yoqilg'i ortiqcha]
+### Yong'in xavfi belgilari
+[slide: Benzin hidi — to'xta ;; Kuygan sim hidi ;; Kapotdan tutun ;; Kapotni keng ochmang]
+Benzin hidi kelsa, dvigatel va elektr qurilmalar o'chiriladi, hamma avtomobildan uzoqlashadi. Kapotdan tutun chiqsa, uni birdan keng ochish mumkin emas: havo kirib olov kuchayadi.
+O't o'chirgich tirqishdan, olov asosiga yo'naltiriladi. Olov kuchaysa, uzoqlashib 101 ga qo'ng'iroq qilinadi.
+### Harakatda belgi paydo bo'lsa
+[slide: Musiqani o'chir ;; Tezlikni pasaytir ;; Xavfsiz joyda to'xta ;; Tekshir va baho ber | chain61.svg]
+Yangi belgi paydo bo'lganda birinchi qadam musiqani o'chirib, tezlikni pasaytirishdir. Keyin xavfsiz joyda to'xtab, manba aniqlanadi.
+[fig: chain chain61.svg :: Belgi paydo bo'lganda :: Tingla | Musiqani o'chir ;; Sekinla | Keskin harakatsiz ;; To'xta | Xavfsiz joyda, avariya chirog'i ;; Tekshir | Dog', tutun, g'ildirak ;; Qaror | Yurish, servis, evakuator]
+@vaziyat
+Bitta g'ildirak qizigan :: Safardan keyin bitta disk juda issiq va kuygan hid bor. :: Support qotib, kolodka diskni doim siqib turibdi. :: Tormoz ishdan chiqishi mumkin, avtomobil ta'mirlanadi.
+Gaz bosilganda guvillash :: Tezlik oshgani sari guvillash kuchaymoqda, burilishda o'zgaradi. :: G'ildirak podshipnigi yeyilgan bo'lishi ehtimoli bor. :: Yaqin servisga past tezlikda boriladi, kechiktirilmaydi.
+@savol
+Nosozlik belgilarining to'rt guruhini ayting.
+Tormozda g'ijirlash nimani bildiradi?
+Ko'k tutun sababi nima?
+Kapotdan tutun chiqsa nima qilasiz?
+Harakatda yangi ovoz paydo bo'lsa birinchi qadam qaysi?
+@xulosa
+Ovoz, hid, tebranish va dog'lar nosozlikni erta sezish imkonini beradi. Tormoz va yong'in belgilari darhol to'xtashni talab qiladi. Belgini e'tiborsiz qoldirish arzon ta'mirni og'ir hodisaga aylantiradi.
+@xarita
+title: Belgi bo'yicha nosozlikni aniqlash
+goal: Sakkizta belgining sababini va xavf darajasini topish.
+tools: Belgi kartochkalari, nosozliklar jadvali, ish varag'i
+Belgini o'qish :: Kartochka :: Belgini va sharoitni yozing. :: Belgi aniq
+Tizim :: Avtomobil sxemasi :: Qaysi tizimga tegishli ekanini toping. :: Tizim topildi
+Sabab :: Jadval :: Ikki ehtimoliy sabab yozing. :: Sabablar yozildi
+Xavf :: Rangli stiker :: Qizil, sariq yoki yashil rang bering. :: Daraja asoslandi
+Harakat :: Ish varag'i :: Haydovchi nima qilishini yozing. :: Harakat to'g'ri
+@quiz
+? Tormozda metall ishqalanish tovushi nimani bildiradi? | Kolodka tugagan | Yangi kolodka yaxshi | Yoqilg'i kam | Shina bosimi yuqori
+? Pedal tormozda titraydi. | Disk notekis yeyilgan | Lampa kuygan | Moy ko'p | Radio nosoz
+? Ko'k tutun nimadan? | Moy yonishidan | Suvdan | Yoqilg'i ozligidan | Tormozdan
+? Salonda kuchli benzin hidi. | To'xtab, dvigatelni o'chirib uzoqlashaman | Chekaman | Oynani yopaman | Tezlashaman
+? 90 km/soatda rul titraydi. Ehtimoliy sabab? | G'ildirak balansi | Salon filtri | Akkumulyator | Signal
+? Kapotdan tutun chiqmoqda. Nima qilish mumkin emas? | Kapotni birdan keng ochish | Dvigatelni o'chirish | Uzoqlashish | O't o'chirgich olish
+? Bir tomondagi disk juda qizigan. | Support qotgan bo'lishi mumkin | Me'yoriy | Shina yangi | Yo'l sovuq
+? Harorat strelkasi qizilda. | To'xtab dvigatelni o'chirish | Tezlashish | Konditsionerni yoqish | Radiator qopqog'ini ochish
+? Harakatda yangi ovoz eshitildi. Birinchi harakat? | Musiqani o'chirib, sekinlash | Musiqani balandlatish | Tezlashish | E'tibor bermaslik
+? Tormozda bir tomonga tortish qayerda ayniqsa xavfli? | Ho'l yo'lda | Turargohda | Garajda | Yuvishda
+@gloss
+Belgi (simptom) :: Symptom :: Nosozlik borligini ko'rsatuvchi tashqi alomat.
+Support :: Brake caliper :: Kolodkalarni diskka siquvchi mexanizm.
+Podshipnik :: Bearing :: G'ildirak yoki valning erkin aylanishini ta'minlovchi qism.
+Balanslash :: Wheel balancing :: G'ildirak massasini teng taqsimlash.
+Tebranish :: Vibration :: Kuzov yoki rulda seziladigan davriy silkinish.
+Qizib ketish :: Overheating :: Haroratning me'yordan oshishi.

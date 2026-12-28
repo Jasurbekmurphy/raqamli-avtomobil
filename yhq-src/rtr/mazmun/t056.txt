@@ -1,0 +1,70 @@
+@meta
+goal: Harakat xavfsizligiga ta'sir qiluvchi texnik tizimlarni faol, passiv va hodisadan keyingi xavfsizlik guruhlariga ajratib o'rgatish hamda ularning o'zaro bog'liqligini ko'rsatish.
+natija: Faol va passiv xavfsizlikni farqlaydi ;; Tormoz, rul, shina va yoritishning vazifasini tushuntiradi ;; ABS va ESC qanday yordam berishini aytadi ;; Tizimlar bir-biriga bog'liqligini misol bilan ko'rsatadi
+warm: «Avtomobildagi qaysi qism sizni YTHdan saqlaydi, qaysi biri YTH paytida himoya qiladi?» || Ikki ustunga yozadi.
+method: «Xavfsizlik klasteri» || Tizimlarni vazifasiga ko'ra guruhlash || 15 daqiqa || Doska o'rtasiga «Xavfsiz avtomobil» yoziladi ;; Guruhlar tizim kartochkalarini uch shoxga joylaydi ;; Ikki tizim orasidagi bog'liqlik strelka bilan ko'rsatiladi || Klasterda kamida 12 tizim to'g'ri joylangan
+home: O'zingizga tanish avtomobilning xavfsizlik tizimlarini yo'riqnomasidan topib, ro'yxat tuzing.
+task: Faol va passiv xavfsizlik tizimlarini oltitadan yozing.
+task: ABS bor va yo'q avtomobilning sirpanchiq yo'ldagi farqini tushuntiring.
+@maruza
+### Xavfsizlikning uch bosqichi
+[slide: Faol: hodisaning oldini oladi ;; Passiv: oqibatni yengillashtiradi ;; Hodisadan keyin: qutqarishni osonlashtiradi | sys56.svg]
+Avtomobil xavfsizligi uch bosqichga bo'linadi. Faol xavfsizlik to'qnashuvdan qochishga, passiv xavfsizlik zarba paytida odamni himoya qilishga, hodisadan keyingi xavfsizlik esa yong'in chiqmasligi va eshik ochilishiga xizmat qiladi.
+[fig: grid sys56.svg :: Xavfsizlikning uch bosqichi :: F | Faol xavfsizlik | Tormoz, rul, shina, chiroq, ABS, ESC ;; P | Passiv xavfsizlik | Kamar, yostiqcha, kuzov, bosh tayanchi ;; K | Hodisadan keyingi | Yoqilg'ini uzish, eshik ochilishi, SOS]
+### Faol xavfsizlikning to'rt ustuni
+[slide: Tormoz: to'xtatadi ;; Rul: yo'naltiradi ;; Shina: yo'lga bog'laydi ;; Yoritish: ko'radi va ko'rsatadi | four56.svg]
+Tormoz, rul, shina va yoritish — harakat xavfsizligining to'rt ustuni. Avtomobilning yo'l bilan butun aloqasi to'rtta kaft kattaligidagi shina izidan o'tadi.
+Eng zamonaviy tormoz ham yeyilgan shinada yordam bermaydi. Chunki tormoz kuchini yo'lga shina uzatadi.
+[fig: grid four56.svg :: Faol xavfsizlikning to'rt ustuni :: 1 | Tormoz tizimi | Sekinlash, to'xtash, joyida ushlash ;; 2 | Rul boshqaruvi | Yo'nalishni aniq saqlash ;; 3 | Shina va osma | Yo'l bilan tishlashish ;; 4 | Yoritish va ko'rinish | Chiroq, oyna, tozalagich, ko'zgu]
+### Elektron yordamchilar
+[slide: ABS: g'ildirak bloklanmaydi ;; ESC: sirpanishni kamaytiradi ;; AEB: o'zi tormozlaydi ;; Fizikani bekor qilmaydi | skid.svg]
+ABS tormozlanganda g'ildirakning to'liq qulflanishiga yo'l qo'ymaydi, shu sababli rul boshqaruvi saqlanadi. ESC alohida g'ildirakni tormozlab, avtomobilni burilishda ushlab qoladi.
+Avtomatik tormozlash to'siqni sezib, haydovchi kechiksa o'zi tormoz beradi. Lekin hech bir yordamchi muz ustida quruq asfaltdagidek to'xtata olmaydi.
+[fig: scene skid.svg :: Sirpanish va uni to'g'rilash :: skid]
+### Passiv xavfsizlik
+[slide: Kamar — asosiy himoya ;; Yostiqcha — kamarga qo'shimcha ;; Bosh tayanchi — bo'yinni saqlaydi ;; Kuzovning ezilish zonasi]
+Old qismdagi ezilish zonasi zarba energiyasini yutadi, salon qafasi esa odamlar uchun yashash joyini saqlaydi. Kamar tanani tutib turadi, yostiqcha bosh va ko'krakka zarbani yumshatadi.
+Bosh tayanchi orqadan urilganda bo'yin jarohatining oldini oladi, uning markazi boshning balandligida bo'lishi kerak.
+### Tizimlarning o'zaro bog'liqligi
+[slide: Yumshoq amortizator — uzun tormoz yo'li ;; Past bosim — yomon boshqaruv ;; Zaif akkumulyator — xira chiroq]
+Amortizator yeyilsa, g'ildirak yo'ldan sakraydi, ABS noto'g'ri ishlay boshlaydi va tormoz yo'li uzayadi. Shina bosimi past bo'lsa, rul javobi sustlashadi va shina qiziydi.
+Shuning uchun texnik tekshiruvda bitta qism emas, butun zanjir baholanadi.
+@vaziyat
+ABS chirog'i yondi :: Panelda sariq ABS chirog'i yonib qoldi, tormoz ishlayapti. :: Oddiy tormoz ishlaydi, lekin g'ildirak bloklanishi mumkin. :: Tezlikni pasaytirib, masofani oshirib servisga boriladi.
+Yangi tormoz, eski shina :: Mijoz tormoz kolodkasini almashtirdi, shina protektori 1 mm. :: Ho'l yo'lda tormoz kuchi yo'lga o'tmaydi. :: Usta shinani ham almashtirishni tavsiya qiladi.
+@savol
+Faol va passiv xavfsizlik farqi nimada?
+ABS nimaga yordam beradi?
+Nega shina tormoz tizimining bir qismidek muhim?
+Bosh tayanchi qanday sozlanadi?
+Amortizator tormoz yo'liga qanday ta'sir qiladi?
+@xulosa
+Faol tizimlar hodisaning oldini oladi, passiv tizimlar oqibatini yengillashtiradi. Tormoz, rul, shina va yoritish bir-biriga bog'liq, bittasining nosozligi butun zanjirni zaiflashtiradi.
+@xarita
+title: Avtomobildagi xavfsizlik tizimlarini topish
+goal: O'quv avtomobilida xavfsizlik tizimlarini aniqlash va guruhlash.
+tools: O'quv avtomobili, tizim kartochkalari, yo'riqnoma, ish varag'i
+safety: Avtomobil qo'l tormozida, dvigatel o'chirilgan. Yostiqcha va uning simlariga tegmang.
+Tashqi ko'rik :: O'quv avtomobili :: Shina, chiroq, ko'zgu, oynalarni toping. :: Faol qismlar yozildi
+Salon :: O'quv avtomobili :: Kamar, yostiqcha belgisi, bosh tayanchini ko'rsating. :: Passiv qismlar yozildi
+Panel :: Yo'riqnoma :: ABS, ESC, tormoz ogohlantirish chiroqlarini toping. :: Belgilar tanildi
+Guruhlash :: Kartochkalar :: Tizimlarni uch guruhga ajrating. :: 12 tizim joylandi
+Sozlash :: Bosh tayanchi :: Balandligini o'zingizga moslang. :: To'g'ri sozlandi
+@quiz
+? Qaysi tizim faol xavfsizlikka kiradi? | Tormoz tizimi | Yostiqcha | Kamar | Bosh tayanchi
+? Yostiqcha qaysi guruhga kiradi? | Passiv xavfsizlik | Faol xavfsizlik | Yoritish | Rul
+? ABS ning asosiy vazifasi? | G'ildirak bloklanishining oldini olish | Tezlikni oshirish | Yoqilg'i tejash | Shinani damlash
+? ESC qachon yordam beradi? | Avtomobil sirpanib burilganda | Turganda | Yoqilg'i quyishda | Eshik ochilganda
+? Tormoz kuchini yo'lga nima uzatadi? | Shina | Rul | Kapot | Akkumulyator
+? Yeyilgan amortizator nimaga olib keladi? | Tormoz yo'li uzayadi | Tezlik cheklanadi | Chiroq kuchayadi | Hech narsaga
+? Bosh tayanchi qanday balandlikda? | Markazi bosh balandligida | Yelka ostida | Olib tashlangan | Eng pastda
+? ABS ogohlantirish chirog'i yondi, tormoz ishlayapti. | Ehtiyot bo'lib servisga boraman | E'tibor bermayman | Tezlashaman | Lampani olib tashlayman
+? Ezilish zonasi nima qiladi? | Zarba energiyasini yutadi | Avtomobilni bezaydi | Yoqilg'i saqlaydi | Shovqinni kamaytiradi
+? Muz ustida ABS avtomobilni quruq yo'ldagidek to'xtatadimi? | Yo'q | Ha | Faqat orqa g'ildirakda | Faqat 90 km/soatda
+@gloss
+Faol xavfsizlik :: Active safety :: YTHning oldini olishga xizmat qiluvchi tizimlar.
+Passiv xavfsizlik :: Passive safety :: YTH paytida jarohatni kamaytiruvchi tizimlar.
+ABS :: Anti-lock braking system :: Tormozlanganda g'ildirak bloklanishining oldini oluvchi tizim.
+ESC :: Electronic stability control :: Avtomobil turg'unligini saqlovchi elektron tizim.
+Ezilish zonasi :: Crumple zone :: Zarba energiyasini yutish uchun deformatsiyalanadigan kuzov qismi.
+Amortizator :: Shock absorber :: Osma tebranishini so'ndiruvchi qurilma.

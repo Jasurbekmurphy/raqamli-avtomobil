@@ -1,0 +1,70 @@
+@meta
+goal: Turli yo'l vaziyatlarida xavfsiz tezlikni hisob va kuzatuv asosida tanlash, simulyatsiyada tekshirish va qarorni himoya qilish.
+natija: Vaziyat uchun tezlikni 1 daqiqada tanlaydi ;; To'xtash yo'lini jadvalsiz chamalaydi ;; Tezlik xatosining oqibatini ko'rsatadi ;; O'z tanlovini tekshiradi
+warm: Tez hisob: 50, 60, 80 km/soat uchun reaksiya yo'lini og'zaki so'raydi. || 14, 17, 22 metr deb javob beradi.
+method: «Tezlik laboratoriyasi» || Hisob, tajriba, xulosa || 50 daqiqa || Guruh sakkiz vaziyatdan to'rttasini tanlaydi ;; Har birida tezlikni hisoblab, simulyatsiyada sinaydi ;; Natija va taxmin jadvalda solishtiriladi || To'rttadan uchtasi hodisasiz
+home: Oilangizdagi haydovchiga to'xtash yo'li jadvalini tushuntiring va fikrini yozing.
+task: Sakkiz vaziyat uchun tezlik jadvalini to'ldiring.
+task: Bitta vaziyatda tezlikni 20 km/soatga oshirib, oqibatini hisoblang.
+@maruza
+### Tez chamalash usuli
+[slide: Reaksiya: tezlik ÷ 10 × 3 ;; Tormoz: (tezlik ÷ 10)² ÷ 2 ;; Jami — ikkalasi qo'shiladi | quick83.svg]
+Yo'lda kalkulyator yo'q, shuning uchun sodda usul kerak. Tezlikni 10 ga bo'lib, 3 ga ko'paytirsangiz reaksiya yo'li chiqadi. Shu sonni kvadratga ko'tarib, ikkiga bo'lsangiz quruq yo'ldagi tormoz yo'li chiqadi.
+60 km/soat: 6 × 3 = 18 metr, 36 ÷ 2 = 18 metr, jami 36 metr. Aniq hisob 37 metr edi, ya'ni usul ishonchli.
+[fig: chain quick83.svg :: Tez chamalash, 60 km/soat :: 60 ÷ 10 | 6 ;; 6 × 3 | Reaksiya 18 m ;; 6 × 6 ÷ 2 | Tormoz 18 m ;; Jami | 36 m ;; Ho'l yo'l | Yana 15 m qo'sh]
+### Sakkiz vaziyat
+[slide: Har vaziyatda: chegara, xavf, tezlik ;; Javobni yashirib, avval o'zing hisobla | shot-traffic.webp]
+| Vaziyat | Chegara | Tavsiya | Sabab |
+| Quruq, bo'sh ko'cha | 60 | 60 gacha | To'siq yo'q |
+| Maktab oldi, dars tugadi | 30 | 20–30 | Bolalar |
+| Ho'l yo'l, ko'rinish 40 m | 70 | 50 gacha | 38 m kerak |
+| Hovli | 20 | 10–20 | Bola, turgan avtomobil |
+| Muzli shahar ko'chasi | 60 | 20–30 | μ 0,15 |
+| Tun, yaqin chiroq | 100 | 60–70 | Yoritilgan masofa |
+| Yo'l ta'miri | Belgi bo'yicha 40 | 40 dan past | Ishchi, torayish |
+| Tepalik cho'qqisi | 100 | Oldindan 70 | Ko'rinish yo'q |
+### Xato tezlikning narxi
+[slide: 50 da to'xtaydi ;; 60 da 40 km/soat bilan uradi ;; 70 da deyarli tormozsiz uradi | cost83.svg]
+28 metr oldinda to'siq bo'lsa, 50 km/soatda kelayotgan to'xtaydi. 60 da kelayotgan taxminan 40 km/soat tezlikda, 70 da kelayotgan taxminan 58 km/soat tezlikda uriladi.
+Tezlik biroz oshirilsa ham urilish kuchi keskin ortadi.
+[fig: bars cost83.svg :: 28 metrdagi to'siqqa urilish tezligi (quruq) :: 50 km/soat|0|km/soat ;; 60 km/soat|40|km/soat ;; 70 km/soat|58|km/soat]
+### Laboratoriya hisoboti
+[slide: Taxmin ;; Sinov natijasi ;; Farq sababi ;; Yangi qoida | stopping_dist.svg]
+Hisobotda taxmin bilan natija yoziladi. Farq bo'lsa, sababi izlanadi: reaksiya kechikdimi, qoplama noto'g'ri baholandimi yoki ko'rinishmi?
+[fig: scene stopping_dist.svg :: To'xtash yo'li tarkibi :: stopping_dist]
+@vaziyat
+«Atigi o'nta oshirdim» :: O'quvchi maktab oldida 40 km/soat tanladi. :: To'xtash yo'li 13 o'rniga 20 metr, zarba energiyasi deyarli 1,8 barobar. :: 30 va undan past tezlikka qaytadi.
+Yaqin chiroqda 100 :: Tunda bo'sh trassa, yaqin chiroq taxminan 50–60 metr yoritadi. :: 100 km/soatda to'xtash yo'li 84 metr, to'siq kech ko'rinadi. :: 60–70 km/soat tanlanadi yoki qoidaga mos uzoq chiroq yoqiladi.
+@savol
+Tez chamalash usulini 50 km/soat uchun bajaring.
+Maktab oldida 40 km/soatning oqibati qanday?
+Sinovda qaysi vaziyat kutilmagan bo'ldi?
+Taxmin va natija farqini nima tushuntiradi?
+@xulosa
+Xavfsiz tezlikni tanlash hisobga asoslangan odat. Tez chamalash usuli istalgan joyda to'xtash yo'lini topishga yordam beradi, 10 km/soatlik xato esa to'qnashuv bilan tugashi mumkin.
+@xarita
+title: Xavfsiz tezlikni tanlash laboratoriyasi
+goal: To'rt vaziyatda tezlikni tanlab, sinovda tekshirish.
+tools: Vaziyat varaqalari, kalkulyator, «3D missiyalar» bo'limi, hisobot
+Tanlash :: Varaqa :: Chegara va xavfni yozing. :: Vaziyat tahlil qilindi
+Chamalash :: Tez usul :: To'xtash yo'lini og'zaki toping. :: Metr topildi
+Sinash :: Simulyatsiya :: Tanlangan tezlikda bajaring. :: Natija yozildi
+Solishtirish :: Hisobot :: Taxmin va natijani solishtiring. :: Farq izohlandi
+Qoida :: Hisobot :: Shaxsiy tezlik qoidangizni yozing. :: Qoida tayyor
+@quiz
+? Tez usulda 50 km/soatda reaksiya yo'li? | 15 m | 5 m | 50 m | 25 m
+? Tez usulda 80 km/soatda quruqda tormoz yo'li? | 32 m | 8 m | 64 m | 16 m
+? Tez usulda 60 km/soatda jami? | 36 m | 18 m | 60 m | 12 m
+? Dars tugagan payt, maktab oldi. Tezlik? | 20–30 km/soat | 60 km/soat | 50 km/soat | 40 km/soat
+? Muzli ko'cha, chegara 60. | 20–30 km/soat | 60 km/soat | 50 km/soat | 70 km/soat
+? Tunda yaqin chiroqda 100 km/soat nega xavfli? | To'xtash yo'li yoritilgan masofadan uzun | Yoqilg'i ko'p ketadi | Chiroq kuyadi | Xavfli emas
+? 28 m oldinda to'siq, 60 km/soat. Natija? | Taxminan 40 km/soatda urilish | To'liq to'xtash | 60 da urilish | Hech narsa
+? Hovlida tezlik? | 10–20 km/soat | 40 km/soat | 60 km/soat | 50 km/soat
+? Yo'l ta'mirida: | Belgidan oshmay, ehtiyot bo'laman | Oldingi tezlikda | Tezroq o'taman | Belgini aylanib o'taman
+? Taxmin va natija farq qilsa: | Sababini topaman | Natijani o'chiraman | E'tibor bermayman | Tezlikni oshiraman
+@gloss
+Chamalash :: Estimation :: Aniq o'lchamasdan yaqin qiymatni topish.
+Urilish tezligi :: Impact speed :: To'siqqa urilish paytidagi tezlik.
+Tajriba :: Experiment :: Taxminni amalda tekshirish.
+Zaxira masofa :: Safety margin :: To'xtash yo'lidan ortiqcha qoldirilgan masofa.
+Hisobot :: Report :: Ish natijasining yozma bayoni.

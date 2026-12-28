@@ -1,0 +1,72 @@
+@meta
+goal: Transport oqimining zichligi, tezligi va tarkibini baholash hamda oqim xususiyatiga mos harakat uslubini tanlashni o'rgatish.
+natija: Zichlik, tezlik va jadallik tushunchalarini farqlaydi ;; Oqim holatini baholaydi ;; To'lqinli tirbandlik sababini tushuntiradi ;; Zich oqimda xavfsiz uslub tanlaydi
+warm: «Hech qanday hodisa bo'lmagan yo'lda nega tirbandlik paydo bo'ladi?» || Sabab taxmin qiladi.
+method: «Jonli oqim» || Tirbandlik to'lqinini his qilish || 15 daqiqa || 10–12 o'quvchi aylana bo'ylab bir tekis yuradi ;; Bittasi birdan to'xtab, yana yuradi ;; To'xtash to'lqini orqaga qanday tarqalishi kuzatiladi || O'quvchilar to'lqin sababini izohlaydi
+home: Piyodalar yo'lagidan 1 daqiqada o'tgan transportlarni turlariga ajratib sanang.
+task: Kuzatuv asosida oqim jadalligini hisoblang.
+task: Zich oqimda silliq haydashning uch foydasini yozing.
+@maruza
+### Oqimning uch o'lchovi
+[slide: Zichlik — 1 km dagi transport soni ;; Jadallik — 1 soatda o'tgan soni ;; Tezlik — o'rtacha km/soat | flow76.svg]
+Transport oqimi zichlik, jadallik va tezlik bilan o'lchanadi. Jadallik zichlik bilan tezlik ko'paytmasiga teng: kilometrda 25 ta avtomobil 40 km/soatda yursa, soatiga 1000 ta o'tadi.
+Zichlik oshgan sari avval jadallik ko'payadi, keyin esa hamma sekinlashib, yo'l kamroq avtomobil o'tkaza boshlaydi.
+[fig: grid flow76.svg :: Oqimning uch o'lchovi :: Z | Zichlik | 1 km yo'ldagi avtomobil soni ;; J | Jadallik | 1 soatda kesimdan o'tgani ;; T | Tezlik | Oqimning o'rtacha tezligi]
+### Oqim holatlari
+[slide: Erkin: o'z tezligi ;; Qisman bog'liq: masofa muhim ;; Zich: sakrash befoyda ;; Tirband: to'xta-yur | state76.svg]
+| Holat | Belgisi | Haydovchi uslubi |
+| Erkin | Avtomobillar uzoq-uzoq | Chegaradagi tezlik, uzoqqa qarash |
+| Qisman bog'liq | Qator o'zgartirish qiyinlashadi | Masofani saqlash |
+| Zich | Hamma bir xil sekin | Qatorni o'zgartirmaslik |
+| Tirband | To'xtab-yurish | Sabr, oralarni ochiq qoldirish |
+[fig: bars state76.svg :: Tezlik zichlikka qanday bog'liq (taxminiy misol) :: Erkin oqim|70|km/soat ;; Qisman bog'liq|50|km/soat ;; Zich oqim|25|km/soat ;; Tirbandlik|8|km/soat]
+### «Hech narsadan» tirbandlik
+[slide: Bittasi keskin tormozladi ;; Orqadagi yanada qattiqroq ;; To'lqin orqaga tarqaladi ;; Yechim: silliq haydash | follow_2s.svg]
+Bir haydovchi keskin tormoz bossa, orqadagi biroz kechikib yanada qattiqroq bosadi. Bir necha avtomobildan keyin kimdir butunlay to'xtaydi. To'lqin harakatga teskari tarqaladi.
+Yetarli masofa saqlagan haydovchi tormoz o'rniga gazni qo'yib yuborish bilan kifoyalanib, to'lqinni so'ndiradi.
+[fig: scene follow_2s.svg :: Xavfsiz masofa to'lqinni so'ndiradi :: follow_2s]
+### Oqim tarkibi
+[slide: Yuk mashinasi: uzoq tormoz, katta ko'r zona ;; Avtobus: tez-tez to'xtaydi ;; Mototsikl: kichik ko'rinadi ;; Velosiped: himoyasiz | blind_spot.svg]
+Oqimda turli massa va o'lchamdagi transport birga yuradi. Og'ir avtomobil sekin tormozlanadi, mototsikl esa masofasi uzoqdek tuyuladi, lekin tez yetib keladi.
+Bekatdagi avtobus oldidan piyoda chiqishi mumkin. Aholi punktida bekatdan qo'zg'alayotgan avtobusga yo'l beriladi.
+[fig: scene blind_spot.svg :: Yuk mashinasining ko'r zonalari :: blind_spot]
+### Zich oqimda uslub
+[slide: Bir qatorda qol ;; Ikki avtomobil oldinga qara ;; Chorrahani to'sma ;; Telefonni qo'lga olma]
+Tiqilgan chorrahaga yashilda ham kirilmaydi: narigi tomonda joy bo'lmasa, kesishayotgan yo'l to'siladi. Zich oqimda qator almashtirish bir necha soniya beradi, xavf esa bir necha barobar oshadi.
+@vaziyat
+Yashil, lekin joy yo'q :: Chorraha narigi tomoni tiqilgan, sizga yashil yondi. :: Kirilsa, chorraha o'rtasida qolib, boshqalar to'siladi. :: To'xtash chizig'ida kutiladi.
+Doim sakraydigan haydovchi :: Zich oqimda biri har daqiqada qator almashtirmoqda. :: Yutug'i bir-ikki daqiqa, lekin har o'zgarish to'qnashuv xavfi va to'lqin sababi. :: O'z qatorida, tekis masofa bilan yuriladi.
+@savol
+Zichlik va jadallik farqi nimada?
+Sababsiz tirbandlik qanday paydo bo'ladi?
+Zich oqimda nega qator almashtirilmaydi?
+Chorraha narigi tomoni band bo'lsa nima qilasiz?
+@xulosa
+Oqim zichligi oshsa, tezlik kamayadi va har keskin harakat to'lqin hosil qiladi. Tekis tezlik, yetarli masofa va o'z qatorida yurish hamma uchun tezroq va xavfsizroq.
+@xarita
+title: Transport oqimini kuzatish va baholash
+goal: Oqim jadalligi va tarkibini o'lchab, holatini aniqlash.
+tools: Kuzatuv varaqasi, sekundomer, kalkulyator
+safety: Kuzatuv faqat piyodalar yo'lagidan, qatnov qismidan kamida 2 metr narida, o'qituvchi bilan.
+Joy :: Yo'lak :: Xavfsiz kuzatuv nuqtasini tanlang. :: Joy tanlandi
+Sanash :: Sekundomer :: 5 daqiqada turlari bo'yicha sanang. :: Sonlar yozildi
+Hisob :: Kalkulyator :: 5 daqiqalik sonni 12 ga ko'paytiring. :: Soatlik jadallik
+Baholash :: Jadval :: Oqim holatini aniqlang. :: Holat yozildi
+Tavsiya :: Ish varag'i :: Haydovchiga uch maslahat yozing. :: Tavsiya tayyor
+@quiz
+? Zichlik nimani bildiradi? | 1 km dagi transport sonini | Tezlikni | Yo'l kengligini | Yoqilg'i sarfini
+? 25 avtomobil/km va 40 km/soat. Jadallik? | 1000 avt/soat | 65 avt/soat | 25 avt/soat | 4000 avt/soat
+? Tirbandlik to'lqini qayoqqa tarqaladi? | Orqaga | Oldinga | Yonga | Tarqalmaydi
+? To'lqinni nima so'ndiradi? | Yetarli masofa va silliq haydash | Signal | Keskin tormoz | Qator almashtirish
+? Yashil yondi, chorraha ortida joy yo'q. | Chiziqda kutaman | Kiraman | Signal chalaman | Qarshi bo'lakdan o'taman
+? Mototsikl masofasi ko'pincha: | Haqiqiydan uzoqroq tuyuladi | Yaqinroq tuyuladi | Aniq bilinadi | Ahamiyatsiz
+? 5 daqiqada 60 avtomobil. Soatlik jadallik? | 720 | 300 | 60 | 1200
+? Aholi punktida bekatdan qo'zg'alayotgan avtobusga: | Yo'l beriladi | Signal beriladi | To'sib o'tiladi | E'tibor berilmaydi
+? Zich oqimda to'g'ri uslub? | O'z qatorida tekis yurish | Doim sakrash | Yaqin yurish | Yo'l yoqasidan yurish
+? Yuk mashinasi yengil avtomobilga nisbatan: | Uzoqroqda to'xtaydi | Tezroq to'xtaydi | Bir xil | To'xtamaydi
+@gloss
+Transport oqimi :: Traffic flow :: Yo'lda birga harakatlanayotgan transportlar.
+Zichlik :: Traffic density :: Yo'lning 1 kilometridagi transport soni.
+Jadallik :: Traffic volume :: Vaqt birligida kesimdan o'tgan transport soni.
+Tirbandlik :: Congestion :: Oqim sekinlashib, to'xtab-yuradigan holat.
+To'lqin effekti :: Phantom traffic jam :: Bitta tormozdan orqaga tarqaladigan sekinlashish.

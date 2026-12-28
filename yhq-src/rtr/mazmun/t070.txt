@@ -1,0 +1,73 @@
+@meta
+goal: Yo'l sharoitiga mos xavfsiz harakat trayektoriyasini va usulini tanlash, bo'lakda joylashish hamda burilish chizig'ini belgilash ko'nikmasini berish.
+natija: Trayektoriya tushunchasini izohlaydi ;; Bo'lak ichida xavfsiz o'rinni tanlaydi ;; Burilishda kechki cho'qqi usulini tushuntiradi ;; To'siqdan xavfsiz aylanib o'tadi
+warm: Burilishning uch xil chizig'ini chizib, «Qaysi biri xavfsiz?» deb so'raydi. || Tanlab, sababini aytadi.
+method: «Chiziqni chiz» || Trayektoriya loyihalash || 15 daqiqa || Guruhga yo'l sxemasi beriladi ;; Shaffof plyonkaga harakat chizig'i chiziladi ;; Plyonkalar ustma-ust qo'yilib solishtiriladi || Eng xavfsiz chiziq asoslab tanlanadi
+home: Uydan kollejgacha bitta burilish uchun xavfsiz trayektoriyani chizing.
+task: Uchta yo'l holati uchun trayektoriya chizing.
+task: Chuqurni aylanib o'tishda bajariladigan harakatlar ketma-ketligini yozing.
+@maruza
+### Trayektoriya nima?
+[slide: G'ildirak bosib o'tadigan chiziq ;; Ko'z qaerga qarasa, qo'l o'sha yerga ;; Tekis va bashoratli bo'lsin | traj70.svg]
+Trayektoriya — avtomobil yo'lda chizadigan harakat chizig'i. Xavfsiz trayektoriya silliq, boshqalarga tushunarli va o'z bo'lagi ichida bo'ladi.
+Haydovchi qayerga qarasa, avtomobil o'sha yerga boradi. Shuning uchun to'siqqa emas, uning yonidagi bo'sh joyga qaraladi.
+[fig: chain traj70.svg :: Trayektoriya tanlash bosqichlari :: Qara | 12–15 soniya oldinga ;; Bahola | To'siq, qoplama, odam ;; Tanla | Bo'sh va tekis joy ;; Sekinla | Burilishdan oldin ;; Bajar | Silliq rul harakati]
+### Bo'lakda joylashish
+[slide: O'rtacha holatda — bo'lak o'rtasi ;; Yuk mashinasi yonida — nariroq ;; Turgan avtomobildan 1 m ;; Velosipedchidan kamida 1–1,5 m | blind_spot.svg]
+Bo'lak ichida ham o'rin tanlanadi. Turgan avtomobillar yonidan o'tganda eshik ochilishi mumkin, shu sabab taxminan bir metr joy qoldiriladi.
+Yuk mashinasi yonida uzoq turilmaydi: uning ko'r zonasi keng, haydovchi sizni ko'rmaydi.
+[fig: scene blind_spot.svg :: Yuk mashinasining ko'r zonasi :: blind_spot]
+### Burilish chizig'i
+[slide: Sekin kir ;; Ichki chetga erta yaqinlashma ;; Chiqishni ko'rgach tezlash ;; O'z bo'lagidan chiqma | curve_line.svg]
+Xavfsiz usul «sekin kir — silliq chiq» deyiladi. Ichki chetga burilishning ikkinchi yarmida yaqinlashiladi, shunda chiqish erta ko'rinadi va avtomobil tashqariga otilmaydi.
+Poyga haydovchilari yo'lning butun kengligidan foydalanadi. Umumiy yo'lda bu taqiq: chiziq faqat o'z bo'lagingiz ichida tanlanadi.
+[fig: scene curve_line.svg :: Kechki cho'qqi usuli :: curve_line]
+### To'siqni aylanib o'tish
+[slide: Ko'zgu ;; Burilish chirog'i ;; Yo'l ber ;; Sekin aylan ;; Qaytib joylash | lane_change.svg]
+Chuqur yoki turgan avtomobilni aylanib o'tish — qator o'zgartirishdir. Avval ko'zguga va ko'r zonaga qaraladi, burilish chirog'i yoqiladi, qarshidagi va yondagi transportga yo'l beriladi.
+[fig: scene lane_change.svg :: Qatorni xavfsiz o'zgartirish :: lane_change]
+### Yo'l holati va usul
+[slide: Chuqurli: sekin, zigzagsiz ;; Loy: bir tekis gaz ;; Shag'al: katta masofa ;; Ho'l: g'ildirak izidan yurish]
+| Yo'l holati | Trayektoriya | Usul |
+| Ho'l asfalt | Oldingi avtomobil izidan | Yumshoq rul, 4 soniya masofa |
+| Shag'al | O'rtaga yaqinroq, o'z tomonida | Sekin, toshdan masofa |
+| Loy | Tekis chiziq | Bir tekis gaz, to'xtamaslik |
+| Chuqurli | Oldindan bitta silliq chiziq | Zigzagsiz, past tezlik |
+| Muz | Eng kam rul harakati | Past tezlik, 8–10 soniya |
+@vaziyat
+Chuqurlar orasida zigzag :: Haydovchi har chuqurni keskin aylanib yurmoqda. :: Orqadagi va qarshidagi uning yo'nalishini bilmaydi. :: Tezlik pasaytirilib, bitta silliq chiziq tanlanadi.
+Ochilgan eshik :: Turgan avtomobil eshigi birdan ochildi. :: Bir metr oraliq qoldirilgan bo'lsa, to'qnashuv bo'lmaydi. :: Turgan qatordan doim bir metr narida yuriladi.
+@savol
+Trayektoriya nima?
+Nega to'siqqa emas, bo'sh joyga qaraladi?
+«Sekin kir — silliq chiq» nimani anglatadi?
+Turgan avtomobildan qancha uzoqda yuriladi?
+Loyda qanday harakatlanasiz?
+@xulosa
+Xavfsiz trayektoriya oldindan tanlangan, silliq va o'z bo'lagi ichidagi chiziqdir. Nigohni bo'sh joyga qaratish, burilishdan oldin sekinlash va bir marta aniq harakat qilish asosiy tamoyillardir.
+@xarita
+title: Harakat trayektoriyasini loyihalash
+goal: Uch yo'l holatida xavfsiz chiziqni tanlash va asoslash.
+tools: Yo'l sxemalari, shaffof plyonka, marker, maket avtomobillar
+Tahlil :: Sxema :: Qoplama, to'siq va ko'rinishni belgilang. :: Xavflar aniqlandi
+Chizish :: Plyonka :: Uch variant chizing. :: Uch chiziq
+Solishtirish :: Mezon varag'i :: Silliqlik, ko'rinish, oraliqni baholang. :: Ball qo'yildi
+Maket :: Avtomobil maketi :: Tanlangan chiziqni ko'rsating. :: To'qnashuvsiz
+Xulosa :: Ish varag'i :: Nega shu chiziqligini yozing. :: Asoslandi
+@quiz
+? To'siqni aylanishda nigoh qayerga qaratiladi? | Bo'sh joyga | To'siqqa | Panelga | Orqaga
+? Burilishga qanday kiriladi? | Sekin, chiqishda silliq | Tez, o'rtada tormoz bilan | Neytralda | Qarshi bo'lakdan
+? Turgan avtomobillardan taxminan qancha oraliq? | 1 m | 10 sm | 5 m | Oraliq kerak emas
+? Poyga trayektoriyasi umumiy yo'lda: | Mumkin emas, bo'lakdan chiqiladi | Tavsiya qilinadi | Majburiy | Tunda mumkin
+? Chuqurli yo'lda to'g'ri usul? | Sekin, bitta silliq chiziq | Keskin zigzag | Tezlashib uchib o'tish | Keskin tormoz
+? Loyda qanday yuriladi? | Bir tekis gaz bilan to'xtamay | To'xtab-to'xtab | Keskin gaz | Neytralda
+? To'siqni aylanishdan oldin birinchi harakat? | Ko'zguga qarash | Rulni burish | Tezlashish | Signal berish
+? Yuk mashinasi yonida: | Uzoq turilmaydi | Doim yonma-yon yuriladi | Tormoz bosiladi | Chiroq o'chiriladi
+? Muzda trayektoriya: | Eng kam rul harakati | Keskin burilishlar | Zigzag | Farqi yo'q
+? Xavfsiz trayektoriya boshqalar uchun: | Bashorat qilinadigan | Kutilmagan | Ko'rinmas | Tez
+@gloss
+Trayektoriya :: Trajectory, driving line :: Avtomobil harakat chizig'i.
+Cho'qqi nuqtasi :: Apex :: Burilishda ichki chetga eng yaqin nuqta.
+Ko'r zona :: Blind spot :: Ko'zguda ko'rinmaydigan hudud.
+Yon oraliq :: Lateral clearance :: Yondagi obyektgacha bo'lgan masofa.
+Aylanib o'tish :: Bypassing :: To'siq yonidan o'tib ketish.

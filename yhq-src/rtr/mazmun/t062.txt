@@ -1,0 +1,75 @@
+@meta
+goal: Avtomobil nosozliklarini kelib chiqish sabablariga ko'ra guruhlash va har guruh uchun oldini olish choralarini belgilashni o'rgatish.
+natija: Nosozlik sabablarini to'rt guruhga ajratadi ;; Belgi va sababni farqlaydi ;; «Besh nega» usulini qo'llaydi ;; Har sabab uchun profilaktika taklif qiladi
+warm: «Lampa bir oyda uch marta kuydi. Aybdor lampami?» || Asl sababni izlaydi.
+method: «Besh nega» || Asl sababga yetib borish || 15 daqiqa || Nosozlik yoziladi va «nega?» deb so'raladi ;; Har javobdan keyin yana «nega?» deb davom etiladi ;; Oxirgi javobga profilaktika tanlanadi || Guruh asl sababni va bitta chorani ko'rsatadi
+home: Uydagi yoki avtomobildagi bitta nosozlikni «besh nega» usuli bilan tahlil qiling.
+task: O'n ikki nosozlikni to'rt sabab guruhiga ajrating.
+task: «Shina bir tomoni yeyilgan» holatini «besh nega» bilan tahlil qiling.
+@maruza
+### Belgi, nosozlik, sabab
+[slide: Belgi — ko'ringan alomat ;; Nosozlik — buzilgan holat ;; Sabab — nega buzildi? | cause62.svg]
+Belgi, nosozlik va sabab bir narsa emas. Rul titrashi belgi, g'ildirak balansi buzilgani nosozlik, chuqurga qattiq tushish esa sababdir.
+Usta faqat nosozlikni tuzatib, sababini topmasa, mijoz bir oydan keyin yana qaytadi.
+[fig: chain cause62.svg :: Belgidan sababga :: Belgi | Rul titraydi ;; Nosozlik | Balans buzilgan ;; Sabab | Chuqurga urilgan ;; Chora | Balans, disk tekshiruvi ;; Profilaktika | Tezlik, masofa]
+### Sabablarning to'rt guruhi
+[slide: Tabiiy yeyilish ;; Noto'g'ri foydalanish ;; Sifatsiz xizmat yoki qism ;; Tashqi ta'sir | groups62.svg]
+Birinchi guruh tabiiy yeyilish: kolodka, shina, moy va tasma vaqt o'tib eskiradi. Ikkinchisi noto'g'ri foydalanish: ortiqcha yuk, keskin tormoz, past bosim.
+Uchinchi guruh sifatsiz qism yoki xato ta'mirdan, to'rtinchisi yo'l chuquri, tuz, chang, jazirama kabi tashqi ta'sirdan kelib chiqadi.
+[fig: grid groups62.svg :: Nosozlik sabablari guruhlari :: 1 | Tabiiy yeyilish | Kolodka, shina, moy, tasma ;; 2 | Noto'g'ri foydalanish | Ortiqcha yuk, keskin haydash ;; 3 | Sifatsiz xizmat | Yomon qism, tortilmagan gayka ;; 4 | Tashqi ta'sir | Chuqur, tuz, chang, jazirama]
+### Guruhlash jadvali
+[slide: Bir nosozlikning bir necha sababi bo'ladi ;; Dalil bilan tasdiqlang ;; Taxmin — hali xulosa emas | tyre.svg]
+| Nosozlik | Ehtimoliy sabab | Guruh |
+| Shina cheti yeyilgan | Bosim uzoq vaqt past | Noto'g'ri foydalanish |
+| Kolodka tugagan | Yurilgan masofa | Tabiiy yeyilish |
+| Gayka bo'shagan | Kalit bilan tortilmagan | Sifatsiz xizmat |
+| Disk qiyshaygan | Chuqurga urilgan | Tashqi ta'sir |
+| Tormoz suyuqligi qaynagan | Muddati o'tgan | Xizmat ko'rsatilmagan |
+| Akkumulyator zaif | Sovuq va eskilik | Yeyilish va tashqi ta'sir |
+[fig: scene tyre.svg :: Shina yeyilishi — sabab izi :: tyre]
+### «Besh nega» usuli
+[slide: Tormoz yomon — nega? ;; Kolodka tugagan — nega? ;; Almashtirilmagan — nega? ;; Muddat yozilmagan — nega? ;; Tartib yo'q | why62.svg]
+Usul oddiy: har javobga yana «nega?» deyiladi. Odatda 3–5 qadamda texnik nosozlik ortida tashkiliy sabab ochiladi.
+Yuqoridagi misolda asl sabab kolodka emas, xizmat ko'rsatish jadvalining yo'qligi. Chora ham jadval tuzishdir.
+[fig: chain why62.svg :: Besh nega: tormoz misoli :: Nega 1 | Kolodka tugagan ;; Nega 2 | Vaqtida almashmagan ;; Nega 3 | Hech kim tekshirmagan ;; Nega 4 | Muddat yozilmagan ;; Asl sabab | Xizmat jadvali yo'q]
+### Profilaktika
+[slide: Yeyilish: muddat bo'yicha almashtirish ;; Foydalanish: haydovchini o'rgatish ;; Xizmat: qabul nazorati ;; Tashqi: mavsumiy tayyorgarlik]
+Har guruhning o'z chorasi bor. Yeyilishni reja bilan, noto'g'ri foydalanishni o'rgatish bilan, sifatsiz xizmatni nazorat bilan, tashqi ta'sirni mavsumiy tayyorgarlik bilan kamaytiramiz.
+G'ildirak yechib qo'yilgandan keyin gaykalar 50–100 kilometrdan so'ng qayta tekshirilishi tavsiya qilinadi.
+@vaziyat
+Uchinchi lampa :: Bir oyda uchta fara lampasi kuydi. :: Generator kuchlanishi me'yordan yuqori yoki lampa barmoq bilan ushlangan bo'lishi mumkin. :: Kuchlanish o'lchanadi, sabab topilgach lampa qo'yiladi.
+Bo'shagan g'ildirak :: Shina almashtirilgandan keyin taqillash paydo bo'ldi. :: Gayka yetarli kuch bilan tortilmagan, g'ildirak chiqib ketishi mumkin. :: Darhol to'xtab tortiladi, servisda nazorat tartibi joriy qilinadi.
+@savol
+Belgi va sabab orasidagi farq nima?
+Sabablarning to'rt guruhini ayting.
+«Besh nega» usuli qanday ishlaydi?
+Gayka bo'shashi qaysi guruhga kiradi?
+Yeyilish guruhida qanday profilaktika kerak?
+@xulosa
+Nosozlik sabablari yeyilish, noto'g'ri foydalanish, sifatsiz xizmat va tashqi ta'sirga bo'linadi. Asl sababni topgan usta nosozlikni bir marta tuzatadi va qaytalanishining oldini oladi.
+@xarita
+title: Nosozliklarni sabab bo'yicha guruhlash
+goal: 12 nosozlikni sabab guruhlariga ajratib, profilaktika yozish.
+tools: 12 kartochka, to'rt ustunli jadval, marker
+Saralash :: Kartochkalar :: Belgi va nosozlikni ajrating. :: Ikki to'plam
+Guruhlash :: Jadval :: Nosozliklarni to'rt ustunga joylang. :: 12 ta joylandi
+Tahlil :: «Besh nega» varag'i :: Bitta nosozlikni chuqur tahlil qiling. :: Asl sabab topildi
+Chora :: Ish varag'i :: Har guruhga bitta profilaktika yozing. :: To'rt chora
+Himoya :: Doska :: Xulosani boshqa guruhga isbotlang. :: Dalil keltirildi
+@quiz
+? Rul titrashi — bu: | Belgi | Sabab | Chora | Profilaktika
+? Gayka yetarli tortilmagan. Bu qaysi guruh? | Sifatsiz xizmat | Tabiiy yeyilish | Tashqi ta'sir | Belgi
+? Kolodkaning vaqt o'tib yupqalashishi? | Tabiiy yeyilish | Sifatsiz xizmat | Tashqi ta'sir | YTH
+? Disk chuqurga urilib qiyshaydi. | Tashqi ta'sir | Tabiiy yeyilish | Sifatsiz xizmat | Me'yoriy holat
+? «Besh nega» usulining maqsadi? | Asl sababni topish | Aybdorni jazolash | Vaqt o'tkazish | Narxni oshirish
+? Lampa oyiga uch marta kuyadi. Avval nima qilinadi? | Kuchlanish o'lchanadi | To'rtinchi lampa qo'yiladi | Fara bo'yaladi | Chiroq o'chiriladi
+? Past bosimda uzoq yurish qaysi guruh? | Noto'g'ri foydalanish | Tashqi ta'sir | Tabiiy yeyilish | Sifatsiz xizmat
+? G'ildirak almashtirilgach gaykalar qachon qayta tekshiriladi? | 50–100 km dan keyin | 5 yildan keyin | Hech qachon | 100 000 km dan keyin
+? Taxmin qachon xulosaga aylanadi? | Dalil bilan tasdiqlanganda | Mijoz xohlaganda | Usta charchaganda | Doim
+? Noto'g'ri foydalanishning profilaktikasi? | Haydovchini o'rgatish | Avtomobilni sotish | Bo'yash | Chiroq almashtirish
+@gloss
+Sabab :: Root cause :: Nosozlikni keltirib chiqargan asosiy omil.
+Profilaktika :: Preventive maintenance :: Nosozlikning oldini olish ishlari.
+Besh nega :: Five whys :: Asl sababni ketma-ket savol bilan topish usuli.
+Noto'g'ri foydalanish :: Misuse :: Transportdan qoidaga zid foydalanish.
+Tabiiy yeyilish :: Normal wear :: Me'yoriy foydalanishda qismning eskirishi.

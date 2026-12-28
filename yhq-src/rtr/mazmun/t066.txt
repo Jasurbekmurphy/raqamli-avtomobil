@@ -1,0 +1,70 @@
+@meta
+goal: Transport vositasining xavfsizlik tekshiruvini o'tkazish va uning natijasi asosida asosli, hujjatlashtirilgan qaror qabul qilish algoritmini o'rgatish.
+natija: Tekshiruv bosqichlarini sanaydi ;; Topilmani xavf darajasi bo'yicha baholaydi ;; Texnik ko'rik va xizmat ko'rsatishni farqlaydi ;; Qarorni yozma asoslaydi
+warm: Uch xil to'ldirilgan varaqani ko'rsatib, «Qaysi avtomobil yo'lga chiqadi?» deb so'raydi. || Tanlovini dalillaydi.
+method: «Komissiya» || Jamoaviy qaror qabul qilish || 20 daqiqa || Uch kishilik komissiya: tekshiruvchi, haydovchi, xavfsizlik mas'uli ;; Topilmalar xavf matritsasiga joylanadi ;; Ovoz berib qaror chiqariladi va asoslanadi || Yozma qaror imzolanadi
+home: Berilgan tekshiruv varaqasi bo'yicha qaror va asosini yozing.
+task: Beshta topilmani xavf matritsasiga joylang.
+task: Qaror matnini «topildi — me'yor — xavf — chora — muddat» tartibida yozing.
+@maruza
+### Tekshiruv turlari
+[slide: Kundalik ko'rik — haydovchi ;; Safar oldi nazorati — mexanik ;; Texnik xizmat — ustaxona ;; Davlat texnik ko'rigi | types66.svg]
+Tekshiruvlar chuqurligi va o'tkazuvchisi bilan farqlanadi. Kundalik ko'rik haydovchi zimmasida, tashkilotda mexanik nazorati qo'shiladi, texnik xizmat yurilgan masofaga qarab, majburiy texnik ko'rik belgilangan davrda o'tkaziladi.
+[fig: grid types66.svg :: Tekshiruv turlari :: 1 | Kundalik ko'rik | Haydovchi, har safar oldidan ;; 2 | Mexanik nazorati | Tashkilotda, yo'l varaqasi bilan ;; 3 | Texnik xizmat | Masofa yoki muddat bo'yicha ;; 4 | Texnik ko'rik | Vakolatli tashkilot, davriy]
+### Tekshiruv algoritmi
+[slide: Tayyorla ;; Ko'r ;; O'lcha ;; Bahola ;; Qaror qil ;; Yoz | algo66.svg]
+Algoritm doim bir xil tartibda bajariladi, shunda hech bir nuqta unutilmaydi. Tartib buzilsa, tekshiruvchi eng ko'p aynan «ko'nikib qolgan» joyni o'tkazib yuboradi.
+[fig: chain algo66.svg :: Tekshiruv algoritmi :: Tayyorla | Joy, asbob, varaqa ;; Ko'r | Aylana ko'rik ;; O'lcha | Bosim, chuqurlik, lyuft ;; Bahola | Xavf matritsasi ;; Qaror | Yozma, imzo bilan]
+### Xavf matritsasi
+[slide: Ehtimol: past, o'rta, yuqori ;; Oqibat: yengil, og'ir, halokatli ;; Ball = ehtimol × oqibat | risk66.svg]
+Har topilmaga ehtimol va oqibat bo'yicha 1 dan 3 gacha ball beriladi, keyin ko'paytiriladi. 1–2 ball past, 3–4 o'rta, 6–9 yuqori xavf hisoblanadi.
+| Topilma | Ehtimol | Oqibat | Ball | Qaror |
+| Kolodka 1 mm | 3 | 3 | 9 | Yurmaydi |
+| Bitta tormoz chirog'i yonmaydi | 2 | 3 | 6 | Tuzatilgach yuradi |
+| Protektor 2,5 mm | 1 | 3 | 3 | Kuzatuv, almashtirish rejasi |
+| Yuvgich suvi yo'q | 2 | 1 | 2 | To'ldiriladi |
+[fig: bars risk66.svg :: Topilmalar xavf balli :: Kolodka 1 mm|9|ball ;; Tormoz chirog'i|6|ball ;; Protektor 2,5 mm|3|ball ;; Yuvgich suvi|2|ball]
+### Bosimga berilmaslik
+[slide: «Shoshyapmiz» — sabab emas ;; «Bir marta» — sabab emas ;; Qaror me'yorga tayanadi ;; Yozma iz qoldiring]
+Amalda rahbar yoki mijoz «bir safar borib kelsin» deb bosim qilishi mumkin. Tekshiruvchi xotirjam holda me'yor va o'lchovni ko'rsatadi, qarorni yozma beradi.
+Nosoz transportni yo'lga chiqargan mansabdor shaxs ham javobgar bo'ladi. Shuning uchun imzo rasmiyatchilik emas.
+### Qarorni yozish
+[slide: Nima topildi ;; Me'yor qanday ;; Qanday xavf ;; Nima qilish kerak ;; Kim va qachon]
+Yaxshi qaror qisqa va aniq bo'ladi. Masalan: «Old chap kolodka 1 mm, me'yor kamida 2–3 mm. Tormoz ishdan chiqish xavfi yuqori. Almashtirilmaguncha foydalanilmasin. Mas'ul: usta, bugun».
+@vaziyat
+Mijoz shoshmoqda :: To'yga kechikayotgan mijoz tormoz chirog'ini keyin tuzatishni so'radi. :: Orqadagi haydovchi tormozni ko'rmaydi, ball 6. :: Lampa besh daqiqada almashtiriladi, keyin yo'lga chiqadi.
+Yashil varaqa, lekin ovoz bor :: Hamma o'lchov me'yorda, ammo haydovchi taqillash eshitganini aytdi. :: Varaqa hamma nosozlikni qamramaydi. :: Sabab topilmaguncha sinov safari va qo'shimcha tekshiruv o'tkaziladi.
+@savol
+Tekshiruvning to'rt turini ayting.
+Nega tartib doim bir xil bo'lishi kerak?
+Xavf balli qanday hisoblanadi?
+Rahbar bosim qilsa, tekshiruvchi nima qiladi?
+Qaror matnida qaysi besh ma'lumot bo'ladi?
+@xulosa
+Xavfsizlik tekshiruvi doimiy algoritm, o'lchov va xavf matritsasiga tayanadi. Qaror yozma asoslanadi va hech kimning shoshilishi me'yorni o'zgartirmaydi.
+@xarita
+title: Tekshiruv natijasi bo'yicha qaror chiqarish
+goal: Berilgan varaqadagi topilmalarni baholab, yozma qaror tayyorlash.
+tools: To'ldirilgan varaqalar, xavf matritsasi, qaror blankasi
+Varaqani o'qish :: Varaqa :: Me'yordan chetlangan bandlarni belgilang. :: Chetlanishlar topildi
+Ball :: Matritsa :: Ehtimol va oqibatni ko'paytiring. :: Ballar hisoblandi
+Ustuvorlik :: Ish varag'i :: Ballar bo'yicha tartiblang. :: Tartib tayyor
+Qaror :: Blanka :: Besh ma'lumotli matn yozing. :: Matn to'liq
+Himoya :: Komissiya :: Qarorni bosimga qaramay asoslang. :: Qaror imzolandi
+@quiz
+? Kundalik ko'rikni kim bajaradi? | Haydovchi | Piyoda | Sug'urtachi | Yo'lovchi
+? Ehtimol 3, oqibat 3. Ball? | 9 | 6 | 3 | 0
+? 6–9 ball qanday xavf? | Yuqori | Past | Yo'q | O'rta
+? Tekshiruv tartibi nega o'zgarmaydi? | Nuqtalar unutilmasligi uchun | Zerikmaslik uchun | Tez bo'lishi uchun emas, chiroyi uchun | Sabab yo'q
+? Rahbar nosoz avtomobilni chiqarishni talab qildi. | Yozma asos bilan rad etaman | Chiqaraman | Varaqani yashiraman | Haydovchiga aytmayman
+? Protektor 2,5 mm, yengil avtomobil. | Me'yorda, almashtirish rejalanadi | Taqiqlanadi | Yangi hisoblanadi | Ahamiyatsiz
+? O'lchovlar me'yorda, ammo taqillash bor. | Qo'shimcha tekshiriladi | Yuraveradi | Musiqa qo'yiladi | Varaqa yirtiladi
+? Qaror matnida nima bo'lishi shart? | Topilma, me'yor, xavf, chora, muddat | Faqat sana | Faqat imzo | Avtomobil rangi
+? Texnik xizmat nimaga qarab o'tkaziladi? | Masofa yoki muddatga | Ob-havoga | Haydovchi yoshiga | Rangga
+? Tormoz chirog'i yonmasligi kimga xavfli? | Orqadagilarga va o'zimizga | Hech kimga | Faqat piyodaga | Faqat old mashinaga
+@gloss
+Xavf matritsasi :: Risk matrix :: Ehtimol va oqibat bo'yicha xavfni baholash jadvali.
+Texnik ko'rik :: Vehicle inspection :: Transport holatining davriy majburiy tekshiruvi.
+Texnik xizmat ko'rsatish :: Maintenance :: Sozlikni saqlash bo'yicha rejali ishlar.
+Me'yordan chetlanish :: Deviation :: O'lchovning belgilangan chegaradan chiqishi.
+Mas'ul shaxs :: Responsible person :: Qaror va uning ijrosiga javob beruvchi xodim.
