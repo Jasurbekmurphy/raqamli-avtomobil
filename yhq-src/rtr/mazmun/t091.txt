@@ -1,0 +1,66 @@
+@meta
+goal: Murakkab yo'l vaziyatlarida tezlik, masofa va boshqaruv usulini birgalikda tanlash hamda simulyatsiyada qo'llash ko'nikmasini shakllantirish.
+natija: Qo'shilgan xavflarni tahlil qiladi ;; Tezlik, masofa, usulni birga tanlaydi ;; Simulyatsiyada hodisasiz bajaradi ;; O'z ishini mezon bo'yicha baholaydi
+warm: Uch vaziyat uchun «to'xta yoki yur» savolini beradi. || Tez qaror qiladi va asoslaydi.
+method: «Dovon ekspeditsiyasi» || Jamoaviy qarorlar zanjiri || 50 daqiqa || Guruh sayohat xaritasini oladi: shahar, dovon, tuman, tor qishloq yo'li ;; Har bekatda ikki xavf birga beriladi ;; Qaror yozilib, natija kartochkasi ochiladi || Manzilga 3 tadan kam jarima bilan yetiladi
+home: Ekspeditsiya xaritasiga yangi bekat o'ylab toping va yechimini yozing.
+task: Olti bekat varaqasini to'ldiring.
+task: Eng qiyin bekat uchun qarorlar zanjirini yozing.
+@maruza
+### Ekspeditsiya tartibi
+[slide: Tahlil — 1 daqiqa ;; Uch qaror: tezlik, masofa, usul ;; Natija kartochkasi ;; Ball | exp91.svg]
+Har bekatda guruh bir daqiqada xavflarni ajratadi va uch qarorni yozadi. Natija kartochkasi qaror oqibatini ko'rsatadi.
+[fig: chain exp91.svg :: Bir bekatdagi ish :: Xavf | Ikkitasini top ;; Tezlik | Hisob bilan ;; Masofa | Soniyada ;; Usul | Tormoz, uzatma, chiroq ;; Natija | Kartochka, ball]
+### Olti bekat
+[slide: 1. Tirbandlik + yomg'ir ;; 2. Trassa + yon shamol ;; 3. Tushish + muz ;; 4. Tuman + yuk mashinasi ;; 5. Tor yo'l + tun ;; 6. Loy + tirkama | shot-truck.webp]
+| Bekat | Xavflar | Tezlik | Masofa | Usul |
+| 1 | Tirbandlik, yomg'ir | 20–40 | 4 s | O'z qatorida, silliq |
+| 2 | Yon shamol, trassa | 70–80 | 3–4 s | Rul ikki qo'lda |
+| 3 | 10 % tushish, muz | 10–20 | 10 s | 1–2-uzatma |
+| 4 | Tuman 40 m, oldinda yuk mashinasi | 40 gacha | 4 s+ | Quvib o'tmaslik |
+| 5 | Tor yo'l, tun | 30–40 | 3 s | Yaqin chiroq, to'xtashga tayyor |
+| 6 | Loy, tirkama | 10–20 | 6 s | Bir tekis gaz |
+### Baholash mezonlari
+[slide: Xavf topildi: 2 ball ;; Tezlik asoslandi: 2 ball ;; Masofa: 2 ball ;; Usul: 2 ball ;; Himoya: 2 ball | score91.svg]
+[fig: grid score91.svg :: Bir bekat uchun 10 ball :: 2 | Xavf | Ikki xavf ham topildi ;; 2 | Tezlik | Hisob bilan asoslandi ;; 2 | Masofa | Soniyada to'g'ri ;; 2 | Usul | Tormoz, uzatma, chiroq ;; 2 | Himoya | Savolga javob berildi]
+Himoya paytida boshqa guruh savol beradi. Javob «shunday qilish kerak» emas, «chunki to'xtash yo'li...» deb boshlanishi lozim.
+### Simulyatsiyaga ulash
+[slide: Yomg'ir missiyasi ;; Masofa missiyasi ;; Burilish missiyasi ;; Natijani yozish | skid.svg]
+Saytdagi 3D missiyalarda yomg'ir, masofa va to'xtash vaziyatlari bor. Avval taxmin yoziladi, keyin missiya bajariladi, natija taxmin bilan solishtiriladi.
+[fig: scene skid.svg :: Sirpanishda rul harakati :: skid]
+@vaziyat
+Uchinchi bekatdagi bahs :: Guruhning yarmi muzli tushishda neytralni taklif qildi. :: Neytralda faqat tormoz qoladi, muzda u g'ildirakni qulflaydi. :: Birinchi uzatma va dvigatel bilan sekin tushiladi.
+Yuk mashinasini quvish :: Tumanda oldinda sekin yuk mashinasi, haydovchi sabrsiz. :: 40 m ko'rinishda qarshidagi 2–3 soniyada paydo bo'ladi. :: Quvib o'tilmaydi, masofa saqlanadi.
+@savol
+Qaysi bekatda tezlik eng past bo'ldi?
+Qarorni asoslashda qaysi hisobdan foydalandingiz?
+Simulyatsiya natijasi taxminingizga mos keldimi?
+Guruhda kelishmovchilikni qanday hal qildingiz?
+@xulosa
+Murakkab vaziyatda tezlik, masofa va usul alohida emas, birga tanlanadi. Har qaror hisob va dalilga tayansa, uni jamoaga ham, yo'lovchiga ham tushuntirish oson.
+@xarita
+title: Dovon ekspeditsiyasi
+goal: Olti bekatda qo'shilgan xavflarga mos qaror qabul qilish.
+tools: Ekspeditsiya xaritasi, natija kartochkalari, kalkulyator, «3D missiyalar» bo'limi
+Tahlil :: Bekat varaqasi :: Ikki xavfni toping. :: 1 daqiqada
+Qaror :: Jadval :: Tezlik, masofa, usulni yozing. :: Uch qaror
+Natija :: Kartochka :: Oqibatni o'qib, ball qo'ying. :: Ball yozildi
+Simulyatsiya :: Kompyuter :: Mos missiyani bajaring. :: Natija solishtirildi
+Himoya :: Doska :: Eng qiyin bekatni asoslang. :: Savollarga javob
+@quiz
+? 10 % tushish va muz. Uzatma? | 1–2 | Neytral | 5 | 4
+? Tuman 40 m, oldinda yuk mashinasi. | Quvib o'tmayman | Quvib o'taman | Uzoq chiroq yoqaman | Yopishib yuraman
+? Yon shamolda rul: | Ikki qo'lda mahkam | Bir barmoqda | Qo'yib yuboriladi | Tez aylantiriladi
+? Tirbandlik va yomg'irda masofa? | 4 s | 1 s | 0,5 s | 2 m
+? Qaror nimaga tayanishi kerak? | Hisob va dalilga | Omadga | Do'st maslahatiga | Shoshilishga
+? Loyda tirkama bilan: | Bir tekis gaz, to'xtamay | Keskin gaz | To'xtab-to'xtab | Neytral
+? Tor yo'l va tunda tezlik? | 30–40 km/soat | 70 km/soat | 90 km/soat | 100 km/soat
+? Taxmin simulyatsiyaga mos kelmadi. | Sababini tahlil qilaman | Natijani yashiraman | Simulyatsiyani o'chiraman | Farqi yo'q
+? Neytral muzli tushishda nega yomon? | Faqat tormoz qoladi | Yoqilg'i ko'payadi | Rul qulflanadi | Yaxshi usul
+? Qo'shilgan xavflarda tezlik: | Bitta xavfdagidan ham past | O'zgarmaydi | Yuqoriroq | Chegarada
+@gloss
+Qo'shilgan xavf :: Combined hazard :: Bir vaqtda ta'sir qiluvchi ikki yoki undan ortiq xavf.
+Asoslash :: Justification :: Qarorni dalil bilan tushuntirish.
+Baholash mezoni :: Assessment criterion :: Ish sifatini o'lchash ko'rsatkichi.
+Ekspeditsiya :: Expedition :: Murakkab yo'nalish bo'yicha rejali safar.
+Qarorlar zanjiri :: Decision chain :: Ketma-ket qabul qilingan bog'liq qarorlar.

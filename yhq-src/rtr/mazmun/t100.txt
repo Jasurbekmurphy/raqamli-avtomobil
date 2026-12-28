@@ -1,0 +1,70 @@
+@meta
+goal: Avtomobil yo'lida YTH xavfini tezkor va tizimli baholash usullarini o'rgatish.
+natija: Xavf darajasini ball bilan baholaydi ;; To'qnashuvgacha vaqtni hisoblaydi ;; Svetofor modelini qo'llaydi ;; Bahoni harakatga aylantiradi
+warm: Yo'l rasmi: «Xavfni 1 dan 10 gacha baholang». || Ball beradi va sababini aytadi.
+method: «Xavf termometri» || Bahoni kelishish || 15 daqiqa || Guruh har rasmga alohida ball beradi ;; Farq katta bo'lsa, sabablar muhokama qilinadi ;; Umumiy ball va harakat yoziladi || Guruhdagi farq 2 balldan oshmaydi
+home: Bir haftada ko'rgan eng xavfli vaziyatni baholab, yozib keling.
+task: Olti vaziyatni xavf matritsasida baholang.
+task: Ikki avtomobil orasidagi masofa va tezlikdan to'qnashuvgacha vaqtni toping.
+@maruza
+### Xavf nimadan iborat?
+[slide: Ehtimol ;; Oqibat ;; Ta'sirda bo'lish vaqti ;; Xavf = ehtimol × oqibat | risk100.svg]
+Xavf ikki savolga javob beradi: bu qanchalik ehtimolli va yuz bersa, oqibati qanchalik og'ir? Kamdan-kam bo'ladigan, lekin halokatli xavf, masalan temir yo'l kesishmasi, baribir yuqori baholanadi.
+[fig: grid risk100.svg :: Xavfni baholash: ehtimol × oqibat :: 1–2 | Past | Odatdagi e'tibor ;; 3–4 | O'rta | Tezlik va masofani o'zgartir ;; 6–9 | Yuqori | Darhol sekinla yoki to'xta]
+### To'qnashuvgacha vaqt
+[slide: Masofa ÷ yaqinlashish tezligi ;; 4 soniyadan kam — xavfli ;; 2 soniyadan kam — favqulodda | ttc100.svg]
+To'qnashuvgacha vaqt oradagi masofani tezliklar farqiga bo'lib topiladi. Siz 80, oldingisi 50 km/soatda bo'lsa, farq 30 km/soat, ya'ni sekundiga 8,3 metr. Orada 40 metr bo'lsa, 4,8 soniya qoladi.
+Qarama-qarshi harakatda esa tezliklar qo'shiladi: 80 va 80 km/soat sekundiga 44 metr yaqinlashish demak.
+[fig: bars ttc100.svg :: 40 metr masofada to'qnashuvgacha vaqt :: Farq 10 km/soat|14.4|s ;; Farq 30 km/soat|4.8|s ;; Farq 60 km/soat|2.4|s ;; Qarama-qarshi 160|0.9|s]
+### Svetofor modeli
+[slide: Yashil: zaxira yetarli ;; Sariq: bir omil yomonlashdi ;; Qizil: zaxira yo'q ;; Rang doim o'zgaradi | light100.svg]
+Haydovchi har daqiqada vaziyatga rang beradi. Yashilda odatdagi harakat, sariqda tezlik kamayadi va masofa oshadi, qizilda to'xtash yoki xavfdan chiqish kerak.
+[fig: grid light100.svg :: Vaziyat rangi :: Y | Yashil | Ko'rinish, joy, vaqt yetarli ;; S | Sariq | Bitta zaxira kamaydi: sekinla ;; Q | Qizil | Ikki zaxira yo'q: to'xta]
+### Baholash jadvali
+[slide: Vaziyat ;; Ehtimol ;; Oqibat ;; Ball ;; Harakat]
+| Vaziyat | Ehtimol | Oqibat | Ball | Harakat |
+| Bo'sh quruq ko'cha, 50 km/soat | 1 | 2 | 2 | Davom etish |
+| Bekatda avtobus | 2 | 3 | 6 | Sekin, to'xtashga tayyor |
+| Ho'l trassa, masofa 1,5 s | 3 | 2 | 6 | Masofani 4 s qilish |
+| Shlagbaumsiz temir yo'l kesishmasi | 1 | 3 | 3 | To'xtab, qarab, eshitish |
+| Charchagan haydovchi, tun | 3 | 3 | 9 | To'xtab uxlash |
+| Turargoh, 10 km/soat | 2 | 1 | 2 | Ehtiyot bo'lish |
+### Bahoni buzadigan omillar
+[slide: Ko'nikish: «doim shunday o'taman» ;; Ortiqcha ishonch ;; Guruh bosimi ;; Shoshilish]
+Har kuni xavfli joydan eson-omon o'tgan odam uni xavfsiz deb hisoblay boshlaydi. Aslida xavf kamaymagan, faqat hali yuz bermagan. Shu sababli baho his emas, jadval asosida chiqariladi.
+@vaziyat
+«Yuz marta o'tganman» :: Haydovchi temir yo'l kesishmasidan to'xtamay o'tadi. :: Ehtimol kichik, oqibat halokatli. :: Har safar to'xtab, ikki tomonga qaraladi.
+Yaqinlashayotgan orqa chiroq :: Oldingi avtomobil 40 metrda, farq 60 km/soat. :: To'qnashuvgacha 2,4 soniya. :: Darhol tormoz, qator bo'sh bo'lsa ham avval sekinlash.
+@savol
+Xavf qanday ikki qismdan iborat?
+To'qnashuvgacha vaqt qanday topiladi?
+Sariq vaziyatda nima qilinadi?
+Nega ko'nikish bahoni buzadi?
+@xulosa
+Xavf ehtimol va oqibat ko'paytmasi bilan, vaqt zaxirasi esa to'qnashuvgacha soniya bilan baholanadi. Baho darhol harakatga aylanishi kerak: yashilda davom, sariqda sekinlash, qizilda to'xtash.
+@xarita
+title: YTH xavfini baholash
+goal: Olti vaziyatda xavf ballini va harakatni aniqlash.
+tools: Vaziyat rasmlari, matritsa, kalkulyator, uch rangli kartochka
+Kuzatish :: Rasm :: Xavf manbalarini belgilang. :: ≥2 manba
+Ball :: Matritsa :: Ehtimol va oqibatni ko'paytiring. :: Ball topildi
+Vaqt :: Kalkulyator :: To'qnashuvgacha soniyani hisoblang. :: Soniya yozildi
+Rang :: Kartochka :: Yashil, sariq yoki qizil tanlang. :: Rang asosli
+Harakat :: Ish varag'i :: Bir jumlada harakatni yozing. :: Aniq harakat
+@quiz
+? Xavf nimaga teng? | Ehtimol × oqibat | Tezlik ÷ vaqt | Masofa + vaqt | Narx × son
+? Masofa 40 m, tezliklar farqi 30 km/soat. Vaqt? | 4,8 s | 1 s | 14 s | 40 s
+? Qarama-qarshi harakatda tezliklar: | Qo'shiladi | Ayiriladi | Bo'linadi | Hisobga olinmaydi
+? Ikki zaxira ham yo'q. Rang? | Qizil | Yashil | Sariq | Ko'k
+? Kam ehtimolli, lekin halokatli xavf: | E'tibor talab qiladi | E'tiborsiz qoldiriladi | Xavf emas | Yashil
+? Charchoq va tun: ball? | 9 | 1 | 2 | 0
+? Sariq vaziyatda: | Sekinlab, masofani oshiraman | Tezlashaman | O'zgartirmayman | Quvib o'taman
+? «Doim shunday o'taman» fikri: | Ko'nikish xatosi | To'g'ri baho | Tajriba belgisi | Qoida
+? To'qnashuvgacha 2 soniyadan kam. | Favqulodda harakat | Bemalol | Sariq | Kutish
+? Baho nimaga asoslanishi kerak? | Mezon va hisobga | Kayfiyatga | Do'st fikriga | Omadga
+@gloss
+Xavfni baholash :: Risk assessment :: Ehtimol va oqibatni aniqlash jarayoni.
+To'qnashuvgacha vaqt :: Time to collision (TTC) :: Tezlik o'zgarmasa, urilishgacha qolgan vaqt.
+Ehtimol :: Probability :: Hodisa yuz berish imkoniyati.
+Oqibat :: Consequence :: Hodisaning natijasi, og'irligi.
+Ortiqcha ishonch :: Overconfidence :: O'z imkoniyatini haqiqiydan yuqori baholash.

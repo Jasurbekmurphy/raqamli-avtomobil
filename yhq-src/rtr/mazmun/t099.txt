@@ -1,0 +1,67 @@
+@meta
+goal: Vaziyat asosida YTHning oldini olish bo'yicha aniq, bajariladigan va nazorat qilinadigan xavfsizlik rejasini tuzish ko'nikmasini shakllantirish.
+natija: Vaziyatdan xavflarni ajratadi ;; Ustuvor choralarni tanlaydi ;; Muddat va mas'ulni belgilaydi ;; Reja samaradorligini o'lchash usulini taklif qiladi
+warm: «Ehtiyot bo'lamiz» degan reja yaxshimi? || Aniq emasligini tushuntiradi.
+method: «Loyiha himoyasi» || Reja tuzish va himoya || 50 daqiqa || Guruh vaziyat tanlaydi: maktab oldi, kollej avtobusi, yetkazib berish xizmati ;; Bir sahifalik reja tayyorlaydi ;; «Kollej rahbariyati» rolidagi hay'atga himoya qiladi || Reja aniq, o'lchanadigan, muddatli
+home: Rejangizdagi bitta chorani bir hafta bajarib, natijasini yozing.
+task: Bir sahifalik xavfsizlik rejasini tuzing.
+task: Chorani «kim, nima, qachon, qanday tekshiriladi» shaklida yozing.
+@maruza
+### Reja tuzilishi
+[slide: Vaziyat ;; Xavflar ;; Choralar ;; Mas'ul va muddat ;; Tekshirish | plan99.svg]
+Xavfsizlik rejasi yaxshi niyat emas, bajariladigan ishlar ro'yxatidir. Har chora kim, nima, qachon va qanday tekshiriladi degan to'rt savolga javob beradi.
+[fig: chain plan99.svg :: Xavfsizlik rejasining qadamlari :: Vaziyat | Joy, vaqt, kim ;; Xavf | Matritsada ball ;; Chora | Ustuvorlik bilan ;; Mas'ul | Ism, muddat ;; Tekshirish | Raqam bilan]
+### Choralar zinapoyasi
+[slide: Xavfni yo'q qil ;; Ajrat ;; Tartib o'rnat ;; Himoya vositasi ;; Yuqoridagisi kuchliroq | ladder99.svg]
+Eng kuchli chora xavfni butunlay yo'q qiladi, masalan kechki xavfli safarni bekor qilish. Keyin odam bilan transportni ajratish, tartib o'rnatish va oxirida shaxsiy himoya vositalari turadi.
+[fig: grid ladder99.svg :: Choralar kuchi: yuqoridan pastga :: 1 | Yo'q qilish | Safarni bekor qilish, boshqa yo'l ;; 2 | Ajratish | To'siq, alohida yo'lak ;; 3 | Tartib | Tezlik 30, jadval, ko'rik ;; 4 | Himoya vositasi | Kamar, nimcha, qaytargich]
+### Namuna: kollej oldi
+[slide: Xavf: ota-onalar avtomobili yo'lakda ;; Chora: tushirish joyi ;; Mas'ul: navbatchi ;; Muddat: 2 hafta]
+| Xavf | Ball | Chora | Mas'ul | Muddat | Tekshirish |
+| O'quvchi avtomobillar orasidan chiqadi | 9 | Alohida tushirish joyi | Ma'muriyat | 2 hafta | Kuzatuvda 0 holat |
+| Tezlik 30 dan yuqori | 6 | Belgi, sun'iy notekislik so'rovi | Yo'l xizmati bilan | 1 oy | O'rtacha tezlik |
+| Kechqurun ko'rinmaslik | 6 | Qaytargich tarqatish | Yoshlar yetakchisi | 1 hafta | 80 % taqadi |
+| Telefon bilan o'tish | 4 | 10 daqiqalik suhbat | Guruh rahbari | 3 kun | Kuzatuv |
+### Yaxshi reja belgilari
+[slide: Aniq ;; O'lchanadigan ;; Bajarsa bo'ladigan ;; Muddatli | good99.svg]
+«Haydovchilar ehtiyot bo'lsin» — chora emas. «Har dushanba soat 7:30 da mexanik beshta avtobusning tormozini tekshiradi va jurnalga yozadi» — bu chora.
+[fig: compare good99.svg :: Rejadagi chora :: Aniq | Noaniq :: Dushanba 7:30 ;; Mexanik tekshiradi ;; Jurnalga yozadi ;; Natija: 0 nosoz safar :: Tez-tez ;; Kimdir qaraydi ;; Og'zaki ;; Yaxshi bo'ladi]
+### Tekshirish va yangilash
+[slide: Oldin va keyin o'lchov ;; Haftalik kuzatuv ;; Ishlamagan chorani almashtir]
+Reja qo'llanishidan oldin va keyin bir xil usulda o'lchanadi, masalan 30 daqiqada nechta o'quvchi noto'g'ri joydan o'tgani sanaladi. Farq bo'lmasa, chora almashtiriladi.
+@vaziyat
+Yetkazib berish xizmati :: Haydovchilar shoshib, bir oyda uch marta avariyaga uchradi. :: Asl sabab jadval zichligida. :: Manzillar kamaytiriladi, tanaffus kiritiladi, tezlik nazorat qilinadi.
+Plakat yetarlimi? :: Guruh faqat plakat osishni taklif qildi. :: Plakat zinapoyaning eng past pog'onasida. :: Tushirish joyi va belgi kabi kuchliroq chora qo'shiladi.
+@savol
+Chora qaysi to'rt savolga javob berishi kerak?
+Choralar zinapoyasida eng kuchli qadam qaysi?
+Reja samarasini qanday o'lchaysiz?
+Rejangizdagi eng muhim chora nima?
+@xulosa
+Samarali xavfsizlik rejasi aniq, o'lchanadigan va muddatli choralardan iborat. Avval xavfni yo'q qilish yoki ajratish, keyin tartib va himoya vositalari tanlanadi, natija raqam bilan tekshiriladi.
+@xarita
+title: Xavfsizlik rejasini ishlab chiqish
+goal: Tanlangan vaziyat uchun bir sahifalik reja tuzib, himoya qilish.
+tools: Vaziyat bayoni, xavf matritsasi, reja blankasi
+Vaziyat :: Bayon :: Joy, vaqt, ishtirokchilarni yozing. :: Vaziyat aniq
+Xavf :: Matritsa :: Kamida to'rt xavfga ball bering. :: Tartiblandi
+Chora :: Zinapoya :: Har xavfga eng kuchli mumkin chorani tanlang. :: To'rt chora
+Mas'ul :: Blanka :: Kim, qachon, qanday tekshirilishini yozing. :: Katak bo'sh emas
+Himoya :: Hay'at :: 3 daqiqada taqdim eting. :: Reja qabul qilindi
+@quiz
+? Yaxshi chora qanday bo'ladi? | Aniq, o'lchanadigan, muddatli | Umumiy va chiroyli | Faqat og'zaki | Uzoq matnli
+? Eng kuchli chora? | Xavfni yo'q qilish | Plakat | Nimcha | Eslatma
+? Kamar qaysi pog'onaga kiradi? | Himoya vositasi | Yo'q qilish | Ajratish | Tartib
+? Alohida piyodalar yo'lagi — bu: | Ajratish | Himoya vositasi | Yo'q qilish | Tartib
+? Reja samarasi qanday tekshiriladi? | Oldin va keyin o'lchab | Taxmin bilan | So'ramasdan | Bir yildan keyin eslab
+? «Haydovchilar ehtiyot bo'lsin» — bu: | Noaniq, chora emas | Eng yaxshi chora | Muddatli reja | O'lchov
+? Qaysi xavfga birinchi chora ko'riladi? | Bali eng yuqorisiga | Eng osoniga | Oxirgisiga | Eng arzoniga
+? Chora ishlamadi. | Almashtiriladi | Yashiriladi | Davom etadi | Reja yirtiladi
+? Chorada mas'ul nega kerak? | Bajarilishini ta'minlash uchun | Jazolash uchun | Joy to'ldirish | Shart emas
+? Haydovchilar shoshilib avariyaga uchramoqda. Asl chora? | Jadvalni qayta ko'rish | Faqat jarima | Avtomobil rangini almashtirish | Musiqa
+@gloss
+Xavfsizlik rejasi :: Safety plan :: Xavfni kamaytirish choralari, mas'ul va muddat yozilgan hujjat.
+Choralar zinapoyasi :: Hierarchy of controls :: Choralarni kuchi bo'yicha tartiblash.
+Samaradorlik :: Effectiveness :: Choraning kutilgan natija berish darajasi.
+Mas'ul :: Responsible person :: Chorani bajarishga javobgar odam.
+O'lchov ko'rsatkichi :: Indicator :: Natijani raqamda ko'rsatadigan belgi.

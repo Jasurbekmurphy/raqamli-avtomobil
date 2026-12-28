@@ -1,0 +1,78 @@
+@meta
+goal: YTHda jabrlanganlarni qachon va qanday ko'chirish, tashish holatlarini tanlash hamda tez yordamga topshirish tartibini o'rgatish.
+natija: Ko'chirish zarur bo'lgan holatlarni aytadi ;; Bosh va bo'yinni himoyalab ko'chirish usulini tushuntiradi ;; Jarohatga mos holatni tanlaydi ;; Tez yordamga ma'lumot topshiradi
+warm: «Jabrlanuvchini avtomobildan darhol olib chiqish kerakmi?» || Sharoitga bog'liqligini aytadi.
+method: «Bir, ikki, uch» || Kelishilgan ko'tarish || 20 daqiqa || Besh kishilik guruh tuziladi, bosh tutgan rahbar bo'ladi ;; «Bir, ikki, uch» buyrug'i bilan maneken birga ko'tariladi ;; Tana bir chiziqda qolgani tekshiriladi || Bosh, bo'yin, tana burilmagan
+home: Birinchi yordam mavzulari bo'yicha bir betlik eslatma tayyorlang.
+task: Jarohat turi va tashish holati jadvalini to'ldiring.
+task: Tez yordam xodimiga aytiladigan qisqa hisobotni yozing.
+@maruza
+> Bu dars tibbiy ta'lim o'rnini bosmaydi. Jabrlanuvchini iloji bo'lsa tez yordam xodimlari ko'chiradi, siz esa uni joyida himoya qilasiz.
+### Ko'chirish kerakmi?
+[slide: Asosiy qoida — joyida qoldir ;; Yong'in, suv, qulash, qatnov — ko'chir ;; Reanimatsiya uchun — qattiq joyga ;; Umurtqa jarohatini doim gumon qil | need105.svg]
+YTHdan keyin har bir jabrlanuvchida umurtqa jarohati bo'lishi mumkin deb qaraladi. Noto'g'ri harakat orqa miyani shikastlab, umrbod falaj qilishi mumkin.
+Shu sababli odam faqat hayotiga bevosita xavf bo'lganda yoki reanimatsiya uchun ko'chiriladi.
+[fig: compare need105.svg :: Ko'chirish qarori :: Ko'chiriladi | Joyida qoladi :: Yong'in yoki portlash xavfi ;; Suvga cho'kish ;; Harakatdagi yo'l, to'sib bo'lmaydi ;; Nafas yo'q, reanimatsiya kerak :: Joy xavfsiz ;; Ongi va nafasi bor ;; Tez yordam yo'lda ;; Bo'yin yoki bel og'rig'i]
+### Avtomobildan olib chiqish
+[slide: Dvigatelni o'chir ;; Kamarni kes yoki yech ;; Oyoq siqilmaganini tekshir ;; Orqadan qo'ltiq ostidan ushla ;; Bosh — ko'kragingda | rescue105.svg]
+Shoshilinch holatda yordamchi orqa yondan yaqinlashib, qo'llarini jabrlanuvchining qo'ltig'i ostidan o'tkazadi va uning bir bilagini ushlaydi. Boshi yordamchining ko'kragi yoki yelkasiga tayanadi, tana o'qi bo'ylab orqaga tortiladi.
+Oyoqlari pedal yoki panel ostida siqilgan bo'lsa, tortilmaydi, qutqaruvchilar kutiladi.
+[fig: chain rescue105.svg :: Shoshilinch olib chiqish :: Xavfsizlik | Dvigatel, yong'in ;; Bo'shat | Kamar, oyoqlar ;; Ushla | Qo'ltiq ostidan ;; Tort | Tana o'qi bo'ylab ;; Yotqiz | 10 m va undan nari]
+### Jamoa bilan ko'tarish
+[slide: Bosh tutgan — rahbar ;; Uch kishi yonda, bir tomonda ;; «Bir, ikki, uch» — birga ;; Bosh, bo'yin, tana bir chiziqda | team105.svg]
+Bir kishi boshni ikki yondan ushlab, buyruq beradi. Qolganlar yelka, tos va oyoqdan tutadi. Hamma bir vaqtda ko'taradi, tana egilmasligi va buralmasligi kerak.
+Qattiq taxta, eshik yoki zambil ishlatiladi. Yumshoq adyolda umurtqa egiladi, u faqat boshqa imkon bo'lmaganda qo'llanadi.
+[fig: grid team105.svg :: Jamoadagi vazifalar :: 1 | Bosh | Ikki qo'lda tutadi, buyruq beradi ;; 2 | Yelka va ko'krak | Tanani tekis ushlaydi ;; 3 | Bel va tos | Eng og'ir qism ;; 4 | Oyoqlar | Bir tekis ko'taradi ;; 5 | Zambil | Ostiga suradi]
+### Jarohatga mos holat
+[slide: Umurtqa — qattiq taxtada tekis ;; Ko'krak — yarim o'tirgan ;; Qorin — tizza bukilgan ;; Ongsiz — yon holat ;; Shok — yotqizib, issiq yopish]
+| Jarohat | Holat |
+| Umurtqa, tos suyagi | Qattiq yuzada chalqancha, qimirlatmasdan |
+| Ko'krak qafasi, nafas qiyin | Yarim o'tirgan |
+| Qorin | Chalqancha, tizza bukilgan |
+| Ongsiz, nafas bor | Xavfsiz yon holat |
+| Ko'p qon yo'qotgan | Yotqizilgan, issiq yopilgan |
+| Oyoq singan | Shina bilan qotirilgan, yotgan |
+Shina singan joydan yuqori va pastki bo'g'imni ham qotiradi. Taxta, qalin karton yoki sog' oyoq shina bo'lib xizmat qilishi mumkin.
+### Topshirish
+[slide: Nima bo'ldi va qachon ;; Holati qanday edi ;; Nima qildingiz ;; Jgut vaqti ;; Dori, allergiya, yoshi | hand105.svg]
+Tez yordam xodimiga qisqa va tartibli ma'lumot beriladi: hodisa turi va vaqti, topilgandagi holat, ko'rsatilgan yordam, jgut qo'yilgan vaqt. Jabrlanuvchini o'z avtomobilingizda olib ketish faqat dispetcher aytgan yoki tez yordam kela olmaydigan holatda mumkin.
+[fig: chain hand105.svg :: Tez yordamga topshirish :: Hodisa | Nima, qachon ;; Holat | Ong, nafas, qon ;; Yordam | Nima qilindi ;; Vaqt | Jgut, reanimatsiya ;; Shaxs | Yoshi, dori, allergiya]
+@vaziyat
+Shoshqaloq yordam :: Yo'lovchilar bo'yni og'riyotgan haydovchini tortib chiqarmoqchi, xavf yo'q. :: Bo'yin umurtqasi jarohati og'irlashishi mumkin. :: Joyida qoldirib, boshini qo'l bilan qimirlatmay ushlab, 103 kutiladi.
+Kapotdan olov :: Avtomobil yonmoqda, ichida ongsiz odam. :: Yong'in xavfi umurtqa xavfidan yuqori. :: Darhol qo'ltiq ostidan ushlab, xavfsiz masofaga olib chiqiladi.
+@savol
+Jabrlanuvchi qachon ko'chiriladi?
+Jamoada kim buyruq beradi?
+Ko'krak jarohatida qanday holat beriladi?
+Oyoq siqilgan bo'lsa nima qilinadi?
+Tez yordamga qanday ma'lumot topshiriladi?
+@xulosa
+Asosiy qoida: xavf bo'lmasa, jabrlanuvchini qimirlatma. Zarur bo'lsa, bosh, bo'yin va tanani bir chiziqda ushlab, buyruq bilan birga ko'chir, jarohatga mos holat ber va ma'lumotni tez yordamga topshir.
+@xarita
+title: Jabrlanuvchini ko'chirish va topshirish
+goal: Manekenni jamoa bilan bir chiziqda ko'chirib, hisobot berish.
+tools: Maneken, zambil yoki qattiq taxta, shina, bog'lam, hisobot kartochkasi
+safety: Bel bilan emas, oyoq kuchi bilan ko'taring. Mashqda haqiqiy odam ko'tarilmaydi.
+Qaror :: Ssenariy :: Ko'chirish kerakligini asoslang. :: Qaror to'g'ri
+Qotirish :: Shina, bog'lam :: Ikki bo'g'imni qotiring. :: Qimirlamaydi
+Ko'tarish :: Maneken, taxta :: Buyruq bilan birga ko'taring. :: Tana bir chiziqda
+Holat :: Maneken :: Jarohatga mos holat bering. :: Holat to'g'ri
+Topshirish :: Kartochka :: 30 soniyalik hisobot ayting. :: Besh ma'lumot
+@quiz
+? Joy xavfsiz, jabrlanuvchi hushida, bo'yni og'riyapti. | Joyida qoldiraman | Tortib chiqaraman | O'tirg'izaman | Yurgizaman
+? Avtomobil yonmoqda, ichida ongsiz odam. | Darhol olib chiqaman | Tez yordamni kutaman | Suratga olaman | Suv beraman
+? Jamoada buyruqni kim beradi? | Boshni tutgan | Oyoqni tutgan | Tomoshabin | Eng kuchli
+? Umurtqa jarohatida qanday tashiladi? | Qattiq tekis yuzada | Yumshoq o'rindiqda o'tirgan | Yelkada | Yurgizib
+? Ko'krak jarohati, nafas qiyin. | Yarim o'tirgan holat | Qorin bilan | Boshi pastda | Tik turgan
+? Shina qaysi joylarni qotiradi? | Singan joydan yuqori va past bo'g'imni | Faqat singan joyni | Bo'yinni | Hech qaysini
+? Oyoqlar panel ostida siqilgan. | Tortmay, qutqaruvchini kutaman | Kuch bilan tortaman | Oyoqni kesaman | Avtomobilni silkitaman
+? Tez yordamga albatta aytiladi: | Jgut qo'yilgan vaqt | Avtomobil narxi | Ob-havo | O'z ismingiz xolos
+? Qorin jarohatida holat? | Chalqancha, tizza bukilgan | Qorin bilan | Tik | O'tirib oyoq cho'zilgan
+? Ko'tarishda qaysi kuch ishlatiladi? | Oyoq kuchi | Bel kuchi | Bir qo'l | Bo'yin
+@gloss
+Transportirovka :: Patient transport :: Jabrlanuvchini xavfsiz joyga yoki shifoxonaga ko'chirish.
+Immobilizatsiya :: Immobilisation :: Jarohatlangan qismni qimirlamaydigan qilish.
+Zambil :: Stretcher :: Jabrlanuvchini yotqizib tashish moslamasi.
+Shina (tibbiy) :: Splint :: Singan suyakni qotiruvchi qattiq moslama.
+Umurtqa jarohati :: Spinal injury :: Umurtqa yoki orqa miya shikasti.
+Shoshilinch olib chiqish :: Emergency extrication :: Hayotga xavf bo'lganda avtomobildan tez chiqarish.

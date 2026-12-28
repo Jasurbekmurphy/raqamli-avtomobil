@@ -1,0 +1,68 @@
+@meta
+goal: Murakkab sharoitda transport boshqaruvini moslashtirish: masofa, tormozlanish usullari va silliq boshqarish tamoyillarini o'rgatish.
+natija: Tormozlanishning uch usulini farqlaydi ;; Sharoitga mos masofa tanlaydi ;; Dvigatel bilan tormozlashni tushuntiradi ;; Tirkamali transport xususiyatini biladi
+warm: «Tormoz pedalisiz qanday sekinlash mumkin?» || Dvigatel, nishablik, qo'l tormozini aytadi.
+method: «Tormoz ustalari» || Usulni sharoitga bog'lash || 15 daqiqa || Uch usul uch guruhga beriladi ;; Guruh usulni harakat bilan ko'rsatadi ;; Sinf qaysi sharoitga mosligini topadi || Har usul to'g'ri sharoit bilan bog'landi
+home: ABS chirog'i yongan avtomobilda qanday tormozlash kerakligini yozing.
+task: Uch tormozlanish usulini jadvalda solishtiring.
+task: Tirkamali avtomobil uchun qo'shimcha qoidalarni yozing.
+@maruza
+### Tormozlanish usullari
+[slide: Silliq: oddiy sharoit ;; Bosqichli: ho'l, uzoq to'xtash ;; Dvigatel bilan: tushish, muz ;; Favqulodda: xavf paydo bo'lganda | types90.svg]
+Bir xil pedal turli usulda ishlatiladi. Silliq tormozda bosim asta oshirilib, oxirida biroz bo'shatiladi, shunda avtomobil silkinmay to'xtaydi. Bosqichli usulda esa bosish va bo'shatish navbatlashadi.
+[fig: grid types90.svg :: Tormozlanish usullari :: 1 | Silliq | Kundalik holat, bosim asta oshadi ;; 2 | Bosqichli | Ho'l yo'l, orqadagini ogohlantirish ;; 3 | Dvigatel bilan | Tushish, muz: past uzatma ;; 4 | Favqulodda | ABS: qattiq bosib ushlash]
+### Dvigatel bilan tormozlash
+[slide: Gazni qo'yib yubor ;; Uzatmani bittadan pasaytir ;; Ilashishni yumshoq qo'yib yubor ;; Tormoz chirog'i yonmaydi — orqaga qara | slope.svg]
+Gaz qo'yib yuborilib, uzatma pasaytirilsa, dvigatel g'ildirak aylanishiga qarshilik qiladi. Avtomatik uzatmada buning uchun «L», «2» yoki qo'l rejimi bor.
+Bu usulda tormoz chirog'i yonmaydi, shuning uchun orqada avtomobil bo'lsa, pedalga yengil tegib ogohlantiriladi.
+[fig: scene slope.svg :: Tushishda dvigatel bilan tormozlash :: slope]
+### Masofa va vaqt
+[slide: Quruq 2 s ;; Ho'l 4 s ;; Zich qor 8 s ;; Muz 10 s ;; Og'ir yuk yoki tirkama +2 s | gap90.svg]
+Murakkab sharoitda masofa ikki maqsadga xizmat qiladi: to'xtashga joy va yumshoq harakatga vaqt beradi.
+[fig: bars gap90.svg :: Masofa, soniyada :: Quruq|2|s ;; Ho'l|4|s ;; Zich qor|8|s ;; Muz|10|s]
+### Silliq boshqarish
+[slide: Gaz, tormoz, rul — ip bilan bog'langandek ;; Burilsang — gaz kam ;; To'g'rilansang — gaz ko'p ;; Og'irlik siljishini his qil]
+Rul va gaz ko'rinmas ip bilan bog'langan deb tasavvur qiling: rul burilgan sari gaz kamayadi, to'g'rilangan sari ko'payadi. Tormozda og'irlik oldinga, gazda orqaga, burilishda tashqariga siljiydi.
+Stakandagi suvni to'kmay haydash mashqi silliqlikni o'rgatadi.
+### Tirkama va og'ir yuk
+[slide: To'xtash yo'li uzunroq ;; Burilishda ichkarini «kesadi» ;; Tebranish — gazni qo'yib yubor ;; Orqaga yurishda yordamchi]
+Tirkama tebrana boshlasa, tezlashish emas, gazni qo'yib yuborish va rulni to'g'ri tutish kerak. Burilishda tirkama g'ildiraklari ichkaridan yuradi, shuning uchun burilish kengroq boshlanadi.
+Suv to'kilgan yo'l yoki suv kechuvidan keyin tormoz namlanadi: past tezlikda bir necha marta yengil bosib quritiladi.
+@vaziyat
+Suv kechgandan keyin :: Haydovchi chuqur ko'lmakdan o'tib, pedalni bosdi, tormoz sust. :: Kolodkalar ho'l, ishqalanish kamaygan. :: Past tezlikda yengil bosib yurilib, tormoz quritiladi.
+Tirkama tebrandi :: 90 km/soatda tirkama u yoqdan bu yoqqa tebranmoqda. :: Keskin tormoz yoki rul uni ag'daradi. :: Gaz qo'yib yuboriladi, rul to'g'ri, tezlik asta tushadi.
+@savol
+Tormozlanishning to'rt usulini ayting.
+Dvigatel bilan tormozlashda orqadagini qanday ogohlantirasiz?
+Muzda masofa qancha?
+Tirkama tebransa nima qilinadi?
+Ho'l tormoz qanday quritiladi?
+@xulosa
+Murakkab sharoitda usul sharoitga tanlanadi: dvigatel bilan, bosqichli yoki favqulodda. Masofa oshiriladi, gaz, tormoz va rul silliq ishlatiladi.
+@xarita
+title: Tormoz usulini sharoitga moslash
+goal: Olti sharoit uchun tormoz usuli va masofani tanlash.
+tools: Pedal maketi, sharoit kartochkalari, suvli stakan, jadval
+safety: Harakat mashqlari faqat maketda yoki yopiq maydonda o'qituvchi bilan.
+Usullar :: Pedal maketi :: To'rt usulni ko'rsating. :: To'rttasi to'g'ri
+Moslash :: Kartochka :: Sharoitga usul tanlang. :: 6 dan 5 ta
+Masofa :: Jadval :: Soniyani metrga aylantiring. :: Metr yozildi
+Silliqlik :: Stakan :: Aravachani suvni to'kmay to'xtating. :: Suv to'kilmadi
+Xulosa :: Ish varag'i :: Shaxsiy qoidani yozing. :: Yozildi
+@quiz
+? Uzun tushishda asosiy usul? | Dvigatel bilan tormozlash | Neytral | Doim pedal bosish | Qo'l tormozi
+? Dvigatel bilan tormozlashda tormoz chirog'i: | Yonmaydi | Doim yonadi | Miltillaydi | Yashil yonadi
+? ABS bor, favqulodda holat. | Qattiq bosib ushlash | Yengil bosish | Bosmaslik | Tez-tez bosish
+? Muzda masofa? | 10 s | 2 s | 4 s | 1 s
+? Chuqur suvdan keyin tormoz sust. | Yengil bosib quritaman | Tezlashaman | Moy quyaman | Neytralda yuraman
+? Tirkama tebranmoqda. | Gazni qo'yib, rulni to'g'ri tutaman | Tezlashaman | Keskin tormoz | Keskin rul
+? Rul burilganda gaz: | Kamaytiriladi | Oshiriladi | Bir xil | To'liq bosiladi
+? Bosqichli tormoz qanday foyda beradi? | Orqadagini ogohlantiradi | Yoqilg'i quyadi | Chiroqni o'chiradi | Shinani damlaydi
+? Tirkamali avtomobil burilishda: | Kengroq boshlaydi | Torroq kesadi | Tezroq o'tadi | Orqaga yuradi
+? Tormozda og'irlik qayerga siljiydi? | Oldinga | Orqaga | Yuqoriga | O'zgarmaydi
+@gloss
+Bosqichli tormozlash :: Cadence braking :: Pedalni navbat bilan bosib-bo'shatish usuli.
+Dvigatel bilan tormozlash :: Engine braking :: Past uzatmada dvigatel qarshiligi bilan sekinlash.
+Og'irlik siljishi :: Weight transfer :: Harakat o'zgarganda yukning g'ildiraklar orasida qayta taqsimlanishi.
+Tirkama tebranishi :: Trailer sway :: Tirkamaning yon tomonlarga chayqalishi.
+Silliq boshqarish :: Smooth driving :: Keskin harakatlarsiz haydash uslubi.

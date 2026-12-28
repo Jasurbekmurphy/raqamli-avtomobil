@@ -1,0 +1,76 @@
+@meta
+goal: Yurak-o'pka reanimatsiyasini o'tkazish qoidalarini, ko'krak qafasini bosish va sun'iy nafas berish texnikasini hamda avtomatik defibrillyatordan foydalanishni o'rgatish.
+natija: Reanimatsiya boshlash belgilarini aytadi ;; Bosishning to'g'ri joyi, chuqurligi va sur'atini biladi ;; 30:2 siklini manekenda bajaradi ;; Bolalar uchun farqlarni tushuntiradi
+warm: Daqiqasiga 100–120 zarbli sur'atni qarsak bilan chaladi. || Shu sur'atda sanaydi.
+method: «Ikki daqiqa» || Sur'at va chuqurlikni o'zlashtirish || 20 daqiqa || Juftlik manekenda 2 daqiqa ishlaydi ;; Sherik sur'at, chuqurlik va qo'yib yuborishni kuzatadi ;; 2 daqiqada almashadi || Sur'at 100–120, tanaffus 10 soniyadan kam
+home: Shahringizda avtomatik defibrillyator qayerda borligini aniqlang.
+task: Reanimatsiya ketma-ketligini sxemada chizing.
+task: Kattalar, bolalar va go'dak uchun farqlar jadvalini to'ldiring.
+@maruza
+> Bu dars tibbiy ta'lim o'rnini bosmaydi. Mashq faqat manekenda bajariladi: sog'lom odamning ko'kragini bosish xavfli. Haqiqiy holatda 103 dispetcheri ko'rsatmasiga amal qiling.
+### Qachon boshlanadi?
+[slide: Ongsiz ;; Nafas olmayapti yoki me'yorda emas ;; Hiqillagan siyrak nafas — nafas emas ;; Darhol 103 | when104.svg]
+Odam javob bermasa va me'yorda nafas olmasa, reanimatsiya darhol boshlanadi. Yurak to'xtagandan keyingi ilk daqiqalarda uchraydigan siyrak, hiqillagan harakat nafas hisoblanmaydi.
+Yurak to'xtaganidan keyin miya bir necha daqiqada zararlana boshlaydi, shuning uchun kutib turish eng katta xato.
+[fig: chain when104.svg :: Boshlash tartibi :: Xavfsizlik | Joyni qara ;; Ong | Javob yo'q ;; Nafas | 10 s: yo'q ;; Chaqir | 103, defibrillyator ;; Bosh | 30 marta bos]
+### Ko'krak qafasini bosish
+[slide: Qattiq, tekis joyda ;; Ko'krak markazi ;; Qo'llar to'g'ri ;; 5–6 sm ;; Daqiqasiga 100–120 ;; To'liq qo'yib yubor | cpr.svg]
+Bir kaft ko'krak markaziga, to'sh suyagining pastki yarmiga, ikkinchisi uning ustiga qo'yiladi. Tirsaklar to'g'ri, yelkalar qo'l ustida turadi, bosim tana og'irligi bilan beriladi.
+Ko'krak 5–6 santimetr botishi va har bosishdan keyin to'liq qaytishi kerak. Qovurg'a qirsillashi ehtimoli bor, bu to'xtatish uchun sabab emas.
+[fig: scene cpr.svg :: Yurak-o'pka reanimatsiyasi :: cpr]
+### Sun'iy nafas
+[slide: Boshni engashtir, iyakni ko'tar ;; Burunni yop ;; 1 soniya puflab, ko'krak ko'tarilsin ;; 2 marta, 10 soniyadan oshma | breath104.svg]
+30 marta bosgandan keyin bosh orqaga engashtiriladi, iyak ko'tariladi, burun yopilib, ikki marta nafas beriladi. Har biri bir soniya, ko'krak ko'tarilganini ko'rish yetarli.
+O'rganmagan yoki xavfsirayotgan odam faqat to'xtovsiz bosishni bajaradi: bu hech narsa qilmaslikdan ancha yaxshi.
+[fig: bars breath104.svg :: Bir sikl tarkibi :: Bosish|30|marta ;; Nafas|2|marta]
+### Bolalar uchun farq
+[slide: Bola: bir yoki ikki qo'l, 5 sm ;; Go'dak: ikki barmoq, 4 sm ;; Avval 5 nafas ;; Sur'at bir xil]
+| Kim | Qanday bosiladi | Chuqurlik | Boshlanishi |
+| Katta odam | Ikki qo'l | 5–6 sm | 30 bosishdan |
+| Bola, 1 yoshdan balog'atgacha | Bir yoki ikki qo'l | Ko'krakning uchdan biri, 5 sm atrofida | 5 nafasdan |
+| Go'dak, 1 yoshgacha | Ikki barmoq yoki bosh barmoqlar | Uchdan biri, 4 sm atrofida | 5 nafasdan |
+Bolalarda yurak ko'pincha nafas to'xtagani uchun to'xtaydi, shuning uchun avval nafas beriladi. O'rganmagan odam bolaga ham 30:2 ni qo'llashi mumkin.
+### Defibrillyator va qachongacha
+[slide: Yoq va ovozini tingla ;; Elektrodlarni rasmdagidek yopishtir ;; Zarbada hech kim tegmasin ;; Har 2 daqiqada almash | aed104.svg]
+Avtomatik defibrillyator nima qilishni o'zi aytadi va zarba kerakligini o'zi aniqlaydi. Uni kutib o'tirilmaydi, olib kelguncha bosish davom etadi.
+Reanimatsiya odam me'yorda nafas ola boshlaguncha, tez yordam almashtirguncha, siz butunlay holdan toyguningizcha yoki joy xavfli bo'lib qolguncha davom etadi.
+[fig: grid aed104.svg :: Qachon to'xtatiladi? :: 1 | Nafas qaytdi | Yon holat va kuzatuv ;; 2 | Tez yordam keldi | Ular davom ettiradi ;; 3 | Kuch tugadi | Almashadigan odam yo'q ;; 4 | Joy xavfli | Yong'in, qulash]
+@vaziyat
+Siyrak hiqillash :: Jabrlanuvchi ongsiz, har 8–10 soniyada bir hiqillaydi. :: Bu nafas emas, yurak to'xtash belgisi. :: 103 chaqirilib, darhol 30 marta bosiladi.
+Avtomobil ichida :: Haydovchi ongsiz, nafas olmayapti, o'rindiqda o'tiribdi. :: Yumshoq o'rindiqda bosish foyda bermaydi. :: Bosh va bo'yin tutib, tezda qattiq tekis joyga olinadi va boshlanadi.
+@savol
+Reanimatsiya qachon boshlanadi?
+Bosish chuqurligi va sur'ati qancha?
+Nafas bera olmasangiz nima qilasiz?
+Bolada nimadan boshlanadi?
+Reanimatsiya qachon to'xtatiladi?
+@xulosa
+Ong va me'yoriy nafas yo'q bo'lsa: 103 va 30:2. Ko'krak markazi 5–6 santimetr, daqiqasiga 100–120 marta bosiladi, tanaffus eng qisqa bo'ladi. Nafas bera olmagan odam faqat bosishni davom ettiradi.
+@xarita
+title: Manekenda yurak-o'pka reanimatsiyasi
+goal: 30:2 siklini ikki daqiqa to'g'ri sur'at va chuqurlikda bajarish.
+tools: Maneken, nafas niqobi, dezinfeksiya salfetkasi, metronom, o'quv defibrillyatori
+safety: Faqat manekenda bajariladi. Har o'quvchidan keyin maneken yuzi artiladi, niqob almashtiriladi.
+Tekshirish :: Maneken :: Ong va nafasni tekshirib, 103 ni ayting. :: 15 soniya ichida
+Qo'l holati :: Maneken :: Kaftni ko'krak markaziga qo'ying. :: Joy to'g'ri
+Bosish :: Metronom :: 30 marta, 100–120 sur'atda bosing. :: 5–6 sm, to'liq qaytish
+Nafas :: Niqob :: 2 marta 1 soniyadan nafas bering. :: Ko'krak ko'tarildi
+Almashish :: Sherik :: 2 daqiqada almashing. :: Tanaffus < 10 soniya
+@quiz
+? Kattalarda bosish va nafas nisbati? | 30:2 | 5:1 | 10:10 | 2:30
+? Bosish sur'ati? | Daqiqasiga 100–120 | 30–40 | 200 | 60
+? Kattalarda chuqurlik? | 5–6 sm | 1 sm | 10–12 sm | 2 sm
+? Qo'llar qayerga qo'yiladi? | Ko'krak markaziga | Qoringa | Chap yelkaga | Bo'yinga
+? Hiqillagan siyrak nafas: | Nafas emas, reanimatsiya boshlanadi | Me'yoriy nafas | Uyqu | Kutish kerak
+? Sun'iy nafas bera olmaysiz. | To'xtovsiz bosaman | Hech narsa qilmayman | Suv beraman | Kutaman
+? Bolada nimadan boshlanadi? | 5 nafasdan | Suv berishdan | O'tirg'izishdan | Jgutdan
+? Defibrillyator zarba berayotganda: | Hech kim tegmaydi | Qo'lidan ushlanadi | Bosish davom etadi | Suv sepiladi
+? Yordamchilar necha daqiqada almashadi? | 2 daqiqada | 20 daqiqada | 1 soatda | Almashmaydi
+? Reanimatsiya qayerda mashq qilinadi? | Faqat manekenda | Do'stda | O'zida | Uxlayotgan odamda
+@gloss
+Yurak-o'pka reanimatsiyasi :: Cardiopulmonary resuscitation (CPR) :: Yurak va nafas to'xtaganda qon aylanishini ushlab turish choralari.
+Ko'krak qafasini bosish :: Chest compressions :: Yurakdan qon haydash uchun ritmik bosim.
+Sun'iy nafas :: Rescue breaths :: Jabrlanuvchi o'pkasiga havo puflash.
+Avtomatik defibrillyator :: Automated external defibrillator (AED) :: Yurak ritmini tahlil qilib, zarba beruvchi asbob.
+Maneken :: Manikin :: Reanimatsiya mashqi uchun qo'g'irchoq.
+Klinik o'lim :: Cardiac arrest :: Yurak va nafas to'xtagan, hali qaytarish mumkin bo'lgan holat.

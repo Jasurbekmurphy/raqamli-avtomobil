@@ -1,0 +1,75 @@
+@meta
+goal: Tungi vaziyatlarda chiroq, masofa va tezlikni to'g'ri tanlash va o'z vaqtida almashtirish ko'nikmasini shakllantirish.
+natija: Chiroqni vaziyatga mos almashtiradi ;; Yoritilgan masofada to'xtay oladigan tezlik tanlaydi ;; Fara holatini tekshiradi ;; Tungi safar rejasini tuzadi
+warm: Uchta tez savol: 150 m, 40–60 m, gabarit. || Har raqamning ma'nosini aytadi.
+method: «Tungi yo'l lentasi» || Uzluksiz qaror qabul qilish || 45 daqiqa || Polga 300 metrlik yo'l 1:20 masshtabda chiziladi ;; Maket avtomobil yurgan sari kartochkalar ochiladi ;; O'quvchi chiroq, tezlik, masofani ovoz chiqarib aytadi || 12 nuqtadan 10 tasi to'g'ri
+home: Oilaviy tungi safar uchun nazorat ro'yxatini tayyorlang.
+task: Tungi yo'l lentasidagi 12 nuqta bo'yicha varaqani to'ldiring.
+task: Fara nurini devorda tekshirish natijasini chizing.
+@maruza
+### Farani devorda tekshirish
+[slide: Tekis joy, devordan 5 m ;; Shina bosimi me'yorda ;; Nur chegarasi fara balandligidan pastroq ;; O'ng tomoni ko'tarilgan | wall87.svg]
+Avtomobil tekis joyda devordan taxminan 5 metr narida turadi. Devorda fara markazi balandligi belgilanadi, yaqin chiroqning yorug'-qorong'i chegarasi shu belgidan biroz pastda bo'lishi kerak.
+Aniq qiymat fara yorlig'ida foizda beriladi: 1 % degani 5 metrda 5 santimetr past degani. Aniq sozlash servisda maxsus asbob bilan bajariladi.
+[fig: chain wall87.svg :: Farani dastlabki tekshirish :: Joy | Tekis, devordan 5 m ;; Belgi | Fara markazi balandligi ;; Yoq | Yaqin chiroq ;; O'lcha | 5 sm atrofida past ;; Xulosa | Me'yor yoki servis]
+### Yo'l lentasidagi 12 nuqta
+[slide: Yoritilgan shahar ;; Shahar chiqishi ;; Qarshi avtomobil ;; Burilish ;; Piyoda ;; Tuman ;; Nosozlik | night_beam.svg]
+| Nuqta | Vaziyat | Chiroq | Tezlik |
+| 1 | Yoritilgan shahar | Yaqin | 60 gacha |
+| 2 | Bo'sh, yoritilmagan trassa | Uzoq | 90–100 |
+| 3 | Qarshida avtomobil, 300 m | Yaqinga tayyor | 80 |
+| 4 | Qarshida avtomobil, 150 m | Yaqin | 60–70 |
+| 5 | Ko'z qamashdi | Yaqin, avariya | Sekinlab to'xtash |
+| 6 | Oldinda avtomobil, 100 m | Yaqin | Uning tezligida, 3 s |
+| 7 | Tepalik cho'qqisi | Oldindan yaqin | 60 |
+| 8 | Yo'l chetida piyoda | Yaqin | Sekin, 1,5 m oraliq |
+| 9 | Tuman, 40 m | Yaqin + tuman | 40 |
+| 10 | Yoritilgan qishloq | Yaqin | 60 gacha |
+| 11 | Bitta fara o'chdi | Avariya, chetga | To'xtash |
+| 12 | To'xtab turish | Gabarit | 0 |
+[fig: scene night_beam.svg :: Yaqin va uzoq chiroq masofasi :: night_beam]
+### Tungi masofa
+[slide: Quruqda 3 soniya ;; Orqa chiroqqa «ergashma» ;; Oldingining tormoz chirog'i — ishora | gap87.svg]
+Tunda masofani baholash qiyin bo'lgani uchun odatdagi ikki soniyaga yana bir soniya qo'shiladi. Oldingi avtomobilning chirog'iga tikilib ergashish xavfli: u yo'ldan chiqsa, siz ham chiqasiz.
+[fig: bars gap87.svg :: Tungi uch soniyalik masofa :: 40 km/soat|33|m ;; 60 km/soat|50|m ;; 80 km/soat|67|m ;; 100 km/soat|83|m]
+### Tahlil
+[slide: Chiroqni kech almashtirdimmi? ;; Tezlik yoritilgan masofaga mosmi? ;; Piyodani qachon ko'rdim? | dazzle.svg]
+Ko'p xato 3- va 7-nuqtalarda bo'ladi: uzoq chiroq kech almashtiriladi. Tepalikda qarshidagining yorug'ligi avtomobilning o'zidan oldin ko'rinadi, shu ishora yetarli.
+[fig: scene dazzle.svg :: Chiroqni almashtirish masofasi :: dazzle]
+@vaziyat
+Tepalikdagi shu'la :: Cho'qqi ortida yorug'lik kuchaymoqda, avtomobil hali ko'rinmaydi. :: U cho'qqidan chiqishi bilan ko'zi qamashadi. :: Yaqin chiroqqa oldindan o'tiladi.
+Oldingiga ergashish :: Haydovchi yo'lni ko'rmay, oldingi chiroqqa ergashmoqda. :: Oldingi avtomobil xato qilsa, u ham takrorlaydi. :: Masofa oshirilib, chiziqlar bo'yicha yuriladi.
+@savol
+Farani devorda qanday tekshirasiz?
+Tepalikda qachon yaqinga o'tasiz?
+Tunda masofa necha soniya?
+Qaysi nuqtada ko'proq xato qildingiz?
+@xulosa
+Tungi haydashda uch qaror birga yuradi: chiroq, tezlik, masofa. Chiroq oldindan almashtiriladi, tezlik yoritilgan masofaga mos bo'ladi, masofa kunduzgidan kattaroq olinadi.
+@xarita
+title: Tungi yo'lda chiroq va masofani tanlash
+goal: 12 nuqtada chiroq, tezlik va masofani to'g'ri aytish.
+tools: Yo'l lentasi, maket avtomobil, kartochkalar, ruletka, o'quv avtomobili
+safety: Devor tekshiruvi vaqtida avtomobil oldida odam turmaydi, qo'l tormozi tortilgan.
+Fara :: Devor, ruletka :: 5 metrda nur chegarasini o'lchang. :: Natija yozildi
+Boshlash :: Yo'l lentasi :: 1–4-nuqtalarda chiroqni tanlang. :: O'z vaqtida
+Murakkab :: Kartochka :: 5–9-nuqtalardagi qarorni ayting. :: To'g'ri qaror
+Yakun :: Kartochka :: 10–12-nuqtalarni bajaring. :: To'g'ri qaror
+Tahlil :: Varaqa :: Kechikkan nuqtalarni belgilang. :: Xulosa yozildi
+@quiz
+? Devorda tekshirishda avtomobil taxminan qayerda turadi? | 5 m narida | 50 m narida | 20 sm narida | Devorga tegib
+? Fara yorlig'ida 1 %. 5 metrda nur: | 5 sm past | 5 sm baland | 50 sm past | 1 m baland
+? Tepalik ortida yorug'lik ko'rindi. | Oldindan yaqinga o'taman | Uzoqda qolaman | Quvib o'taman | Chiroqni o'chiraman
+? Tunda quruq yo'lda masofa? | 3 soniya | 1 soniya | 0,5 soniya | 20 soniya
+? Bo'sh, yoritilmagan trassada chiroq? | Uzoq | Gabarit | O'chiq | Avariya
+? Bitta fara o'chdi, tunda. | Chetga chiqib tuzataman | Davom etaman | Uzoqda ketaman | Tezlashaman
+? Oldingi avtomobil chirog'iga ergashish: | Xavfli | Eng yaxshi usul | Majburiy | Yoqilg'i tejaydi
+? 60 km/soatda 3 soniya? | 50 m | 30 m | 17 m | 90 m
+? Yo'l chetida piyoda ko'rindi. | Sekinlab, 1,5 m oraliq bilan | Uzoq chiroq bilan tez | Signal chalib tez | Yaqinidan
+? Tunda to'xtab turganda chiroq? | Gabarit | Uzoq | O'chiq | Tuman orqa
+@gloss
+Nur chegarasi :: Cut-off line :: Yaqin chiroqning yorug' va qorong'i qismi orasidagi chiziq.
+Masshtab :: Scale :: Haqiqiy o'lchamning chizmadagi nisbati.
+Tungi masofa :: Night-time gap :: Qorong'ida oshirilgan xavfsiz oraliq.
+Tepalik cho'qqisi :: Hill crest :: Ko'tarilishning eng baland joyi.
+Shu'la :: Glow :: Yorug'lik manbai ko'rinmasdan oldingi yog'du.

@@ -23,9 +23,9 @@ Orqa qism, masalan, o'ngga ketsa, rul ham o'ngga, ya'ni sirpanish tomonga yumsho
 Avtomobil to'g'rilana boshlashi bilan rul darhol qaytariladi, aks holda u qarama-qarshi tomonga sirpanadi.
 [fig: scene skid.svg :: Orqa sirpanishni to'g'rilash :: skid]
 ### Old g'ildirak sirpanishi
-[slide: Rul burilgan, avtomobil to'g'ri ketadi ;; Rulni ko'proq burma ;; Gazni qo'yib yubor ;; Rulni ozgina qaytar | recovery.svg]
+[slide: Rul burilgan, avtomobil to'g'ri ketadi ;; Rulni ko'proq burma ;; Gazni qo'yib yubor ;; Rulni ozgina qaytar | under73.svg]
 Bunda haydovchi rulni yana ko'proq burgisi keladi, bu esa vaziyatni yomonlashtiradi. Gaz qo'yib yuborilib, rul biroz to'g'rilanadi, shina yo'lni «tutgach» qaytadan yumshoq buriladi.
-[fig: scene recovery.svg :: Yo'nalishni tiklash :: recovery]
+[fig: compare under73.svg :: Old g'ildirak sirpanganda :: To'g'ri | Xato :: Gazni qo'yib yuborish ;; Rulni biroz qaytarish ;; Kerakli tomonga qarash ;; Yumshoq qayta burish :: Rulni ko'proq burish ;; Gaz berish ;; To'siqqa qarash ;; Keskin tormoz]
 ### Oldini olish
 [slide: Tezlik oldindan past ;; Masofa 8–10 soniya ;; Dvigatel bilan sekinlash ;; Kruiz-nazoratni o'chir ;; Shina soz]
 Eng yaxshi sirpanish — bo'lmagan sirpanish. Muzda tezlik ikki barobar pasaytirilsa, tormoz yo'li to'rt barobar qisqaradi.

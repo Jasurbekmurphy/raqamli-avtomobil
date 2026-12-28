@@ -1,0 +1,73 @@
+@meta
+goal: Faol va passiv xavfsizlik tizimlaridan to'g'ri foydalanish hamda YTH oldini oluvchi profilaktika choralarini o'rgatish.
+natija: Kamar, yostiqcha, bosh tayanchini to'g'ri sozlaydi ;; Yordamchi tizimlar chegarasini biladi ;; Bolalar o'rindig'ini to'g'ri tanlaydi ;; Uch darajali profilaktikani tushuntiradi
+warm: «Yostiqcha bor avtomobilda kamar kerakmi?» || Fikrini asoslaydi.
+method: «To'g'ri–noto'g'ri» || Sozlashni tekshirish || 15 daqiqa || O'qituvchi yoki maket kamarni xato taqadi ;; O'quvchilar xatoni topadi ;; Har biri to'g'ri holatni o'zida bajaradi || Beshta xato ham topildi
+home: Oilangiz avtomobilida bosh tayanchi va kamar holatini tekshiring.
+task: Kamar taqishdagi beshta xatoni va oqibatini yozing.
+task: Bolalar o'rindig'ini yosh va bo'yga ko'ra tanlash jadvalini tuzing.
+@maruza
+### Kamar — birinchi himoya
+[slide: Yelka va ko'krak o'rtasidan ;; Pastki qismi tos suyagidan ;; Buralmagan, tarang ;; Orqada ham majburiy | belt98.svg]
+Kamar yelka o'rtasidan va ko'krakdan, pastki tasmasi esa qorindan emas, tos suyagi ustidan o'tishi kerak. Qalin kurtka ustidan bo'sh taqilgan kamar tanani ushlab ulgurmaydi.
+Homilador ayol pastki tasmani qorin ostidan o'tkazadi. Orqada kamarsiz o'tirgan yo'lovchi zarbada oldingisini ham jarohatlaydi. Kamar taqmaslik uchun 0,5 BHM jarima belgilangan.
+[fig: compare belt98.svg :: Kamar taqish :: To'g'ri | Xato :: Yelka o'rtasidan ;; Tos suyagi ustidan ;; Tarang va tekis ;; Hamma o'rindiqda :: Qo'ltiq ostidan ;; Qorin ustidan ;; Buralgan, bo'sh ;; Faqat oldinda]
+### Yostiqcha va o'tirish holati
+[slide: Yostiqcha kamar bilan ishlaydi ;; Ko'krakdan rulgacha ≥25 sm ;; Panelga oyoq qo'yilmaydi ;; Bosh tayanchi — bosh balandligida | sit98.svg]
+Yostiqcha soniyaning yigirmadan biridan ham tez ochiladi. Kamarsiz odam unga katta kuch bilan uriladi va jarohat oladi, shuning uchun yostiqcha kamarning o'rnini bosmaydi.
+Ko'krak bilan rul orasida kamida 25 santimetr qoldiriladi, qo'llar rulning yon tomonlarida turadi.
+[fig: grid sit98.svg :: To'g'ri o'tirish :: 1 | Masofa | Ko'krakdan rulgacha 25 sm va ko'proq ;; 2 | Oyoq | Pedal bosilganda tizza biroz bukik ;; 3 | Qo'l | Bilak rul ustiga yetadi ;; 4 | Bosh | Tayanch markazi bosh balandligida]
+### Bolalar xavfsizligi
+[slide: 7 yoshgacha — bolalar o'rindig'i ;; 7–12 yosh — kamar va zarur bo'lsa buster ;; Orqaga qaragan — go'daklar uchun ;; Yostiqcha oldiga orqaga qaratib qo'yilmaydi | bus_child.svg]
+Go'dak orqaga qaragan o'rindiqda olib yuriladi: uning bo'yni zaif, boshi esa og'ir. Agar bunday o'rindiq oldinga qo'yilsa, old yostiqcha albatta o'chirilgan bo'lishi kerak, eng xavfsiz joy esa orqa o'rindiq.
+[fig: scene bus_child.svg :: Bolalar yonida ehtiyotkorlik :: bus_child]
+### Yordamchi tizimlar
+[slide: ABS, ESC ;; Avtomatik tormoz ;; Qator nazorati ;; Ko'r zona ogohlantirishi ;; Kamera va radar iflos bo'lsa ishlamaydi]
+| Tizim | Nima qiladi | Chegarasi |
+| ABS | G'ildirak qulflanmaydi | Muzda yo'l uzun qoladi |
+| ESC | Sirpanishni kamaytiradi | Juda katta tezlikda ojiz |
+| AEB | O'zi tormozlaydi | Tun, yomg'ir, iflos radar |
+| Qator nazorati | Chiziqdan chiqishni aytadi | Chiziq ko'rinmasa ishlamaydi |
+| Ko'r zona | Yon transportni aytadi | Yelka ustidan qarash baribir kerak |
+### Uch darajali profilaktika
+[slide: Birlamchi: hodisa bo'lmasin ;; Ikkilamchi: jarohat kam bo'lsin ;; Uchlamchi: hayot saqlansin | prev98.svg]
+Birlamchi profilaktikaga o'qitish, tezlik nazorati, soz transport, ikkilamchisiga kamar, yostiqcha, dubulg'a, uchlamchisiga tez yordam va birinchi yordam kiradi.
+[fig: chain prev98.svg :: Uch darajali profilaktika :: Birlamchi | Hodisa bo'lmasin ;; Ikkilamchi | Jarohat kam bo'lsin ;; Uchlamchi | Hayot saqlansin]
+@vaziyat
+Qisqa yo'l bahonasi :: Yo'lovchi «ikki kvartal xolos» deb kamar taqmadi. :: 50 km/soatdagi zarba uchinchi qavatdan yiqilishga yaqin. :: Hamma taqmaguncha avtomobil qo'zg'almaydi.
+Oldinda go'dak o'rindig'i :: Ona go'dakni oldinga, yostiqcha yoqilgan holda qo'ydi. :: Ochilgan yostiqcha o'rindiqqa zarba beradi. :: O'rindiq orqaga o'tkaziladi.
+@savol
+Kamarning pastki tasmasi qayerdan o'tadi?
+Yostiqcha nega kamarsiz xavfli?
+Go'dak qanday o'rindiqda olib yuriladi?
+Avtomatik tormoz qachon ishlamasligi mumkin?
+Uch darajali profilaktikaga misol keltiring.
+@xulosa
+Himoya tizimlari to'g'ri sozlanganda ishlaydi: kamar tos suyagi va yelkada, ko'krak rulda 25 santimetr narida, bola o'z o'rindig'ida. Yordamchi tizim haydovchiga ko'maklashadi, uning o'rnini bosmaydi.
+@xarita
+title: Himoya tizimlarini sozlash
+goal: O'rindiq, kamar, bosh tayanchi va bolalar o'rindig'ini to'g'ri sozlash.
+tools: O'quv avtomobili, bolalar o'rindig'i, chizg'ich, tekshirish varaqasi
+safety: Dvigatel o'chirilgan. Yostiqcha qopqog'i va simlariga tegilmaydi.
+O'rindiq :: O'quv avtomobili :: Tizza va bilak holatini to'g'rilang. :: Qulay masofa
+Tayanch :: Bosh tayanchi :: Markazini bosh balandligiga qo'ying. :: To'g'ri
+Kamar :: Kamar :: Yelka va tosdan o'tkazib, tortib ko'ring. :: Buralmagan, tarang
+Masofa :: Chizg'ich :: Ko'krakdan rulgacha o'lchang. :: ≥25 sm
+Bola o'rindig'i :: O'rindiq :: Orqaga mahkamlab, qimirlashini tekshiring. :: 2–3 sm dan kam
+@quiz
+? Kamarning pastki tasmasi: | Tos suyagi ustidan | Qorin o'rtasidan | Ko'krakdan | Tizzadan
+? Ko'krakdan rulgacha kamida? | 25 sm | 5 sm | 1 m | 60 sm
+? Yostiqcha kamar o'rnini bosadimi? | Yo'q | Ha | Faqat orqada | Faqat shaharda
+? 5 yoshli bola uchun? | Bolalar o'rindig'i | Kattalar kamari | Quchoq | Oldinda tik turish
+? Go'dak o'rindig'i qaysi tomonga qaraydi? | Orqaga | Oldinga | Yonga | Farqi yo'q
+? Orqada kamarsiz yo'lovchi zarbada: | Oldingini ham jarohatlaydi | Xavfsiz | Joyida qoladi | Yostiqcha qutqaradi
+? AEB qachon ishlamasligi mumkin? | Radar iflos bo'lsa | Quruq kunda | Yangi shinada | Kunduzi
+? Tez yordam qaysi profilaktika? | Uchlamchi | Birlamchi | Ikkilamchi | Hech qaysi
+? Homilador ayol kamarni: | Qorin ostidan o'tkazadi | Taqmaydi | Qorin ustidan | Bo'yindan
+? Qalin kurtkada kamar: | Bo'shashadi, kurtka ochib tortiladi | Kuchliroq ushlaydi | Kerak emas | Farqi yo'q
+@gloss
+Xavfsizlik kamari :: Seat belt :: Zarbada tanani o'rindiqda ushlab turuvchi tasma.
+Xavfsizlik yostiqchasi :: Airbag :: Zarbada shishib, urilishni yumshatuvchi yostiq.
+Bosh tayanchi :: Head restraint :: Bo'yinni orqadan zarbada himoyalovchi qism.
+Bolalar o'rindig'i :: Child restraint seat :: Bolani zarbadan himoya qiluvchi maxsus o'rindiq.
+AEB :: Autonomous emergency braking :: To'siqni aniqlab, o'zi tormozlovchi tizim.

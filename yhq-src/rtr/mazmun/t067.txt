@@ -17,9 +17,9 @@ Pedal cho'ksa, u tez-tez bosiladi: ba'zan bosim qisman tiklanadi. Uzatma pasayti
 Keskin tortilgan qo'l tormozi orqa g'ildirakni bloklab, avtomobilni aylantirib yuboradi. Dvigatel harakatda o'chirilmaydi, chunki kuchaytirgichlar yo'qoladi va rul qulflanishi mumkin.
 [fig: scene slope.svg :: Nishablikda tormozsiz qolish xavfi :: slope]
 ### Shina yorilsa
-[slide: Rulni ikki qo'lda ushla ;; Keskin tormoz berma ;; Gazni asta qo'yib yubor ;; To'g'ri yo'nalishni saqla | recovery.svg]
+[slide: Rulni ikki qo'lda ushla ;; Keskin tormoz berma ;; Gazni asta qo'yib yubor ;; To'g'ri yo'nalishni saqla | blow67.svg]
 Old shina yorilsa, avtomobil yorilgan tomonga tortadi. Rul mahkam ushlanib yo'nalish saqlanadi, tormoz bosilmaydi yoki juda yumshoq bosiladi, tezlik o'z-o'zidan pasayadi.
-[fig: scene recovery.svg :: Yo'nalishni tiklash :: recovery]
+[fig: chain blow67.svg :: Shina yorilganda :: Rul | Ikki qo'lda mahkam ;; Gaz | Asta qo'yib yubor ;; Yo'nalish | To'g'ri saqla ;; Tormoz | Juda yumshoq ;; To'xta | O'ng chetda]
 ### Olti stansiya
 [slide: 1. Tormoz cho'kdi ;; 2. Shina yorildi ;; 3. Kapotdan tutun ;; 4. Fara o'chdi ;; 5. Rul og'irlashdi ;; 6. Dvigatel qizidi]
 | Stansiya | Birinchi harakat | Yakuniy qaror |

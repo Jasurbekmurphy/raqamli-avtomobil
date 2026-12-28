@@ -71,6 +71,13 @@ def chain(name, title, items):
             b += f'<path d="M{ax-4} {120+bh/2} l14 0 m-6 -8 l8 8 l-8 8" stroke="{C["ink"]}" stroke-width="3" fill="none"/>'
     save(name, svg(W, H, b, title))
 
+def colour(head, i):
+    """Rang nomi bilan boshlangan kartochka o'z rangida chiqadi."""
+    for w, c in (("qizil", "#d7262e"), ("sariq", "#f5a700"), ("yashil", "#1f9d55")):
+        if head.lower().startswith(w):
+            return c
+    return PAL[i % len(PAL)]
+
 def grid(name, title, items):
     n = len(items); cols = 2 if n in (2, 4) else (1 if n == 1 else 3)
     rows = (n + cols - 1) // cols; W = 1000; cw = (W - 60) / cols
@@ -81,7 +88,7 @@ def grid(name, title, items):
     for i, it in enumerate(items):
         p = [x.strip() for x in it.split("|")] + ["", ""]
         mark, head, sub = p[0], p[1], p[2]
-        r, c = divmod(i, cols); x = 30 + c * cw; y = 85 + r * (ch + 16); col = PAL[i % len(PAL)]
+        r, c = divmod(i, cols); x = 30 + c * cw; y = 85 + r * (ch + 16); col = colour(head, i)
         b += f'<rect x="{x+6}" y="{y}" width="{cw-12}" height="{ch}" rx="16" fill="{C["soft"]}"/><rect x="{x+6}" y="{y}" width="8" height="{ch}" rx="4" fill="{col}"/>'
         b += badge(x + 50, y + 42, 24, mark or i + 1, col)
         t, k = T(x + 86, y + 38, head, 20, "bold", width=max(10, int((cw - 100) / 11)))

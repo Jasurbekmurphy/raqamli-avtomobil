@@ -1,0 +1,69 @@
+@meta
+goal: Qorong'i sharoitda ko'rish xususiyatlarini, tungi xavflarni va haydovchining moslashish usullarini o'rgatish.
+natija: Tunda ko'rish nega yomonlashishini tushuntiradi ;; Ko'zning moslashish vaqtini aytadi ;; Tungi xavfli obyektlarni sanaydi ;; Tunda ko'rinishni oshirish choralarini qo'llaydi
+warm: Chiroqni bir daqiqaga o'chirib, atrofdagi buyumlarni sanashni so'raydi. || Ko'z asta moslashishini kuzatadi.
+method: «Qorong'i xona» || Ko'rishning chegarasini his qilish || 10 daqiqa || Xona qorong'ilashtiriladi ;; Qora, kulrang, oq va nur qaytargichli kiyim ko'rsatiladi ;; Har biri necha qadamdan ko'ringani yoziladi || Nur qaytargich eng uzoqdan ko'rinishi isbotlanadi
+home: Kechqurun yo'lakdan qaysi piyodalar yaxshi ko'rinishini kuzating va yozing.
+task: Kunduzgi va tungi ko'rishni jadvalda solishtiring.
+task: Tungi safarga tayyorgarlik ro'yxatini tuzing.
+@maruza
+### Tunda ko'z qanday ishlaydi?
+[slide: Rang va kontrast yo'qoladi ;; Masofa noto'g'ri chamalanadi ;; Chet ko'rish susayadi ;; Moslashish — minutlar | eye84.svg]
+Qorong'ida ko'z rangni yomon ajratadi, chuqurlik va masofani xato baholaydi. Yorug' joydan chiqqach, ko'z bir necha daqiqada qisman, to'liq esa taxminan yarim soatda moslashadi.
+Yorqin chiroq bu moslashuvni bir zumda buzadi.
+[fig: compare eye84.svg :: Ko'rish: kunduz va tun :: Kunduzi | Tunda :: Ranglar aniq ;; Masofa to'g'ri ;; Chet ko'rish keng ;; Uzoq ko'rinadi :: Kulrang tuslar ;; Masofa aldaydi ;; Ko'rish torayadi ;; Faqat chiroq yoritgani]
+### Chiroq qancha yoritadi?
+[slide: Yaqin chiroq: 40–60 m ;; Uzoq chiroq: 100–150 m ;; Qora kiyimli piyoda: yaqindan ko'rinadi ;; Nur qaytargich: 100 m dan ortiq | night_beam.svg]
+Yaqin chiroq yo'lni taxminan 40–60 metr, uzoq chiroq 100–150 metr yoritadi. Qora kiyimli piyoda yaqin chiroqda 25–40 metrdan, nur qaytargichli piyoda esa yuz metrdan ham uzoqdan ko'rinadi.
+60 km/soatda to'xtash yo'li 37 metr. Demak qora kiyimli piyodani ko'rgan haydovchi chegarada qoladi.
+[fig: scene night_beam.svg :: Yaqin va uzoq chiroq :: night_beam]
+### Tungi xavflar
+[slide: Yoritilmagan piyoda ;; Chiroqsiz arava, velosiped ;; Hayvonlar ;; To'xtagan yuk mashinasi ;; Uyqusiragan haydovchi | risk84.svg]
+Tunda transport kam bo'lsa ham, hodisalarning oqibati og'irroq bo'ladi. Buning sababi ko'rinishning pastligi, tezlikning yuqoriligi va charchoqdir.
+Hayvon ko'zi fara nurida ikki yorqin nuqta bo'lib ko'rinadi. Bunday nuqtani ko'rsangiz, sekinlang: ortidan yana boshqasi chiqishi mumkin.
+[fig: grid risk84.svg :: Tungi xavflar :: 1 | Piyoda | Qora kiyim, yo'l cheti ;; 2 | Arava, velosiped | Chiroqsiz, sekin ;; 3 | Hayvon | Ikki yorqin nuqta ;; 4 | Turgan mashina | Belgisiz, chiroqsiz ;; 5 | Haydovchi uyqusi | 02:00–05:00 eng xavfli]
+### Ko'rishni yaxshilash
+[slide: Oyna va fara toza ;; Panel yorug'ligi pastroq ;; Salon chirog'i o'chiq ;; Quyosh ko'zoynagisiz ;; Nigohni harakatlantir]
+Old oynaning ichki tomonidagi parda kunduzi bilinmaydi, tunda esa qarshi chiroqni sochib yuboradi. Panel yorug'ligi pasaytiriladi, salon chirog'i o'chiriladi.
+Bir nuqtaga tikilish uyquni keltiradi, shuning uchun nigoh yo'l, chet va ko'zgular orasida harakatlanadi.
+### Tungi charchoq
+[slide: Biologik soat: 02:00–05:00 ;; Belgi: esnash, ko'z yumilishi ;; Oyna ochish yordam bermaydi ;; 15–20 daqiqa uyqu]
+Tungi soat 2 dan 5 gacha organizm uyquga moyil bo'ladi. Musiqa va sovuq havo faqat bir necha daqiqa yordam beradi. Yagona ishonchli yo'l to'xtab uxlashdir.
+@vaziyat
+Ikki yorqin nuqta :: Qishloq yo'lida oldinda ikki yorqin nuqta ko'rindi. :: Hayvon ko'zi yoki chiroqsiz avtomobilning qaytargichi. :: Sekinlab, yaqin chiroqda ehtiyotkor o'tiladi.
+Kecha soat uchda :: Haydovchi oxirgi 5 kilometrni eslolmayapti. :: Bu mikrouyqu belgisi. :: Birinchi xavfsiz joyda to'xtab, uxlaydi.
+@savol
+Tunda ko'z nimalarni yomon ko'radi?
+Yaqin chiroq qancha masofani yoritadi?
+Qora kiyimli piyoda nega xavf ostida?
+Oynaning ichki pardasi nimaga ta'sir qiladi?
+Uyquni nima haqiqatan ketkazadi?
+@xulosa
+Tunda ko'rish yaqin chiroqda taxminan 40–60 metrga qisqaradi. Tezlik shu masofaga moslanadi, oyna va fara toza saqlanadi, uyqu kelsa safar to'xtatiladi.
+@xarita
+title: Tungi ko'rinishni o'rganish tajribasi
+goal: Kiyim va nur qaytargichning ko'rinishga ta'sirini aniqlash.
+tools: Fonar, to'rt xil mato, nur qaytargich, ruletka
+safety: Tajriba sinf yoki yo'lakda. Fonar ko'zga yo'naltirilmaydi, yo'lakda to'siq bo'lmasin.
+Tayyorlash :: Yo'lak :: Xonani qorong'ilashtiring. :: Joy xavfsiz
+Moslashish :: Soat :: 3 daqiqa kuting. :: Ko'z moslashdi
+Tajriba :: Fonar, matolar :: Har matoni qaysi masofadan ko'rganingizni yozing. :: To'rt masofa
+Nur qaytargich :: Qaytargich :: Xuddi shuni qaytargich bilan takrorlang. :: Farq ko'rindi
+Xulosa :: Jadval :: Haydovchi va piyodaga maslahat yozing. :: Ikki maslahat
+@quiz
+? Yaqin chiroq taxminan qancha yoritadi? | 40–60 m | 200–300 m | 5–10 m | 500 m
+? Tunda ko'z yomon ajratadi: | Rang va masofani | Tovushni | Hidni | Haroratni
+? Ko'zning qorong'iga to'liq moslashishi? | Taxminan 30 daqiqa | 1 soniya | 5 soat | 10 soniya
+? Eng uzoqdan ko'rinadigan piyoda? | Nur qaytargichli | Qora kiyimli | Kulrang kiyimli | Jigarrang kiyimli
+? Oldinda ikki yorqin nuqta. | Sekinlayman | Tezlashaman | Uzoqdan qolmayman | Chapga keskin burilaman
+? Tunda salon chirog'i: | O'chiriladi | Yoqiladi | Miltillaydi | Farqi yo'q
+? Eng xavfli uyqu soatlari? | 02:00–05:00 | 10:00–12:00 | 18:00–19:00 | 08:00–09:00
+? Uyqu kelganda eng ishonchli chora? | To'xtab uxlash | Musiqa | Oynani ochish | Tezlashish
+? Old oynaning ichki pardasi tunda: | Nurni sochadi | Yordam beradi | Sezilmaydi | Issiq saqlaydi
+? Tungi tezlik nimaga moslanadi? | Yoritilgan masofaga | Kunduzgi odatga | Musiqaga | Yoqilg'iga
+@gloss
+Qorong'iga moslashish :: Dark adaptation :: Ko'zning past yorug'likka o'rganishi.
+Mikrouyqu :: Microsleep :: Bir necha soniyalik bexosdan uxlab qolish.
+Kontrast :: Contrast :: Buyum va fon yorug'ligi orasidagi farq.
+Yoritilgan masofa :: Illuminated distance :: Fara nuri yetadigan yo'l uzunligi.
+Chet ko'rish :: Peripheral vision :: Nigoh markazidan tashqarini ko'rish.

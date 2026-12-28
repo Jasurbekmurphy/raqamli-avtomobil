@@ -1,0 +1,71 @@
+@meta
+goal: Xavfni oldindan aniqlash, belgilarini o'qish va ehtimoliy vaziyatni bashorat qilish ko'nikmasini berish.
+natija: Ko'rinadigan va yashirin xavfni farqlaydi ;; Belgidan voqeani bashorat qiladi ;; Sharhlab haydash usulini qo'llaydi ;; Xavfga ustuvorlik beradi
+warm: Rasmda yo'l chetidagi koptokni ko'rsatib, «Keyin nima bo'ladi?» deb so'raydi. || Bola chiqishini aytadi.
+method: «Keyin nima bo'ladi?» || Bashorat mashqi || 15 daqiqa || Yo'l videosi yoki rasmi muhim daqiqada to'xtatiladi ;; O'quvchilar uch ehtimolni yozadi ;; Davomi ko'rsatilib, natija solishtiriladi || 10 dan 8 bashoratda xavf ko'rilgan
+home: Yo'lovchi sifatida 5 daqiqa davomida ko'rgan xavflaringizni ovoz chiqarib sharhlang.
+task: Besh belgi uchun «keyin nima bo'lishi mumkin» jadvalini to'ldiring.
+task: Bitta yo'l rasmida kamida beshta yashirin xavfni toping.
+@maruza
+### Xavf turlari
+[slide: Ko'rinib turgan ;; Rivojlanayotgan ;; Yashirin ;; Eng xavflisi — yashirin | kinds97.svg]
+Ko'rinib turgan xavf, masalan chuqur, oson payqaladi. Rivojlanayotgan xavf hozircha tinch, lekin o'zgaradi: yo'lakdagi bola. Yashirin xavfni esa faqat o'ylab topish mumkin: avtobus ortidagi piyoda.
+[fig: grid kinds97.svg :: Xavfning uch turi :: 1 | Ko'rinib turgan | Chuqur, turgan avtomobil ;; 2 | Rivojlanayotgan | Yo'lakdagi bola, burilish chirog'i ;; 3 | Yashirin | Avtobus ortidagi piyoda, burilish orti]
+### Belgidan bashoratga
+[slide: Koptok → bola ;; Tormoz chirog'i → to'xtash ;; Orqa chiroq oq → orqaga yurish ;; G'ildirak burilgan → chiqib keladi | shot-crosswalk.webp]
+| Belgi | Keyin nima bo'lishi mumkin | Harakat |
+| Yo'lga koptok chiqdi | Ortidan bola | Darhol sekinlash |
+| Turgan avtomobil g'ildiragi burilgan | Birdan chiqadi | Oraliq, signalga tayyor |
+| Salonda haydovchi o'tiribdi | Eshik ochiladi | 1 m nariroq |
+| Avtobus bekatda | Oldidan piyoda | To'xtashga tayyor |
+| Piyoda telefonga qarab ketmoqda | Qaramay o'tadi | Sekinlash, ko'z aloqasi |
+| Uzoqda tormoz chiroqlari | Tirbandlik | Gazni qo'yib yuborish |
+### Sharhlab haydash
+[slide: Ko'rganingni ayt ;; Ehtimolni ayt ;; Harakatingni ayt ;; Xayolda ham bo'ladi | talk97.svg]
+Haydovchi ko'rganini ovoz chiqarib aytadi: «Oldinda maktab, chapda bola, sekinlayman». Bu usul diqqatni yo'lda ushlab turadi va ustozga o'quvchining nimani ko'rmaganini darhol bildiradi.
+[fig: chain talk97.svg :: Sharhlab haydash qolipi :: Ko'rdim | Bekatda avtobus ;; Ehtimol | Piyoda chiqadi ;; Harakat | Sekinlayman ;; Tekshir | Ko'zgu, orqa ;; Davom | Xavf o'tdi]
+### Nigoh qayerda?
+[slide: Uzoq — o'rta — yaqin ;; Chet — ko'zgu — panel ;; Bir joyga 2 soniyadan ortiq qarama]
+Tajribasiz haydovchi avtomobil oldidagi 20–30 metrga qaraydi, tajribali esa uzoqqa qarab, chetlarni ham kuzatadi. Shu farq unga bir necha soniya qo'shimcha vaqt beradi.
+Ko'zgularga har 5–8 soniyada va har sekinlashdan oldin qaraladi.
+### Ustuvorlik
+[slide: Himoyasiz odam — birinchi ;; Tez yaqinlashayotgan — ikkinchi ;; Qolgani — keyin ;; Ikki xavfni ajrat | prior97.svg]
+Ikki xavf birga kelsa, ularni vaqtda ajratish kerak: sekinlab, avval biridan, keyin ikkinchisidan o'tiladi. Masalan, velosipedchi va qarshi yuk mashinasi bir nuqtada uchrashadigan bo'lsa, haydovchi ortda qolib kutadi.
+[fig: compare prior97.svg :: Ikki xavf birga kelganda :: To'g'ri | Xato :: Sekinlab kutish ;; Bittadan o'tish ;; Himoyasizga ko'proq joy ;; Ko'zgu bilan nazorat :: Orasidan siqilib o'tish ;; Tezlashib ulgurish ;; Signalga ishonish ;; Faqat biriga qarash]
+@vaziyat
+Bekatdagi avtobus :: Avtobus to'xtagan, oldi ko'rinmaydi. :: Yo'lovchi avtobus oldidan yugurib chiqishi mumkin. :: Tezlik 20–30 ga tushadi, oyoq tormoz ustida.
+Muzqaymoq mashinasi :: Yo'l chetida muzqaymoq sotilmoqda, narigi tomonda bolalar. :: Bola yo'lga qaramay chopadi. :: Bola yo'q bo'lsa ham, bor deb hisoblab sekin o'tiladi.
+@savol
+Yashirin xavfga misol keltiring.
+Koptok chiqsa nega to'xtashga tayyorlanasiz?
+Sharhlab haydash qanday yordam beradi?
+Ko'zguga har necha soniyada qaraladi?
+Ikki xavf birga kelsa nima qilasiz?
+@xulosa
+Xavfni oldindan ko'rish belgidan ehtimolga, ehtimoldan harakatga o'tishdir. Uzoqqa qarash, sharhlab haydash va himoyasiz odamni birinchi o'ringa qo'yish reaksiya uchun vaqt beradi.
+@xarita
+title: Xavfni bashorat qilish mashqi
+goal: O'n rasmda xavfni topib, harakatni aytish.
+tools: Yo'l rasmlari, sekundomer, «ko'rdim–ehtimol–harakat» jadvali
+Qarash :: Rasm :: 5 soniya qarab, xavflarni yozing. :: ≥3 xavf
+Turlash :: Jadval :: Ko'rinadigan, rivojlanayotgan, yashirin deb ajrating. :: Uch ustun
+Bashorat :: Jadval :: Keyin nima bo'lishini yozing. :: Ehtimol mantiqiy
+Harakat :: Jadval :: Haydovchi harakatini belgilang. :: Aniq fe'l bilan
+Sharh :: Juftlik :: Rasmni ovoz chiqarib sharhlang. :: 30 soniya to'xtamay
+@quiz
+? Yo'lga koptok chiqdi. Nimani kutasiz? | Bolani | Shamolni | Avtobusni | Hech narsani
+? Bekatdagi avtobus ortidagi piyoda qanday xavf? | Yashirin | Ko'rinib turgan | Texnik | Xavf emas
+? Turgan avtomobilning oq orqa chirog'i yondi. | Orqaga yuradi | Oldinga yuradi | O'chadi | Yuvilmoqda
+? Sharhlab haydash nima? | Ko'rgan va qilayotganini aytish | Qo'shiq aytish | Telefonda gaplashish | Yo'lovchi bilan bahs
+? Tajribasiz haydovchi ko'pincha qayerga qaraydi? | Avtomobil oldidagi yaqin joyga | Uzoqqa | Ko'zguga | Chetga
+? Ko'zguga qancha tez qaraladi? | 5–8 soniyada | Bir soatda bir | Hech qachon | Har 5 daqiqada
+? Velosipedchi va qarshi yuk mashinasi bir nuqtada. | Kutib, keyin o'taman | Orasidan o'taman | Tezlashaman | Signal chalib o'taman
+? Uzoqda tormoz chiroqlari yondi. | Gazni qo'yib yuboraman | Tezlashaman | Qarayman xolos | Qator kesaman
+? Kimga ustuvor e'tibor? | Himoyasiz odamlarga | Eng katta avtomobilga | Eng qimmatiga | Do'stlarga
+? Piyoda telefonga qarab yo'lga yaqinlashmoqda. | Sekinlab, ko'rganiga ishonch hosil qilaman | Tez o'tib ketaman | E'tibor bermayman | Yo'lakka chiqaman
+@gloss
+Xavfni idrok etish :: Hazard perception :: Xavf belgisini erta ko'rish va tushunish.
+Yashirin xavf :: Hidden hazard :: To'siq ortida bo'lgan, hali ko'rinmagan xavf.
+Sharhlab haydash :: Commentary driving :: Ko'rilgan va rejalangan narsani aytib haydash.
+Bashorat :: Anticipation :: Keyingi voqeani oldindan taxmin qilish.
+Ustuvorlik :: Priority :: E'tiborni eng muhimiga qaratish tartibi.
