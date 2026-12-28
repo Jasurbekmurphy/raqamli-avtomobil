@@ -19,9 +19,9 @@
 18.2 | shahar uy=orta | 1 -17 9 1.6 6 0.4 48 | y 20 0,-130 0,150 m=e/5d/-5d ; or 3 0,-130 0,2 ; or 3 0,12 0,150 ; b 3.28 11.4 -3 0 k1.5 ; b 5.11.1 11.4 4 0 k1.4 ; car sedan 8 12.6 0 kok
 18.8 | shahar uy=orta | 0.4 -13 8 1 5 0.4 48 | y 14 0,-130 0,150 ; car sedan 1.75 -0.4 0 yashil R ; car sedan 5.25 0.6 0 kok ; car hatch -1.75 26 180 yashil
 19.4 | shahar uy=past r=6 | 7 -19 8.5 -0.4 0 0.6 48 | tchor 8 8 R ; car velos 2.2 -7.6 0 ; car velo 2.2 -7.6 0 ; car sedan -1.9 11.6 180 sariq L
-20.1 | shahar uy=baland r=6 | 8 -20 9.5 0 0 0.4 47 | chor 8 8 ; car sedan 1.9 -9.4 0 qizil ; car samosval -11 -1.9 90 yashil ; bt mayoq -10 -1.9 3.4 0.7
+20.1 | shahar uy=past r=6 | 8 -20 9.5 0 0 0.4 47 | chor 8 8 ; car sedan 1.9 -9.4 0 qizil ; car samosval -11 -1.9 90 yashil ; bt mayoq -10 -1.9 3.4 0.7
 20.3 | shahar uy=orta r=5 | 3 -17 7.6 0.4 1 0.6 48 | y 9 -130,0 130,0 m=e/0x ; y 8 0,-130 0,0 ; y 7 0,0 0,16 m=- ; car sedan 1.9 -9.4 0 qizil ; arr w 1.8,-6.4 1.6,11 ; arr w 1.7,2.2 -7,2.2 ; arr w 1.9,-2.2 9,-2.2 ; tx А -5.6 3.8 0.8 1.2 r ; tx Б 3 10 0.8 1.2 r ; tx В 7.6 -0.4 0.8 1.2 r
-20.5 | shahar uy=baland r=6 | 8 -20 9.5 0 0 0.4 47 | chor 8 8 ; car sedan 1.9 -9.4 0 qizil L ; car hatch -9.6 -1.9 90 yashil R ; car sedan -1.9 10.4 180 kok L
+20.5 | shahar uy=past r=6 | 8 -20 9.5 0 0 0.4 47 | chor 8 8 ; car sedan 1.9 -9.4 0 qizil L ; car hatch -9.6 -1.9 90 yashil R ; car sedan -1.9 10.4 180 kok L
 20.6 | shahar uy=orta | 0 -13 6.8 1.4 5 0.8 48 | y 11 0,-130 0,150 ; car samosval 2.8 3 0 yashil ; devor 2.8 0.6 1.6 1.6 3.3
 21.3 | shahar uy=past r=6 | 0.6 -19 9.5 0 1 0.4 48 | y 8 0,-130 0,150 m=e/0X ; y 7 -130,2 0,2 ; car sedan 1.9 -7 0 kok ; arr w 1.8,-4 1.8,13 ; arr w 1.6,2.2 -8.4,2.6 ; arr w 1.6,1 0,3.2 -1.8,0 -1.9,-5
 21.4 | shahar uy=orta r=7 | 8 -22 10 0 0 0.4 48 | y 14 0,-130 0,150 ; y 8 -130,0 130,0 ; izlar 1.75,-130 1.75,130 ; izlar -1.75,-130 -1.75,130 ; car tramvay -1.75 17 180 oq ; car sedan 5.25 -9.4 0 qizil ; car motos 11.4 1.9 270 qizil ; car moto 11.4 1.9 270 qizil ; b 2.1+pse 9 -6 0 k1.5 ; b 2.1+psw 9.4 6 270 k1.5 ; b 2.4+pwn -9 6 180
@@ -42,6 +42,6 @@
 24.1.b | shahar uy=past piy=4 | 1 -12 5.4 3 2 0.6 48 | y 8 0,-130 0,150 ; car sedan 1.9 3.6 0 kok ; ped erkak1 5.6 0 0 walk .3 ; ped ayol1 6.8 0.6 0 walk .6 ; ped erkak2 5.6 2.4 0 walk .1 ; ped yigit 6.8 3 0 walk .8
 24.3 | shahar uy=past | 1.6 -13 6.6 2 4 0.4 48 | y 18 0,-130 0,150 m=e/0D/3d/6d/-3d/-6d ; arr w 1.5,-5 1.5,-1.4 3.4,1.6 ; arr w 4.5,1 4.5,4.6 6.4,7.6 ; arr w 1.5,7 1.5,10.6 3.4,13.6
 24.6 | shahar uy=orta | 0.4 -13 8 1.6 4 0.4 48 | y 14 0,-130 0,150 ; car sedan 1.75 0 0 kok R ; car sedan 5.25 1 0 qizil L
-24.7 | shahar uy=baland r=6 | 8 -20 9.5 0 0 0.4 47 | chor 8 8 ; car sedan 1.9 -9.4 0 qizil ; car hatch -9.6 -1.9 90 yashil ; car sedan 10 1.9 270 kok
+24.7 | shahar uy=past r=6 | 8 -20 9.5 0 0 0.4 47 | chor 8 8 ; car sedan 1.9 -9.4 0 qizil ; car hatch -9.6 -1.9 90 yashil ; car sedan 10 1.9 270 kok
 9.6 | shahar uy=past | 0 -13 2.6 0 0 1.9 46 | y 16 0,-130 0,150 m=e/0d ; car sisterna -2.6 0 0 sariq ; car sisterna 2.6 0 0 sariq ; tx 75_% -2.6 -5 3.6 0.7 ; tx 100_% 2.6 -5 3.6 0.7
 16.6 | shahar uy=past | 0 -13.5 3.2 0 0 1.9 50 | y 20 0,-130 0,150 m=e ; car samosval -4 0 0 sariq ; car samosval 0 0 0 sariq ; car samosval 4 0 0 sariq ; devor 4 -1.4 1.9 2.2 4.4 ; devor 0 -1.4 1.9 2.2 3.2 ; tx 1 -4 -4 0.4 0.6 ; tx 2 0 -4 0.4 0.6 ; tx 3 4 -4 0.4 0.6

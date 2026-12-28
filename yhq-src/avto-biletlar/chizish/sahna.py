@@ -375,7 +375,9 @@ def run(line,out):
     cm=cams.split(); drv=cm[0]=="salon"
     if drv: cx,cy,ch=map(float,cm[1:4]); kfov=float(cm[4]) if len(cm)>4 and re.match(r"^\d",cm[4]) else 50; eye=Vector((cx,cy,1.32))+d2(ch)*-.35+d2(ch-90)*.36; tgt=eye+d2(ch+float(next((q[2:] for q in cm if q[:2]=="b="),0)))*10+Vector((0,0,-.35))
     else: v=list(map(float,cm[:7])); eye=Vector(v[:3]); tgt=Vector(v[3:6]); kfov=v[6]
+    if not drv and eye.y<=-18 and 8<=eye.z<=13 and abs(tgt.y)<.6 and tgt.z<1: eye.y-=1.5; tgt.y-=2.4   # pastki mashina kadrga sig'sin
     CP=Point(eye.x,eye.y); fw=(tgt-eye); fw.z=0; fw=fw.normalized() if fw.length>.5 else Vector((0,1,0)); vt=(tgt-eye); vt.z=0; vl=max(6,vt.length); vw=vl*math.tan(math.radians(kfov*.85)); sv=Vector((fw.y,-fw.x,0)); VB=Polygon([(eye.x-sv.x*2-fw.x*2,eye.y-sv.y*2-fw.y*2),(eye.x+sv.x*2-fw.x*2,eye.y+sv.y*2-fw.y*2),(eye.x+fw.x*vl+sv.x*vw,eye.y+fw.y*vl+sv.y*vw),(eye.x+fw.x*vl-sv.x*vw,eye.y+fw.y*vl-sv.y*vw)]); view=Polygon([(eye.x,eye.y),*[(eye.x+d.x*9,eye.y+d.y*9) for d in [Matrix.Rotation(math.radians(q),3,"Z")@fw for q in(-kfov*.9,0,kfov*.9)]]]).buffer(1.2) if eye.z<9 else Polygon()
+    SIGHT=[] if drv else [LineString([(eye.x,eye.y),(X,Y)]).buffer(4.2) for X,Y in ([(float(a[2]),float(a[3])) for a in A if a[0] in("car","b","ped") and len(a)>4]+[xy(a[-1]) for a in A if a[0]=="arr"]) if math.hypot(X-eye.x,Y-eye.y)<45]   # mashina va belgini daraxt to'smasin
     free=[Polygon([xy(q) for q in a[1:]]) for a in A if a[0]=="bosh"]
     if city:
         T=opt.get("uy","mix"); SET={"past":["house1","house2","house3","row1","row2"],"orta":["brick4","row1","row2","panel5","brick4"],"baland":["panel9","novo1","novo2","office1","office2","panel9b"]}.get(T) or ["brick4","row1","panel5","novo2","row2","panel9","office1"]
@@ -392,7 +394,7 @@ def run(line,out):
     TR=[]; kinds=(["archa","tut","terak"] if snow else ["chinor","tut","archa","terak"] ) if not "orm" in E else ["archa","archa","terak","chinor"]
     def tree(x,y,k=1.,kind=None):
         p=Point(x,y); r=2.2
-        if KEEP.buffer(-1.2 if city else .8).contains(p) or view.contains(p) or (VB.contains(p) and p.distance(CP)<vl*.75) or p.distance(CP)<4 or any(q.contains(p) for q in occ+free) or (eye.z>9 and p.distance(CP)<7): return
+        if KEEP.buffer(-1.2 if city else .8).contains(p) or view.contains(p) or (VB.contains(p) and p.distance(CP)<vl*.75) or p.distance(CP)<4 or any(q.contains(p) for q in occ+free+SIGHT) or (eye.z>9 and p.distance(CP)<7): return
         kd=kind or RN.choice(kinds); place(L+"d_"+kd+".glb",x,y,RN.random()*360,.05,k*(.8+RN.random()*.4))
     if "daraxtsiz" not in E:
         for ls,w,o in ROAD:
