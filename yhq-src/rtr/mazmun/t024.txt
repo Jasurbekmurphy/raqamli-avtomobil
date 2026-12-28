@@ -1,0 +1,47 @@
+@meta
+form: Amaliy mashg'ulot: vaziyatli tahlil, rolli mashq, 3D missiya-imtihon
+methods: «Ishora — harakat» kartochkalari, vaziyatlar tahlili, 3D missiya «Chorrahalar imtihoni», o'zaro baholash
+tools: RTR (sxemalar, 3D missiya, avtotest), vaziyat kartochkalari, ish varag'i
+result: O'quvchi svetofor va tartibga soluvchi ishoralariga muvofiq turli chorraha vaziyatlarida to'g'ri harakatni tanlaydi va asoslaydi.
+warm: 5 ta tezkor savol: ishora rasmi — harakat. || Tezkor javob beradi.
+main: Joriy yo'riqnoma: guruhlar 6 ta vaziyatni (sariq, miltillovchi sariq, strelka, tartibga soluvchi, svetofor va tartibga soluvchi bir vaqtda, piyodalar) tahlil qiladi; 3D missiya-imtihonni bajaradi.
+fix: Natijalar taqdim etiladi, 3D missiyadagi xatolar tahlil qilinadi. || Natijani taqdim etadi, xatolarini tushuntiradi.
+home: Avtotestda «svetofor» va «tartibga soluvchi» mavzusidagi savollarni yeching.
+method: «Ishora — harakat» || Ishoraga tez va to'g'ri javob berish || 10 daqiqa || Kartochkada ishora va yo'nalish ko'rsatiladi ;; O'quvchi 5 soniyada «mumkin / mumkin emas» deydi ;; Xato javoblar qayd etiladi || O'quvchi kamida 8 tasiga to'g'ri javob beradi
+task: 6 ta vaziyat bo'yicha «ishora — harakat — asos» jadvalini to'ldiring.
+task: 3D missiya «Chorrahalar imtihoni»ni bajaring.
+
+@slides
+Svetofor va tartibga soluvchi ishoralariga muvofiq harakat vaziyatlarini tahlil qilish :: 24-mavzu · Amaliy mashg'ulot :: :: Yigirma to'rtinchi mashg'ulot amaliy: svetofor va tartibga soluvchi ishoralariga muvofiq vaziyatlarni tahlil qilamiz.
+Ish tartibi :: Tezkor savollar ;; 6 ta vaziyat ;; 3D missiya-imtihon ;; Xatolar tahlili :: :: Tezkor savollardan boshlaymiz, oltita vaziyatni tahlil qilamiz va 3D missiya-imtihonni topshiramiz.
+Sariq va miltillovchi :: Sariq — to'xtashga tayyorlan ;; Miltillovchi sariq — belgilar bo'yicha :: light_phases.svg :: Sariq ishorada to'xtashga tayyorlaning. Miltillovchi sariqda chorraha tartibga solinmagan deb, belgilar bo'yicha harakat qiling.
+Strelka :: Asosiy qizil + yashil strelka ;; Faqat strelka yo'nalishiga ;; Boshqalarga yo'l bering :: light_types.svg :: Asosiy svetofor qizil, lekin qo'shimcha seksiyada yashil strelka yonsa, faqat strelka yo'nalishiga, boshqalarga yo'l berib harakatlaning.
+Tartibga soluvchi va svetofor birga :: Tartibga soluvchi ustun ;; Svetofor yashil — lekin u «to'xta» desa, to'xtang :: regulator.svg :: Tartibga soluvchi va svetofor bir vaqtda ishlasa, tartibga soluvchining ishorasiga amal qiling.
+Piyodalar :: Burilishda piyodalarga yo'l bering ;; Yashil miltillashda yangi o'tish boshlanmaydi :: img/image18.webp :: O'ngga yoki chapga burilayotganda yo'lni kesib o'tayotgan piyodalarga yo'l bering.
+3D imtihon :: Barcha ishoralar bir missiyada ;; Xato — oqibat va jarima :: shot-regulator.webp :: 3D missiya-imtihonda svetoforlar va tartibga soluvchi bitta yo'lda uchraydi. Har bir xato oqibatini ko'rasiz.
+Baholash :: Vaziyatlar jadvali ;; 3D imtihon yulduzlari ;; Asoslash sifati :: :: Baholashda vaziyatlar jadvali, 3D imtihon natijasi va javoblarni asoslash sifati hisobga olinadi.
+
+@figs
+scene light_phases.svg :: Svetofor ishoralari :: light_phases
+scene regulator.svg :: Tartibga soluvchi ishoralari :: regulator
+scene left_turn.svg :: Chapga burilishda yo'l berish :: left_turn
+shot-regulator.webp :: Tartibga soluvchi bilan chorraha (3D sahna)
+shot-light.webp :: Svetoforli chorraha (3D sahna)
+
+@xarita
+title: Amaliy ish: ishoralar bo'yicha vaziyatlarni tahlil qilish
+goal: Svetofor va tartibga soluvchi ishoralari bo'yicha 6 ta vaziyatda to'g'ri harakatni aniqlash va 3D imtihonni topshirish.
+tools: Vaziyat kartochkalari, RTR (3D missiya), ish varag'i
+safety: Kompyuter bilan ishlash qoidalariga rioya qiling.
+Tezkor savollar :: Kartochkalar :: «Ishora — harakat» mashqini bajaring. :: 8+ to'g'ri javob
+Vaziyatlar :: 6 ta kartochka :: Har vaziyat uchun ishora, harakat va asosni yozing. :: Jadval to'ldirildi
+Zid holat :: Ish varag'i :: Svetofor va tartibga soluvchi zid kelgan vaziyatni tushuntiring. :: To'g'ri tanlov
+3D imtihon :: RTR :: «Chorrahalar imtihoni» missiyasini bajaring. :: Kamida 2 yulduz
+Xatolar tahlili :: Ish varag'i :: Missiyadagi xatolaringizni va to'g'ri harakatni yozing. :: Tahlil yozildi
+check: Tezkor savollar bajarildi ;; 6 vaziyat tahlil qilindi ;; Zid holat to'g'ri hal qilindi ;; 3D imtihon topshirildi ;; Xatolar tahlil qilindi
+
+@gloss
+Chorraha imtihoni :: Junction test :: Chorrahalarda harakatlanish ko'nikmasini tekshiruvchi amaliy topshiriq.
+Yashil strelka :: Green arrow :: Faqat ko'rsatilgan yo'nalishga harakatga ruxsat beruvchi ishora.
+Zid ishoralar :: Conflicting signals :: Turli tartibga solish vositalari talablarining bir-biriga mos kelmasligi.
+Burilish :: Turn :: Chorrahada yo'nalishni o'zgartirish manevri.

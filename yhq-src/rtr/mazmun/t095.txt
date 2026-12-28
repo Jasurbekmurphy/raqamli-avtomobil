@@ -1,0 +1,67 @@
+@meta
+goal: Berilgan YTH ssenariysini mustaqil tahlil qilish, sabablarini dalillar bilan aniqlash va oldini olish choralarini taklif etish ko'nikmasini shakllantirish.
+natija: Hodisa sxemasini chizadi ;; Dalillarni tartiblaydi ;; Asosiy va yo'ldosh sababni ajratadi ;; Tahlil hisobotini himoya qiladi
+warm: Bitta rasmga 30 soniya qarab, dalillarni eslab yozish mashqi. || Ko'rgan dalillarini yozadi.
+method: «Tahlil guruhi» || Rolli tahlil || 50 daqiqa || Rollar: chizmachi, hisobchi, dalil yig'uvchi, ma'ruzachi ;; 30 daqiqada hisobot tayyorlanadi ;; Har guruh 3 daqiqa himoya qiladi || Hisobotda fakt, zanjir va chora bor
+home: Hisobot asosida bitta plakat chizing: «Bu hodisa bo'lmasligi mumkin edi».
+task: Tahlil hisobotini to'ldiring.
+task: Hodisa sxemasini shartli belgilar bilan chizing.
+@maruza
+### Ssenariy
+[slide: Payshanba, 18:40, yomg'ir ;; Chorraha, svetofor sariq miltillaydi ;; Avtomobil A: 65 km/soat ;; Avtomobil B: yon yo'ldan ;; Piyoda o'tish joyida | shot-intersection.webp]
+Payshanba, soat 18:40, yomg'ir yog'moqda, yo'l ho'l. Svetofor sariq miltillovchi rejimda. A avtomobil asosiy yo'lda 65 km/soat tezlikda, chegara 60. B avtomobil yon yo'ldan, «Yo'l bering» belgisi oldida to'xtamay chiqdi.
+A haydovchi tormoz bosdi, ho'l yo'lda sirpanib, B ning chap yoniga urildi. Zarba B ni piyodalar o'tish joyiga surdi, u yerda odam yo'q edi. Ikki kishi yengil jarohatlandi.
+### Dalillarni yig'ish
+[slide: Joy sxemasi ;; Izlar va masofalar ;; Ko'rgazma: foto, video ;; Guvohlar — alohida ;; Ob-havo, yoritish | data95.svg]
+| Dalil | Qiymat | Manba |
+| Tormoz izi | 14 m | O'lchov |
+| Qoplama | Ho'l asfalt, μ 0,4 | Kuzatuv |
+| Belgi | «Yo'l bering», ko'rinadi | Foto |
+| A tezligi | 65 km/soat | Videoregistrator |
+| B tezligi | Taxminan 25 km/soat | Guvoh, taxmin |
+[fig: grid data95.svg :: Tahlil guruhi rollari :: 1 | Chizmachi | Joy sxemasi, yo'nalishlar ;; 2 | Hisobchi | Tezlik, masofa, vaqt ;; 3 | Dalilchi | Fakt va taxmin jadvali ;; 4 | Ma'ruzachi | Zanjir, xulosa, himoya]
+### Hisob
+[slide: 65 km/soat ho'l yo'l: 60 m ;; 60 km/soat: 52 m ;; Xavf 45 m da ko'ringan ;; 50 km/soatda to'xtar edi | calc95.svg]
+A haydovchi xavfni taxminan 45 metrdan ko'rgan. 65 km/soatda ho'l yo'lda to'xtash yo'li 60 metr, 60 da 52 metr, 50 da esa 38 metr.
+Demak B yo'l bermagan bo'lsa ham, A 50 km/soatda yurganida to'xtab ulgurardi.
+[fig: bars calc95.svg :: Ho'l yo'lda to'xtash yo'li, xavf 45 m da :: 50 km/soat|38|m ;; 60 km/soat|52|m ;; 65 km/soat|60|m]
+### Hisobot tuzilishi
+[slide: Holat ;; Dalillar ;; Zanjir ;; Asosiy va yo'ldosh sabab ;; Choralar | rep95.svg]
+[fig: chain rep95.svg :: Tahlil hisoboti :: Holat | Vaqt, joy, sharoit ;; Dalil | Fakt va taxmin ;; Zanjir | Shuning uchun... ;; Sabab | Asosiy va yo'ldosh ;; Chora | Haydovchi, yo'l, tashkilot]
+Bu ssenariyda asosiy sabab B ning yo'l bermagani, yo'ldosh sabablar esa A ning tezligi va ho'l yo'l. Choralar: chorrahada tezlik cheklovi, belgini takrorlash, haydovchilarga yomg'irda tezlik haqida eslatma.
+@vaziyat
+Guvohlar farq qildi :: Bir guvoh «A uchib keldi», boshqasi «sekin edi» dedi. :: Guvoh bahosi taxmin, videoregistrator esa o'lchov. :: Hisobotda video asos, guvoh so'zi alohida ko'rsatiladi.
+Yo'ldosh sababni unutish :: Guruh faqat B ni aybladi. :: A ning tezligi 50 bo'lsa, zarba bo'lmasdi. :: Ikkala haydovchi uchun ham saboq yoziladi.
+@savol
+Bu hodisada asosiy sabab nima?
+A haydovchi zarbadan qanday qochishi mumkin edi?
+Guvoh so'zi nega taxmin deb olinadi?
+Yo'l tashkiloti qanday chora ko'rishi mumkin?
+@xulosa
+Ssenariy tahlili dalil yig'ish, hisob va zanjirdan iborat. Asosiy sababdan tashqari yo'ldosh sabablar ham topilsa, har ishtirokchi uchun aniq chora taklif qilish mumkin.
+@xarita
+title: YTH ssenariysini tahlil qilish
+goal: Berilgan hodisa bo'yicha dalilli hisobot tayyorlash.
+tools: Ssenariy bayoni, chizma qog'oz, kalkulyator, hisobot blankasi
+Sxema :: Qog'oz :: Chorraha, yo'nalish, urilish nuqtasini chizing. :: Sxema tayyor
+Dalil :: Jadval :: Fakt va taxminni ajrating. :: Jadval to'liq
+Hisob :: Kalkulyator :: Uch tezlikda to'xtash yo'lini toping. :: Uch natija
+Zanjir :: Kartochka :: Sabablarni ulang, asosiyni belgilang. :: Zanjir mantiqiy
+Himoya :: Hisobot :: 3 daqiqada taqdim eting. :: Savollarga javob
+@quiz
+? Ssenariyda asosiy sabab? | B yo'l bermadi | Piyoda | Svetofor rangi | Avtomobil rusumi
+? A ning tezligi qaysi sabab? | Yo'ldosh | Aloqasiz | Texnik | Tasodifiy
+? Ho'l yo'lda 50 km/soatda to'xtash yo'li? | 38 m | 52 m | 60 m | 20 m
+? Xavf 45 m da ko'rindi, 60 km/soat, ho'l yo'l. | To'xtab ulgurmaydi | Bemalol to'xtaydi | 10 m qoladi | Tormoz shart emas
+? Eng ishonchli tezlik dalili? | Videoregistrator | Guvoh taassuroti | Taxmin | Mish-mish
+? Hisobotda nima alohida ko'rsatiladi? | Fakt va taxmin | Ranglar | Narxlar | Ismlar
+? Miltillovchi sariqda chorraha: | Belgilarga ko'ra tartibga solinadi | Yopiq | Hamma to'xtaydi | Hamma o'tadi
+? «Yo'l bering» belgisi oldida: | Asosiy yo'ldagiga yo'l beriladi | Tezlashiladi | Signal bilan o'tiladi | Belgi ahamiyatsiz
+? Yo'l tashkiloti chorasi? | Belgini takrorlash, tezlikni cheklash | Haydovchini qamash | Yo'lni buzish | Hech narsa
+? Guruhda hisobchining vazifasi? | Tezlik, masofa, vaqtni hisoblash | Rasm chizish | Savol berish | Vaqtni kutish
+@gloss
+Asosiy sabab :: Primary cause :: Hodisani bevosita keltirib chiqargan omil.
+Yo'ldosh sabab :: Contributing factor :: Hodisa ehtimolini yoki oqibatini oshirgan omil.
+Dalil :: Evidence :: Faktni tasdiqlovchi ma'lumot.
+Videoregistrator :: Dashcam :: Yo'l harakatini yozib boruvchi qurilma.
+Hodisa sxemasi :: Accident sketch :: Joy, yo'nalish va izlar tushirilgan chizma.

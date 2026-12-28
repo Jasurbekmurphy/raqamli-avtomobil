@@ -1,0 +1,73 @@
+@meta
+goal: YTHni bosqichma-bosqich tahlil qilish va sabab-oqibat zanjirini sxema ko'rinishida tuzishni o'rgatish.
+natija: Tahlil bosqichlarini aytadi ;; Vaqt chizig'ini tuzadi ;; Sabab-oqibat zanjirini chizadi ;; Zanjir uziladigan nuqtani topadi
+warm: «Domino toshlaridan birini olib qo'ysak nima bo'ladi?» || Zanjir uzilishini hodisaga o'xshatadi.
+method: «Domino» || Zanjirni ko'rish va uzish || 15 daqiqa || Hodisa olti qadamga bo'linib, kartochkalarga yoziladi ;; Kartochkalar domino kabi tiziladi ;; Har guruh bitta kartochkani olib, hodisa bo'lmasligini tushuntiradi || Kamida uch uzish nuqtasi topiladi
+home: Mashhur hodisa haqidagi maqoladan vaqt chizig'ini tuzing (ism va taxminlarsiz).
+task: Berilgan hodisa uchun vaqt chizig'ini tuzing.
+task: Baliq suyagi sxemasida sabablarni to'rt guruhga joylang.
+@maruza
+### Tahlilning maqsadi
+[slide: Aybdorni emas, sababni izla ;; Faktdan boshla ;; Taxminni alohida yoz ;; Natija — chora | aim94.svg]
+O'quv tahlilining maqsadi jazolash emas, bunday hodisa takrorlanmasligi uchun chora topishdir. Aybni aniqlash esa vakolatli organ va sudning ishi.
+Tahlilchi fakt bilan taxminni aralashtirmaydi: «tormoz izi 18 metr» fakt, «juda tez kelgan» esa hali tekshiriladigan taxmin.
+[fig: chain aim94.svg :: Tahlil bosqichlari :: Fakt | Joy, vaqt, izlar ;; Vaqt chizig'i | Soniyalar bo'yicha ;; Sabablar | Uch omil ;; Zanjir | Sabab → oqibat ;; Chora | Uzish nuqtasi]
+### Vaqt chizig'i
+[slide: −10 s: hammasi tinch ;; −4 s: telefon ;; −1,5 s: xavf ko'rindi ;; 0: zarba ;; +1 daqiqa: yordam | time94.svg]
+| Vaqt | Voqea |
+| −10 s | Tezlik 70, masofa 1,5 s, yo'l ho'l |
+| −4 s | Haydovchi xabarga qaradi |
+| −2,5 s | Oldingi avtomobil tormozladi |
+| −1 s | Haydovchi ko'rdi, tormoz bosdi |
+| 0 | Orqadan urilish |
+| +2 daqiqa | 103 va 102 ga xabar |
+Jadvaldan ko'rinadiki, zarba soniyasida haydovchi deyarli hech narsa qila olmasdi. Hamma muhim qarorlar undan 4–10 soniya oldin qabul qilingan.
+[fig: bars time94.svg :: Hodisagacha qancha yo'l bosildi (70 km/soat) :: 10 soniya oldin|194|m ;; 4 soniya oldin|78|m ;; 2,5 soniya oldin|49|m ;; 1 soniya oldin|19|m]
+### Sabab-oqibat zanjiri
+[slide: Har halqa — «shuning uchun» ;; Bitta halqa uzilsa — hodisa yo'q ;; Eng oson uziladiganini top | link94.svg]
+Zanjir «shuning uchun» so'zi bilan tekshiriladi: xabar keldi, shuning uchun ko'zi yo'ldan uzildi, shuning uchun tormoz kech bosildi. Mantiq uzilsa, oradagi sabab tushib qolgan.
+[fig: chain link94.svg :: Orqadan urilish zanjiri :: Telefon | Ovozi yoqilgan ;; Nigoh | 1,5 s ekranda ;; Kechikish | Tormoz kech ;; Yo'l | Ho'l, 1,5 s masofa ;; Zarba | Orqadan urilish]
+### Baliq suyagi sxemasi
+[slide: Bosh — oqibat ;; To'rt suyak: odam, transport, yo'l, tashkilot ;; Mayda suyak — «nega?»]
+Sxemaning boshiga hodisa, suyaklarga esa odam, transport, yo'l va tashkilot sabablari yoziladi. Tashkilot suyagi ko'pincha unutiladi: haydovchi jadvali juda zich bo'lsa, shoshilish tizimli sababga aylanadi.
+### Izlar nimani aytadi?
+[slide: Tormoz izi — tezlik va harakat ;; Shisha bo'laklari — urilish joyi ;; Kuzov ezilishi — yo'nalish ;; Video — eng aniq dalil]
+Tormoz izining uzunligidan boshlang'ich tezlik taxminan topiladi: tezlik = √(254 × μ × iz). 20 metr iz, quruq asfalt uchun 60 km/soat atrofida chiqadi.
+Bu o'quv hisobi: haqiqiy ekspertizada ABS, nishablik va boshqa omillar ham hisobga olinadi.
+@vaziyat
+Zanjirni uzish :: Orqadan urilish zanjirida besh halqa bor. :: Eng oson halqa — safardan oldin telefonni ovozsiz qilish. :: Shu bitta odat hodisaning oldini oladi.
+Shoshiltirgan jadval :: Yetkazib beruvchi haydovchi bir kunda 40 manzilga borishi kerak edi. :: Tezlik haydovchi xatosi, lekin sababi ish jadvalida. :: Kompaniya manzillar sonini va dam olish vaqtini qayta ko'radi.
+@savol
+O'quv tahlilining maqsadi nima?
+Fakt va taxmin farqini misolda ayting.
+Zanjir qanday tekshiriladi?
+Tormoz izi 20 m bo'lsa, tezlik taxminan qancha?
+Tashkilot suyagiga nimalar kiradi?
+@xulosa
+Hodisa bir sabab emas, zanjir natijasidir. Fakt, vaqt chizig'i va «shuning uchun» savoli zanjirni ochadi, bitta halqani uzish esa hodisaning oldini oladi.
+@xarita
+title: Sabab-oqibat zanjirini tuzish
+goal: Hodisa bayonidan zanjir tuzib, uzish nuqtasini topish.
+tools: Hodisa bayoni, kartochkalar, baliq suyagi shabloni, kalkulyator
+Fakt :: Bayon :: Fakt va taxminni ajrating. :: Ikki ro'yxat
+Vaqt :: Lenta :: Voqealarni soniyalarga joylang. :: Chiziq tayyor
+Zanjir :: Kartochka :: «Shuning uchun» bilan ulang. :: Mantiq uzilmagan
+Sxema :: Shablon :: To'rt suyakni to'ldiring. :: ≥8 sabab
+Uzish :: Doska :: Eng oson halqani tanlang va chora yozing. :: Chora asoslandi
+@quiz
+? O'quv tahlilining maqsadi? | Takrorlanmaslik chorasini topish | Aybdorni jazolash | Maqola yozish | Narx belgilash
+? Qaysi biri fakt? | Tormoz izi 18 m | Juda tez kelgan | Ehtimol uxlagan | Yomon haydovchi
+? Zanjirning bitta halqasi uzilsa: | Hodisa bo'lmasligi mumkin edi | Hech narsa o'zgarmaydi | Zarba kuchayadi | Tahlil tugaydi
+? 70 km/soatda 4 soniyada bosilgan yo'l? | 78 m | 40 m | 19 m | 280 m
+? Quruq asfaltda tormoz izi 20 m. Tezlik taxminan? | 60 km/soat | 20 km/soat | 120 km/soat | 90 km/soat
+? Baliq suyagida ko'p unutiladigan guruh? | Tashkilot | Odam | Transport | Yo'l
+? Zanjirni tekshiruvchi so'z? | «Shuning uchun» | «Balki» | «Lekin» | «Afsuski»
+? Aybni kim aniqlaydi? | Vakolatli organ va sud | O'quvchi | Yo'lovchi | Ijtimoiy tarmoq
+? Urilish joyini nima ko'rsatadi? | Shisha bo'laklari va izlar | Avtomobil narxi | Ob-havo prognozi | Rang
+? Muhim qarorlar ko'pincha qachon qabul qilinadi? | Zarbadan bir necha soniya oldin | Zarbadan keyin | Zarba paytida | Bir kun oldin
+@gloss
+Sabab-oqibat zanjiri :: Causal chain :: Bir-birini keltirib chiqargan voqealar ketma-ketligi.
+Vaqt chizig'i :: Timeline :: Voqealarning vaqt bo'yicha tartibi.
+Baliq suyagi sxemasi :: Fishbone diagram :: Sabablarni guruhlab ko'rsatuvchi sxema.
+Tormoz izi :: Skid mark :: Tormozlangan shinaning yo'lda qoldirgan izi.
+Ekspertiza :: Forensic examination :: Mutaxassisning maxsus tekshiruvi va xulosasi.

@@ -1,0 +1,75 @@
+@meta
+goal: Burilish ko'rsatkichlari va tormoz ishoralarining tuzilishi, ishlash tartibi, nosozlik belgilari hamda harakat xavfsizligidagi ahamiyatini o'rgatish.
+natija: Burilish va tormoz ishoralari vazifasini tushuntiradi ;; Stop-chiroq reaksiya vaqtiga ta'sirini asoslaydi ;; Nosozlik belgilarini aniqlaydi ;; Ishoralarni tekshirish tartibini bajaradi
+warm: «Oldingi avtomobilning stop-chirog'i yonmasa, buni qachon sezasiz?» savolini beradi. || Taxminiy masofani aytadi.
+method: «Nosozlikni top» || Belgi bo'yicha sababni aniqlash || 15 daqiqa || Guruhga nosozlik belgisi yozilgan kartochka beriladi ;; Ehtimoliy sabab va tekshirish usuli yoziladi ;; Boshqa guruh javobni tekshiradi || O'quvchi oddiy nosozlik sababini topadi
+home: Oila yoki qo'shni avtomobilining barcha tashqi chiroqlarini egasi ruxsati bilan tekshirib, varaqa to'ldiring.
+task: Burilish ishorasi tez miltillashining uch sababini yozing.
+task: Stop-chiroq yonmasligini tekshirish ketma-ketligini tuzing.
+@maruza
+### Burilish ko'rsatkichlari
+[slide: Old, orqa va yon chiroqlar ;; To'q sariq rang ;; Daqiqasiga 60–120 marta ;; Panelda nazorat chirog'i | turn46.svg]
+Burilish ko'rsatkichlari avtomobilning oldi, orqasi va yonida joylashadi, to'q sariq rangda daqiqasiga taxminan 60–120 marta miltillaydi. Panelda strelka va tovush ishora ishlayotganini bildiradi.
+Haydovchi pod-rul richagini harakat yo'nalishiga suradi. Burilishdan keyin rul to'g'rilanganda richag o'zi qaytadi, bo'lak almashtirishda esa ko'pincha qo'lda o'chiriladi.
+[fig: chain turn46.svg :: Burilish ishorasi zanjiri :: Richag | Haydovchi buyrug'i ;; Rele yoki blok | Miltillash ritmi ;; Chiroqlar | Old, yon, orqa ;; Nazorat | Paneldagi strelka]
+### Tormoz ishorasi
+[slide: Qizil rang ;; Pedal datchigidan yonadi ;; Uchinchi stop-chiroq yuqorida ;; Orqadagiga vaqt beradi | shot-brake.webp]
+Tormoz pedali bosilganda datchik orqadagi qizil stop-chiroqlarni yoqadi. Ular gabarit chiroqlaridan yorqinroq bo'lishi kerak.
+Yuqoridagi uchinchi stop-chiroq oldinda bir nechta avtomobil bo'lganda ham ko'rinadi. Haydovchi stop-chiroqni ko'rgandan keyin reaksiya qiladi, demak uning yo'qligi vaqtni yo'qotadi.
+### Bir soniyaning narxi
+[slide: 60 km/soat: 17 m ;; 90 km/soat: 25 m ;; Chiroqsiz tormozlanish kech seziladi | sec46.svg]
+Stop-chiroq yonmasa, orqadagi haydovchi sekinlashishni faqat masofa qisqarganidan payqaydi. Bunga qo'shimcha bir soniya ketsa, 90 km/soatda 25 metr yo'qoladi.
+[fig: bars sec46.svg :: Bir soniyada bosib o'tiladigan yo'l :: 40 km/soat|11|m ;; 60 km/soat|17|m ;; 90 km/soat|25|m ;; 100 km/soat|28|m]
+### Nosozlik belgilari
+[slide: Tez miltillash — lampa kuygan ;; Umuman yonmaydi — saqlagich, rele ;; Doim yonadi — datchik ;; Xira — kontakt, massa | fault46.svg]
+| Belgi | Ehtimoliy sabab |
+| Bir tomon odatdagidan tez miltillaydi | Shu tomonda lampa kuygan |
+| Ikkala tomon ham ishlamaydi | Saqlagich yoki rele |
+| Stop-chiroq yonmaydi | Pedal datchigi, saqlagich, lampa |
+| Stop-chiroq o'chmaydi | Datchik qotib qolgan yoki noto'g'ri sozlangan |
+| Boshqa chiroq ham birga yonadi | Massa kontakti yomon |
+Stop-chiroqning doim yonishi ham xavfli: orqadagi haydovchi haqiqiy tormozlanishni ajrata olmaydi.
+[fig: grid fault46.svg :: Nosozlik qayerdan izlanadi? :: 1 | Lampa | Kuygan tola yoki LED ;; 2 | Saqlagich | Sxema bo'yicha ;; 3 | Kontakt | Zang, namlik, massa ;; 4 | Datchik, rele | Pedal, richag, blok]
+### Tekshirish va xizmat ko'rsatish
+[slide: Har kuni ko'z bilan ;; Devor aksidan stop-chiroq ;; Toza plafon ;; Bir xil quvvatli lampa]
+Yordamchi bo'lmasa, orqa bilan devorga yaqin turib pedalni bosish kifoya: qizil nur aksi ko'rinadi. Plafon ifloslangan bo'lsa, chiroq ishlasa ham uzoqdan ko'rinmaydi.
+Ishlab chiqaruvchi ko'rsatgan quvvat va rangdagi lampa qo'yiladi. Qoraytirilgan plafon ishorani xiralashtiradi va taqiqlangan o'zgartirish hisoblanadi.
+@vaziyat
+Tez miltillash :: O'ng ishorani yoqqanda paneldagi strelka ikki barobar tez miltilladi. :: O'ng tomondagi lampalardan biri kuygan bo'lishi ehtimoli yuqori. :: To'xtab tekshiriladi, lampa almashtirilguncha qo'l ishorasidan foydalaniladi.
+Mijoz e'tiborsizligi :: Mijoz moy almashtirishga keldi, usta stop-chiroq yonmasligini ko'rdi. :: Bu xavfsizlikka oid nosozlik, mijoz bilmasligi mumkin. :: Usta mijozni ogohlantiradi va yozma qayd qiladi.
+@savol
+Stop-chiroq qanday yonadi?
+Burilish ishorasi tez miltillasa nimani tekshirasiz?
+Nega uchinchi stop-chiroq kerak?
+Yordamchisiz stop-chiroqni qanday tekshirasiz?
+Qoraytirilgan plafon nega xavfli?
+@xulosa
+Burilish va tormoz ishoralari orqadagi va yondagi haydovchilarga vaqt beradi. Ularning nosozligi bir soniyalik kechikishga, ya'ni 25 metrgacha yo'l yo'qotishga olib keladi. Har safardan oldin tekshirish shart.
+@xarita
+title: Burilish va tormoz ishoralarini tekshirish
+goal: Tashqi ishora chiroqlarining ishlashini tekshirish va nosozlik sababini aniqlash.
+tools: O'quv avtomobili, zaxira lampalar, saqlagichlar, multimetr, latta
+safety: Avtomobil qo'l tormozida, dvigatel o'chirilgan. Lampani almashtirishda ta'minotni uzing, issiq lampani ushlamang.
+Tozalash :: Latta :: Plafonlarni artib, yorig'ini tekshiring. :: Plafonlar toza
+Burilish :: Yordamchi :: Chap va o'ng ishorani old, yon, orqada ko'ring. :: Hamma chiroq ishlaydi
+Stop-chiroq :: Yordamchi yoki devor :: Pedalni bosib uchala chiroqni tekshiring. :: Uchalasi yonadi
+Nosozlikni izlash :: Multimetr :: Lampa, saqlagich, kontaktni ketma-ket tekshiring. :: Sabab topildi
+Qayd :: Ish varag'i :: Natija va tavsiyani yozing. :: Varaqa to'ldirildi
+@quiz
+? Burilish ishorasi odatdagidan tez miltillayapti. Birinchi taxmin? | Lampa kuygan | Akkumulyator yangi | Yoqilg'i tugagan | Moy kam
+? Stop-chiroqni nima yoqadi? | Tormoz pedali datchigi | Rul | Gaz pedali | Eshik
+? Burilish chirog'ining rangi? | To'q sariq | Ko'k | Yashil | Oq
+? 90 km/soatda 1 soniya kechikish necha metr? | 25 m | 5 m | 9 m | 90 m
+? Stop-chiroq doim yonib tursa nima bo'ladi? | Orqadagi haqiqiy tormozni payqamaydi | Yaxshiroq ko'rinadi | Hech narsa | Tormoz kuchayadi
+? Uchinchi stop-chiroqning afzalligi? | Uzoqdan va avtomobillar orasidan ko'rinadi | Yo'lni yoritadi | Salonni isitadi | Yoqilg'i tejaydi
+? Yordamchisiz stop-chiroqni qanday tekshirish mumkin? | Devordagi aksidan | Ovozidan | Hididan | Tekshirib bo'lmaydi
+? Ikkala tomondagi ishora ishlamaydi. Nima tekshiriladi? | Saqlagich va rele | Shina bosimi | Moy filtri | Dvigatel kamari
+? Usta mijoz avtomobilida stop-chiroq nosozligini ko'rdi. | Mijozni ogohlantiradi va qayd etadi | Indamaydi | Yashiradi | Lampani o'g'irlaydi
+? Miltillash chastotasi odatda qancha? | Daqiqasiga 60–120 | Daqiqasiga 5 | Soniyasiga 50 | Soatiga 10
+@gloss
+Stop-chiroq :: Brake light, stop lamp :: Tormoz bosilganda yonadigan orqa qizil chiroq.
+Miltillash relesi :: Flasher relay :: Burilish chirog'ini ritm bilan yoqib-o'chiruvchi qurilma.
+Saqlagich :: Fuse :: Elektr zanjirini ortiqcha tokdan himoyalovchi element.
+Plafon :: Lens, lamp cover :: Chiroqning rangli yoki shaffof qopqog'i.
+Massa kontakti :: Ground connection :: Elektr zanjirining kuzovga ulangan qismi.
+Pedal datchigi :: Pedal switch :: Pedal bosilganini aniqlovchi kalit.

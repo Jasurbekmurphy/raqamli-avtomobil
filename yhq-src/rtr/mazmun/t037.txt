@@ -1,0 +1,74 @@
+@meta
+goal: Chorraha maketi yoki sxemasida bir nechta transport vositasining o'tish navbatini aniqlash va har bir qadamni qoida bilan asoslash ko'nikmasini shakllantirish.
+natija: Maketda belgilar va avtomobillarni to'g'ri joylaydi ;; O'tish navbatini xatosiz tuzadi ;; Piyodani navbat ichida hisobga oladi ;; Yechimini boshqalarga tushuntiradi
+warm: Bitta oddiy sxemani ko'rsatib, 10 soniyada navbatni yozdiradi. || Javobini qog'ozga yozib ko'taradi.
+method: «Maketda navbat» || Qoidani harakatlantirib o'rganish || 30 daqiqa || Guruh maket, 4 avtomobil va belgilar to'plamini oladi ;; Topshiriq kartochkasiga ko'ra joylab, navbat bo'yicha harakatlantiradi ;; Har yurishda qoida ovoz chiqarib aytiladi || Guruh beshta topshiriqdan kamida to'rttasini xatosiz bajaradi
+home: Qog'ozdan chorraha maketini yasab, oilangizga o'ng qo'l qoidasini tushuntiring.
+task: 1-sxema: teng yo'llar, uch tomondan uch avtomobil, hammasi to'g'riga. Navbatni yozing.
+task: 2-sxema: asosiy yo'ldan kelayotgan chapga burilmoqda, qarshidan to'g'riga avtomobil kelmoqda. Navbatni yozing.
+task: 3-sxema: svetofor yashil, siz o'ngga burilasiz, zebrada piyoda bor. Ketma-ketlikni yozing.
+@maruza
+### Ishchi algoritm
+[slide: Turini aniqla ;; Ikki guruhga ajrat ;; Guruh ichida o'ng qo'l ;; Trayektoriya kesishadimi? ;; Piyodani tekshir | alg37.svg]
+Navbat topishda avval chorraha turi aniqlanadi, keyin avtomobillar asosiy va ikkinchi darajali guruhga ajratiladi. Guruh ichida o'ng qo'l qoidasi qo'llanadi.
+Trayektoriyalari kesishmaydigan avtomobillar bir vaqtda o'tishi mumkin, masalan qarama-qarshi tomondan to'g'riga ketayotgan ikkitasi.
+[fig: chain alg37.svg :: Navbatni topish algoritmi :: Tur | Svetofor, belgi, teng ;; Guruh | Asosiy va ikkinchi darajali ;; O'ng qo'l | Guruh ichida ;; Trayektoriya | Kesishadimi? ;; Piyoda | Burilishda yo'l ber]
+### 1-topshiriq: teng chorraha
+[slide: A janubdan, B sharqdan ;; Ikkalasi to'g'riga ;; B o'ngda — birinchi B ;; Keyin A | intersection_equal.svg]
+A pastdan yuqoriga, B o'ngdan chapga ketmoqda. A uchun B o'ng tomonda, shuning uchun B birinchi o'tadi.
+Agar B o'ngga burilsa, uning yo'li A bilan kesishadimi? Buni maketda chizib tekshiring: ayrim hollarda ikkovi bir vaqtda o'ta oladi.
+[fig: scene intersection_equal.svg :: 1-topshiriq sxemasi :: intersection_equal]
+### 2-topshiriq: asosiy yo'l
+[slide: B asosiy yo'lda ;; A ikkinchi darajalida ;; B birinchi ;; A bo'sh oraliqni kutadi | intersection_main.svg]
+B asosiy yo'lda, A «Yo'l bering» belgisi oldida. O'ng yoki chapda bo'lishidan qat'i nazar B birinchi o'tadi.
+[fig: scene intersection_main.svg :: 2-topshiriq sxemasi :: intersection_main]
+### 3-topshiriq: chapga burilish
+[slide: A chapga burilmoqda ;; B qarshidan to'g'riga ;; Avval B ;; Keyin A, piyodani tekshirib | left_turn.svg]
+Ikkala avtomobil bir xil huquqqa ega yo'nalishda, lekin chapga burilayotgan A qarshidan to'g'riga ketayotgan B ga yo'l beradi.
+[fig: scene left_turn.svg :: 3-topshiriq sxemasi :: left_turn]
+### 4-topshiriq: burilgan asosiy yo'l
+[slide: Asosiy yo'l pastdan chapga ;; Asosiydagilar birinchi ;; Ular o'rtasida o'ng qo'l ;; So'ng qolganlar | main_bend.svg]
+Asosiy yo'l pastdan chapga burilgan. A va B asosiy yo'lda, C ikkinchi darajalida. Avval A va B o'zaro navbatni hal qiladi, so'ng C o'tadi.
+[fig: scene main_bend.svg :: 4-topshiriq sxemasi :: main_bend]
+### Tekshirish va xatolar
+[slide: Chapdagiga yo'l berish — xato ;; Svetoforda belgiga qarash — xato ;; Piyodani unutish — eng ko'p xato]
+| Ko'p uchraydigan xato | To'g'risi |
+| Teng chorrahada chapdagiga yo'l berish | O'ngdagiga yo'l beriladi |
+| Svetofor ishlaganda belgiga qarash | Svetofor ustun |
+| Burilishda piyodani hisobga olmaslik | Piyodaga yo'l beriladi |
+| Asosiy yo'l har doim to'g'riga deb o'ylash | Tablichka yo'nalishni ko'rsatadi |
+@vaziyat
+Bir vaqtda o'tish :: Qarama-qarshi tomondan ikki avtomobil to'g'riga ketmoqda. :: Trayektoriyalar kesishmaydi, ikkalasi bir vaqtda o'tadi. :: Navbat faqat yo'llar kesishganda kerak.
+Yuk avtomobili to'sdi :: Chapda turgan yuk avtomobili yo'lni to'sib, o'ngingizni ko'rmayapsiz. :: Ko'rinmagan joyni bo'sh deb hisoblab bo'lmaydi. :: Sekin oldinga chiqib, ko'rinish ochilgach qaror qilasiz.
+@savol
+Navbatni topish algoritmini ayting.
+Qachon ikki avtomobil bir vaqtda o'ta oladi?
+Chapga burilayotgan haydovchi kimga yo'l beradi?
+Eng ko'p uchraydigan xato qaysi?
+@xulosa
+O'tish navbati tur, guruh, o'ng qo'l va trayektoriya bo'yicha bosqichma-bosqich topiladi. Piyoda har bir burilishda navbatga qo'shiladi. Maketda mashq qilish qoidani ko'z o'ngida ko'rishga yordam beradi.
+@xarita
+title: Maketda o'tish navbatini aniqlash
+goal: Beshta topshiriqda avtomobillar navbatini to'g'ri bajarish.
+tools: Chorraha maketi, 4 ta avtomobil modeli, belgilar to'plami, ish varag'i
+Maketni yig'ish :: Maket, belgilar :: Topshiriqqa mos belgilarni joylang. :: Maket to'g'ri yig'ildi
+Avtomobillarni qo'yish :: Modellar :: Yo'nalish strelkalarini belgilang. :: Yo'nalishlar aniq
+Guruhlash :: Ish varag'i :: Asosiy va ikkinchi darajaliga ajrating. :: Guruhlar yozildi
+Harakatlantirish :: Modellar :: Navbat bilan o'tkazib, qoidani ayting. :: Navbat xatosiz
+Piyoda qo'shish :: Piyoda figurasi :: Zebraga piyoda qo'yib, navbatni qayta ko'ring. :: Piyoda hisobga olindi
+@quiz
+? Teng chorrahada A pastdan, B o'ngdan to'g'riga ketmoqda. Kim birinchi? | B | A | Ikkalasi | Hech kim
+? A «Yo'l bering» oldida, B asosiy yo'lda chapdan keldi. Kim birinchi? | B | A | O'ngdagi | Tezroq
+? Qarama-qarshi ikki avtomobil to'g'riga ketmoqda. | Bir vaqtda o'tadi | Biri kutadi | Ikkovi ham to'xtaydi | Chapdagi birinchi
+? A chapga burilmoqda, B qarshidan to'g'riga. | B birinchi | A birinchi | Bir vaqtda | Kim signal chalsa
+? Asosiy yo'l pastdan chapga burilgan. Yuqoridan kelgan C qachon o'tadi? | Asosiy yo'ldagilardan keyin | Birinchi | O'rtada | Umuman o'tmaydi
+? Navbat faqat qachon muhim? | Trayektoriyalar kesishganda | Har doim | Faqat tunda | Yomg'irda
+? Ko'rinish to'silgan chorrahada nima qilinadi? | Sekin chiqib, ko'rinishni ochish | Tez o'tish | Ko'zni yumish | Signal chalib o'tish
+? Teng chorrahada tramvay va avtomobil uchrashsa? | Tramvay ustun | Avtomobil ustun | Tezroq ustun | O'ngdagi ustun
+? O'ngga burilayotganda navbatga yana kim qo'shiladi? | Yo'l kesayotgan piyoda | Orqadagi avtomobil | Tartibli yo'lovchi | Hech kim
+? Topshiriqni bajarishda birinchi qadam? | Chorraha turini aniqlash | Avtomobilni yurgizish | Jarimani hisoblash | Rangni tanlash
+@gloss
+Trayektoriya :: Trajectory :: Transport harakatlanadigan yo'l chizig'i.
+Maket :: Scale model :: Ob'ektning kichraytirilgan nusxasi.
+O'tish navbati :: Order of priority :: Chorrahadan transport vositalarining o'tish ketma-ketligi.
+Oraliq :: Gap :: Oqimdagi ikki transport orasidagi, kirish uchun yetarli bo'sh joy.

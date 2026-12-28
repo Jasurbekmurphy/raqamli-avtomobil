@@ -1,0 +1,67 @@
+@meta
+form: Vaziyatli ma'ruza, rasm va 3D sahnalar bo'yicha tahlil, kichik guruhlarda ishlash
+methods: Keys-stadi, «Bir kunlik safar» o'yini, «To'g'ri — noto'g'ri» kartochkalari, 3D missiya
+tools: Taqdimot, RTR, 3D missiya «Maktab yonida», vaziyat kartochkalari, O'MT rasmlari
+result: O'quvchi kundalik vaziyatlarda (chorraha, piyodalar o'tish joyi, svetofor, tirbandlik, yomg'ir) qaysi qoida qo'llanishini aniqlaydi va xavfsiz harakatni tanlaydi.
+warm: «Uydan kollejgacha bo'lgan yo'lda qanday yo'l vaziyatlariga duch kelasiz?» savoli bilan suhbat o'tkazadi. || Yo'l xaritasini chizib, xavfli joylarni belgilaydi.
+main: Chorraha, piyodalar o'tish joyi, svetofor, tirbandlik, noqulay ob-havo, burilish va texnik holat bilan bog'liq kundalik vaziyatlarni rasmlar va 3D sahnalar asosida tahlil qiladi.
+fix: «Bir kunlik safar» o'yini: guruhlar 6 ta vaziyat kartochkasini ketma-ket tahlil qiladi; 3D missiyada maktab hududidan o'tiladi. || Guruhda qaror qabul qiladi, qoidani nomlaydi.
+home: Uyingizdan o'quv muassasasigacha bo'lgan yo'l sxemasini chizing va 3 ta xavfli joyni izohlang.
+method: «Bir kunlik safar» || Kundalik vaziyatlarda qoidani qo'llash || 20 daqiqa || Guruhlarga ertalabdan kechgacha bo'lgan 6 ta vaziyat kartochkasi beriladi ;; Har vaziyat uchun qoida va to'g'ri harakat yoziladi ;; Guruhlar javoblarini almashib tekshiradi || O'quvchi har bir vaziyatga mos qoidani asoslaydi
+task: Kundalik yo'lingizdagi 5 ta vaziyat uchun «vaziyat — qoida — to'g'ri harakat» jadvalini tuzing.
+task: Maktab yonidagi yo'l uchun xavfsizlik eslatmasi (plakat) tayyorlang.
+
+@slides
+Yo'l harakati qoidalarini kundalik harakat vaziyatlari misolida izohlash :: 3-mavzu · Nazariy mashg'ulot :: :: Uchinchi mavzuda yo'l harakati qoidalarini kundalik hayotdagi aniq vaziyatlar misolida tahlil qilamiz.
+Dars rejasi :: Chorrahalar ;; Piyodalar o'tish joylari ;; Svetofor ;; Tirbandlik va ob-havo ;; Burilish va texnik holat :: :: Chorrahalar, piyodalar o'tish joylari, svetofor, tirbandlik, noqulay ob-havo va burilish vaziyatlarini ko'rib chiqamiz.
+Chorrahada :: Oldindan tezlikni pasaytirish ;; Belgi va svetoforni o'qish ;; Burilishda piyodaga yo'l berish :: img/image5.webp :: Chorrahaga yaqinlashganda tezlikni oldindan pasaytiring, belgi va svetoforni o'qing. Burilayotganda yo'lni kesib o'tayotgan piyodalarga yo'l bering.
+Piyodalar o'tish joyida :: Piyoda — ustuvor ;; O'tish joyi oldida quvib o'tmaslik ;; Turgan avtobus ortidan ehtiyot bo'lish :: img/image3.webp :: Tartibga solinmagan piyodalar o'tish joyida piyoda ustuvor. Haydovchi uni o'tkazib yuborishi, o'tish joyi oldida quvib o'tmasligi kerak.
+Maktab yonida :: Tezlik 30 km/soatgacha ;; To'p ortidan bola chiqadi ;; Turgan avtomobillar — ko'rinishni to'sadi :: shot-school.webp :: Maktab yonida bolalar kutilmaganda yo'lga chiqishi mumkin. Yo'lga to'p chiqsa, uning ortidan albatta bola keladi deb tormozlang.
+Svetofor va tirbandlik :: Sariqda to'xtash ;; Chorrahaga tirbandlikda kirmaslik ;; Bo'laklarni tez-tez almashtirmaslik :: img/image28.webp :: Sariq ishora to'xtashga tayyorlanishni bildiradi. Tirbandlikda chorrahaga kirmang, aks holda boshqa yo'nalishni to'sib qo'yasiz.
+Yomg'ir va tuman :: Tezlikni pasaytirish ;; Masofani 2 barobar oshirish ;; Yaqin chiroqlarni yoqish :: img/image4.webp :: Yomg'irda shinalarning yo'l bilan ilashishi kamayadi. Tezlikni pasaytiring, masofani ikki barobar oshiring va yaqin chiroqlarni yoqing.
+Xatoning oqibati :: Bolani ko'rmaslik — og'ir jarohat ;; Piyodaga yo'l bermaslik — 0,5 BHM va javobgarlik :: shot-crosswalk.webp :: 3D missiyada bolani ko'rmay tezlikni pasaytirmasangiz, oqibatni ko'rasiz. Real hayotda piyodaga yo'l bermaslik jarimaga va og'ir javobgarlikka olib keladi.
+Mustahkamlash :: «Bir kunlik safar» ;; 3D missiya «Maktab yonida» :: :: Endi «Bir kunlik safar» o'yinini o'ynaymiz va maktab yonidagi 3D missiyani bajaramiz.
+
+@figs
+img/image5.webp :: Svetofor bilan boshqariladigan chorraha
+img/image3.webp :: Piyodalar o'tish joyiga yaqinlashish (haydovchi ko'zi bilan)
+img/image4.webp :: Yomg'irli yo'lda masofa saqlash
+shot-school.webp :: Maktab hududi: to'p ortidan bola chiqishi (3D sahna)
+compare daily3.svg :: Kundalik vaziyatlar: to'g'ri va noto'g'ri :: To'g'ri | Noto'g'ri :: O'tish joyi oldida tezlikni pasaytirish ;; Sariqda to'xtashga tayyorlanish ;; Yomg'irda masofani oshirish ;; Burilishda piyodaga yo'l berish :: O'tish joyi oldida quvib o'tish ;; Sariqda tezlashish ;; Yomg'irda oldingi tezlikda yurish ;; Tirbandlikda chorrahaga kirish
+
+@xarita
+title: Amaliy topshiriq: kundalik yo'l xaritasi va xavfli joylar
+goal: O'z kundalik yo'lida xavfli joylarni aniqlash va har biri uchun qoidani qo'llash.
+tools: Qog'oz yoki onlayn xarita, rangli qalamlar, RTR, ish varag'i
+safety: Yo'lni kuzatishda trotuardan chiqmang, telefon bilan suratga olishda qatnov qismiga qadam qo'ymang.
+Yo'l sxemasini chizish :: Xarita, qalam :: Uydan o'quv muassasasigacha yo'lni sxema qilib chizing. :: Sxema tayyor
+Xavfli joylarni belgilash :: Rangli qalam :: Chorraha, o'tish joyi, maktab, bekat kabi joylarni qizil rangda belgilang. :: Kamida 3 ta joy belgilandi
+Qoidani aniqlash :: RTR, YHQ :: Har bir joy uchun amal qiladigan qoidani yozing. :: Qoidalar yozildi
+Xavfsiz harakat :: Ish varag'i :: Piyoda va haydovchi sifatida to'g'ri harakatni yozing. :: Ikki rol uchun harakat yozildi
+Taqdimot :: Sxema :: Sxemani guruhga taqdim eting. :: Fikr-mulohaza olindi
+check: Sxema aniq chizildi ;; Xavfli joylar belgilandi ;; Har biriga qoida yozildi ;; Piyoda va haydovchi harakati ko'rsatildi ;; Taqdimot qilindi
+
+@quiz
+? Yo'lga to'p dumalab chiqsa, haydovchi nima qilishi kerak?
+- Signal berib o'tib ketish
++ Darhol tezlikni pasaytirib, to'xtashga tayyorlanish — ortidan bola chiqishi mumkin
+- To'pni aylanib o'tish
+- Tezlikni oshirish
+? Tirbandlikda svetofor yashil bo'lsa-yu, chorraha ortida joy bo'lmasa, nima qilinadi?
+- Chorrahaga kirib turish
++ Chorrahaga kirmay, to'xtash chizig'i oldida kutish
+- Qarama-qarshi bo'lakdan aylanib o'tish
+- Trotuar orqali o'tish
+? Maktab hududida odatda qanday tezlik cheklovi qo'yiladi?
+- 90 km/soat
+- 70 km/soat
++ 30 km/soat (300 m radiusda)
+- Cheklov bo'lmaydi
+
+@gloss
+Kundalik vaziyat :: Everyday traffic situation :: Har kungi yo'l harakatida tez-tez uchraydigan holat.
+Chorraha :: Intersection :: Yo'llarning bir sathda kesishgan, tutashgan yoki tarmoqlangan joyi.
+Tirbandlik :: Traffic jam :: Transport oqimi zichligi sababli harakatning keskin sekinlashishi yoki to'xtashi.
+Ko'rinish cheklangan joy :: Limited visibility area :: Haydovchi yo'lni yetarli masofada ko'ra olmaydigan joy.
+Sirpanchiq yo'l :: Slippery road :: Shinalarning yo'l bilan ilashishi kamaygan qoplama.
+Qayta tizilish :: Lane change :: Bir bo'lakdan boshqasiga o'tish manevri.

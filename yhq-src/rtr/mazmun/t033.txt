@@ -1,0 +1,65 @@
+@meta
+goal: Yo'l harakati qoidalari buzilgan vaziyatlarda tez va xavfsiz qaror qabul qilish, qarorni qoida bilan asoslash ko'nikmasini shakllantirish.
+natija: Boshqa ishtirokchi qoidani buzgan vaziyatni oldindan payqaydi ;; Xavfsiz qaror variantini tanlaydi ;; Qarorning oqibatini boshqa variantlar bilan solishtiradi ;; Hissiyotni nazorat qilish usullarini qo'llaydi
+warm: «Sizga qizilda o'tayotgan avtomobil uchradi. Birinchi yarim soniyada nima qilasiz?» || Tezkor javob beradi.
+method: «Qaror daraxti» || Variantlar oqibatini solishtirish || 20 daqiqa || Vaziyat markazga yoziladi ;; Undan uchta qaror shoxi chiqariladi ;; Har shoxga oqibat yoziladi va eng xavfsizi belgilanadi || O'quvchi eng xavfsiz variantni dalil bilan tanlaydi
+home: RTRdagi avtotestda 20 ta savol yeching va xato qilgan savollaringizga izoh yozing.
+task: Beshta vaziyat uchun «ko'rdim — bashorat qildim — qaror qildim» jadvalini to'ldiring.
+task: O'zingiz uchun g'azabni bosishning uchta usulini yozing.
+@maruza
+### Qaror qabul qilish modeli
+[slide: Ko'rish ;; Bashorat qilish ;; Qaror ;; Harakat | model33.svg]
+Tajribali haydovchi yo'lda to'xtovsiz to'rt bosqichli jarayonni bajaradi: ko'radi, nima bo'lishini bashorat qiladi, qaror qiladi va harakat qiladi.
+Boshlovchi haydovchining xatosi ko'pincha rulda emas, bashoratda bo'ladi: u xavfni ko'radi, lekin davomini tasavvur qilmaydi.
+[fig: chain model33.svg :: Xavfsiz qaror modeli :: Ko'r | 10–15 soniya oldinga ;; Bashorat | «U nima qiladi?» ;; Qaror | Eng xavfsiz variant ;; Harakat | Silliq tormoz, ishora]
+### Boshqasi qoidani buzganda
+[slide: Birinchi — xavfsizlik ;; Tormoz rulga nisbatan ishonchli ;; Ko'zgu tekshiriladi ;; Jazolash emas, joy berish | shot-crash.webp]
+Boshqa haydovchi yo'l bermasa, huquqingizni isbotlash emas, to'qnashuvdan qochish birinchi o'rinda turadi. YHQ haydovchidan xavf paydo bo'lganda tezlikni to'xtash darajasigacha kamaytirishni talab qiladi.
+Odatda o'z bo'lagida tormozlash keskin rul burishdan xavfsizroq, chunki yon bo'lakda boshqa transport bo'lishi mumkin.
+### Vaziyatlar to'plami
+[slide: Qizilda o'tayotgan avtomobil ;; Ishorasiz qator almashtirish ;; Qarshi bo'lakdan chiqqan mashina ;; Zebradan tashqaridagi piyoda | overtake_bad.svg]
+| Vaziyat | Xavfsiz qaror | Xato qaror |
+| Yashil yondi, yondan qizilda avtomobil o'tmoqda | Kutish, u o'tgach yurish | «Menga yashil» deb yurish |
+| Oldingizga ishorasiz kirdi | Gazni qo'yib masofa ochish | Uni siqish |
+| Qarshidan quvib o'tayotgan avtomobil yaqin | Tormoz, o'ngga siljish | Chiroq bilan bosh olib borish |
+| Piyoda noto'g'ri joydan o'tmoqda | Sekinlash, to'xtash | Signal bilan qo'rqitish |
+Har guruh ikki qatorni tanlab, qaror daraxtini chizadi.
+[fig: scene overtake_bad.svg :: Qarshidan xavfli quvib o'tish :: overtake_bad]
+### Hissiyotni boshqarish
+[slide: Chuqur nafas ;; Masofani ochish ;; Safarni 10 daqiqa oldin boshlash]
+G'azab diqqatni toraytiradi: haydovchi faqat «aybdor»ni ko'radi, piyodani esa payqamay qoladi. Nafasni sekinlashtirish va masofani ochish miya uchun vaqt beradi.
+Kechikayotgan haydovchi xavfliroq qaror qiladi, shuning uchun eng yaxshi chora erta yo'lga chiqishdir.
+@vaziyat
+Yashil, lekin kimdir o'tmoqda :: Svetofor yashilga almashdi, chapdan avtomobil 70 km/soatda qizilda kelmoqda. :: Yursangiz yon eshikka zarba tegadi, bu eng xavfli to'qnashuvlardan biri. :: 1–2 soniya kutish va ikki tomonga qarash hayotni saqlaydi.
+Qarshidan chiqqan avtomobil :: Trassada qarshi oqimdan avtomobil quvib o'tishga chiqdi va ulgurmayapti. :: Chapga burilsangiz peshonama-peshona urilish mumkin, chunki u ham o'z bo'lagiga qaytadi. :: Kuchli tormozlab, o'ng chetga siljish kerak.
+@savol
+Qaror modelining to'rt bosqichini ayting.
+Nega o'z bo'lagida tormozlash ko'pincha rul burishdan xavfsiz?
+Yashil yonganda nimani tekshirasiz?
+G'azabni bosish uchun nima qilasiz?
+@xulosa
+Boshqa ishtirokchi qoidani buzganda birinchi maqsad to'qnashuvdan qochish. Ko'rish, bashorat, qaror va harakat zanjiri hamda hissiyotni nazorat qilish xavfsiz yechimga olib keladi.
+@xarita
+title: Qaror daraxtini tuzish
+goal: Qoida buzilgan vaziyatda uchta variantni solishtirib, eng xavfsizini tanlash.
+Vaziyatni tanlash :: Kartochka :: Bitta vaziyatni oling va sxemasini chizing. :: Sxema tayyor
+Variantlar :: Ish varag'i :: Uch xil qaror yozing. :: Uch variant bor
+Oqibatlar :: Ish varag'i :: Har variant oqibatini yozing. :: Oqibatlar taqqoslandi
+Tanlov :: YHQ matni :: Eng xavfsizini tanlab, qoida bilan asoslang. :: Tanlov asoslandi
+Vaqt sinovi :: Taymer :: Yangi vaziyatga 5 soniyada javob bering. :: Tezkor javob to'g'ri
+@quiz
+? Qaror modelining birinchi bosqichi? | Ko'rish | Harakat | Tormoz | Jazolash
+? Yashil yondi, lekin yondan avtomobil to'xtamayapti. | Kutaman | Yuraman | Signal chalib yuraman | Tezlashaman
+? Xavf paydo bo'lganda YHQ nimani talab qiladi? | Tezlikni to'xtashgacha pasaytirishni | Tezlikni oshirishni | Chapga burilishni | Signal chalishni
+? Qarshidan quvib o'tayotgan avtomobil to'g'ringizga kelmoqda. | Tormoz va o'ng chet | Chapga burilish | Tezlashish | Bo'lak o'rtasida turish
+? Nega keskin rul burish xavfli? | Yon bo'lakda transport bo'lishi yoki avtomobil sirpanishi mumkin | Rul sinadi | Yoqilg'i ketadi | Ovoz chiqadi
+? Zebradan tashqarida yo'l kesayotgan piyoda. | Sekinlab o'tkazaman | Qo'rqitaman | Yaqinidan o'taman | Tezlashaman
+? G'azab haydovchiga qanday ta'sir qiladi? | Diqqatni toraytiradi | Reaksiyani tezlashtiradi | Ko'rishni yaxshilaydi | Ta'sir qilmaydi
+? Xavfli qarorlarni kamaytiradigan odat? | Yo'lga erta chiqish | Kechikib chiqish | Telefon ko'rish | Kofe ichmaslik
+? Boshlovchi haydovchining xatosi ko'pincha qaysi bosqichda? | Bashoratda | Tormozda | Yoqilg'ida | Hujjatda
+? «Qaror daraxti» nimani ko'rsatadi? | Variantlar va oqibatlarini | Daraxt turlarini | Yo'l narxini | Haydovchi yoshini
+@gloss
+Qaror daraxti :: Decision tree :: Variantlar va ularning oqibatlari shoxlar ko'rinishida tasvirlangan sxema.
+Bashorat :: Prediction :: Vaziyat qanday rivojlanishini oldindan taxmin qilish.
+Yon zarba :: Side impact :: Avtomobilning yon qismiga tushadigan to'qnashuv zarbasi.
+Stress :: Stress :: Zo'riqish holati, diqqat va qarorga salbiy ta'sir qiladi.

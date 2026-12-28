@@ -1,0 +1,68 @@
+@meta
+goal: Yomg'ir, tuman, qor va muz sharoitida ko'rinish va shina tishlashishining harakat xavfsizligiga ta'sirini hisob va misollar bilan o'rgatish.
+natija: Ko'rinish va tishlashishni ikki asosiy omil sifatida tushuntiradi ;; Ko'rinishga mos tezlikni hisoblaydi ;; Tishlashishga ta'sir etuvchi omillarni sanaydi ;; Ko'rinishni yaxshilash choralarini qo'llaydi
+warm: Oynasi xira va toza avtomobil rasmini ko'rsatib, xavf farqini so'raydi. || Farqini aytadi.
+method: «Ikki tarozi» || Ko'rinish va tishlashishni birga baholash || 15 daqiqa || Doskada ikki tarozi: «ko'raman» va «to'xtayman» ;; Har sharoit uchun guruh metrlarni qo'yadi ;; «To'xtayman» og'ir kelsa, tezlik kamaytiriladi || To'rt sharoitga to'g'ri tezlik topiladi
+home: Uyingiz oldidagi yo'lda yomg'irda ko'rinish masofasini qadamlab o'lchang (piyodalar yo'lagidan).
+task: To'rt sharoit uchun «ko'rinish — to'xtash yo'li — tezlik» jadvalini to'ldiring.
+task: Shina tishlashishini kamaytiruvchi beshta omilni yozing.
+@maruza
+### Ikki asosiy savol
+[slide: Ko'ra olamanmi? ;; To'xtay olamanmi? ;; Ikkalasi ham «ha» bo'lsa — yur | two74.svg]
+Yomon ob-havoda haydovchi o'ziga ikki savol beradi: to'siqni vaqtida ko'ramanmi va uni ko'rgach to'xtab ulguramanmi? Birinchisi ko'rinishga, ikkinchisi tishlashishga bog'liq.
+Yomg'ir va qorda ikkalasi birga yomonlashadi: xavf qo'shilmaydi, ko'payadi.
+[fig: compare two74.svg :: Ikki asosiy omil :: Ko'rinish | Tishlashish :: Tuman, yomg'ir, qor ;; Iflos yoki terlagan oyna ;; Qorong'ilik ;; Chiroq holati :: Suv, qor, muz ;; Protektor va bosim ;; Qoplama turi ;; Tezlik]
+### Ko'rinish masofasi
+[slide: O'zgarmas narsa bilan o'lcha ;; Ustunlar orasi yordam beradi ;; Ko'rinish < to'xtash yo'li — xavf | see74.svg]
+Ko'rinishni aniqlash uchun haydovchi ustun yoki daraxtni tanlab, unga yetguncha soniyani sanaydi. 60 km/soatda har soniyada 17 metr o'tiladi: uch soniya taxminan 50 metr ko'rinish demakdir.
+[fig: bars see74.svg :: Ho'l yo'lda to'xtash uchun kerakli ko'rinish :: 30 km/soat|17|m ;; 40 km/soat|27|m ;; 50 km/soat|38|m ;; 60 km/soat|52|m]
+### Shina tishlashishi
+[slide: Protektor suvni chiqaradi ;; Bosim — iz maydoni ;; Harorat — kauchuk yumshoqligi ;; Suv, qor, muz — ishqalanish | tyre.svg]
+Tishlashish yo'l va shinaga bog'liq. Yeyilgan protektor quruq asfaltda sezilmasligi mumkin, ko'lmakda esa akvaplaningni ancha past tezlikda boshlaydi.
+Muz ustida eng xavfli harorat 0 °C atrofida: erigan yupqa suv qatlami muzni moylagandek qiladi. Qattiq sovuqda muz biroz «quruqroq» bo'ladi.
+[fig: scene tyre.svg :: Protektor va suv chiqarish :: tyre]
+### Ko'rinishni yaxshilash
+[slide: Oyna ichi va tashi toza ;; Terlaganda iliq havo + konditsioner ;; Tozalagich rezinasi yangi ;; Farani qordan tozala | clean74.svg]
+Oyna terlashi salondagi namlikdan. Iliq havo oynaga yo'naltirilib, konditsioner yoqiladi: u havoni quritadi. Havo aylanishi tashqaridan olish rejimiga o'tkaziladi.
+Qor bosgan avtomobil butunlay tozalanadi. Tomdagi qor tormozda old oynaga tushadi yoki orqadagining oynasiga uchadi.
+[fig: chain clean74.svg :: Safardan oldin ko'rinishni ta'minlash :: Oynalar | Ich va tashdan ;; Tom, kapot | Qorni tushir ;; Fara, chiroq | Artib tozala ;; Ko'zgular | Muzdan tozala ;; Shabada | Oynaga iliq havo]
+### Sizni ham ko'rishsin
+[slide: Yaqin chiroqni yoq ;; Tuman chiroqni me'yorida ;; Chiroq yoqishda avtomatga ishonma ;; Piyoda nur qaytargich taqsin]
+Avtomatik chiroq kunduzgi tuman yoki yomg'irda yoqilmasligi mumkin, chunki u yorug'likni o'lchaydi, ko'rinishni emas. Shuning uchun chiroqni haydovchining o'zi yoqadi.
+@vaziyat
+Teshikcha orqali haydash :: Haydovchi muzlagan oynadan kaftdek joyni tozalab yo'lga chiqdi. :: Yondagi piyoda va belgilar ko'rinmaydi. :: Hamma oyna, ko'zgu va chiroq to'liq tozalanadi.
+Nol daraja :: Ertalab termometr 0 °C, yo'l yaltiroq. :: Erib turgan muz eng sirpanchiq holatda. :: Tezlik eng past, masofa 8–10 soniya.
+@savol
+Yomon ob-havoda qaysi ikki savol beriladi?
+Ko'rinish masofasini qanday aniqlaysiz?
+Nega 0 °C atrofida muz eng xavfli?
+Oyna terlasa nima qilinadi?
+Tomdagi qor nega tozalanadi?
+@xulosa
+Ko'rinish «ko'ramanmi», tishlashish «to'xtaymanmi» degan savolga javob beradi. To'xtash yo'li ko'rinishdan uzun bo'lsa, tezlik kamaytiriladi yoki harakat to'xtatiladi.
+@xarita
+title: Ko'rinishga mos tezlikni aniqlash
+goal: To'rt sharoitda ko'rinish va to'xtash yo'lini solishtirish.
+tools: Sharoit rasmlari, to'xtash yo'li jadvali, kalkulyator
+Ko'rinish :: Rasm :: Ustunlar bo'yicha metrni baholang. :: Metr yozildi
+Tishlashish :: Jadval :: Koeffitsiyentni tanlang. :: μ yozildi
+Hisob :: Kalkulyator :: Uch tezlik uchun to'xtash yo'lini toping. :: Uch natija
+Tanlov :: Ish varag'i :: Ko'rinishdan qisqa bo'lgan tezlikni tanlang. :: Tezlik topildi
+Chora :: Ish varag'i :: Ko'rinishni yaxshilash choralarini yozing. :: Uch chora
+@quiz
+? Yomon ob-havoda ikki asosiy omil? | Ko'rinish va tishlashish | Rang va narx | Yoqilg'i va moy | Radio va kruiz
+? 60 km/soatda 3 soniyada taxminan necha metr? | 50 m | 20 m | 100 m | 10 m
+? Ho'l yo'lda 50 km/soat uchun kamida qancha ko'rinish kerak? | 38 m | 10 m | 20 m | 15 m
+? Oyna terladi. Eng samarali usul? | Iliq havo va konditsioner | Qo'l bilan artish yurganda | Oynani yopib qo'yish | Chiroqni o'chirish
+? Tomdagi qor nega tozalanadi? | Tormozda oynaga tushishi mumkin | Chiroyli emas | Yoqilg'i oshadi | Shart emas
+? Muz qaysi haroratda ayniqsa sirpanchiq? | 0 °C atrofida | −25 °C | −40 °C | +20 °C
+? Yeyilgan protektor ko'proq qayerda xavfli? | Ko'lmakda | Quruq garajda | Turganda | Tunnelda
+? Kunduzgi tumanda avtomatik chiroq: | Yoqilmasligi mumkin, o'zim yoqaman | Doim to'g'ri yoqadi | Kerak emas | Uzoqni yoqadi
+? Oynaning kaftdek joyini tozalab yurish: | Mumkin emas | Yetarli | Qisqa masofada mumkin | Sekin mumkin
+? To'xtash yo'li ko'rinishdan uzun. | Tezlikni kamaytiraman | Signal chalaman | Uzoq chiroq yoqaman, tezlik qoladi | Davom etaman
+@gloss
+Ko'rinish :: Visibility :: Yo'l va obyektlarni ko'ra olish darajasi.
+Iz maydoni :: Contact patch :: Shinaning yo'lga tegib turgan yuzasi.
+Oyna terlashi :: Fogging of windows :: Namlikning oynada tomchi bo'lib yig'ilishi.
+Yaxmalak :: Black ice, glaze :: Yo'ldagi yupqa, deyarli ko'rinmaydigan muz.
+Nur qaytargich :: Reflector :: Tushgan nurni qaytarib, ko'rinishni oshiruvchi buyum.

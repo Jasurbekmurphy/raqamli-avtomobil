@@ -1,0 +1,104 @@
+@meta
+form: Amaliy mashg'ulot: vaziyatli savollar tahlili, kichik guruhlarda ishlash, 3D missiya
+methods: «Avtotest» mashqi, «Sabab — qoida — qaror» jadvali, keys-stadi, o'zaro baholash
+tools: RTR (avtotest, 3D missiya «Vaziyatli savollar»), vaziyat kartochkalari, ish varag'i
+result: O'quvchi vaziyatli savollarda to'g'ri javobni tanlaydi va uni YHQ talabi bilan asoslaydi.
+warm: Avtotest rejimidan 5 ta savolni ekranga chiqaradi, o'quvchilar tezkor javob beradi. || Javob beradi, xatolarini qayd etadi.
+main: Vaziyatli savol tuzilishini (vaziyat — savol — variantlar) tushuntiradi; guruhlarga kartochkalar beradi, 3D missiyada qaror nuqtalarini tahlil qildiradi, joriy yo'riqnoma beradi.
+fix: Guruhlar o'z yechimlarini taqdim etadi, boshqa guruhlar o'zaro baholaydi; xatolarning oqibatini 3D missiyada ko'rsatadi. || Yechimni himoya qiladi, boshqalarni baholaydi.
+home: RTRdagi avtotestning mashq rejimida 40 ta savol yeching, xato qilgan 5 ta savolingizni qoidasi bilan yozing.
+method: «Sabab — qoida — qaror» || Javobni qoida bilan asoslashga o'rgatish || 20 daqiqa || Har guruhga 4 ta vaziyat kartochkasi beriladi ;; Jadvalga vaziyatning xavfli sababi, tegishli qoida va qaror yoziladi ;; Guruhlar kartochkalarni almashib tekshiradi || O'quvchi har bir javobni YHQ talabi bilan asoslaydi
+task: 4 ta vaziyat bo'yicha «Sabab — qoida — qaror» jadvalini to'ldiring.
+task: 3D missiya «Vaziyatli savollar»ni xatosiz yakunlang.
+task: O'zingiz bitta vaziyatli savol tuzing (4 variant, 1 to'g'ri javob).
+
+@slides
+Yo'l harakati qoidalarining asosiy talablari bo'yicha vaziyatli savollarni tahlil qilish :: 4-mavzu · Amaliy mashg'ulot :: :: To'rtinchi mashg'ulot amaliy: yo'l harakati qoidalari bo'yicha vaziyatli savollarni tahlil qilamiz.
+Ish tartibi :: Vaziyatni o'qish ;; Xavfni topish ;; Qoidani eslash ;; Qaror va asos :: steps4.svg :: Har bir vaziyatli savolni to'rt bosqichda yechamiz: vaziyatni o'qiymiz, xavfni topamiz, qoidani eslaymiz va qarorni asoslaymiz.
+1-vaziyat: temir yo'l :: Qizil chiroqlar miltillamoqda ;; Poyezd ko'rinmayapti ;; Qaror: to'xtash :: shot-rail.webp :: Temir yo'l kesishmasida qizil chiroqlar miltillasa, poyezd ko'rinmasa ham to'xtash shart. Poyezd bir zumda to'xtay olmaydi.
+2-vaziyat: piyoda :: Tartibga solinmagan o'tish joyi ;; Piyoda yo'lga qadam qo'ydi ;; Qaror: to'xtab yo'l berish :: img/image6.webp :: Tartibga solinmagan o'tish joyida piyoda yo'lga chiqqan bo'lsa, haydovchi to'xtab unga yo'l berishi kerak.
+3-vaziyat: chorraha :: Asosiy yo'l belgisi yo'q ;; O'ngdan avtomobil yaqinlashmoqda ;; Qaror: o'ngdagiga yo'l berish :: shot-intersection.webp :: Teng ahamiyatli yo'llar chorrahasida o'ng tomondan yaqinlashayotgan transport vositasiga yo'l beriladi.
+4-vaziyat: maxsus transport :: Ko'k chiroq va sirena ;; Qaror: yo'l bo'shatish :: :: Ko'k yaltiroq chiroq va maxsus tovush ishorasi yoqilgan transport vositasiga yo'l bo'shatib berish shart.
+Xato javob = oqibat :: 3D missiyada har xato — to'qnashuv ;; Real hayotda — jarohat va jarima :: shot-train.webp :: 3D missiyada noto'g'ri javob tanlasangiz, uning oqibatini o'z ko'zingiz bilan ko'rasiz. Bu xatolarni o'yinda qilish, hayotda qilmaslik uchun kerak.
+Baholash :: To'g'ri javob ;; Qoida bilan asos ;; Guruhda ishlash :: :: Baholashda to'g'ri javob, uni qoida bilan asoslash va guruhdagi faollik hisobga olinadi.
+
+@figs
+chain steps4.svg :: Vaziyatli savolni yechish algoritmi :: Vaziyatni o'qish | Kim, qayerda, qaysi yo'nalishda ;; Xavfni topish | Kim xavf ostida? ;; Qoidani eslash | YHQ talabi ;; Qaror | Variantni tanlash va asoslash
+img/image6.webp :: Piyodalar o'tish joyida qaror qabul qilish
+img/image7.webp :: «STOP» belgisi va to'xtash chizig'i
+shot-rail.webp :: Temir yo'l kesishmasi: shlagbaum va qizil chiroqlar (3D sahna)
+shot-intersection.webp :: Teng ahamiyatli yo'llar chorrahasi (3D sahna)
+grid answer4.svg :: Javobni asoslash namunasi :: V | Vaziyat | O'ngdan avtomobil, belgi yo'q ;; S | Sabab | Kesishuvchi yo'nalishlar ;; Q | Qoida | «O'ngdagi xalaqit» qoidasi ;; R | Qaror | To'xtab, o'ngdagiga yo'l berish
+
+@xarita
+title: Amaliy ish: vaziyatli savollarni yechish va asoslash
+goal: Vaziyatli savollarga to'g'ri javob tanlash va uni YHQ talabi bilan asoslash.
+tools: RTR avtotest va 3D missiya, vaziyat kartochkalari, ish varag'i, YHQ matni
+safety: Kompyuter bilan ishlash qoidalariga rioya qiling; guruhda navbat bilan gapiring.
+Guruhlarga bo'linish :: Kartochkalar :: 4 kishilik guruhlarga bo'lining, rollarni taqsimlang: o'quvchi, yozuvchi, tekshiruvchi, taqdimotchi. :: Rollar belgilandi
+Vaziyatni tahlil qilish :: Vaziyat kartochkasi :: Kartochkani o'qing, ishtirokchilar va xavfni aniqlang. :: Xavf yozildi
+Qoidani topish :: YHQ, RTR :: Vaziyatga tegishli YHQ talabini toping va yozing. :: Qoida aniqlandi
+Qaror :: Ish varag'i :: To'g'ri javobni tanlab, «Sabab — qoida — qaror» jadvalini to'ldiring. :: Jadval to'ldirildi
+3D tekshiruv :: 3D missiya :: Xuddi shu vaziyatni 3D missiyada bajaring va natijani solishtiring. :: Missiya xatosiz
+Taqdimot va o'zaro baholash :: Ish varag'i :: Natijani taqdim eting va boshqa guruhni mezonlar bo'yicha baholang. :: Baholar qo'yildi
+check: Rollar taqsimlandi ;; Har vaziyatda xavf topildi ;; Qoida to'g'ri ko'rsatildi ;; Jadval to'ldirildi ;; 3D missiya bajarildi ;; O'zaro baholash o'tkazildi
+
+@quiz
+? Temir yo'l kesishmasida qizil chiroqlar miltillamoqda, lekin poyezd ko'rinmayapti. Haydovchi nima qiladi?
+- Tezlikni oshirib o'tadi
+- Signal berib o'tadi
++ To'xtaydi va chiroqlar o'chguncha kutadi
+- Shlagbaum yo'q bo'lsa o'tadi
+? Tartibga solinmagan piyodalar o'tish joyida piyoda yo'lga qadam qo'ydi. To'g'ri harakat?
+- Signal berib o'tish
++ To'xtab, piyodani o'tkazib yuborish
+- Piyodani aylanib o'tish
+- Tezlikni oshirish
+? Teng ahamiyatli yo'llar chorrahasida kimga yo'l beriladi?
+- Chap tomondagiga
++ O'ng tomondan yaqinlashayotganga
+- Kattaroq avtomobilga
+- Hech kimga
+? Ko'k yaltiroq chiroq va sirena yoqilgan avtomobil orqadan yaqinlashmoqda. Nima qilish kerak?
+- Tezlikni oshirib uzoqlashish
++ Unga yo'l bo'shatib berish
+- E'tibor bermaslik
+- Bo'lak o'rtasida to'xtash
+? Sariq ishora yondi, to'xtash chizig'igacha 5 metr, tezlik 60 km/soat. Eng to'g'ri qaror?
+- Keskin tormozlash
++ Xavfsiz to'xtash imkoni bo'lmasa, ehtiyotkorlik bilan harakatni davom ettirish
+- Tezlikni oshirish
+- Orqaga yurish
+? Yo'lga to'p dumalab chiqdi. Birinchi harakat?
++ Tezlikni pasaytirib, to'xtashga tayyorlanish
+- Signal berish
+- To'pni aylanib o'tish
+- Tezlikni oshirish
+? Avtobus bekatda turibdi, uning old tomonida piyodalar o'tish joyi bor. Haydovchi nima qiladi?
+- Avtobusni tezda quvib o'tadi
++ Tezlikni pasaytiradi — avtobus ortidan piyoda chiqishi mumkin
+- Signal beradi
+- Chap bo'lakka o'tib tezlashadi
+? «STOP» belgisi oldida chorrahada boshqa transport yo'q. Haydovchi nima qiladi?
+- Sekinlashib o'tadi
++ To'xtash chizig'ida to'liq to'xtab, so'ng harakatlanadi
+- To'xtamasdan o'tadi
+- Signal berib o'tadi
+? Yomg'ir yog'moqda. Oldingi avtomobil bilan masofa qanday bo'lishi kerak?
+- 1 soniya
+- 2 soniya
++ Kamida 4 soniya
+- Masofa ahamiyatsiz
+? Vaziyatli savolni yechishda birinchi qadam qaysi?
++ Vaziyatni diqqat bilan o'qib, ishtirokchilarni aniqlash
+- Eng uzun javobni tanlash
+- Tasodifiy javob berish
+- Faqat rasmga qarash
+
+@gloss
+Vaziyatli savol :: Situational question :: Aniq yo'l vaziyati asosida to'g'ri harakatni tanlashni talab qiluvchi savol.
+Avtotest :: Driving theory test :: Yo'l harakati qoidalari bo'yicha bilimni tekshiruvchi test.
+Teng ahamiyatli yo'llar :: Roads of equal priority :: Ustuvorlik belgilari bilan ajratilmagan yo'llar.
+O'ngdagi xalaqit qoidasi :: Priority to the right :: Teng ahamiyatli yo'llarda o'ngdan yaqinlashayotganga yo'l berish qoidasi.
+Maxsus transport vositasi :: Emergency vehicle :: Ko'k (ko'k-qizil) yaltiroq chiroq va maxsus tovush ishorasi bilan jihozlangan transport.
+Ustuvorlik :: Right of way :: Boshqa ishtirokchilarga nisbatan birinchi bo'lib harakatlanish huquqi.

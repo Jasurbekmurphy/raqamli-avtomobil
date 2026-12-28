@@ -1,0 +1,74 @@
+@meta
+goal: Avtotransport vositalarida uchraydigan asosiy nosozliklarni tizimlar bo'yicha o'rgatish va foydalanish taqiqlanadigan nosozliklarni ajratish.
+natija: Nosozlik tushunchasini va turlarini tushuntiradi ;; Tizimlar bo'yicha tipik nosozliklarni sanaydi ;; Foydalanish taqiqlangan nosozliklarni ajratadi ;; Joyida bartaraf etsa bo'ladigan nosozliklarni aytadi
+warm: «Avtomobil yo'lda to'xtab qoldi. Besh taxmin ayting.» || Taxminlarni tizimlarga ajratadi.
+method: «Tizimlar doirasi» || Nosozlikni tizimga bog'lash || 15 daqiqa || Doira yetti bo'lakka bo'linadi: tormoz, rul, shina, yoritish, dvigatel, oyna, boshqalar ;; Har guruh ikki bo'lakka tipik nosozliklarni yozadi ;; Qizil bilan taqiqlovchilari belgilanadi || Doira to'liq to'ladi
+home: Avtoservisda eng ko'p uchraydigan beshta nosozlikni ustadan so'rab yozing.
+task: Yetti tizim bo'yicha uchtadan nosozlik yozing.
+task: Joyida bartaraf etiladigan va evakuator talab qiladigan nosozliklarni ajrating.
+@maruza
+### Nosozlik nima?
+[slide: Me'yordan chetlanish ;; To'satdan yoki asta-sekin ;; Yurishga ta'sir qiluvchi va qilmaydigan | fail60.svg]
+Nosozlik — transport vositasining kamida bitta talabga javob bermaydigan holati. Ishlash umuman to'xtasa, bu ishdan chiqish deyiladi.
+Shina yorilishi to'satdan, kolodka yeyilishi esa asta-sekin rivojlanadi. Asta rivojlanadigan nosozlikni ko'rik paytida oldindan payqash mumkin.
+[fig: compare fail60.svg :: Nosozlik rivojlanishi :: Asta-sekin | To'satdan :: Kolodka yeyilishi ;; Protektor kamayishi ;; Moy kamayishi ;; Rul lyufti oshishi :: Shina yorilishi ;; Tasma uzilishi ;; Lampa kuyishi ;; Shlang yorilishi]
+### Tizimlar bo'yicha tipik nosozliklar
+[slide: Tormoz: sizish, yeyilish ;; Rul: lyuft, kuchaytirgich ;; Shina: kesik, bosim ;; Elektr: akkumulyator, generator | shot-brake.webp]
+| Tizim | Tipik nosozlik |
+| Tormoz | Suyuqlik sizishi, yeyilgan kolodka, qiyshaygan disk |
+| Rul | Lyuft, kuchaytirgich ishlamasligi, taqillash |
+| G'ildirak, shina | Bosim tushishi, kesik, balans buzilishi |
+| Yoritish | Kuygan lampa, noto'g'ri sozlangan fara |
+| Dvigatel | Qizib ketish, moy sizishi, notekis ishlash |
+| Elektr | Akkumulyator zaif, generator zaryad bermaydi |
+| Osma | Amortizator sizishi, prujina sinishi |
+### Foydalanish taqiqlanadigan holatlar
+[slide: Tormoz ishlamaydi yoki sizadi ;; Rul lyufti katta ;; Shina kordi ko'ringan ;; Chiroqlar ishlamaydi ;; Yoqilg'i sizadi | ban60.svg]
+Yo'l harakati qoidalariga ilovada transportdan foydalanish taqiqlanadigan nosozliklar ro'yxati berilgan. Unga tormoz, rul, shina, tashqi yoritish, oyna tozalagich, dvigatel va boshqa qismlar talablari kiradi.
+Haydovchi bunday nosozlikni joyida bartaraf etmasa, avtomobil faqat ehtiyot choralari bilan ta'mirlash joyiga boradi. Tormoz, rul, tirkama ulagichi ishlamasa, qorong'ida fara va gabarit yonmasa, yomg'irda tozalagich ishlamasa esa umuman yurilmaydi.
+[fig: grid ban60.svg :: Yurish mutlaqo mumkin emas :: 1 | Ish tormozi | Ishlamaydi yoki pedal cho'kadi ;; 2 | Rul | Boshqarib bo'lmaydi ;; 3 | Ulagich | Tirkama mahkam emas ;; 4 | Fara va gabarit | Qorong'i yoki tumanda yonmaydi ;; 5 | Oyna tozalagich | Yomg'ir yoki qorda ishlamaydi]
+### Joyida bartaraf etish
+[slide: G'ildirak almashtirish ;; Lampa, saqlagich ;; Yuvgich, moy qo'shish ;; Klemma tortish]
+Haydovchi g'ildirakni zaxirasiga almashtirishi, lampa yoki saqlagich qo'yishi, suyuqlik qo'shishi, bo'shagan klemmani tortishi mumkin. Buning uchun domkrat, kalit, lampa va fonar to'plami doim yonida bo'lgani yaxshi.
+Tormoz va rul tizimini yo'l chetida «amallab» tuzatish mumkin emas.
+### Nosozlikni hujjatlashtirish
+[slide: Qachon va qanday sharoitda? ;; Ovoz, hid, tebranish ;; Panel kodi ;; Mijoz so'zi]
+Usta uchun «taqillayapti» degan gap kam. Qaysi tezlikda, burilishda yoki tormozda, sovuq yoki issiq holatda ekanini yozish diagnostika vaqtini qisqartiradi.
+@vaziyat
+Tasma uzildi :: Yo'lda generator tasmasi uzildi, zaryad chirog'i yondi. :: Akkumulyator qisqa vaqt yetadi, ayrim avtomobillarda sovitish nasosi ham to'xtaydi. :: Harorat kuzatilib, tez xavfsiz joyda to'xtaladi.
+Rulda qattiqlik :: Rul birdan og'irlashdi, lekin buriladi. :: Kuchaytirgich ishdan chiqqan, boshqarish mumkin, ammo kuch ko'proq kerak. :: Tezlikni pasaytirib to'xtaladi, sabab aniqlanadi.
+@savol
+Nosozlik va ishdan chiqish farqi nimada?
+Asta-sekin rivojlanadigan nosozlikka misol keltiring.
+Qaysi nosozliklarda umuman yurib bo'lmaydi?
+Haydovchi yo'lda nimalarni o'zi tuzata oladi?
+Mijozdan nosozlik haqida nimalarni so'raysiz?
+@xulosa
+Nosozliklar tizimlar bo'yicha ajratiladi, asta rivojlanadiganlari ko'rikda oldindan topiladi. Tormoz, rul, ulagich, qorong'ida chiroq va yomg'irda tozalagich nosozligida harakat butunlay taqiqlanadi.
+@xarita
+title: Nosozliklar xaritasini tuzish
+goal: Nosozliklarni tizim va xavf darajasi bo'yicha joylash.
+tools: Avtomobil sxemasi, rangli stikerlar, YHQ ilovasi
+Tizimlar :: Sxema :: Yetti tizimni sxemada belgilang. :: Tizimlar joyida
+Nosozliklar :: Stiker :: Har tizimga uchta nosozlik yozing. :: 21 nosozlik yozildi
+Xavf rangi :: Qizil, sariq stiker :: Taqiqlovchilarini qizil bilan ajrating. :: Ranglar to'g'ri
+Chora :: Ish varag'i :: Joyida, servis yoki evakuator deb yozing. :: Choralar belgilandi
+Taqdimot :: Doska :: Bitta tizimni tushuntiring. :: Tushuntirildi
+@quiz
+? Asta-sekin rivojlanadigan nosozlik? | Kolodka yeyilishi | Shina yorilishi | Tasma uzilishi | Lampa kuyishi
+? Qaysi nosozlikda umuman yurib bo'lmaydi? | Ish tormozi ishlamasa | Radio ishlamasa | Konditsioner ishlamasa | Salon chirog'i kuysa
+? Kunduzi, quruq havoda salon chirog'i kuydi. | Yurish mumkin | Yurish taqiqlangan | Evakuator kerak | Politsiya chaqiriladi
+? Generator zaryad bermasa nima bo'ladi? | Akkumulyator quvvati tugaydi | Shina yoriladi | Tormoz suyuqligi oqadi | Hech narsa
+? Haydovchi yo'lda o'zi nimani bajarishi mumkin? | Zaxira g'ildirak qo'yish | Tormoz naychasini payvandlash | Rul uchligini yamash | Yostiqchani ochish
+? Rul birdan og'irlashdi. Ehtimoliy sabab? | Kuchaytirgich ishdan chiqdi | Yoqilg'i ko'p | Chiroq kuydi | Shina yangi
+? Nosozlik nima? | Talabga javob bermaydigan holat | Eski rang | Yuqori narx | Yoqilg'i sarfi
+? Mijoz «tormozda taqillaydi» dedi. Usta avval: | Qachon va qanday sharoitda ekanini so'raydi | Dvigatelni yechadi | Bo'yaydi | Rad etadi
+? Yomg'irda haydovchi tomoni tozalagichi ishlamaydi. | Harakat to'xtatiladi | Boshqa tomondan qaraladi | Tezlashiladi | Chiroq o'chiriladi
+? Amortizator sizayotgani nima bilan bilinadi? | Korpusida moy izi | Chiroq xiraligi | Yoqilg'i hidi | Signal ovozi
+@gloss
+Nosozlik :: Fault, malfunction :: Transportning belgilangan talabga javob bermaydigan holati.
+Ishdan chiqish :: Failure :: Qism yoki tizim ishlashining to'xtashi.
+Yeyilish :: Wear :: Ishqalanish natijasida o'lchamning kamayishi.
+Diagnostika :: Diagnostics :: Nosozlik joyi va sababini aniqlash.
+Generator :: Alternator :: Dvigateldan elektr energiya ishlab chiqaruvchi qurilma.
+Tirkama ulagichi :: Tow coupling :: Avtomobil bilan tirkamani bog'lovchi moslama.

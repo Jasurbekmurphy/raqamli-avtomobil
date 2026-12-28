@@ -1,0 +1,74 @@
+@meta
+goal: Tormoz, rul, shina va yoritish tizimlarining xavfsizlik uchun muhim me'yorlarini, tekshirish usullarini va foydalanish taqiqlanadigan holatlarni o'rgatish.
+natija: Tormoz tizimi talablarini tushuntiradi ;; Rul lyuftining chegaralarini aytadi ;; Shina protektori va bosimini tekshiradi ;; Yoritish tizimi talablarini sanaydi
+warm: Yeyilgan va yangi shina rasmini ko'rsatib, «Yomg'irda farqi nimada?» deb so'raydi. || Farqini tushuntiradi.
+method: «To'rt burchak» || Har tizim bo'yicha me'yorni o'rganib o'rgatish || 20 daqiqa || Xonaning to'rt burchagida tormoz, rul, shina, yoritish varaqlari ;; Guruhlar har burchakda me'yorni o'qib, bitta savol yozadi ;; Oxirida guruhlar bir-birining savoliga javob beradi || O'quvchi to'rt tizim me'yorlarini yoddan aytadi
+home: Bitta avtomobil shinasining bosimi va protektorini (egasi ruxsati bilan) o'lchab yozing.
+task: To'rt tizim uchun «me'yor — tekshirish — taqiq» jadvalini tuzing.
+task: Protektorni tanga yoki chuqurlik o'lchagich bilan tekshirish tartibini yozing.
+@maruza
+### Tormoz tizimi
+[slide: Pedal qattiq va baland ;; Suyuqlik MIN–MAX orasida ;; Kolodka qalinligi yetarli ;; Tortib ketmaydi ;; Qo'l tormozi ushlaydi | brake57.svg]
+Soz tormozda pedal qattiq seziladi, avtomobil to'g'ri chiziqda to'xtaydi va suyuqlik sizmaydi. Pedal yumshoq bo'lsa, tizimga havo kirgan yoki suyuqlik kamaygan bo'lishi mumkin.
+Tormoz suyuqligi vaqt o'tishi bilan namlik yutadi va qiziganda qaynab, pedal «cho'kib» ketadi. Shuning uchun ko'p ishlab chiqaruvchilar uni taxminan ikki yilda almashtirishni tavsiya qiladi.
+Qo'l tormozi to'la yuklangan avtomobilni nishablikda ushlab turishi kerak.
+[fig: chain brake57.svg :: Tormoz tizimini tekshirish :: Suyuqlik | MIN–MAX ;; Pedal | Qattiq, cho'kmaydi ;; Sizish | Shlang, tsilindr ;; Kolodka, disk | Qalinlik, tirnalish ;; Sinov | Past tezlikda, to'g'ri]
+### Rul boshqaruvi
+[slide: Yengil avtomobil: lyuft 10° gacha ;; Avtobus: 20° gacha ;; Yuk: 25° gacha ;; Taqillash, qotish yo'q | lyuft57.svg]
+Lyuft — g'ildirak burila boshlaguncha rulning erkin burilishi. Ishlab chiqaruvchi boshqa qiymat bermagan bo'lsa, u yengil avtomobilda 10, avtobusda 20, yuk avtomobilida 25 darajadan oshmasligi kerak.
+Lyuft kattalashsa, avtomobil buyruqni kech bajaradi va trassada tinimsiz to'g'rilash kerak bo'ladi. Sharnir va uchliklarning yeyilishi, mahkamlagich bo'shashi asosiy sabab.
+[fig: bars lyuft57.svg :: Rul lyuftining chegarasi (daraja) :: Yengil avtomobil|10|° ;; Avtobus|20|° ;; Yuk avtomobili|25|°]
+### Shinalar
+[slide: Yengil: 1,6 mm dan kam emas ;; Yuk: 1,0 mm, avtobus: 2,0 mm ;; Bir o'qda bir xil naqsh ;; Bosim — yorliqdagidek | tyre.svg]
+Protektor suvni shina ostidan chiqaradi. Qoldiq chuqurlik yengil avtomobilda 1,6 mm, yuk avtomobilida 1,0 mm, avtobusda 2,0 mm, mototsiklda 0,8 mm dan kam bo'lmasligi kerak.
+Kordni ochib qo'ygan kesik, shish va bir o'qda turli naqshli shinalar bilan foydalanib bo'lmaydi. Bosim sovuq shinada, eshik ustunidagi yorliqqa ko'ra o'lchanadi.
+[fig: scene tyre.svg :: Protektor chuqurligi :: tyre]
+| Belgi | Sabab |
+| O'rtasi yeyilgan | Bosim yuqori |
+| Ikki cheti yeyilgan | Bosim past |
+| Bir cheti yeyilgan | G'ildirak burchagi buzilgan |
+| Dog'-dog' yeyilgan | Balans yoki amortizator |
+### Yoritish tizimi
+[slide: Faralar sozlangan ;; Barcha chiroqlar ishlaydi ;; Plafon toza va butun ;; Tozalagich va yuvgich ishlaydi | night_beam.svg]
+Fara noto'g'ri sozlangan bo'lsa, haydovchi yo'lni yomon ko'radi yoki qarshidagini qamashtiradi. Yaqin chiroqda chap tomon pastroq, o'ng yo'l cheti uzoqroq yoritiladi.
+Qorong'ida fara va orqa gabarit chiroqlari yonmasa, yomg'ir yoki qorda haydovchi tomonidagi tozalagich ishlamasa, harakatni davom ettirish taqiqlanadi.
+[fig: scene night_beam.svg :: Yaqin va uzoq chiroq :: night_beam]
+@vaziyat
+Pedal ikkinchi bosishda qattiqlashdi :: Birinchi bosishda pedal pastga tushdi, ikkinchisida qattiqlashdi. :: Tizimda havo bor yoki tirqish katta. Favqulodda tormozda bitta bosish yetmaydi. :: Harakat to'xtatiladi, tizim tekshiriladi.
+Har xil shina :: Mijoz old o'qqa bitta yangi va bitta eski, boshqa naqshli shina qo'ymoqchi. :: Tishlashish farqi tormozlashda avtomobilni bir tomonga tortadi. :: Bir o'qqa bir xil juft shina qo'yiladi.
+@savol
+Yumshoq tormoz pedali nimadan darak beradi?
+Yengil avtomobilda rul lyufti necha darajagacha?
+Protektorning eng kam chuqurligi qancha?
+Shinaning ikki cheti yeyilsa sababi nima?
+Qaysi yoritish nosozligida yurib bo'lmaydi?
+@xulosa
+Har tizimning o'lchanadigan me'yori bor: suyuqlik darajasi, 10 darajali lyuft, 1,6 millimetrli protektor, ishlaydigan faralar. Me'yordan chiqqan avtomobilda harakat xavfli va taqiqlanadi.
+@xarita
+title: To'rt tizimni me'yor bo'yicha tekshirish
+goal: Tormoz, rul, shina va yoritish holatini o'lchab, me'yor bilan solishtirish.
+tools: Manometr, protektor o'lchagich, chizg'ich, fonar, o'quv avtomobili
+safety: Dvigatel sovuq va o'chirilgan, g'ildirak tirgagi qo'yilgan. Tormoz suyuqligi teriga va bo'yoqqa tegmasin, qo'lqop va ko'zoynak taqing.
+Shina bosimi :: Manometr :: To'rt shinani yorliqdagi qiymat bilan solishtiring. :: Bosim yozildi
+Protektor :: Chuqurlik o'lchagich :: Har shinada uch nuqtani o'lchang. :: Eng kichik qiymat yozildi
+Tormoz :: Fonar :: Suyuqlik darajasi, sizish va pedalni tekshiring. :: Holat baholandi
+Rul lyufti :: Chizg'ich, belgi lentasi :: Rul erkin yo'lini belgilab, darajaga o'tkazing. :: Lyuft topildi
+Yoritish :: Yordamchi :: Barcha chiroqlarni yoqib tekshiring. :: Varaqa to'ldirildi
+@quiz
+? Yengil avtomobil shinasida protektor kamida necha mm? | 1,6 | 0,2 | 5 | 10
+? Yengil avtomobilda rul lyufti chegarasi? | 10° | 45° | 1° | 90°
+? Tormoz pedali yumshoq. Ehtimoliy sabab? | Tizimda havo | Shina yangi | Yoqilg'i kam | Moy ko'p
+? Shinaning ikki cheti yeyilgan. Sabab? | Bosim past | Bosim yuqori | Tezlik past | Yo'l quruq
+? Shina bosimi qachon o'lchanadi? | Sovuq holatda | Uzoq yurgandan keyin darhol | Yomg'irda | Yuk bilan qizigan holda
+? Bir o'qqa qanday shinalar qo'yiladi? | Bir xil o'lcham va naqshli | Har xil | Bittasi qishki | Farqi yo'q
+? Tormoz suyuqligi nega almashtiriladi? | Namlik yutib, qaynash harorati pasayadi | Rangi yoqmaydi | Tez muzlaydi | Yoqilg'iga aralashadi
+? Yomg'irda haydovchi tomonidagi tozalagich ishlamay qoldi. | Harakatni to'xtataman | Tezroq ketaman | Boshimni chiqarib ketaman | Qarshi bo'lakda ketaman
+? Shinada kord ko'rinib qolgan. | Foydalanib bo'lmaydi | Orqaga qo'yiladi | Bosim oshiriladi | Yopishtiriladi va davom etiladi
+? Avtobus shinasida protektor kamida? | 2,0 mm | 0,5 mm | 1,0 mm | 8 mm
+@gloss
+Protektor :: Tread :: Shinaning yo'lga tegadigan naqshli qatlami.
+Rul lyufti :: Steering play :: G'ildirak burilguncha rulning erkin burilishi.
+Tormoz kolodkasi :: Brake pad :: Disk yoki barabanga siqilib ishqalanish hosil qiluvchi qism.
+Kord :: Tyre cord :: Shina mustahkamligini beruvchi ichki iplar qatlami.
+Manometr :: Pressure gauge :: Bosimni o'lchash asbobi.
+Yaqin chiroq :: Dipped beam :: Qarshidagini qamashtirmaydigan asosiy yoritish.

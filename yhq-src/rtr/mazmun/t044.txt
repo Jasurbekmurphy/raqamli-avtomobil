@@ -1,0 +1,72 @@
+@meta
+goal: Temir yo'l kesishmasidan xavfsiz o'tish ketma-ketligini va favqulodda vaziyatdagi harakatlarni maket va rolli mashqlar orqali mustahkamlash.
+natija: O'tish ketma-ketligini xatosiz bajaradi ;; To'xtash masofasini maketda to'g'ri qo'yadi ;; Relsda qolganda 60 soniyada to'g'ri tartibda harakat qiladi ;; O'z xatosini tahlil qiladi
+warm: Oldingi mavzudan uchta raqam: 5, 10, 50 metr. «Har biri nimani bildiradi?» || Raqamlar ma'nosini aytadi.
+method: «Kesishma navbatchisi» || Ishora va qarorni birga mashq qilish || 25 daqiqa || Bir o'quvchi navbatchi bo'lib ishora beradi ;; «Haydovchi» ovoz chiqarib o'z harakatini aytadi ;; Kuzatuvchi nazorat varag'ini to'ldiradi, rollar almashadi || Har o'quvchi ketma-ketlikni kamida bir marta xatosiz bajaradi
+home: Nazorat varag'ingiz bo'yicha qilgan xatolaringizni va ularni tuzatish yo'lini yozing.
+task: Uchta vaziyat uchun qaror va asosni jadvalga yozing.
+task: Kesishma yaqinida yashovchi aholi uchun 5 qoidali eslatma tuzing.
+@maruza
+### Mashq maydonini tayyorlash
+[slide: Rels — ikki lenta ;; Shlagbaum — tayoq ;; To'xtash chizig'i ;; Masshtab: 1 qadam = 1 m | rail_stop.svg]
+Sinf yoki hovlida relslar lenta bilan, shlagbaum tayoq bilan belgilanadi. Bir qadam bir metr deb olinadi, shunda 5 va 10 metrlik masofa haqiqiy ko'rinadi.
+[fig: scene rail_stop.svg :: Mashq maydoni sxemasi :: rail_stop]
+### 1-mashq: ochiq kesishma
+[slide: Sekinla ;; Tingla ;; Qara: chap, o'ng, chap ;; Narigi tomon bo'shmi? ;; To'xtamay o't | pass43.svg]
+O'quvchi besh qadamni ovoz chiqarib aytib bajaradi. Ovoz chiqarish harakatni ongli qiladi va kuzatuvchiga xatoni ko'rsatadi.
+[fig: chain pass43.svg :: Kesishmadan xavfsiz o'tish :: Sekinla | Belgi ko'rinishi bilan ;; Tingla | Oyna ochiq, musiqa o'chiq ;; Qara | Ikki tomonga, svetoforga ;; Joy bormi? | Narigi tomon bo'sh ;; O't | Past vites, to'xtovsiz]
+### 2-mashq: taqiqlovchi ishora
+[slide: Qizil chiroq — chiziqda to'xta ;; Shlagbaum tushmoqda — to'xta ;; Navbatchi taqiqlasa — to'xta | shot-rail.webp]
+Navbatchi kutilmaganda qizil kartochkani ko'taradi. Haydovchi to'xtash chizig'i oldida to'xtaydi, dvigatelni o'chirib kutishi mumkin.
+Ishora o'chgach ham darhol yurmaydi: ikkinchi poyezd yo'qligini tekshiradi.
+### 3-mashq: relsda qolish
+[slide: Odamlar tashqariga ;; Avtomobilni itarish ;; Ogohlantiruvchi yuborish ;; Signal: 1 uzun, 3 qisqa | stuck43.svg]
+Taymer 60 soniyaga qo'yiladi. Guruh rollarni bo'ladi: kim yo'lovchilarni olib chiqadi, kim yuguradi, kim signal beradi.
+Mashqdan so'ng qaysi harakat ko'p vaqt olgani muhokama qilinadi.
+[fig: chain stuck43.svg :: Relsda qolganda :: Odamlar | Darhol tushirish ;; Siljitish | Itarish, starter yordamida ;; Ogohlantirish | 1000 m ga odam ;; Signal | 1 uzun, 3 qisqa ;; Uzoqlashish | Poyezd ko'rinsa]
+### Nazorat varag'i
+[slide: Har harakat 1 ball ;; Xavfsizlik xatosi — qayta bajarish ;; O'z-o'zini baholash]
+| Harakat | Bajarildi (+/−) |
+| Oldindan sekinlashdi |  |
+| Oynani tushirib tingladi |  |
+| Ikki tomonga qaradi |  |
+| Narigi tomon bo'shligini tekshirdi |  |
+| Relsda to'xtamadi va vites almashtirmadi |  |
+| Favqulodda holatda avval odamlarni chiqardi |  |
+Kamida beshta «+» olgan o'quvchi mashqni topshirgan hisoblanadi.
+@vaziyat
+Shoshayotgan orqadagi :: Siz qizilda turibsiz, orqadagi haydovchi signal chalmoqda. :: Boshqaning shoshishi qoidani bekor qilmaydi. :: Joyingizda turasiz, oynaga qarab xotirjam kutasiz.
+Traktor tirkama bilan :: Uzun tirkamali traktor kesishmani sekin o'tmoqda, ortidan siz. :: U relsdan chiqqandan keyin ham oldinda to'xtashi mumkin. :: U yetarlicha uzoqlashgach kesishmaga kiriladi.
+@savol
+5, 10 va 50 metr nimani bildiradi?
+Besh qadamni xatosiz ayting.
+Qizil o'chgach nima tekshiriladi?
+60 soniyali mashqda eng ko'p vaqt nimaga ketdi?
+@xulosa
+Kesishmadan o'tish har safar bir xil besh qadamda bajariladi. Mashq bu tartibni odatga aylantiradi. Favqulodda vaziyatda odamlar birinchi, avtomobil keyin.
+@xarita
+title: Temir yo'l kesishmasidan o'tish mashqi
+goal: O'tish va favqulodda harakatlarni nazorat varag'i asosida xatosiz bajarish.
+tools: Lenta, tayoq, qizil va yashil kartochka, hushtak, taymer, nazorat varag'i
+safety: Mashq sinf yoki yopiq hovlida o'tkaziladi. Haqiqiy temir yo'l yoniga borish taqiqlanadi.
+Maydon :: Lenta, tayoq :: Rels, shlagbaum va to'xtash nuqtalarini belgilang. :: Maydon tayyor
+Ochiq kesishma :: Kartochka :: Besh qadamni bajaring. :: Ketma-ketlik to'g'ri
+Taqiqlovchi ishora :: Qizil kartochka :: To'g'ri joyda to'xtang va kuting. :: Chiziqda to'xtadi
+Relsda qolish :: Taymer, hushtak :: 60 soniyada tartibni bajaring. :: Vaqt ichida bajarildi
+Tahlil :: Nazorat varag'i :: Ballarni sanab, xatoni yozing. :: Kamida 5 ball
+@quiz
+? Kesishmada qaysi harakat birinchi? | Sekinlash | Vites almashtirish | Signal | Tezlashish
+? Qizil o'chdi, shlagbaum ko'tarildi. | Ikki tomonni tekshirib yuraman | Ko'zni yumib yuraman | Yana 1 soat kutaman | Orqaga qaytaman
+? Orqadagi haydovchi signal chalmoqda, qizil yonib turibdi. | Turaveraman | O'taman | Relsga chiqaman | Janjallashaman
+? Navbatchi qo'li bilan taqiqladi, chiroq esa yonmayapti. | To'xtayman | O'taman | Chiroqqa ishonaman | Signal chalaman
+? Mashqda ovoz chiqarib aytish nimaga kerak? | Harakatni ongli qilish va xatoni ko'rish | Shovqin uchun | Vaqtni cho'zish | Baho uchun emas
+? Relsda qolganda signalni kim beradi? | Haydovchi | Yo'lovchi bola | Orqadagi avtomobil | Hech kim
+? Haqiqiy temir yo'l yonida mashq qilish mumkinmi? | Yo'q | Ha | Faqat yozda | Faqat kechasi
+? Oldingizdagi traktor hali kesishmada. | U uzoqlashguncha kutaman | Ketidan yaqin kiraman | Kesishmada quvib o'taman | Relsda kutaman
+? Poyezd ko'rindi, avtomobil siljimayapti. | Uni tashlab uzoqlashaman | Salonda qolaman | Yuklarni olaman | Kapotni ochaman
+? 50 metr qaysi taqiq bilan bog'liq? | Kesishma yaqinida to'xtab turish | Quvib o'tish | Shlagbaum | Avariya belgisi
+@gloss
+Nazorat varag'i :: Checklist :: Harakatlar bajarilganini belgilash uchun ro'yxat.
+Favqulodda holat :: Emergency :: Hayotga bevosita xavf tug'ilgan vaziyat.
+Rolli mashq :: Role play :: Ishtirokchilar vazifasini o'ynab o'rganish usuli.
+Masshtab :: Scale :: Sxemadagi va haqiqiy o'lcham nisbati.

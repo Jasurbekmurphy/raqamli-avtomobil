@@ -1,0 +1,72 @@
+@meta
+goal: Nosozlik aniqlanganda transport vositasidan foydalanishni davom ettirish, ta'mirlash joyiga borish yoki to'xtatish bo'yicha asosli qaror qabul qilishni o'rgatish.
+natija: Uch xil qarorni farqlaydi ;; Qaror daraxtidan foydalanadi ;; Yurish mutlaqo taqiqlanadigan holatlarni aytadi ;; Shatakka olish qoidalarini tushuntiradi
+warm: «Tormoz chirog'i yondi, uyga 3 km qoldi. Nima qilasiz?» || Fikrini asoslaydi.
+method: «Svetofor qarori» || Tez va asosli qaror || 15 daqiqa || O'qituvchi nosozlikni aytadi ;; O'quvchilar qizil, sariq yoki yashil kartochka ko'taradi ;; Turlicha rang ko'targanlar bahslashadi || 10 holatdan 9 tasida to'g'ri rang
+home: O'zingiz uchun «nosozlikda qaror» daraxtini telefon ekraniga mos qilib chizing.
+task: O'n nosozlik uchun «to'xta / servisga / davom et» qarorini yozing.
+task: Shatakka olishda haydovchilar kelishadigan beshta belgini yozing.
+@maruza
+### Uch xil qaror
+[slide: Qizil: joyida to'xta, evakuator ;; Sariq: ehtiyot bilan servisga ;; Yashil: safarni davom ettir, rejaga yoz | dec65.svg]
+Nosozlik aniqlansa, haydovchi uch yo'ldan birini tanlaydi. Tanlov «uygacha yetamanmi?» degan savolga emas, «odamlarga xavf bormi?» degan savolga asoslanadi.
+[fig: grid dec65.svg :: Nosozlikda uch xil qaror :: Q | Qizil: to'xta | Tormoz, rul, yoqilg'i sizishi, qizil chiroq ;; S | Sariq: servisga | ABS, dvigatel chirog'i, yengil titrash ;; Y | Yashil: davom et | Salon chirog'i, radio, yuvgich]
+### Qaror daraxti
+[slide: Boshqarish yoki to'xtatishga ta'sir qiladimi? ;; Yong'in xavfi bormi? ;; Ko'rinish va ko'rsatishga ta'sir qiladimi? ;; Joyida tuzatsa bo'ladimi? | tree65.svg]
+Birinchi savol: nosozlik to'xtash yoki burilishga ta'sir qiladimi? Ha bo'lsa, qizil. Ikkinchisi: yong'in xavfi bormi? Ha bo'lsa, qizil.
+Uchinchi savol yoritish va ko'rinish haqida: qorong'i yoki yomg'ir bo'lsa, qizilga aylanadi. Oxirgisi: joyida tuzatish mumkinmi?
+[fig: chain tree65.svg :: Qaror daraxti savollari :: To'xtash, burilish | Ha → qizil ;; Yong'in xavfi | Ha → qizil ;; Ko'rinish | Tunda → qizil ;; Joyida tuzatish | Ha → tuzat ;; Qolgani | Servisga ehtiyotkor]
+### Sharoit qarorni o'zgartiradi
+[slide: Kunduz va tun ;; Quruq va yomg'ir ;; Shahar va trassa ;; Yuk va yo'lovchi soni | night_beam.svg]
+| Nosozlik | Kunduzi, quruq | Tunda yoki yomg'irda |
+| Bitta fara yonmaydi | Lampa almashtiriladi, servisga | Almashtirilmaguncha yurilmaydi |
+| Tozalagich ishlamaydi | Servisga | Harakat to'xtatiladi |
+| Yengil titrash | Sekin servisga | Sekin, masofa bilan |
+| Tormoz pedali yumshoq | To'xta | To'xta |
+Jadvaldan ko'rinadiki, ayrim nosozlikda sharoit hal qiladi, tormozda esa hech qanday sharoit yordam bermaydi.
+[fig: scene night_beam.svg :: Tunda fara nosozligi xavfi :: night_beam]
+### To'xtash va himoyalanish
+[slide: Avariya chirog'i ;; Avariya belgisi: 15 m shaharda, 30 m tashqarida ;; Nimcha ;; Odamlar to'siq ortida | triangle_place.svg]
+Qizil qarorda avtomobil yo'ldan tashqariga olinadi, avariya chirog'i yoqiladi, belgi aholi punktida kamida 15 metr, tashqarisida kamida 30 metr orqaga qo'yiladi.
+[fig: scene triangle_place.svg :: Avariya belgisini qo'yish :: triangle_place]
+### Shatak yoki evakuator
+[slide: Egiluvchan arqon 4–6 m ;; Qattiq ulama 4 m dan oshmaydi ;; Tezlik 50 km/soat dan oshmaydi ;; Tormozi nosoz — arqonda mumkin emas]
+Egiluvchan ulamada masofa 4–6 metr, qattiq ulamada 4 metrdan oshmaydi, tezlik 50 kilometrdan yuqori bo'lmaydi. Rul boshqaruvi ishlamasa yoki muz bo'lsa, egiluvchan ulama bilan shatakka olinmaydi.
+Tormozi ishlamaydigan avtomobil eng xavfsiz holda evakuatorda tashiladi.
+@vaziyat
+Uyga uch kilometr :: Tormoz suyuqligi sizmoqda, haydovchi «yaqin qoldi» deydi. :: Uch kilometrda o'nlab chorraha va piyodalar o'tish joyi bor, bitta tormoz yetishmasa kifoya. :: Avtomobil joyida qoldirilib, evakuator chaqiriladi.
+Dvigatel chirog'i sariq :: Avtomobil me'yorda ishlayapti, sariq chiroq yondi. :: Boshqarish va to'xtashga ta'siri yo'q, lekin nosozlik kuchayishi mumkin. :: Tezlashmasdan, shu kunlarda diagnostikaga boriladi.
+@savol
+Qizil, sariq, yashil qarorga misol keltiring.
+Qaror daraxtining birinchi savoli qaysi?
+Bir fara nosozligi tunda nega boshqacha baholanadi?
+Egiluvchan arqon uzunligi qancha?
+Tormozi nosoz avtomobil qanday tashiladi?
+@xulosa
+Qaror masofaga emas, xavfga qarab qabul qilinadi. To'xtash, burilish yoki yong'inga daxldor nosozlikda joyida to'xtaladi. Sharoit yomonlashsa, sariq qaror qizilga aylanadi.
+@xarita
+title: Nosozlikda qaror daraxtini tuzish
+goal: O'n nosozlik uchun asosli qaror chiqarish.
+tools: Nosozlik kartochkalari, uch rangli kartochka, ish varag'i
+Savollar :: Ish varag'i :: To'rt savolli daraxtni chizing. :: Daraxt tayyor
+Tanlov :: Kartochkalar :: 10 nosozlikni daraxtdan o'tkazing. :: Ranglar qo'yildi
+Sharoit :: «Tun», «yomg'ir» kartochkasi :: Qaror o'zgarishini belgilang. :: O'zgarishlar yozildi
+Harakat :: Ish varag'i :: Qizil holatda besh qadamni yozing. :: Qadamlar to'g'ri
+Bahs :: Juftlik :: Farqli javobni asoslang. :: Kelishildi
+@quiz
+? Tormoz suyuqligi sizmoqda, uyga 3 km. | To'xtab evakuator chaqiraman | Sekin yetib olaman | Qo'l tormozida boraman | Tezroq yetaman
+? Salon chirog'i kuydi. | Safar davom etadi | Evakuator | Avariya belgisi | 101 ga qo'ng'iroq
+? Egiluvchan shatak arqoni uzunligi? | 4–6 m | 1–2 m | 10–15 m | 20 m
+? Shatakda ruxsat etilgan eng yuqori tezlik? | 50 km/soat | 90 km/soat | 70 km/soat | 100 km/soat
+? Tunda bitta fara yonmayapti. | Lampani almashtirmaguncha yurmayman | Uzoq chiroqda ketaman | Avariya chirog'ida ketaman | Tezlashaman
+? Benzin hidi va dog'. Qaror? | Qizil: to'xta | Yashil | Sariq | Ahamiyatsiz
+? Aholi punktidan tashqarida avariya belgisi kamida: | 30 m | 5 m | 10 m | 3 m
+? Qaror nimaga asoslanadi? | Odamlarga xavfga | Uygacha masofaga | Yoqilg'i narxiga | Kayfiyatga
+? Muzda egiluvchan arqonda shatakka olish: | Taqiqlanadi | Tavsiya etiladi | Tez bajariladi | Faqat tunda
+? Sariq dvigatel chirog'i, avtomobil me'yorda. | Yaqin kunda diagnostika | Darhol evakuator | E'tiborsiz | Lampani olib tashlash
+@gloss
+Qaror daraxti :: Decision tree :: Savollar orqali yechimga olib boradigan sxema.
+Shatakka olish :: Towing :: Nosoz transportni boshqa transport bilan tortish.
+Evakuator :: Tow truck :: Avtomobilni ortib tashuvchi maxsus transport.
+Egiluvchan ulama :: Flexible tow line :: Arqon yoki tros bilan ulash.
+Qattiq ulama :: Rigid tow bar :: Metall shtanga bilan ulash.

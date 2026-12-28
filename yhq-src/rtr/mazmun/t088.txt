@@ -1,0 +1,68 @@
+@meta
+goal: Murakkab yo'l sharoitlarini turlarga ajratish, har birining xavfini va haydovchiga qo'yiladigan talablarni o'rgatish.
+natija: Murakkab sharoit tushunchasini izohlaydi ;; Uning besh turini farqlaydi ;; Bir necha xavf qo'shilishini baholaydi ;; Safar oldi tayyorgarligini rejalaydi
+warm: «Siz uchun eng qo'rqinchli yo'l qanday?» || O'z tajribasi yoki eshitganini aytadi.
+method: «Xavflar mozaikasi» || Qo'shilgan xavflarni ko'rish || 15 daqiqa || Yo'l, ob-havo, yorug'lik, oqim, transport kartochkalari tarqatiladi ;; Guruh har turdan bittadan olib, umumiy vaziyat tuzadi ;; Boshqa guruh unga harakat rejasini aytadi || Reja har xavfga javob beradi
+home: Viloyatingizdagi murakkab yo'l bo'lagini tanlab, uning xavflarini yozing.
+task: Besh turdagi murakkab sharoitga ikkitadan misol yozing.
+task: Ikki xavf qo'shilgan vaziyat uchun harakat rejasini tuzing.
+@maruza
+### Murakkab sharoit nima?
+[slide: Odatdagi usul yetarli emas ;; Ko'rinish yoki tishlashish past ;; Vaqt zaxirasi kamaygan ;; Xato oqibati og'ir | hard88.svg]
+Murakkab yo'l sharoiti — odatdagi tezlik, masofa va usullar xavfsizlikni ta'minlay olmaydigan holat. Unda haydovchiga ko'proq vaqt, joy va diqqat kerak bo'ladi.
+[fig: grid hard88.svg :: Murakkab sharoitning besh turi :: 1 | Yo'l | Sirpanchiq, chuqur, tor, tik ;; 2 | Ob-havo | Yomg'ir, qor, tuman, shamol ;; 3 | Yorug'lik | Tun, past quyosh, tunnel ;; 4 | Oqim | Tirbandlik, bozor, yo'l ta'miri ;; 5 | Transport | Yuk, tirkama, nosozlik]
+### Xavflar qo'shilganda
+[slide: Bitta xavf — sekinla ;; Ikki xavf — yana sekinla ;; Uch xavf — safarni qoldir | sum88.svg]
+Xavflar bir-birini kuchaytiradi. Tun ko'rinishni, yomg'ir tishlashishni, charchoq reaksiyani yomonlashtiradi, uchalasi birga kelganda to'xtash yo'li ko'rinishdan uzun bo'lib qoladi.
+Misol: 60 km/soatda quruq kunda 37 metr yetadi. Yomg'irda 52 metr, reaksiya yarim soniyaga kechiksa 60 metr kerak. Yaqin chiroq esa 40–60 metr yoritadi.
+[fig: bars sum88.svg :: 60 km/soatda to'xtash yo'li: xavf qo'shilganda :: Quruq, hushyor|37|m ;; Yomg'ir|52|m ;; Yomg'ir + charchoq|60|m]
+### Uch qatlamli himoya
+[slide: Safardan oldin: ma'lumot va tayyorgarlik ;; Yo'lda: tezlik, masofa, chiroq ;; Zarur bo'lsa: to'xtash | layer88.svg]
+Birinchi qatlam safardan oldin quriladi: prognoz, yo'l holati, muqobil yo'l, yoqilg'i zaxirasi. Ikkinchisi yo'ldagi qarorlar, uchinchisi esa to'xtash jasorati.
+[fig: chain layer88.svg :: Uch qatlamli himoya :: Ma'lumot | Prognoz, yo'l holati ;; Tayyorgarlik | Shina, yoqilg'i, jihoz ;; Moslash | Tezlik, masofa, chiroq ;; To'xtash | Turargohda kutish]
+### Jihoz va zaxira
+[slide: Issiq kiyim va suv ;; Belkurak, arqon, qum ;; Fonar va quvvatlagich ;; Yarimdan kam bo'lmagan bak]
+| Sharoit | Qo'shimcha jihoz |
+| Qish, dovon | Zanjir, belkurak, qum, issiq kiyim, termos |
+| Cho'l, jazirama | Suv, soyabon, zaxira g'ildirak |
+| Tun | Fonar, nimcha, zaxira lampa |
+| Uzoq qishloq | Arqon, kompressor, aptechka |
+### Ma'naviy tayyorgarlik
+[slide: Shoshilish — asosiy dushman ;; Yo'lovchi bosimiga berilma ;; «Bilmayman» deyish — jasorat]
+Murakkab sharoitda ko'p hodisa «yetib olaman» degan o'y bilan boshlanadi. Safarga vaqt zaxirasi qo'shilsa, haydovchi shoshilmaydi va to'g'ri qaror qabul qiladi.
+@vaziyat
+Tun, yomg'ir va charchoq :: Haydovchi 10 soat yurgan, kechasi yomg'ir boshlandi. :: Uch xavf bir vaqtda qo'shildi. :: Yaqin mehmonxona yoki turargohda to'xtaladi.
+Cho'lda yo'l :: Jaziramada 200 km cho'l yo'li, suv olinmagan. :: Avtomobil buzilsa, issiq urishi xavfi bor. :: Har kishiga suv, zaxira g'ildirak, yaqinlarga yo'nalish xabari bilan chiqiladi.
+@savol
+Murakkab sharoitning besh turi qaysi?
+Nega xavflar qo'shilganda ayniqsa xavfli?
+Uch qatlamli himoya nimalardan iborat?
+Dovonga qanday jihoz olinadi?
+@xulosa
+Murakkab sharoit yo'l, ob-havo, yorug'lik, oqim yoki transport sabab yuzaga keladi. Xavflar bir-birini kuchaytiradi, shuning uchun tayyorgarlik, moslashish va to'xtash uch himoya qatlami bo'lib xizmat qiladi.
+@xarita
+title: Murakkab sharoitni tahlil qilish
+goal: Vaziyatdagi xavflarni ajratib, uch qatlamli himoya rejasini tuzish.
+tools: Kartochkalar to'plami, reja blankasi, kalkulyator
+Tuzish :: Kartochkalar :: Besh turdan vaziyat tuzing. :: Vaziyat tayyor
+Ajratish :: Blanka :: Xavflarni alohida yozing. :: ≥3 xavf
+Hisob :: Kalkulyator :: To'xtash yo'lini hisoblang. :: Metr topildi
+Reja :: Blanka :: Uch qatlamga choralar yozing. :: Reja to'liq
+Himoya :: Doska :: Boshqa guruh savollariga javob bering. :: Asoslandi
+@quiz
+? Murakkab sharoit deb nimaga aytiladi? | Odatdagi usul yetarli bo'lmagan holatga | Har qanday yo'lga | Faqat qorga | Keng yo'lga
+? Uch xavf birga: tun, yomg'ir, charchoq. | Safar to'xtatiladi | Tezroq yetiladi | Musiqa qo'yiladi | E'tibor berilmaydi
+? Dovon yo'liga qishda nima olinadi? | Zanjir va issiq kiyim | Faqat soyabon | Sayohat o'yini | Hech narsa
+? Cho'l safarida eng muhim zaxira? | Suv | Belkurak | Zanjir | Qum
+? Birinchi himoya qatlami? | Safardan oldingi ma'lumot | Keskin tormoz | Signal | Yostiqcha
+? Tunnelga kirish qaysi turga kiradi? | Yorug'lik | Ob-havo | Oqim | Transport
+? 60 km/soat, yomg'ir, reaksiya 1,5 s. Taxminan? | 60 m | 37 m | 20 m | 100 m
+? Vaqt zaxirasi nimaga yordam beradi? | Shoshilmaslikka | Yoqilg'i kamayishiga | Tez yurishga | Hech nimaga
+? Yo'lovchi «tezroq» deb qistamoqda. | Sharoitga mos yuraman | Tezlashaman | Bahslashib yuraman | Qarayman unga
+? Yukli tirkama qaysi turdagi murakkablik? | Transport | Yorug'lik | Ob-havo | Oqim
+@gloss
+Murakkab yo'l sharoiti :: Adverse road conditions :: Odatdagi usullar xavfsizlikni ta'minlamaydigan holat.
+Muqobil yo'l :: Alternative route :: Asosiy yo'l o'rniga tanlanadigan yo'nalish.
+Vaqt zaxirasi :: Time margin :: Safarga qo'shib rejalashtirilgan vaqt.
+G'ildirak zanjiri :: Snow chain :: Qorda tishlashni oshiruvchi moslama.
+Issiq urishi :: Heatstroke :: Tana haddan ortiq qizishidan kelib chiqadigan xavfli holat.

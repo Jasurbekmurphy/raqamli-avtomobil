@@ -1,0 +1,73 @@
+@meta
+goal: O'quv avtomobilida safar oldi texnik ko'rigini to'liq bajarish, natijalarni o'lchash, qayd etish va yo'lga chiqish to'g'risida qaror qabul qilish.
+natija: Tekshiruvni belgilangan tartibda bajaradi ;; O'lchov asboblaridan to'g'ri foydalanadi ;; Natijani me'yor bilan solishtiradi ;; Yo'lga chiqish qarorini asoslaydi
+warm: Xavfsizlik qoidalaridan uchta savol: tirgak, issiq dvigatel, qo'lqop. || Qoidalarni aytadi.
+method: «Mexanik va haydovchi» || Tekshirish va o'zaro nazorat || 45 daqiqa || Juftlikda biri mexanik, ikkinchisi haydovchi bo'ladi ;; Mexanik tekshiradi, haydovchi varaqani to'ldiradi va savol beradi ;; Rollar ikkinchi avtomobilda almashadi || Ikkalasi ham varaqani xatosiz to'ldiradi
+home: Uy sharoitida egasining ruxsati bilan bitta avtomobilni ko'z bilan ko'rib, varaqa to'ldiring.
+task: Tekshirish varaqasini to'ldirib, har bandga «soz / kuzatish / taqiq» xulosasini yozing.
+task: Topilgan bitta nosozlik uchun mijozga tushunarli tavsiya matnini yozing.
+@maruza
+### Ishga tayyorgarlik
+[slide: Tekis joy, qo'l tormozi ;; G'ildirak tirgagi ;; Kalit olib qo'yilgan ;; Qo'lqop, ko'zoynak ;; Asboblar to'plami | prep59.svg]
+Avtomobil tekis joyga qo'yiladi, qo'l tormozi tortiladi, tirgak qo'yiladi va kalit o'qituvchida turadi. Dvigatel faqat o'qituvchi ruxsati bilan ishga tushiriladi.
+[fig: chain prep59.svg :: Xavfsiz ish tartibi :: Joy | Tekis, yorug' ;; Mahkamlash | Qo'l tormozi, tirgak ;; Himoya | Qo'lqop, ko'zoynak ;; Asbob | Manometr, o'lchagich ;; Ruxsat | O'qituvchi belgisi]
+### Tekshirish varaqasi
+[slide: 10 band ;; Me'yor ;; O'lchov ;; Xulosa]
+| № | Band | Me'yor | Natija |
+| 1 | Shina bosimi | Yorliqdagi qiymat |  |
+| 2 | Protektor | ≥1,6 mm |  |
+| 3 | Gaykalar | Hammasi joyida, tortilgan |  |
+| 4 | Motor moyi | MIN–MAX |  |
+| 5 | Tormoz suyuqligi | MIN–MAX |  |
+| 6 | Sovitish suyuqligi | MIN–MAX, sovuqda |  |
+| 7 | Tashqi chiroqlar | Hammasi ishlaydi |  |
+| 8 | Rul lyufti | ≤10° |  |
+| 9 | Tormoz pedali va qo'l tormozi | Qattiq, ushlaydi |  |
+| 10 | Majburiy jihozlar | To'liq, muddati o'tmagan |  |
+### O'lchash usullari
+[slide: Manometrni tik bosish ;; Protektorni uch nuqtada o'lchash ;; Pedalni 5 soniya bosib turish ;; Lyuftni lenta bilan belgilash | tyre.svg]
+Manometr nippelga tik va tez bosiladi, havo chiqishi eshitilsa, o'lchov qaytariladi. Protektor ichki, o'rta va tashqi qismda o'lchanib, eng kichik qiymat yoziladi.
+Tormoz pedali 5 soniya bir xil kuch bilan bosib turiladi: u sekin cho'ksa, tizimda ichki sizish bor.
+Rul lyuftini gradusga o'tkazish uchun rul gardishidagi yoy uzunligi gardish aylanasiga bo'linib, 360 ga ko'paytiriladi. Diametri 38 sm rulda 10 daraja taxminan 3,3 sm yoyga teng.
+[fig: scene tyre.svg :: Protektor o'lchash nuqtalari :: tyre]
+### Qaror
+[slide: Yashil: yuradi ;; Sariq: kuzatuv yoki servis ;; Qizil: yurmaydi | dec59.svg]
+Bitta qizil band ham yetarli: avtomobil yo'lga chiqmaydi. Sariq bandlar uchun muddat va mas'ul yoziladi.
+[fig: grid dec59.svg :: Yo'lga chiqish qarori :: Y | Yashil | Hamma band me'yorda ;; S | Sariq | Yaqin muddatda servis: moy kam, yuvgich bo'sh ;; Q | Qizil | Tormoz, rul, shina kordi, chiroq nosoz]
+@vaziyat
+Bosim 1,4 bar :: Old o'ng shinada 2,2 o'rniga 1,4 bar chiqdi. :: Boshqaruv yomonlashadi, shina qiziydi; sababi mix yoki nippel bo'lishi mumkin. :: Damlab, sovunli suv bilan tekshirib, sabab bartaraf etilgach yuriladi.
+Pedal sekin cho'kdi :: 5 soniyalik sinovda pedal polga yaqinlashdi. :: Bosh tormoz tsilindri yoki ulanishda sizish ehtimoli bor. :: Qizil xulosa: avtomobil yurmaydi.
+@savol
+Avtomobil ishga tayyorlanganda nimalar qilinadi?
+Protektor nega uch nuqtada o'lchanadi?
+Pedalning sekin cho'kishi nimani bildiradi?
+Qizil band topilsa qanday qaror qabul qilinadi?
+@xulosa
+Safar oldi ko'rigi tartib, o'lchov va qarordan iborat. O'lchov natijasi me'yor bilan solishtiriladi, bitta qizil band ham harakatni taqiqlash uchun yetarli.
+@xarita
+title: Avtomobilning safar oldi ko'rigi
+goal: 10 bandli ko'rikni bajarib, yo'lga chiqish qarorini chiqarish.
+tools: O'quv avtomobili, manometr, protektor o'lchagich, lenta, chizg'ich, fonar, varaqa
+safety: Tirgaksiz ish boshlanmaydi. Dvigatel ishlayotganda aylanuvchi qismlarga yaqinlashmang. Issiq radiator qopqog'ini ochmang.
+Tayyorlash :: Tirgak, qo'lqop :: Avtomobilni mahkamlang. :: Ish joyi xavfsiz
+Tashqi ko'rik :: Manometr, o'lchagich :: 1–3-bandlarni bajaring. :: O'lchovlar yozildi
+Kapot osti :: Shchup, fonar :: 4–6-bandlarni tekshiring. :: Sathlar yozildi
+Salon va chiroqlar :: Lenta, yordamchi :: 7–10-bandlarni bajaring. :: Holat yozildi
+Qaror :: Varaqa :: Yashil, sariq yoki qizil xulosa chiqaring. :: Qaror imzolandi
+@quiz
+? Ish boshlashdan oldin g'ildirak ostiga nima qo'yiladi? | Tirgak | Latta | G'isht bo'lagi har doim | Hech narsa
+? Protektor o'lchovlari: 3,0; 2,4; 1,5 mm. Xulosa? | Me'yordan past, taqiq | Yaxshi | O'rtacha 2,3, yetarli | Faqat qishda yaroqli
+? Pedal 5 soniyada sekin cho'kdi. | Tormoz tizimida sizish bor | Me'yoriy | Shina yumshoq | Rul nosoz
+? Diametri 38 sm rulda 10° taxminan qancha yoy? | 3,3 sm | 10 sm | 38 sm | 0,5 sm
+? Shinada 2,2 o'rniga 1,4 bar. Birinchi ish? | Damlab, sababini izlash | Yurib ketish | Boshqa shinani bo'shatish | Bosimni kamaytirish
+? Kalit nega o'qituvchida turadi? | Dvigatel kutilmaganda yurmasligi uchun | Yo'qolmasligi uchun | An'ana | Radio uchun
+? Yuvgich suvi tugagan, qolgani soz. | Sariq: to'ldirib yuriladi | Qizil | Yashil, e'tiborsiz | Avtomobil hisobdan chiqariladi
+? Bitta qizil band topildi. | Avtomobil yo'lga chiqmaydi | Sekin yuradi | Haydovchi hal qiladi | Tunda yuradi
+? Manometrda havo chiqishi eshitildi. | O'lchov qaytariladi | Natija to'g'ri | Shina teshik | Asbob tashlanadi
+? Varaqani nega ikkinchi kishi to'ldiradi? | O'zaro nazorat uchun | Yozuvi chiroyli | Vaqtni cho'zish | Qonun taqiqlagan
+@gloss
+Nippel :: Valve stem :: Shinani damlash uchun klapanli naycha.
+Me'yor :: Standard value :: Ruxsat etilgan yoki talab qilingan qiymat.
+Bosh tormoz tsilindri :: Master cylinder :: Pedal kuchini suyuqlik bosimiga aylantiruvchi qism.
+Texnik xulosa :: Technical conclusion :: Tekshiruv natijasida chiqarilgan qaror.
+O'zaro nazorat :: Cross-check :: Ikki kishi bir-birining ishini tekshirishi.

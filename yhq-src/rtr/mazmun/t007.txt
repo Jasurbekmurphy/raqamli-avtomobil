@@ -1,0 +1,80 @@
+@meta
+form: Axborotli ma'ruza, hujjat namunalari bilan ishlash, 3D missiya
+methods: «Hujjatlar papkasi» o'yini, namunalar tahlili, savol-javob, 3D missiya «Hujjatlarsiz yo'lga chiqmang»
+tools: Taqdimot, RTR, hujjat namunalari (guvohnoma, qayd guvohnomasi, sug'urta polisi), 3D missiya
+result: O'quvchi haydovchi va transport vositasiga tegishli hujjatlarni nomlaydi, ulardagi ma'lumotlarni o'qiydi va amal qilish muddatini tekshiradi.
+warm: «Yo'lga chiqishdan oldin haydovchi cho'ntagida qanday hujjatlar bo'lishi kerak?» savoli bilan aqliy hujum o'tkazadi. || Hujjatlarni sanaydi.
+main: Haydovchilik guvohnomasi (toifalar, muddati), qayd guvohnomasi, OSAGO polisi, texnik ko'rik ma'lumotlari va elektron hujjatlarni namunalar asosida tushuntiradi; 3D missiyada hujjat tanlashni ko'rsatadi.
+fix: «Hujjatlar papkasi» o'yini: guruhlar aralash kartochkalardan haydovchi va transport hujjatlarini ajratadi; 3D missiyada YPX tekshiruvidan o'tiladi. || Kartochkalarni ajratadi, missiyani bajaradi.
+home: Oila avtomobili hujjatlari ro'yxatini tuzing (shaxsiy ma'lumotlarni yozmasdan) va amal qilish muddatlarini aniqlang.
+method: «Hujjatlar papkasi» || Hujjatlarni egasiga ko'ra farqlash || 10 daqiqa || Guruhlarga 10 ta aralash kartochka beriladi ;; Kartochkalar «Haydovchi» va «Transport vositasi» papkalariga ajratiladi ;; Har bir hujjatning muddati va kim beradi — yoziladi || O'quvchi hujjatlarni to'g'ri guruhlaydi
+task: Haydovchi va transport vositasi hujjatlarini taqqoslovchi jadval tuzing.
+task: Haydovchilik guvohnomasi toifalarini va ularga mos transport turlarini yozing.
+
+@slides
+Haydovchi hujjatlari va transport vositasiga tegishli hujjatlar :: 7-mavzu · Nazariy mashg'ulot :: :: Yettinchi mavzuda haydovchi va transport vositasiga tegishli hujjatlarni o'rganamiz.
+Dars rejasi :: Haydovchilik guvohnomasi ;; Qayd guvohnomasi ;; Sug'urta polisi ;; Texnik ko'rik ;; Elektron hujjatlar :: :: Haydovchilik guvohnomasi, transport vositasining qayd guvohnomasi, sug'urta polisi, texnik ko'rik va elektron hujjatlarni ko'rib chiqamiz.
+Haydovchilik guvohnomasi :: Boshqarish huquqini tasdiqlaydi ;; Toifalar: A, B, C, D, BE, CE, DE ;; Amal qilish muddati :: img/image12.webp :: Haydovchilik guvohnomasi transport vositasini boshqarish huquqini tasdiqlaydi. Unda ochilgan toifalar va amal qilish muddati ko'rsatiladi.
+Toifalar va yosh :: A — mototsikl, 16 yosh ;; B, C — 18 yosh ;; D, taksi, avtobus — 21 yosh ;; Tirkamali toifalar — 12 oy staj :: cat7.svg :: Qonunga ko'ra mototsiklni o'n olti yoshdan, yengil va yuk avtomobilini o'n sakkiz yoshdan, avtobus va taksini yigirma bir yoshdan boshqarish mumkin.
+Qayd guvohnomasi :: Transport vositasi davlat ro'yxatida ;; Davlat raqam belgisi ;; VIN, rangi, egasi :: img/image21.webp :: Qayd guvohnomasi transport vositasi davlat ro'yxatidan o'tganini tasdiqlaydi. Unda davlat raqami, identifikatsiya raqami, rangi va egasi haqidagi ma'lumotlar bo'ladi.
+Sug'urta polisi (OSAGO) :: Fuqarolik javobgarligi sug'urtasi ;; Majburiy ;; Muddati va haydovchilar ro'yxati :: :: Majburiy sug'urta polisi yo'l-transport hodisasida boshqalarga yetkazilgan zararni qoplashni kafolatlaydi. Polisning muddati va unga kiritilgan haydovchilarni tekshiring.
+Elektron hujjatlar :: Davlat xizmatlari ilovalari ;; QR-kod bilan tekshirish ;; Internet bo'lmasa — qog'oz nusxa :: img/image23.webp :: Ko'p hujjatlarni elektron ko'rinishda ham ko'rsatish mumkin. Lekin internet yoki telefon ishlamay qolishini hisobga olib, zaxira imkoniyatni o'ylang.
+Hujjatsiz chiqish oqibati :: Hujjatsiz boshqarish — jarima ;; Huquqsiz boshqarish — og'ir jarima ;; Sug'urtasiz — zarar o'z hisobingizdan :: shot-police.webp :: 3D missiyada hujjatlarni to'liq olmasangiz, YPX postida to'xtatilasiz. Huquqsiz boshqarish esa eng og'ir jarimalardan biriga sabab bo'ladi.
+Mustahkamlash :: «Hujjatlar papkasi» ;; 3D missiya «Hujjatlarsiz yo'lga chiqmang» :: :: Mustahkamlash uchun hujjatlarni papkalarga ajratamiz va 3D missiyada postdan o'tamiz.
+
+@figs
+img/image12.webp :: Haydovchilik guvohnomasi namunasi
+img/image21.webp :: Transport vositasini ro'yxatdan o'tkazish (qayd) guvohnomasi
+img/image11.webp :: Haydovchi va uning hujjatlari
+grid cat7.svg :: Haydovchilik guvohnomasi toifalari :: A | Mototsikllar | 16 yoshdan ;; B | Yengil avtomobillar | 3,5 t gacha, 8 o'rindiqgacha, 18 yoshdan ;; C | Yuk avtomobillari | 3,5 t dan ortiq, 18 yoshdan ;; D | Avtobuslar | 8 o'rindiqdan ortiq, 21 yoshdan ;; E | Tirkamali | BE, CE, DE — kamida 12 oy staj ;; Tm/Tb | Tramvay, trolleybus | 21 yoshdan
+compare docs7.svg :: Kimning hujjati? :: Haydovchi | Transport vositasi :: Haydovchilik guvohnomasi ;; Tibbiy ma'lumotnoma (ayrim toifalar) ;; Shaxsni tasdiqlovchi hujjat :: Qayd guvohnomasi ;; Sug'urta polisi ;; Texnik ko'rik ma'lumoti
+shot-police.webp :: YPX postida hujjatlarni tekshirish (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: hujjat namunalarini o'qish va tekshirish
+goal: Haydovchilik guvohnomasi, qayd guvohnomasi va sug'urta polisidagi ma'lumotlarni o'qish, muddatini va mosligini tekshirish.
+tools: Hujjat namunalari (o'quv nusxalari), RTR, ish varag'i
+safety: Haqiqiy hujjatlarning shaxsiy ma'lumotlarini suratga olmang va tarqatmang.
+Guvohnomani o'qish :: Guvohnoma namunasi :: F.I.Sh., toifalar, berilgan va amal qilish sanalarini toping. :: Ma'lumotlar yozildi
+Toifani tekshirish :: Ish varag'i :: Berilgan transport turi uchun guvohnomadagi toifa yetarlimi — aniqlang. :: Moslik xulosasi
+Qayd guvohnomasi :: Namuna :: Davlat raqami, VIN, egasi va rangini yozing. :: Ma'lumotlar yozildi
+Sug'urta polisi :: Namuna :: Polis muddati va haydovchilar ro'yxatini tekshiring. :: Amal qiladi / qilmaydi
+Solishtirish :: Ish varag'i :: Uchala hujjatdagi ma'lumotlar o'zaro mosligini tekshiring. :: Nomuvofiqliklar aniqlandi
+Xulosa :: Ish varag'i :: Haydovchi yo'lga chiqishi mumkinmi — xulosa yozing. :: Asoslangan xulosa
+check: Guvohnoma ma'lumotlari o'qildi ;; Toifa mosligi tekshirildi ;; Qayd guvohnomasi o'qildi ;; Polis muddati tekshirildi ;; Hujjatlar o'zaro solishtirildi ;; Xulosa asoslandi
+
+@quiz
+? Haydovchilik guvohnomasi nimani tasdiqlaydi?
+- Avtomobil egaligini
++ Tegishli toifadagi transport vositasini boshqarish huquqini
+- Texnik ko'rikdan o'tganlikni
+- Sug'urtani
+? Yengil avtomobil (B toifa) qaysi yoshdan boshqarilishi mumkin?
+- 16
+- 17
++ 18
+- 21
+? Qayd guvohnomasi kimga tegishli hujjat?
+- Faqat haydovchiga
++ Transport vositasiga
+- Yo'lovchiga
+- Servisga
+? OSAGO polisi nima uchun kerak?
+- Yoqilg'i chegirmasi uchun
++ YTHda boshqalarga yetkazilgan zararni qoplash uchun
+- Tezlikni oshirish uchun
+- Texnik ko'rikdan ozod bo'lish uchun
+? Avtobus haydovchisi kamida necha yoshda bo'lishi kerak?
+- 18
+- 19
+- 20
++ 21
+
+@gloss
+Haydovchilik guvohnomasi :: Driving licence :: Transport vositasini boshqarish huquqini tasdiqlovchi hujjat.
+Toifa :: Licence category :: Guvohnoma egasi boshqarishi mumkin bo'lgan transport vositasi turi (A, B, C, D, E va boshqalar).
+Qayd guvohnomasi :: Vehicle registration certificate :: Transport vositasi davlat ro'yxatidan o'tganini tasdiqlovchi hujjat.
+Davlat raqam belgisi :: Registration plate :: Transport vositasiga beriladigan davlat ro'yxat raqami.
+VIN :: Vehicle Identification Number :: Transport vositasining 17 belgili xalqaro identifikatsiya raqami.
+Sug'urta polisi (OSAGO) :: Motor liability insurance policy :: Transport egalarining fuqarolik javobgarligini majburiy sug'urta qilganini tasdiqlovchi hujjat.
+Elektron hujjat :: Electronic document :: Raqamli ko'rinishda saqlanadigan va tekshiriladigan rasmiy hujjat.

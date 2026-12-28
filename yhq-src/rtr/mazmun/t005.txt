@@ -1,0 +1,79 @@
+@meta
+form: Axborotli ma'ruza, hujjatlar bilan ishlash, juftlikda ishlash
+methods: Aqliy hujum, «Huquqiy piramida», lex.uz bilan ishlash, keys-stadi
+tools: Taqdimot, RTR, lex.uz (Qonun va YHQ matni), kartochkalar
+result: O'quvchi yo'l harakatini tartibga soluvchi asosiy qonun hujjatlarini nomlaydi, ularning ierarxiyasini tushuntiradi va lex.uz dan kerakli normani topadi.
+warm: «Qoida va qonunning farqi nima? Jarima qaysi hujjat asosida yoziladi?» savollari bilan aqliy hujum o'tkazadi. || Fikr bildiradi, hujjat nomlarini eslaydi.
+main: Qonunchilik tushunchasi, «Yo'l harakati to'g'risida»gi Qonun (O'RQ-900, 2024), YHQ (VMQ-172, 2022), MJtK va davlat organlarining vakolatlarini tushuntiradi; lex.uz da qidirishni ko'rsatadi.
+fix: «Huquqiy piramida»: juftliklar hujjat kartochkalarini kuchi bo'yicha tartiblaydi; keys: «Jarima ustidan shikoyat qaysi hujjat asosida?» || Juftlikda piramida tuzadi, javobni asoslaydi.
+home: lex.uz saytidan «Yo'l harakati to'g'risida»gi Qonunni toping va uning boblari nomini yozing.
+method: «Huquqiy piramida» || Hujjatlar ierarxiyasini tushunish || 10 daqiqa || Juftliklarga 6 ta hujjat kartochkasi beriladi (Konstitutsiya, Qonun, Kodeks, VMQ qarori, YHQ, standart) ;; Kartochkalar yuridik kuchi bo'yicha piramidaga joylanadi ;; Har bir hujjatning yo'l harakatidagi vazifasi aytiladi || O'quvchi hujjatlar ierarxiyasini izohlaydi
+task: Yo'l harakatiga oid 5 ta normativ hujjat nomi, sanasi va vazifasini jadvalga yozing.
+task: lex.uz dan Qonunning ishtirokchilar huquqlari haqidagi moddasini topib, qisqacha mazmunini yozing.
+
+@slides
+Yo'l harakatini tartibga soluvchi qonunchilik asoslari :: 5-mavzu · Nazariy mashg'ulot :: :: Beshinchi mavzuda yo'l harakatini tartibga soluvchi qonunchilik asoslarini o'rganamiz.
+Dars rejasi :: Qonunchilik tushunchasi ;; Asosiy hujjatlar ;; YHQ ning huquqiy ahamiyati ;; Davlat organlari ;; Rioya qilmaslik oqibatlari :: :: Qonunchilik tushunchasi, asosiy huquqiy hujjatlar, qoidalarning huquqiy ahamiyati, davlat organlari va qonunni buzish oqibatlarini ko'rib chiqamiz.
+Huquqiy piramida :: Konstitutsiya ;; Qonunlar va kodekslar ;; VM qarorlari (YHQ) ;; Standartlar va yo'riqnomalar :: pyramid5.svg :: Hujjatlar yuridik kuchi bo'yicha piramida hosil qiladi: eng yuqorida Konstitutsiya, keyin qonunlar va kodekslar, so'ng hukumat qarorlari va standartlar turadi.
+Asosiy qonun :: «Yo'l harakati to'g'risida»gi Qonun ;; O'RQ-900, 2024-yil 19-yanvar ;; 21.07.2024 dan kuchda ;; 7 bob, 58 modda :: :: Asosiy hujjat — «Yo'l harakati to'g'risida»gi Qonun. U 2024-yil 19-yanvarda qabul qilingan va 2024-yil 21-iyuldan kuchga kirgan.
+Yo'l harakati qoidalari :: VMQ 2022-yil 12-aprel, 172-son ;; 29 bob ;; Belgilar va chiziqlar — ilovalarda :: img/image28.webp :: Yo'l harakati qoidalari Vazirlar Mahkamasining 172-son qarori bilan tasdiqlangan. Ular yigirma to'qqiz bobdan va ilovalardan iborat.
+Javobgarlik hujjatlari :: Ma'muriy javobgarlik kodeksi — jarimalar ;; Jinoyat kodeksi — og'ir YTH ;; Fuqarolik kodeksi — zararni qoplash :: resp5.svg :: Qoidabuzarlik uchun jarimalar Ma'muriy javobgarlik to'g'risidagi kodeksda, og'ir oqibatli hodisalar uchun javobgarlik Jinoyat kodeksida belgilangan.
+Davlat organlari :: IIV Yo'l harakati xavfsizligi xizmati ;; Mahalliy hokimliklar ;; Yo'l egalari ;; Sog'liqni saqlash :: img/image8.webp :: Qonun ijrosini Ichki ishlar vazirligining yo'l harakati xavfsizligi xizmati nazorat qiladi. Yo'l egalari, hokimliklar va tibbiyot muassasalari ham o'z vakolatiga ega.
+Qonunni bilmaslik — javobgarlikdan ozod qilmaydi :: Jarima va ballar ;; Huquqdan mahrum qilish ;; Jinoiy javobgarlik :: :: Qonunni bilmaslik javobgarlikdan ozod qilmaydi. Shuning uchun har bir haydovchi asosiy hujjatlarni bilishi va amaldagi tahririni tekshirib turishi kerak.
+Mustahkamlash :: «Huquqiy piramida» ;; lex.uz da qidirish :: :: Mustahkamlash uchun huquqiy piramida tuzamiz va lex.uz saytidan kerakli moddani topamiz.
+
+@figs
+grid pyramid5.svg :: Yo'l harakati sohasidagi hujjatlar ierarxiyasi :: 1 | Konstitutsiya | Eng oliy yuridik kuchga ega ;; 2 | Qonunlar | «Yo'l harakati to'g'risida»gi Qonun (2024) ;; 3 | Kodekslar | MJtK, Jinoyat, Fuqarolik kodekslari ;; 4 | VM qarorlari | YHQ — 172-son qaror (2022) ;; 5 | Standartlar | Belgilar, chiziqlar, svetoforlar talablari ;; 6 | Yo'riqnomalar | Idoralar ichki hujjatlari
+grid resp5.svg :: Javobgarlik turlari va hujjatlari :: M | Ma'muriy | Jarima, ball, huquqdan mahrum qilish — MJtK ;; J | Jinoiy | Og'ir jarohat yoki o'lim bilan tugagan YTH — Jinoyat kodeksi ;; F | Fuqaroviy | Zararni qoplash — Fuqarolik kodeksi, OSAGO ;; I | Intizomiy | Ish beruvchi oldidagi javobgarlik
+img/image8.webp :: YPX inspektori hujjatlarni tekshirmoqda
+img/image28.webp :: Qonunchilik talablari yo'lda: svetofor va belgilar
+img/image9.webp :: Avariya to'xtash belgisi — qonun talabi
+
+@xarita
+title: Amaliy topshiriq: lex.uz bazasida yo'l harakatiga oid normani topish
+goal: Qonunchilik bazasidan kerakli hujjat va moddani topish, uning mazmunini o'z so'zlari bilan bayon qilish.
+tools: Kompyuter yoki smartfon, internet, lex.uz, ish varag'i
+safety: Faqat rasmiy saytlardan foydalaning; shaxsiy ma'lumotlaringizni noma'lum saytlarga kiritmang.
+Saytga kirish :: lex.uz :: lex.uz saytini oching, qidiruv maydonini toping. :: Sayt ochildi
+Qonunni topish :: lex.uz :: «Yo'l harakati to'g'risida» so'zlari bilan qidiring, 2024-yilgi O'RQ-900 Qonunni tanlang. :: Qonun topildi
+Tuzilishni o'rganish :: Ish varag'i :: Qonun boblari nomlarini ko'chirib yozing. :: 7 bob yozildi
+Moddani topish :: lex.uz :: Ishtirokchilar huquq va majburiyatlariga oid moddani toping. :: Modda raqami va nomi yozildi
+YHQni topish :: lex.uz :: VMQ 172-son qarori bilan tasdiqlangan YHQ ni toping, boblar sonini aniqlang. :: 29 bob aniqlandi
+Xulosa :: Ish varag'i :: Topilgan normalar mazmunini 3–4 gapda yozing. :: Xulosa yozildi
+check: Rasmiy sayt ishlatildi ;; Qonun to'g'ri topildi ;; Boblar yozildi ;; Kerakli modda topildi ;; YHQ topildi ;; Xulosa yozildi
+
+@quiz
+? «Yo'l harakati to'g'risida»gi amaldagi Qonun qachon kuchga kirgan?
+- 2013-yil 10-aprel
++ 2024-yil 21-iyul
+- 2022-yil 12-aprel
+- 2026-yil 1-sentabr
+? Yo'l harakati qoidalarini buzganlik uchun jarimalar qaysi hujjatda belgilangan?
+- Konstitutsiyada
++ Ma'muriy javobgarlik to'g'risidagi kodeksda
+- Mehnat kodeksida
+- Soliq kodeksida
+? Og'ir jarohat yoki o'lim bilan tugagan YTH uchun javobgarlik qaysi hujjatda belgilanadi?
+- YHQ ilovasida
++ Jinoyat kodeksida
+- Avtoservis yo'riqnomasida
+- Sug'urta polisida
+? O'zbekiston qonun hujjatlarining rasmiy elektron bazasi qaysi?
++ lex.uz
+- yhq-test.uz
+- google.com
+- texnikumrtr.uz
+? Qaysi hujjat yuridik kuchi bo'yicha eng yuqori?
++ Konstitutsiya
+- YHQ
+- Standart
+- Idora yo'riqnomasi
+
+@gloss
+Qonunchilik :: Legislation :: Muayyan sohadagi munosabatlarni tartibga soluvchi qonun va boshqa normativ hujjatlar majmui.
+Qonun :: Law :: Oliy Majlis tomonidan qabul qilinadigan, yuqori yuridik kuchga ega normativ hujjat.
+Kodeks :: Code :: Muayyan soha normalarini tizimli birlashtirgan yirik qonun hujjati.
+Vazirlar Mahkamasi qarori :: Government resolution :: Hukumat tomonidan qabul qilinadigan normativ hujjat (masalan, YHQ ni tasdiqlash).
+Ma'muriy javobgarlik :: Administrative liability :: Huquqbuzarlik uchun jarima, ball, huquqdan mahrum qilish kabi choralar.
+Jinoiy javobgarlik :: Criminal liability :: Jinoyat kodeksida nazarda tutilgan og'ir huquqbuzarlik uchun javobgarlik.
+lex.uz :: National legislation database :: O'zbekiston Respublikasi qonunchilik ma'lumotlari milliy bazasi.

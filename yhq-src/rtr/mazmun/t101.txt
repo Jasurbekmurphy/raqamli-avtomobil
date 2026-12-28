@@ -1,0 +1,69 @@
+@meta
+goal: Xavfli vaziyatda va YTH sodir bo'lgandan keyin haydovchining harakat ketma-ketligini hamda mas'uliyatini o'rgatish.
+natija: Favqulodda tormozlash va chetlab o'tishni farqlaydi ;; YTHdan keyingi majburiyatlarni aytadi ;; Hodisa joyini himoyalaydi ;; Hodisa joyini tark etish oqibatini biladi
+warm: «Hodisadan keyingi birinchi daqiqada nima qilasiz?» || Harakatlarni sanaydi.
+method: «Birinchi daqiqa» || Tartibni avtomatlashtirish || 15 daqiqa || Harakatlar yozilgan sakkiz kartochka aralashtiriladi ;; Guruh ularni 60 soniyada tartiblaydi ;; Tartibni harakat bilan ko'rsatadi || Barcha kartochka to'g'ri tartibda
+home: Telefoningizga favqulodda raqamlar va yaqinlaringiz raqamini tez terishga qo'ying.
+task: YTHdan keyingi sakkiz qadamni tartib bilan yozing.
+task: Haydovchi mas'uliyatining uch turini misol bilan tushuntiring.
+@maruza
+### Zarbadan oldingi soniyalar
+[slide: Avval tormoz ;; Bo'sh joy bo'lsa — chetlab o'tish ;; Qarshi bo'lakka chiqma ;; Yumshoqroq to'siqni tanla | last101.svg]
+Xavf paydo bo'lsa, haydovchi to'liq to'xtashgacha tormozlashi shart. ABS bor avtomobilda pedalni bosib turib, rul bilan bo'sh joyga o'tish mumkin.
+Hayvon yoki buyum uchun qarshi bo'lakka keskin burilish ko'pincha urilishning o'zidan ham og'ir oqibatga olib keladi.
+[fig: compare last101.svg :: Favqulodda harakat :: To'g'ri | Xato :: Tormozni to'liq bosish ;; Bo'sh joyga qarash ;; O'z bo'lagida qolish ;; Zarbagacha tormozlash :: Ko'zni yumish ;; Qarshi bo'lakka burish ;; Rulni qo'yib yuborish ;; Gazni bosish]
+### Hodisadan keyingi tartib
+[slide: To'xta, joyidan qo'zg'alma ;; Avariya chirog'i, belgi ;; Odamlarni tekshir ;; 103 va 102 ;; Birinchi yordam ;; Izlarni saqla ;; Guvohlar | after101.svg]
+YTHga aloqador haydovchi darhol to'xtaydi, avariya chirog'ini yoqadi va belgini qo'yadi. Keyin jabrlanganlarni tekshirib, tez yordam va ichki ishlar xodimlarini chaqiradi, birinchi yordam ko'rsatadi.
+Transport va hodisaga aloqador buyumlar joyidan qo'zg'atilmaydi. Yo'l butunlay to'silgan bo'lsa, avval holat suratga olinib, izlar belgilanadi.
+[fig: chain after101.svg :: Hodisadan keyingi tartib :: To'xta | Joyidan qo'zg'alma ;; Belgila | Chiroq, belgi, nimcha ;; Tekshir | Odamlar, yong'in ;; Chaqir | 103, 102, 101 ;; Yordam | Birinchi yordam, izlar]
+### Belgini qo'yish
+[slide: Aholi punktida ≥15 m ;; Tashqarida ≥30 m ;; Burilish, tepalikda — undan oldinroq ;; Avval nimcha, keyin belgi | triangle_place.svg]
+Belgi aholi punktida kamida 15, tashqarida kamida 30 metr narida, yaqinlashayotganlarni o'z vaqtida ogohlantiradigan joyga qo'yiladi. Katta tezlikdagi trassada yoki burilish ortida bu masofa yetarli emas, belgi uzoqroqqa olib boriladi.
+[fig: scene triangle_place.svg :: Avariya to'xtash belgisi :: triangle_place]
+### Mas'uliyat
+[slide: Ma'muriy ;; Jinoiy ;; Fuqarolik — zararni qoplash ;; Axloqiy | duty101.svg]
+Hodisa oqibatiga qarab haydovchi ma'muriy yoki jinoiy javobgarlikka tortiladi va yetkazilgan zararni qoplaydi. Majburiy sug'urta zararning bir qismini belgilangan chegarada qoplaydi.
+Hodisa joyini tark etish alohida og'ir qoidabuzarlik: buning uchun 15 BHM jarima belgilangan, jabrlangan odam yordamsiz qolsa, javobgarlik yanada og'irlashadi.
+[fig: grid duty101.svg :: Mas'uliyat turlari :: 1 | Ma'muriy | Jarima, huquqdan mahrum qilish ;; 2 | Jinoiy | Og'ir jarohat yoki o'lim oqibatida ;; 3 | Fuqarolik | Zarar va davolash xarajatlari ;; 4 | Axloqiy | Vijdon, jamoa ishonchi]
+### Yengil hodisada
+[slide: Jabrlangan yo'qmi? ;; Suratga ol ;; Ma'lumot almash ;; Sug'urta talabini bil]
+Jabrlangan bo'lmasa, haydovchilar joyni suratga olib, bir-birining hujjat va sug'urta ma'lumotini yozadi. Hodisani soddalashtirilgan tartibda rasmiylashtirish shartlari o'zgarib turadi, shuning uchun sug'urta kompaniyasidan yoki YHXXdan aniqlanadi.
+@vaziyat
+Yengil tegdi va ketdi :: Turargohda avtomobil yonini tirnagan haydovchi jo'nab ketmoqchi. :: Bu hodisa joyini tark etishdir. :: Egasi kutiladi yoki ichki ishlar xodimlari chaqiriladi.
+Yo'lda it :: 80 km/soatda oldinga it chiqdi, qarshida avtobus. :: Qarshi bo'lakka burilish o'nlab odam hayotini xavfga qo'yadi. :: O'z bo'lagida to'liq tormoz beriladi.
+@savol
+Xavf paydo bo'lganda birinchi harakat nima?
+YTHdan keyingi besh qadamni ayting.
+Trassada belgi qayerga qo'yiladi?
+Hodisa joyini tark etish nega og'ir qoidabuzarlik?
+Mas'uliyatning qanday turlari bor?
+@xulosa
+Xavfda avval tormoz, hodisadan keyin esa to'xta, belgila, tekshir, chaqir, yordam ber. Hodisa joyida qolish qonuniy majburiyat ham, insoniy burch ham.
+@xarita
+title: YTHdan keyingi birinchi daqiqalar
+goal: Hodisa joyida harakatlarni to'g'ri tartibda bajarish.
+tools: Avariya belgisi, nimcha, telefon maketi, tartib kartochkalari
+safety: Mashq hovlida, haqiqiy qatnov yo'q joyda o'tkaziladi. Haqiqiy raqamlarga qo'ng'iroq qilinmaydi.
+To'xtash :: Maket :: Avariya chirog'ini yoqqanni ayting. :: 5 soniyada
+Himoya :: Nimcha, belgi :: Nimcha kiyib, belgini qadam bilan o'lchab qo'ying. :: 15 yoki 30 m
+Tekshirish :: Kartochka :: Odamlar soni va holatini ayting. :: To'liq
+Chaqirish :: Telefon maketi :: Joy, holat, odamlar sonini ayting. :: 30 soniya
+Izlar :: Telefon :: To'rt tomondan surat oling. :: Holat saqlandi
+@quiz
+? Xavf paydo bo'ldi. Birinchi harakat? | To'liq tormozlash | Qarshi bo'lakka burish | Signal chalib yurish | Ko'z yumish
+? YTHdan keyin haydovchi birinchi: | To'xtaydi va qo'zg'almaydi | Uyiga boradi | Avtomobilni yuvadi | Boshqani ayblaydi
+? Aholi punktidan tashqarida belgi? | Kamida 30 m | 5 m | 10 m | 1 m
+? Tez yordam raqami? | 103 | 101 | 102 | 104
+? Hodisa joyini tark etish uchun jarima? | 15 BHM | 0,5 BHM | 1 BHM | Jarima yo'q
+? Yo'l butunlay to'silgan. Avtomobilni surishdan oldin: | Suratga olib, izlarni belgilash | Darhol surish | Yuvish | Bo'yash
+? Jabrlanuvchi zararini qoplash qaysi mas'uliyat? | Fuqarolik | Axloqiy xolos | Texnik | Yo'q
+? It chiqdi, qarshida avtobus. | O'z bo'lagimda tormoz | Qarshi bo'lakka burish | Tezlashish | Rulni qo'yib yuborish
+? Belgini qo'yishdan oldin nima kiyiladi? | Nur qaytaruvchi nimcha | Kurtka qora | Hech narsa | Dubulg'a majburiy
+? Burilish ortidagi hodisada belgi: | Burilishdan oldinga qo'yiladi | Burilish ichiga | Qo'yilmaydi | Tomga
+@gloss
+Favqulodda tormozlash :: Emergency braking :: Eng katta kuch bilan sekinlash.
+Chetlab o'tish :: Evasive manoeuvre :: To'siqdan qochish uchun burilish.
+Hodisa joyi :: Accident scene :: YTH yuz bergan hudud.
+Fuqarolik javobgarligi :: Civil liability :: Yetkazilgan zararni qoplash majburiyati.
+Majburiy sug'urta :: Compulsory insurance :: Transport egasining javobgarligini sug'urtalash.

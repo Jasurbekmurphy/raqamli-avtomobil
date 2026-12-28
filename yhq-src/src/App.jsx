@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import Home from "./pages/Home.jsx";
-import { Lessons, Lesson, Missions, MissionPage, Avtotest, Rules, Fines, Taqvim } from "./pages/Pages.jsx";
+import { Missions, MissionPage, Avtotest, Rules, Fines, Taqvim } from "./pages/Pages.jsx";
+import { Contents, TopicMenu, SectionPage, GlossaryAll } from "./pages/Resource.jsx";
 
 export function useHash() {
   const [h, setH] = useState(() => location.hash.replace(/^#\/?/, ""));
@@ -13,9 +14,10 @@ export function useHash() {
 }
 
 const MENU = [
-  ["Mavzular", "#/mavzular", /^(mavzular|mavzu)$/],
+  ["Mundarija", "#/mavzular", /^(mavzular|mavzu)$/],
   ["3D missiyalar", "#/missiyalar", /^(missiyalar|missiya)$/],
   ["Avtotest", "#/avtotest", /^avtotest$/],
+  ["Glossariy", "#/glossariy", /^glossariy$/],
   ["Yoʻl belgilari va YHQ", "#/qoidalar", /^qoidalar$/],
   ["Jarimalar", "#/jarimalar", /^jarimalar$/],
   ["Taqvim reja", "#/taqvim", /^taqvim$/]
@@ -84,8 +86,9 @@ export default function App() {
   const [head, a] = route.split("/");
   let page;
   if (!head) page = <Home />;
-  else if (head === "mavzular") page = <Lessons />;
-  else if (head === "mavzu") page = <Lesson n={+a || 1} tab={route.split("/")[2] || "maruza"} />;
+  else if (head === "mavzular") page = <Contents />;
+  else if (head === "mavzu") page = route.split("/")[2] ? <SectionPage key={route} n={+a || 1} sid={route.split("/")[2]} /> : <TopicMenu n={+a || 1} />;
+  else if (head === "glossariy") page = <GlossaryAll />;
   else if (head === "missiyalar") page = <Missions />;
   else if (head === "missiya") page = <MissionPage id={+a || 1} />;
   else if (head === "avtotest") page = <Avtotest />;

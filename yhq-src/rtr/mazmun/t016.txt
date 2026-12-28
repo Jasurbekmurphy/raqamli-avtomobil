@@ -1,0 +1,49 @@
+@meta
+form: Amaliy mashg'ulot: belgilar tasvirlari bilan ishlash, test, 3D missiya
+methods: «Belgi diktanti», «Belgini tanib ol» 3D missiyasi, vaziyatli mashqlar, o'zaro tekshirish
+tools: RTR (belgilar galereyasi, 3D missiya «Belgini tanib ol», avtotest), belgi kartochkalari, ish varag'i
+result: O'quvchi belgini tasviridan tanib, nomini, guruhini va haydovchiga talabini aytadi.
+warm: «Belgi diktanti»: 10 ta belgini 5 soniyadan ko'rsatadi, o'quvchilar nomini yozadi. || Diktant yozadi, juftlikda tekshiradi.
+main: Joriy yo'riqnoma: belgilarni tasvir bo'yicha aniqlash algoritmi; guruhlar 20 ta kartochka bilan ishlaydi; 3D missiyada belgilarni harakatda tanib, mos harakat qilinadi.
+fix: Diktant natijalari va missiya natijalari tahlil qilinadi; eng ko'p adashtiriladigan belgilar juftligi (quvib o'tish / to'xtash taqiqi, yo'l bering / STOP) muhokama qilinadi. || Xatolarni tahlil qiladi.
+home: 10 ta eng ko'p adashtiriladigan belgi juftligini va farqini yozing.
+method: «Belgi diktanti» || Belgini tez tanish ko'nikmasi || 10 daqiqa || 10 ta belgi ekranda 5 soniyadan ko'rsatiladi ;; O'quvchi nomi va guruhini yozadi ;; Juftlar varaqlarni almashib tekshiradi ;; Natija ballga aylantiriladi || O'quvchi kamida 8 ta belgini to'g'ri taniydi
+task: «Belgi diktanti» ish varag'ini to'ldiring.
+task: 3D missiya «Belgini tanib ol»ni 3 yulduz bilan yakunlang.
+
+@slides
+Yo'l belgilarini tasvirlari bo'yicha aniqlash va talablarini izohlash :: 16-mavzu · Amaliy mashg'ulot :: :: O'n oltinchi mashg'ulot amaliy: yo'l belgilarini tasvirlari bo'yicha aniqlab, talablarini izohlaymiz.
+Ish tartibi :: Belgi diktanti ;; Kartochkalar bilan ishlash ;; 3D missiya ;; Xatolar tahlili :: alg16.svg :: Belgi diktantidan boshlaymiz, so'ng kartochkalar bilan ishlaymiz, 3D missiyani bajaramiz va xatolarni tahlil qilamiz.
+Aniqlash algoritmi :: Shakl ;; Rang ;; Tasvir ;; Guruh ;; Talab :: :: Belgini aniqlashda avval shakl va rangga qarab guruhini, keyin tasviriga qarab nomini va talabini aniqlaymiz.
+Adashtiriladigan juftliklar :: To'xtash taqiqlangan / to'xtab turish taqiqlangan ;; Yo'l bering / STOP ;; Piyodalar o'tish joyi: ogohlantiruvchi / axborot :: pairs16.svg :: Ba'zi belgilar bir-biriga o'xshaydi. «To'xtash taqiqlangan» belgisida qizil xoch, «to'xtab turish taqiqlangan» belgisida bitta chiziq bo'ladi.
+Belgi va harakat :: Belgini ko'rish ;; Talabni eslash ;; Harakatni bajarish — o'z vaqtida :: shot-signs.webp :: Belgini tanish yetarli emas. Uning talabini esga olib, o'z vaqtida bajarish kerak.
+3D missiya :: Belgilar yo'l bo'yida ;; Har birida to'g'ri harakat ;; Xato — oqibat :: shot-stop.webp :: 3D missiyada yo'l bo'yida turli belgilar chiqadi. Har birida to'g'ri harakat qiling, aks holda oqibatini ko'rasiz.
+Baholash :: Diktant — 8 tadan ortiq to'g'ri ;; Missiya — 3 yulduz ;; Izoh — talab bilan :: :: Baholashda diktant natijasi, missiya yulduzlari va izohlarning to'g'riligi hisobga olinadi.
+
+@figs
+chain alg16.svg :: Belgini tasvir bo'yicha aniqlash :: Shakl | Uchburchak, doira, kvadrat ;; Rang | Qizil, ko'k, sariq ;; Tasvir | Nima chizilgan? ;; Guruh | 7 guruhdan qaysi biri ;; Talab | Haydovchi nima qiladi?
+compare pairs16.svg :: Adashtiriladigan belgilar :: To'xtash taqiqlangan | To'xtab turish taqiqlangan :: Qizil xoch ;; Hatto bir zum to'xtash mumkin emas ;; Yo'lovchi tushirish ham mumkin emas :: Bitta qiya chiziq ;; Qisqa to'xtash mumkin ;; Uzoq turish mumkin emas
+sign-noStopping.png :: «To'xtash taqiqlangan»
+sign-noParking.png :: «To'xtab turish taqiqlangan»
+sign-pedestrians.png :: «Piyodalar o'tish joyi» (ogohlantiruvchi)
+sign-crosswalk.png :: «Piyodalar o'tish joyi» (axborot-ko'rsatkich)
+img/image27.webp :: Piyodalar o'tish joyi belgisi yo'lda
+
+@xarita
+title: Amaliy ish: belgilarni tasvir bo'yicha aniqlash
+goal: Belgilarni tez va to'g'ri tanish, talabini izohlash va 3D missiyada qo'llash.
+tools: RTR (galereya, 3D missiya), belgi kartochkalari, ish varag'i
+safety: Kompyuter bilan ishlash qoidalariga rioya qiling.
+Belgi diktanti :: Ekran, ish varag'i :: 10 ta belgining nomi va guruhini yozing. :: Diktant yozildi
+O'zaro tekshirish :: Ish varag'i :: Juftingiz varag'ini tekshiring, ball qo'ying. :: Natija qayd etildi
+Kartochkalar :: 20 ta kartochka :: Har belgi uchun talabni og'zaki izohlang. :: Izohlar to'g'ri
+3D missiya :: RTR :: «Belgini tanib ol» missiyasini bajaring. :: 3 yulduz
+Xatolar tahlili :: Ish varag'i :: Adashtirgan belgilaringizni va farqini yozing. :: Xatolar tuzatildi
+check: Diktant yozildi ;; O'zaro tekshirildi ;; Talablar izohlandi ;; 3D missiya bajarildi ;; Xatolar tahlil qilindi
+
+@gloss
+Belgi diktanti :: Sign dictation :: Belgilarni ko'rib, nomini yozish orqali bilimni tekshirish usuli.
+To'xtash taqiqlangan :: No stopping :: Har qanday to'xtashni taqiqlovchi belgi.
+To'xtab turish taqiqlangan :: No parking :: Uzoq vaqt to'xtab turishni taqiqlovchi belgi.
+Talqin :: Interpretation :: Belgining ma'nosini tushunish va izohlash.
+Belgi talabi :: Sign requirement :: Belgi haydovchidan bajarishni talab qiladigan harakat.

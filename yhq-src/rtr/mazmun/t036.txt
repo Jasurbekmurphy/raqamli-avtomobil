@@ -1,0 +1,68 @@
+@meta
+goal: Chorrahalarda ustuvorlikni aniqlash tartibini, imtiyoz belgilari, o'ng qo'l qoidasi va maxsus transport ustuvorligini o'rgatish.
+natija: Ustuvorlikni aniqlash ketma-ketligini aytadi ;; Imtiyoz belgilarini farqlaydi ;; O'ng qo'l qoidasini turli vaziyatlarda qo'llaydi ;; Asosiy yo'l yo'nalishini o'zgartirgan chorrahada navbatni aniqlaydi
+warm: To'rt tomondan bir vaqtda kelgan to'rtta avtomobilni chizib, «Kim birinchi o'tadi?» deb so'raydi. || Variantlarni muhokama qiladi.
+method: «Navbat» || Ustuvorlikni harakatda ko'rish || 15 daqiqa || To'rt o'quvchi «avtomobil» bo'lib chorraha maketiga chiqadi ;; O'qituvchi belgilarni almashtiradi ;; Qolganlar o'tish navbatini aytadi va sababini tushuntiradi || O'quvchi belgi o'zgarsa navbat ham o'zgarishini ko'radi
+home: Uchta chorraha sxemasini chizing va har birida uchta avtomobilning o'tish navbatini yozing.
+task: Imtiyoz belgilarining rasmi, nomi va talabini jadvalga yozing.
+task: Asosiy yo'l chapga burilgan chorrahada to'rt avtomobil navbatini aniqlang.
+@maruza
+### Ustuvorlikni aniqlash tartibi
+[slide: 1. Tartibga soluvchi ;; 2. Maxsus transport ;; 3. Svetofor ;; 4. Imtiyoz belgisi ;; 5. O'ng qo'l qoidasi | prio36.svg]
+Chorrahada «kim birinchi?» degan savolga yuqoridan pastga qarab javob izlanadi. Yuqoridagi vosita bo'lsa, pastdagisi e'tiborga olinmaydi.
+Masalan svetofor ishlab turgan chorrahada «Asosiy yo'l» belgisi navbatni belgilamaydi. Svetofor o'chsa, belgi kuchga kiradi.
+[fig: chain prio36.svg :: Ustuvorlikni aniqlash tartibi :: Tartibga soluvchi | Eng ustun ;; Maxsus transport | Ko'k chiroq va sirena ;; Svetofor | Asosiy ishoralar ;; Belgi | Asosiy yo'l, yo'l bering ;; O'ng qo'l | Belgi bo'lmasa]
+### Imtiyoz belgilari
+[slide: Asosiy yo'l — sariq romb ;; Yo'l bering — teskari uchburchak ;; STOP — sakkizburchak ;; Asosiy yo'l yo'nalishi tablichkasi | sign-yield.png]
+«Asosiy yo'l» belgisi ustuvorlik beradi, «Yo'l bering» asosiy yo'ldagi transportga xalaqit bermaslikni, «STOP» esa albatta to'xtab, keyin yo'l berishni talab qiladi.
+Belgining shakli orqa tomondan yoki qor bosganda ham taniladi: teskari uchburchak va sakkizburchak boshqa belgilarda uchramaydi.
+### Teng yo'llar: o'ng qo'l qoidasi
+[slide: O'ngdagi transportga yo'l bering ;; O'ngingiz bo'sh — yuring ;; Tramvay teng yo'lda ustun | intersection_equal.svg]
+Teng ahamiyatli yo'llar chorrahasida relssiz transport haydovchisi o'ngdan yaqinlashayotgan transportga yo'l beradi. Eng oson savol: «O'ng tomonim bo'shmi?»
+To'rt tomondan bir vaqtda kelinsa, hammaning o'ngi band bo'ladi. Bunday holat qoidada alohida hal etilmagan: haydovchilar o'zaro kelishib, bittasi imkon beradi.
+[fig: scene intersection_equal.svg :: O'ng qo'l qoidasi :: intersection_equal]
+### Asosiy yo'l buriladigan chorraha
+[slide: Avval asosiy yo'ldagilar ;; Ular o'zaro o'ng qo'l qoidasi bilan ;; Keyin ikkinchi darajalilar ;; Ular ham o'zaro o'ng qo'l bilan | main_bend.svg]
+Asosiy yo'l chorrahada yo'nalishini o'zgartirsa, avval asosiy yo'lda turgan haydovchilar, keyin ikkinchi darajali yo'ldagilar o'tadi. Har guruh ichida o'ng qo'l qoidasi ishlaydi.
+Asosiy yo'l bo'ylab burilayotganda ham burilish ishorasi yoqiladi, chunki boshqalar niyatingizni bilishi kerak.
+[fig: scene main_bend.svg :: Asosiy yo'l yo'nalishini o'zgartirgan chorraha :: main_bend]
+### Yo'l berish nimani anglatadi?
+[slide: Boshqasi tezligini o'zgartirmasin ;; U yo'nalishini o'zgartirmasin ;; Shubha bo'lsa — kuting]
+Yo'l berish — harakatni boshlamaslik yoki davom ettirmaslik, agar bu ustuvor transportni tezligi yoki yo'nalishini o'zgartirishga majbur qilsa. Demak «ulgurib o'tdim, u tormoz bosdi» degani yo'l bermaslikdir.
+Qoplamani yoki belgini ko'rib bo'lmasa, haydovchi o'zini ikkinchi darajali yo'lda deb hisoblaydi.
+@vaziyat
+To'rt tomondan to'rt avtomobil :: Belgisiz chorrahaga to'rt avtomobil bir vaqtda keldi. :: Har birining o'ngida boshqasi bor, qoida bo'yicha hech kim birinchi emas. :: Ko'z bilan aloqa qilib, bittasi yo'l beradi; to'xtab turish xato emas.
+U tormoz bosdi :: Ikkinchi darajali yo'ldan chiqdingiz, asosiy yo'ldagi avtomobil sekinlashdi. :: Tezligi o'zgardi, demak siz yo'l bermadingiz. :: Kattaroq oraliqni kuting.
+@savol
+Ustuvorlik qanday ketma-ketlikda aniqlanadi?
+«Yo'l bering» va STOP belgilari farqi nima?
+O'ng qo'l qoidasini tushuntiring.
+Asosiy yo'l burilsa, kimlar birinchi o'tadi?
+Yo'l berish aniq nimani anglatadi?
+@xulosa
+Ustuvorlik tartibga soluvchi, svetofor, belgi va o'ng qo'l qoidasi ketma-ketligida aniqlanadi. Yo'l bergan haydovchi boshqasini tezligini o'zgartirishga majburlamaydi. Shubha tug'ilsa, kutish eng xavfsiz qarordir.
+@xarita
+title: O'tish navbatini aniqlash
+goal: Uch xil chorrahada avtomobillar navbatini qoida bilan asoslash.
+Teng chorraha :: Sxema :: Uchta avtomobilni joylab, o'ng qo'l bilan navbat tuzing. :: Navbat to'g'ri
+Belgili chorraha :: Belgi kartochkalari :: Asosiy yo'lni belgilab, navbatni qayta tuzing. :: Asosiy yo'l birinchi
+Burilgan asosiy yo'l :: Tablichka :: Avval asosiy, keyin ikkinchi darajalini tartiblang. :: Ikki guruh ajratildi
+Svetofor qo'shish :: Kartochka :: Svetofor ishlaganda belgi kuchini tushuntiring. :: Ustunlik tushuntirildi
+Himoya :: Doska :: Bitta sxemani himoya qiling. :: Javob asoslandi
+@quiz
+? Svetofor ishlayapti, «Yo'l bering» belgisi ham bor. Nimaga amal qilasiz? | Svetoforga | Belgiga | O'ng qo'lga | Hech biriga
+? Belgisiz teng chorrahada o'ngdan avtomobil kelmoqda. | Yo'l beraman | Birinchi o'taman | Signal chalaman | Chapga burilaman
+? Qaysi belgi sakkizburchak shaklida? | STOP | Asosiy yo'l | Yo'l bering | Aylanma
+? Yo'l berish nimani anglatadi? | Ustuvor transportni tezligini o'zgartirishga majburlamaslik | Qo'l siltash | Signal chalish | Tez o'tib ketish
+? Asosiy yo'l chapga burilgan. Kimlar birinchi o'tadi? | Asosiy yo'ldagilar | Ikkinchi darajalilar | To'g'riga ketayotganlar | Yuk avtomobillari
+? Asosiy yo'ldagi ikki haydovchi o'zaro navbatni qanday aniqlaydi? | O'ng qo'l qoidasi bilan | Tezlik bilan | Signal bilan | Kattaligi bilan
+? Qor belgini to'sib qo'ygan va yo'l turi noma'lum. | O'zimni ikkinchi darajalida deb hisoblayman | Asosiydaman deb o'taman | Tezlashaman | To'xtab uxlayman
+? Tez yordam sirenada qizilda chorrahaga kirdi, sizda yashil. | Unga yo'l beraman | O'taman | Oldini to'saman | Ortidan yuraman
+? Asosiy yo'l bo'ylab burilganda ishora kerakmi? | Ha | Yo'q | Faqat tunda | Faqat avtobusga
+? «Yo'l bering» belgisida to'liq to'xtash har doim shartmi? | Yo'q, yo'l bo'sh bo'lsa sekin o'tiladi | Ha, doim | Faqat qishda | Faqat yuk avtomobiliga
+@gloss
+Yo'l berish :: Give way, yield :: Ustuvor transportga xalaqit bermaslik uchun harakatni boshlamaslik yoki to'xtash.
+O'ng qo'l qoidasi :: Priority to the right :: Teng chorrahada o'ngdan kelayotganga yo'l berish qoidasi.
+Imtiyoz belgisi :: Priority sign :: Chorraha yoki tor joyda o'tish navbatini belgilovchi belgi.
+Teng ahamiyatli yo'llar :: Equal roads :: Birortasi ustuvor deb belgilanmagan yo'llar.
+Tablichka :: Supplementary plate :: Belgi ma'nosini aniqlashtiruvchi qo'shimcha lavha.

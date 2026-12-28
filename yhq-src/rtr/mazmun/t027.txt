@@ -1,0 +1,68 @@
+@meta
+goal: Berilgan vaziyatlarda haydovchi, piyoda va yo'lovchining huquqlarini mustaqil aniqlash, asoslash va to'g'ri xatti-harakatni tanlash ko'nikmasini mustahkamlash.
+natija: Vaziyatdagi ishtirokchilar va ularning rolini aniqlaydi ;; Har bir ishtirokchining huquqini nomlaydi ;; Kimning huquqi ustun ekanini qoida bilan asoslaydi ;; Buzilgan huquqni tiklash yo'lini tanlaydi
+warm: Uchta tez savol beradi: «Zebrada kim ustun? Yashilda-chi? Oq hassali piyoda bo'lsa-chi?» || Qisqa javob beradi, sababini aytadi.
+method: «Vaziyat sudi» || Qarorni dalil bilan himoya qilish || 20 daqiqa || Guruhda hakam, haydovchi vakili va piyoda vakili tanlanadi ;; Har vakil o'z tomonining huquqini 1 daqiqada himoya qiladi ;; Hakam qoidaga tayanib qaror chiqaradi || O'quvchi hissiyot emas, qoida bilan asoslaydi
+home: Bir hafta davomida ko'rgan uchta huquq buzilishi holatini yozib, har birini to'rt savol algoritmi bo'yicha tahlil qiling.
+task: A vaziyat: avtobus bekatda to'xtadi, yo'lovchi avtobus oldidan yo'lga chiqdi. Kimning huquqi va majburiyatini yozing.
+task: B vaziyat: hovlidan chiqayotgan avtomobil trotuardagi piyodani kutmadi. Buzilgan huquqni toping.
+task: C vaziyat: haydovchi yo'lovchini chorraha o'rtasida tushirdi. Ikki tomonning xatosini yozing.
+@maruza
+### Vaziyatni tahlil qilish algoritmi
+[slide: Kim bor? ;; Qayerda va qanday ishora? ;; Kim ustun? ;; Xavfsiz harakat qanday? | steps27.svg]
+Har bir vaziyatda to'rt savolga ketma-ket javob beriladi: kim qatnashmoqda, qanday belgi va ishora bor, kimda ustuvorlik, qanday harakat xavfsiz.
+Avval qoidani toping, keyin aybdorni emas, to'g'ri harakatni aniqlang.
+[fig: chain steps27.svg :: Vaziyatni tahlil qilish algoritmi :: Kim? | Ishtirokchi va uning roli ;; Qayerda? | Belgi, ishora, chiziq ;; Kim ustun? | Qoida bilan asoslash ;; Nima qilish kerak? | Xavfsiz harakat]
+### Namuna: hovlidan chiqish
+[slide: Avtomobil hovlidan chiqmoqda ;; Trotuarda piyoda bor ;; Piyoda ustun ;; Haydovchi to'xtab kutadi]
+Hovlidan yoki yoqilg'i shoxobchasidan yo'lga chiqayotgan haydovchi trotuardagi piyodaga ham, yo'ldagi transportga ham yo'l beradi.
+Demak ishtirokchilar haydovchi va piyoda, joy trotuar, ustuvorlik piyodada, to'g'ri harakat esa to'xtab kutishdir.
+### Guruh vaziyatlari
+[slide: 1. Burilishda piyoda ;; 2. Avtobus ortidan chiqqan yo'lovchi ;; 3. Kamarsiz yo'lovchi ;; 4. Velosipedchi zebrada | bus_child.svg]
+Har bir guruh to'rtta kartochkani oladi va ish varag'ini to'ldiradi.
+| Vaziyat | Kimning huquqi ustun | Asos |
+| O'ngga burilayotgan avtomobil va yo'lni kesayotgan piyoda | Piyoda | Burilishda piyodaga yo'l beriladi |
+| Yo'lovchi avtobus ortidan yugurib chiqdi | Haydovchi, lekin u sekinlashi shart | Piyoda ko'rinmas joydan chiqmasligi kerak |
+| Old yo'lovchi kamar taqishni rad etdi | Haydovchi talab qiladi | Kamar taqilguncha yurmaydi |
+| Velosipedchi zebradan minib o'tmoqda | Piyoda ustuvorligi unga tegishli emas | Velosipedni yetaklab o'tish kerak |
+[fig: scene bus_child.svg :: Avtobus ortidagi xavf :: bus_child]
+### Huquqni tiklash
+[slide: Joyni va vaqtni yozish ;; Guvoh va video ;; Rasmiy murojaat ;; Joyida janjallashmaslik | rights-steps.svg]
+Huquqi buzilgan ishtirokchi dalil to'playdi va rasmiy tartibda murojaat qiladi. Yo'lda janjallashish yoki yo'lni to'sish yangi qoidabuzarlik bo'ladi.
+### Ishni baholash
+[slide: Qoida to'g'ri topilgan ;; Ustuvorlik asoslangan ;; Xavfsiz harakat aniq yozilgan]
+To'g'ri javob uch qismdan iborat: qoida, ustuvorlik va amaliy harakat. Faqat «piyoda haq» deb yozish yetarli emas.
+@vaziyat
+Burilishdagi piyoda :: Avtomobil yashilda o'ngga burilmoqda, piyoda ham o'z yashilida o'tmoqda. :: Ikkalasiga ham yashil, ammo burilayotgan haydovchi piyodaga yo'l beradi. :: Burilish oldidan tezlikni pasaytirib, zebrani tekshirish kerak.
+Chorraha o'rtasida tushish :: Yo'lovchi qizilda turgan mashinadan chorrahada tushdi. :: Yo'lovchi trotuar tomonga, ruxsat etilgan joyda tushishi kerak; haydovchi ham bunga yo'l qo'ymasligi lozim. :: Ikkalasi ham majburiyatini buzgan.
+@savol
+Tahlil algoritmining to'rt savolini ayting.
+Hovlidan chiqayotgan haydovchi kimlarga yo'l beradi?
+Velosipedchi zebradan qanday o'tadi?
+Huquq buzilganda qanday dalillar kerak?
+@xulosa
+Har bir vaziyat kim, qayerda, kim ustun va nima qilish kerak degan to'rt savol bilan yechiladi. Javob qoidaga tayanishi va aniq xavfsiz harakat bilan tugashi kerak.
+@xarita
+title: Vaziyatlar bo'yicha huquqlarni farqlash
+goal: To'rtta vaziyatda ustuvor huquq egasini aniqlash va qarorni himoya qilish.
+Kartochkani o'qish :: Vaziyat kartochkasi :: Ishtirokchilarni va joyni belgilang. :: Rollar aniq
+Qoidani topish :: YHQ matni :: Vaziyatga mos qoidani yozing. :: Qoida topildi
+Ustuvorlik :: Ish varag'i :: Kim birinchi harakatlanishini ko'rsating. :: Ustuvorlik asoslandi
+Xavfsiz harakat :: Ish varag'i :: Har ishtirokchi nima qilishi kerakligini yozing. :: Harakatlar yozildi
+Himoya :: «Vaziyat sudi» :: Qarorni 1 daqiqada himoya qiling. :: Qaror himoya qilindi
+@quiz
+? Vaziyat tahlili nimadan boshlanadi? | Ishtirokchilarni aniqlashdan | Jarima miqdoridan | Aybdorni jazolashdan | Avtomobil rusumidan
+? Hovlidan chiqayotgan haydovchi trotuardagi piyodani ko'rdi. | To'xtab yo'l beradi | Signal chalib o'tadi | Tezlashadi | Trotuarga chiqib aylanib o'tadi
+? O'ngga burilayotganda piyoda ham yo'lni kesmoqda. Kim ustun? | Piyoda | Avtomobil | Kim tez bo'lsa | Katta transport
+? Velosipedchi zebrada piyoda huquqidan foydalanishi uchun nima qiladi? | Tushib, velosipedni yetaklaydi | Tezroq o'tadi | Qo'l ko'taradi | Signal chaladi
+? Old yo'lovchi kamar taqmayapti. Haydovchi nima qiladi? | Taqilguncha yurmaydi | E'tibor bermaydi | Sekin yuradi | Uni orqaga tashlaydi
+? Avtobusdan tushgan yo'lovchi yo'lni qayerdan kesadi? | O'tish joyidan, yo'l ko'ringanda | Avtobus oldidan yugurib | Avtobus tagidan | Istalgan joydan
+? Huquqi buzilgan piyodaning to'g'ri harakati qaysi? | Dalil to'plab murojaat qilish | Yo'lni to'sish | Avtomobilni urish | Haydovchi bilan urishish
+? To'g'ri javob qaysi uch qismdan iborat? | Qoida, ustuvorlik, xavfsiz harakat | Jarima, ball, sud | Rusum, rang, raqam | Vaqt, ob-havo, narx
+? Haydovchi yo'lovchini qayerda tushiradi? | To'xtash ruxsat etilgan joyda, trotuar tomonga | Chorraha o'rtasida | Zebra ustida | Chap bo'lakda
+? «Vaziyat sudi»da hakam nimaga tayanadi? | Qoidaga | Ovoz balandligiga | Do'stlik munosabatiga | Tasodifga
+@gloss
+Vaziyatli tahlil :: Case analysis :: Aniq holatni qoida asosida bosqichma-bosqich o'rganish.
+Dalil :: Evidence :: Holatni tasdiqlovchi foto, video, hujjat yoki guvoh ko'rsatmasi.
+Guvoh :: Witness :: Hodisani ko'rgan va u haqda ma'lumot bera oladigan shaxs.
+Yondosh hudud :: Adjacent area :: Yo'lga tutashgan hovli, turargoh yoki yoqilg'i shoxobchasi hududi.

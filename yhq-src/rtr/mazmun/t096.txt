@@ -1,0 +1,65 @@
+@meta
+goal: YTHning oldini olishning asosiy tamoyillarini, himoyaviy haydash qoidalarini va xavfsiz tizim yondashuvini o'rgatish.
+natija: Himoyaviy haydash tamoyillarini aytadi ;; Xavfsiz tizim yondashuvini tushuntiradi ;; Joy, vaqt, ko'rinish zaxirasini qo'llaydi ;; Shaxsiy xavfsizlik qoidalarini tuzadi
+warm: «Siz haqsiz, lekin kasalxonadasiz. Bu g'alabami?» || Huquq va xavfsizlik farqini muhokama qiladi.
+method: «Zaxira hisoblagichi» || Himoyaviy fikrlash || 15 daqiqa || Har guruh yo'l rasmini oladi ;; Haydovchining joy, vaqt, ko'rinish zaxirasini 0 dan 3 gacha baholaydi ;; Kam bo'lganini oshirish yo'lini aytadi || Uch zaxira ham kamida 2 ballga yetadi
+home: Shaxsiy «besh oltin qoida»ngizni yozib, ko'rinadigan joyga iling.
+task: Himoyaviy haydashning beshta tamoyiliga misol yozing.
+task: Bitta vaziyatda uch zaxirani hosil qilish yo'lini ko'rsating.
+@maruza
+### Himoyaviy haydash
+[slide: Boshqalar xato qilishi mumkin ;; O'z huquqingni talab qilma, xavfsizlikni tanla ;; Doim chiqish yo'li bo'lsin | defend96.svg]
+Himoyaviy haydash — boshqalar xato qilishini oldindan kutib, shunda ham hodisaga tushmaslik uslubi. Haydovchi «men haqman» emas, «men xavfsizmanmi?» deb so'raydi.
+[fig: compare defend96.svg :: Ikki xil fikrlash :: Himoyaviy | Hujumkor :: U ko'rmasligi mumkin ;; Joy qoldiraman ;; Oldindan sekinlayman ;; Yo'l beraman :: U to'xtashi shart ;; Joyimni bermayman ;; Oxirida tormozlayman ;; Men haqman]
+### Uch zaxira
+[slide: Joy: old, yon, orqa ;; Vaqt: 2–4 soniya va ko'proq ;; Ko'rinish: 12–15 soniya oldinga | cushion96.svg]
+Haydovchi atrofida ko'rinmas «yostiq» saqlaydi. Joy zaxirasi kamaysa vaqt ham kamayadi, ko'rinish kamaysa ikkalasi ham yo'qoladi.
+[fig: grid cushion96.svg :: Uch zaxira :: J | Joy | Old, yon va orqa oraliq ;; V | Vaqt | 2 s quruq, 4 s ho'l, 8–10 s muz ;; K | Ko'rinish | 12–15 soniya oldinni ko'rish]
+### Besh tamoyil
+[slide: Uzoqqa qara ;; Butun manzarani ko'r ;; Ko'zni harakatlantir ;; Chiqish yo'li qoldir ;; Ko'rinishingga ishonch hosil qil | five96.svg]
+Birinchi ikki tamoyil ma'lumot beradi, uchinchisi diqqatni ushlab turadi, to'rtinchisi tanlov qoldiradi. Beshinchisi esa boshqalarni ogohlantiradi: chiroq, signal, ko'z bilan aloqa.
+[fig: chain five96.svg :: Himoyaviy haydashning besh tamoyili :: Uzoqqa | 12–15 soniya ;; Butun | Yo'lak, chet, ko'zgu ;; Harakat | Nigoh 2 soniyada ;; Chiqish | Bo'sh yon joy ;; Ko'rin | Chiroq, signal]
+### Xavfsiz tizim
+[slide: Odam xato qiladi ;; Tana zarbaga chidamsiz ;; Yo'l, transport, tezlik birga himoya qiladi ;; Hamma javobgar]
+Zamonaviy yondashuvda maqsad odamni bexato qilish emas, uning xatosi o'limga olib kelmaydigan tizim qurishdir. Bo'luvchi to'siq, past tezlik hududi, kamar va tez yordam shu tizimning qatlamlari.
+Qatlamlar pishloq bo'laklariga o'xshaydi: har birida teshik bor, lekin ustma-ust qo'yilsa, xavf o'ta olmaydi.
+### Odat kuchi
+[slide: Kamar — har safar ;; Telefon — ovozsiz ;; Ko'rik — 5 daqiqa ;; Tanaffus — 2 soatda ;; Alkogol — nol]
+Xavfsizlik bilimdan ko'ra odatga tayanadi. Avtomobilga o'tirganda bir xil tartib bajarilsa, charchagan kuni ham hech narsa unutilmaydi.
+@vaziyat
+Yashil yondi :: Sizga yashil yondi, yon yo'ldan avtomobil tez yaqinlashmoqda. :: Huquq sizda, lekin u to'xtamasligi mumkin. :: Bir-ikki soniya kutib, ishonch hosil qilgach yuriladi.
+Yopishgan haydovchi :: Orqadagi juda yaqin kelib, chiroq miltillatmoqda. :: Bahslashish xavfni oshiradi. :: Imkon bo'lganda o'ngga o'tib, unga yo'l beriladi.
+@savol
+Himoyaviy haydash nima?
+Uch zaxirani ayting.
+Besh tamoyildan ikkitasini misol bilan tushuntiring.
+Xavfsiz tizim qanday ishlaydi?
+Qaysi odatlar hayotni saqlaydi?
+@xulosa
+Oldini olish joy, vaqt va ko'rinish zaxirasiga tayanadi. Himoyaviy haydovchi boshqalarning xatosini kutadi, chiqish yo'lini qoldiradi va huquqdan ko'ra xavfsizlikni tanlaydi.
+@xarita
+title: Zaxirani baholash va oshirish
+goal: Yo'l vaziyatlarida joy, vaqt, ko'rinish zaxirasini aniqlash.
+tools: Yo'l rasmlari, baholash jadvali, marker
+Ko'rish :: Rasm :: O'z avtomobilingizni belgilang. :: Joy aniq
+Baholash :: Jadval :: Uch zaxiraga 0–3 ball bering. :: Ball qo'yildi
+Xavf :: Marker :: Kim xato qilishi mumkinligini ko'rsating. :: ≥2 xavf
+Oshirish :: Ish varag'i :: Kam zaxirani oshirish yo'lini yozing. :: Chora yozildi
+Odat :: Ish varag'i :: Besh oltin qoidani tuzing. :: Qoidalar tayyor
+@quiz
+? Himoyaviy haydovchi nimani kutadi? | Boshqalar xato qilishini | Hamma qoidaga amal qilishini | Omadni | Bo'sh yo'lni
+? Uch zaxira? | Joy, vaqt, ko'rinish | Yoqilg'i, moy, suv | Pul, vaqt, kuch | Tezlik, rul, gaz
+? Oldinga qancha qaraladi? | 12–15 soniya | 1 soniya | 3 metr | 1 daqiqa
+? Yashil yondi, yondan tez avtomobil kelmoqda. | Kutib, ishonch hosil qilaman | Darhol yuraman | Signal chalib yuraman | Tezlashaman
+? Xavfsiz tizim g'oyasi? | Xato o'limga olib kelmasin | Xato bo'lmaydi | Faqat jarima | Faqat politsiya
+? Orqadagi yopishib kelmoqda. | O'ngga o'tib yo'l beraman | Tormoz bilan jazolayman | Tezlashaman | Yo'lni to'saman
+? Chiqish yo'li nima? | Xavfda o'tish mumkin bo'lgan bo'sh joy | Shahar chiqishi | Avtomobil eshigi | Yoqilg'i shoxobchasi
+? Qaysi biri hujumkor fikr? | «U to'xtashi shart» | «U ko'rmasligi mumkin» | «Joy qoldiraman» | «Sekinlayman»
+? Alkogol bo'yicha xavfsiz me'yor? | Nol | Bir stakan | Ozgina | Kechasi mumkin
+? Xavfsizlik ko'proq nimaga tayanadi? | Odatga | Omadga | Qimmat avtomobilga | Tezlikka
+@gloss
+Himoyaviy haydash :: Defensive driving :: Boshqalar xatosini oldindan hisobga olib haydash.
+Xavfsiz tizim :: Safe System approach :: Inson xatosi o'limga olib kelmaydigan yo'l tizimi.
+Joy zaxirasi :: Space cushion :: Transport atrofidagi bo'sh oraliq.
+Chiqish yo'li :: Escape route :: Xavfdan qochish uchun qoldirilgan joy.
+Oltin qoida :: Golden rule :: Doim bajariladigan shaxsiy tamoyil.

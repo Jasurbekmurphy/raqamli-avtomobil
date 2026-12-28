@@ -1,0 +1,71 @@
+@meta
+goal: Maktab, bog'cha, bozor, bekat va turar-joy hududlarida piyodalar xavfsizligini ta'minlash talablarini hamda bolalar xulqining o'ziga xosligini o'rgatish.
+natija: Maktab va turar-joy hududidagi tezlik chegaralarini aytadi ;; Bolaning yo'ldagi xulqini tushuntiradi ;; «Bolalar tashish» belgisi bor avtobus yonidagi tartibni biladi ;; Gavjum joylar uchun xavfsizlik choralarini taklif qiladi
+warm: «Olti yoshli bola va siz bir xil ko'rasizmi?» deb so'raydi, qo'l bilan ko'rish burchagini ko'rsatadi. || Ko'rish maydonini solishtiradi.
+method: «Bola ko'zi bilan» || Past bo'yli piyoda ko'rish maydonini his qilish || 10 daqiqa || O'quvchi cho'kkalab, stol ortidan sinfga qaraydi ;; Nimalar ko'rinmay qolganini aytadi ;; Haydovchi uchun xulosa yoziladi || O'quvchi bola avtomobil ortidan ko'rinmasligini tushunadi
+home: O'z maktabingiz yoki mahallangiz atrofida xavfsiz yo'l xaritasini chizing.
+task: Maktab hududi uchun beshta xavfsizlik chorasini taklif qiling.
+task: Bolaning yo'ldagi beshta kutilmagan harakatini va haydovchining javobini yozing.
+@maruza
+### Alohida tezlik chegaralari
+[slide: Maktab, bog'cha: 300 m radiusda 30 km/soat ;; Turar-joy va hovli: 20 km/soat ;; Aholi punkti: 70, gavjum joylarda 60 | speed40.svg]
+Aholi punktida umumiy chegara soatiga 70 kilometr, Toshkent, Nukus va viloyat markazlarining gavjum joylarida 60 kilometr etib belgilangan. Maktab va bog'chalar atrofidagi 300 metr radiusda esa 30 kilometrdan oshmaslik kerak.
+Turar-joy dahalari va hovlilarda chegara 20 km/soat. Bu yerda piyodalar trotuardan ham, qatnov qismidan ham yurishi mumkin va ustuvor hisoblanadi.
+[fig: bars speed40.svg :: Aholi punktidagi tezlik chegaralari :: Turar-joy, hovli|20|km/soat ;; Maktab, bog'cha (300 m)|30|km/soat ;; Shahar gavjum joylari|60|km/soat ;; Aholi punkti umumiy|70|km/soat]
+### Bola nega boshqacha harakatlanadi?
+[slide: Bo'yi past ;; Tezlikni baholay olmaydi ;; Diqqati bitta narsada ;; To'p ortidan qaramay yuguradi | shot-school.webp]
+Bolaning bo'yi past, u turgan avtomobil ortidan ko'rinmaydi va o'zi ham yo'lni ko'rmaydi. Taxminan to'qqiz-o'n yoshgacha bolalar yaqinlashayotgan transport tezligi va masofasini to'g'ri baholay olmaydi.
+Do'sti yoki to'pi yo'lning narigi tomonida bo'lsa, butun diqqati o'shanga qaratiladi. Haydovchi uchun yo'lga chiqqan to'p — tormoz ishorasi.
+### Bekat va bolalar avtobusi
+[slide: To'xtagan avtobus — ko'rinmas zona ;; «Bolalar tashish» + avariya chirog'i: to'xtang ;; Bekat yonida sekinlang | bus_child.svg]
+Bekatda turgan avtobus oldidan yoki ortidan yo'lovchi chiqib qolishi mumkin. Haydovchi yon masofani kengaytirib, tezlikni pasaytiradi.
+«Bolalar tashish» belgisi bo'lgan va avariya chiroqlari miltillab turgan transportdan bolalar tushayotgan yoki chiqayotgan bo'lsa, haydovchi sekinlashadi, kerak bo'lsa to'xtab bolalarni o'tkazadi.
+[fig: scene bus_child.svg :: To'xtagan avtobus ortidan bola chiqishi :: bus_child]
+### Bozor, shifoxona va tadbir joylari
+[slide: Yuk ko'targan piyodalar ;; Keksa va nogironligi borlar ;; Tartibsiz to'xtagan avtomobillar ;; Qadam tezligi]
+Bozor yonida odam yuk ko'tarib, yo'lni istalgan joydan kesadi. Shifoxona oldida keksa va harakati cheklangan odamlar ko'p bo'ladi, ularga yo'lni kesish uchun ko'proq vaqt kerak.
+Bunday joyda belgi 60 ga ruxsat bersa ham, amaldagi xavfsiz tezlik 20–30 km/soat bo'lishi mumkin.
+### Kim nima qiladi?
+[slide: Haydovchi — sekinlaydi ;; Maktab — xavfsiz yo'l xaritasi ;; Ota-ona — namuna ;; Yo'l xizmati — zebra, notekislik]
+| Mas'ul | Vazifa |
+| Haydovchi | 30 km/soat, tormozga tayyorlik, zebrada to'xtash |
+| Maktab | Darvoza oldini avtomobildan bo'shatish, darslar |
+| Ota-ona | Bolani trotuar tomondan tushirish, o'rindiqda olib yurish |
+| Yo'l xizmati | Belgi, yoritish, notekislik, to'siq |
+Avtomobilda 7 yoshgacha bola maxsus o'rindiqda, 7–12 yoshli bola esa kamar va balandlashtiruvchi moslama bilan olib yuriladi.
+@vaziyat
+Yo'lga chiqqan to'p :: Hovlida 20 km/soatda ketmoqdasiz, yo'lga to'p dumalab chiqdi. :: To'p ortidan bola chiqishi deyarli aniq. :: Darhol to'xtab, bola ko'ringuncha kutiladi.
+Maktab oldida qo'shqator to'xtash :: Ota-onalar darvoza oldida ikki qator bo'lib turibdi. :: Bolalar avtomobillar orasidan yo'lga chiqadi va ko'rinmaydi. :: Uzoqroqda, trotuar yonida to'xtab, piyoda kelish xavfsiz.
+@savol
+Maktab atrofida tezlik chegarasi qancha va qaysi radiusda?
+Bola nega xavfni kech sezadi?
+To'p yo'lga chiqsa nima qilasiz?
+«Bolalar tashish» avtobusi yonida qanday harakatlanasiz?
+Turar-joy dahasida kim ustuvor?
+@xulosa
+Maktab atrofida 30, hovlida 20 km/soat chegara bolalarning o'ziga xos xulqini hisobga oladi. Haydovchi to'p, avtobus va turgan avtomobillarni bola chiqishining belgisi deb qabul qiladi.
+@xarita
+title: Maktabga xavfsiz yo'l xaritasi
+goal: Bola uchun uydan maktabgacha eng xavfsiz yo'lni tanlash.
+Xarita chizish :: Qog'oz :: Uy, maktab va ko'chalarni chizing. :: Xarita tayyor
+Xavfli joylar :: Qizil qalam :: Chorraha, bekat, turargohni belgilang. :: Xavflar belgilandi
+Yo'lni tanlash :: Yashil qalam :: Zebra va svetofor orqali yo'l chizing. :: Yo'l tanlandi
+Qoidalar :: Ish varag'i :: Har xavfli joy uchun bitta qoida yozing. :: Qoidalar yozildi
+Sinov :: Juftlik :: Kichik o'quvchiga tushuntirgandek gapirib bering. :: Tushunarli bayon qilindi
+@quiz
+? Maktab atrofida 300 m radiusda tezlik chegarasi? | 30 km/soat | 50 km/soat | 60 km/soat | 70 km/soat
+? Hovlida ruxsat etilgan tezlik? | 20 km/soat | 40 km/soat | 60 km/soat | 5 km/soat
+? Yo'lga to'p chiqdi. | Darhol to'xtayman | To'pni aylanib o'taman | Signal chalib o'taman | Tezlashaman
+? Bola nega turgan avtomobil ortida xavfli? | Uni ham, yo'lni ham ko'rib bo'lmaydi | U tez charchaydi | U og'ir | Xavf yo'q
+? «Bolalar tashish» avtobusi avariya chirog'ini yoqib turibdi, bolalar tushmoqda. | Sekinlab, kerak bo'lsa to'xtayman | Quvib o'taman | Signal chalaman | E'tibor bermayman
+? 5 yoshli bola avtomobilda qanday olib yuriladi? | Maxsus o'rindiqda | Old yo'lovchi tizzasida | Kamarsiz orqada | Yukxonada
+? Turar-joy dahasida qatnov qismida yurgan piyoda. | Ustuvor, xalaqit bermasligi kerak | Jarimaga tortiladi | Yugurishi shart | Yo'l berishi shart
+? Shifoxona yonida piyodalarga nima ko'proq kerak? | Yo'lni kesish uchun vaqt | Signal | Tezlik | Musiqa
+? Bolani avtomobildan qaysi tomonga tushirish kerak? | Trotuar tomonga | Yo'l tomonga | Farqi yo'q | Orqa oynadan
+? 9 yoshli bola uchun qaysi vosita to'g'ri? | Kamar va balandlashtiruvchi moslama | Hech narsa | Faqat yostiq | Ikki bolaga bitta kamar
+@gloss
+Turar-joy dahasi :: Residential zone :: Piyodalar ustuvor bo'lgan, maxsus belgi bilan ajratilgan hudud.
+Bolalar o'rindig'i :: Child restraint seat :: Bolani avtomobilda himoyalaydigan maxsus o'rindiq.
+Balandlashtiruvchi moslama :: Booster seat :: Kamar to'g'ri joylashishi uchun bolani ko'taruvchi o'rindiq.
+Ko'rish maydoni :: Field of view :: Odam boshini burmasdan ko'ra oladigan hudud.
+Gavjum hudud :: Crowded area :: Piyodalar ko'p to'planadigan joy: bozor, bekat, maktab.

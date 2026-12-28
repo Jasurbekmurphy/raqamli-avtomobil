@@ -1,0 +1,68 @@
+@meta
+goal: Huquq va majburiyatlarning buzilishi harakat xavfsizligiga qanday ta'sir qilishini, buzilishdan YTHgacha bo'lgan zanjirni va javobgarlik turlarini o'rgatish.
+natija: Qoidabuzarliklarni xavf darajasi bo'yicha guruhlaydi ;; Buzilish — xavf — hodisa zanjirini tushuntiradi ;; Jarima, ball va huquqdan mahrum qilish oqibatlarini biladi ;; Boshqaning xatosini qoplaydigan himoyali haydashni izohlaydi
+warm: «Qizilda bir marta o'tdim, hech narsa bo'lmadi» degan fikrni muhokamaga tashlaydi. || Rozi yoki qarshi ekanini asoslaydi.
+method: «Domino» || Kichik buzilishdan og'ir oqibatgacha zanjir tuzish || 15 daqiqa || Guruh 6 ta voqea kartochkasini oladi ;; Ularni sabab-oqibat tartibida teradi ;; Zanjirni to'xtatadigan bitta kartochkani olib tashlaydi || O'quvchi hodisaning oldini olish nuqtasini topadi
+home: RTRning «Jarimalar» bo'limidan uchta qoidabuzarlikni tanlab, jarimasini so'mda va xavfini yozing.
+task: «Telefon — chalg'ish — kech tormoz — to'qnashuv» kabi yana ikkita zanjir tuzing.
+task: Qoidabuzarliklarni yengil, o'rta va og'ir xavf guruhlariga ajrating.
+@maruza
+### Buzilish qanday qilib hodisaga aylanadi?
+[slide: Buzilish ;; Xavfli vaziyat ;; Kech reaksiya ;; Hodisa ;; Oqibat | chain32.svg]
+Har bir qoidabuzarlik darhol YTHga olib kelmaydi, lekin zaxirani yo'q qiladi. Ikkinchi ishtirokchi ham xato qilsa, hodisadan qochib bo'lmay qoladi.
+Masalan, haydovchi masofani saqlamadi va telefonga qaradi. Oldingi avtomobil bola tufayli keskin tormozladi. Ikki soniyalik chalg'ish 60 km/soatda 33 metrni «ko'r» holda o'tish demakdir.
+[fig: chain chain32.svg :: Buzilishdan oqibatgacha :: Buzilish | Telefon, kichik masofa ;; Xavf | Oldingi avtomobil tormozladi ;; Kechikish | Reaksiyaga vaqt yo'q ;; YTH | Orqadan urilish ;; Oqibat | Jarohat, zarar, javobgarlik]
+### Xavf darajasi bo'yicha buzilishlar
+[slide: O'ta xavfli: mastlik, qarshi bo'lak, qizil ;; Xavfli: tezlik, telefon, masofa ;; Bilvosita: hujjat, jihoz, iflos raqam | fines32.svg]
+O'ta xavfli buzilishlar bevosita odam o'limiga olib keladi: mast holda boshqarish, qarama-qarshi bo'lakka chiqish, qizilda o'tish, tezlikni katta oshirish.
+Ayrim jarimalar hajmi xavf darajasini ko'rsatadi. Bir BHM 2026-yil 1-sentabrdan 440 000 so'mga teng.
+[fig: bars fines32.svg :: Ayrim jarimalar (BHM) :: Piyodaga yo'l bermaslik|0.5|BHM ;; Qizilda o'tish|2|BHM ;; Telefon qo'lda|3|BHM ;; Tezlik +20–40|5|BHM ;; Qarama-qarshi bo'lak|10|BHM ;; Mast holda|25|BHM]
+### Huquq buzilganda yo'qoladigan ishonch
+[slide: Yashilga ishonib bo'lmaydi ;; Piyoda zebradan qo'rqadi ;; Tajovuzkor haydash ko'payadi | shot-crash.webp]
+Yo'l harakati ishonchga asoslangan tizim. Haydovchilar zebrada to'xtamasa, piyoda yugurib yoki noto'g'ri joydan o'ta boshlaydi va xavf yanada oshadi.
+Bitta haydovchining tajovuzkor harakati boshqalarda ham asabiylik uyg'otadi. Aksincha, yo'l bergan haydovchi butun oqimni tinchlantiradi.
+### Javobgarlik turlari
+[slide: Ma'muriy: jarima, ball ;; Huquqdan mahrum qilish ;; Fuqaroviy: zararni qoplash ;; Jinoiy: og'ir jarohat yoki o'lim]
+Qoidabuzarlik ma'muriy javobgarlikka: jarima, jarima ballari yoki huquqdan mahrum qilishga olib keladi. O'n ikki oy ichida ballar 12 taga yetsa, haydovchi kamida olti oyga haydash huquqidan mahrum bo'ladi.
+Yetkazilgan zarar fuqaroviy tartibda qoplanadi. Og'ir tan jarohati yoki o'lim yuz bersa, jinoiy javobgarlik kelib chiqadi.
+> Eng og'ir jazo qonunda emas: boshqa odamning hayotini qaytarib bo'lmaydi.
+### Himoyali haydash
+[slide: Boshqaning xatosini kuting ;; Masofa va ko'rinish ;; Ustuvorlikni majburlamang | follow_2s.svg]
+Himoyali haydash boshqa ishtirokchi xato qilishi mumkinligini oldindan hisobga olishdir. Yashilda ham chorrahaning ikki tomoniga qaraladi, zebra yonida oyoq tormozga tayyor turadi.
+Huquqingizni buzgan haydovchini «jazolash» uchun oldini to'sish yoki yaqin borish yangi va og'irroq buzilish hisoblanadi.
+@vaziyat
+Oldimni kesdi :: Yengil avtomobil ishorasiz oldingizga kirdi, siz asabiylashdingiz. :: Uni quvib o'tib keskin tormozlash ikkala avtomobil uchun ham YTH xavfini tug'diradi. :: Gazni qo'yib, masofani qayta tiklash kerak.
+Zebra bo'sh ko'rindi :: Haydovchi har kuni zebradan 60 km/soatda o'tadi, bugun esa bola yugurib chiqdi. :: Oldingi yuz safar xavfsiz o'tgani bugungi safarni xavfsiz qilmaydi. :: Zebra oldida har safar sekinlashiladi.
+@savol
+Buzilish qanday bosqichlar orqali YTHga aylanadi?
+O'ta xavfli uchta buzilishni ayting.
+12 ball yig'ilsa nima bo'ladi?
+Javobgarlikning qaysi turlari bor?
+Himoyali haydash nimani anglatadi?
+@xulosa
+Har bir buzilish xavfsizlik zaxirasini kamaytiradi, ikki xato qo'shilsa hodisa yuz beradi. Himoyali haydash zanjirni uzadi. Javobgarlik ma'muriy, fuqaroviy yoki jinoiy bo'lishi mumkin.
+@xarita
+title: Sabab-oqibat zanjirini tuzish
+goal: Bitta qoidabuzarlikning xavfsizlikka ta'sirini ketma-ket ko'rsatish.
+Buzilishni tanlash :: Jarimalar jadvali :: Bitta qoidabuzarlikni tanlang. :: Buzilish tanlandi
+Zanjir :: Kartochkalar :: Kamida besh bo'g'inli zanjir tuzing. :: Zanjir tuzildi
+Uzish nuqtasi :: Rangli qalam :: Zanjirni qayerda to'xtatish mumkinligini belgilang. :: Nuqta topildi
+Javobgarlik :: RTR :: Jarimani so'mda hisoblang. :: Jarima hisoblandi
+Xulosa :: Ish varag'i :: Oldini olish uchun bitta amaliy maslahat yozing. :: Maslahat yozildi
+@quiz
+? 60 km/soatda 2 soniya telefonga qaragan haydovchi necha metrni ko'rmay o'tadi? | 33 m | 5 m | 10 m | 100 m
+? Qaysi buzilish o'ta xavfli guruhga kiradi? | Mast holda boshqarish | Iflos salon | Kechikkan safar | Baland musiqa
+? 12 oy ichida 12 ball to'plansa? | Kamida 6 oyga huquqdan mahrum bo'ladi | Mukofot beriladi | Ballar o'chadi | Hech narsa bo'lmaydi
+? 1 BHM 2026-yil 1-sentabrdan qancha? | 440 000 so'm | 100 000 so'm | 1 000 000 so'm | 44 000 so'm
+? Yetkazilgan zararni qoplash qaysi javobgarlik turi? | Fuqaroviy | Jinoiy | Intizomiy | Axloqiy
+? Himoyali haydash nima? | Boshqalarning xatosini oldindan hisobga olish | Juda sekin haydash | Faqat kunduzi haydash | Zirhli avtomobil
+? Oldingizni kesgan haydovchiga to'g'ri javob? | Masofani tiklash | Uni quvib o'tib tormozlash | Tinimsiz signal | Yaqin borish
+? Haydovchilar zebrada to'xtamasa, piyodalar nima qiladi? | Yugurib yoki noto'g'ri joydan o'ta boshlaydi | Uyda qoladi | Haydovchi bo'ladi | Hech narsa o'zgarmaydi
+? Ikki ishtirokchining xatosi qo'shilsa? | YTH ehtimoli keskin oshadi | Xavf yo'qoladi | Tezlik kamayadi | Jarima bekor bo'ladi
+? Og'ir jarohatli YTH aybdori qanday javobgarlikka tortilishi mumkin? | Jinoiy | Faqat ogohlantirish | Hech qanday | Faqat sug'urta
+@gloss
+Qoidabuzarlik :: Traffic violation :: Yo'l harakati qoidasi talabini bajarmaslik.
+Jarima bali :: Penalty point :: Qoidabuzarlik uchun haydovchiga yoziladigan ball.
+Himoyali haydash :: Defensive driving :: Boshqalarning xatosini hisobga olib haydash usuli.
+Tajovuzkor haydash :: Aggressive driving :: Boshqalarga bosim o'tkazib, xavf tug'dirib haydash.
+Sabab-oqibat zanjiri :: Causal chain :: Bir voqea keyingisini keltirib chiqaradigan ketma-ketlik.

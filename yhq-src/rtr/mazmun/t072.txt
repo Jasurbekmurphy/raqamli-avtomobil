@@ -1,0 +1,69 @@
+@meta
+goal: Yomg'ir, qor, tuman, shamol va jaziramada haydashning xususiyatlarini, tezlik, masofa va yoritishni tanlashni o'rgatish.
+natija: Har ob-havoning xavfini aytadi ;; Akvaplaningda to'g'ri harakat qiladi ;; Tumanda chiroqlardan to'g'ri foydalanadi ;; Qishga tayyorgarlik ro'yxatini tuzadi
+warm: «Yomg'irning qaysi qismi xavfliroq: birinchi 10 daqiqasimi yoki oxirimi?» || Taxmin aytadi.
+method: «Ob-havo markazi» || Prognozdan qarorga || 15 daqiqa || Guruhlar bittadan ob-havo prognozi oladi ;; Haydovchilar uchun 30 soniyalik radio maslahat tayyorlaydi ;; Sinf eng foydali maslahatni tanlaydi || Har guruh uch aniq tavsiya beradi
+home: Qish mavsumiga avtomobil tayyorlash ro'yxatini tuzing.
+task: Yomg'ir, qor, tuman uchun tezlik, masofa, chiroq jadvalini to'ldiring.
+task: Haydovchilar uchun 30 soniyalik ob-havo ogohlantirishini yozing.
+@maruza
+### Yomg'ir
+[slide: Birinchi daqiqalar: chang va moy qatlami ;; Tishlashish 0,7 dan 0,4 ga ;; Masofa 4 soniya ;; Yaqin chiroq | image17.webp]
+Yomg'irning birinchi daqiqalari ayniqsa xavfli: suv yo'ldagi chang va moy bilan aralashib, sirpanchiq qatlam hosil qiladi. Kuchli yomg'irdan so'ng qatlam yuviladi, lekin ko'lmak qoladi.
+Tormoz yo'li deyarli ikki barobar uzayadi, shuning uchun oldingi avtomobilgacha 4 soniya masofa saqlanadi.
+### Akvaplaning
+[slide: Shina suv ustida suzadi ;; Rul yengillashadi ;; Tormoz bosma ;; Gazni qo'yib yubor, rulni to'g'ri tut | aqua72.svg]
+Protektor suvni chiqarib ulgurmasa, shina suv qatlami ustiga chiqib, yo'l bilan aloqasini yo'qotadi. Bunga yuqori tezlik, chuqur suv va yeyilgan shina sabab bo'ladi.
+Bunday holatda gaz asta qo'yib yuboriladi, rul to'g'ri ushlanadi, tormoz keskin bosilmaydi. Shina yo'lga tekkach, boshqaruv qaytadi.
+[fig: chain aqua72.svg :: Akvaplaningda harakat :: Sez | Rul yengillashdi ;; Gaz | Asta qo'yib yubor ;; Rul | To'g'ri ushla ;; Tormoz | Keskin bosma ;; Tiklan | Sekin davom et]
+### Qor va muz
+[slide: Silliq qo'zg'alish, 2-uzatma ;; Masofa 8–10 soniya ;; Qishki shina ;; Ko'prik va soya — muz | surfaces.svg]
+Qorda barcha harakat yumshoq bo'ladi: gaz, tormoz, rul. Mexanik uzatmada ikkinchi uzatmadan qo'zg'alish g'ildirak joyida aylanishini kamaytiradi.
+Harorat +7 °C dan pasayganda yozgi shina qotib, tishlashi yomonlashadi. Qishki shinaning kauchugi yumshoqroq bo'lgani uchun sovuqda yaxshi ishlaydi.
+[fig: scene surfaces.svg :: Qoplama va tishlashish :: surfaces]
+### Tuman
+[slide: Yaqin chiroq va tumanga qarshi fara ;; Uzoq chiroq — oq devor ;; Tezlik ko'rinishga mos ;; O'ng chiziqqa tayan ;; Quvib o'tma | fog72.svg]
+Tumanda uzoq chiroq suv tomchilaridan qaytib, oldingizda oq devor hosil qiladi. Shuning uchun yaqin chiroq va tumanga qarshi faralar yoqiladi.
+Ko'rinish 300 metrdan kam bo'lsa, u yetarli emas hisoblanadi, orqa tumanga qarshi chiroqni faqat shunda yoqish mumkin.
+[fig: bars fog72.svg :: Ko'rinishga mos eng yuqori tezlik (ho'l yo'l) :: Ko'rinish 60 m|60|km/soat ;; Ko'rinish 40 m|50|km/soat ;; Ko'rinish 30 m|40|km/soat ;; Ko'rinish 20 m|30|km/soat]
+### Shamol, chang va jazirama
+[slide: Yon shamol: baland avtomobil siljiydi ;; Chang bo'roni: chetga chiq, to'xta ;; Jazirama: shina bosimi, dvigatel harorati ;; Bola avtomobilda qoldirilmaydi]
+Yon shamol yuk mashinasi, mikroavtobus va tirkamani siljitadi. Ko'prikka chiqishda va yuk mashinasidan quvib o'tishda rul ikki qo'lda ushlanadi.
+Chang bo'ronida ko'rinish birdan yo'qolsa, yo'ldan tashqariga chiqib to'xtaladi. Jaziramada turgan avtomobil ichi bir necha daqiqada xavfli darajada qiziydi, bola yoki hayvon hech qachon qoldirilmaydi.
+@vaziyat
+Ko'lmak ustida rul bo'shadi :: 90 km/soatda ko'lmakka kirganda rul yengillashdi. :: Akvaplaning boshlandi. :: Gaz qo'yib yuboriladi, rul to'g'ri tutiladi, tormoz bosilmaydi.
+Tumanda uzoq chiroq :: Haydovchi yaxshiroq ko'rish uchun uzoq chiroqni yoqdi. :: Nur tomchilardan qaytib, ko'rinish yana kamaydi. :: Yaqin chiroqqa qaytib, tezlikni pasaytiradi.
+@savol
+Nega yomg'irning boshi xavfliroq?
+Akvaplaningda nima qilinadi?
+Tumanda qaysi chiroq yoqiladi?
+Qorda masofa necha soniya?
+Chang bo'ronida qanday harakat qilasiz?
+@xulosa
+Yomon ob-havoda uch narsa o'zgaradi: tezlik kamayadi, masofa oshadi, harakatlar yumshaydi. Chiroq esa ko'rish uchun ham, ko'rinish uchun ham yoqiladi.
+@xarita
+title: Ob-havoga mos haydash rejasini tuzish
+goal: To'rt ob-havo uchun tezlik, masofa, chiroqni tanlash.
+tools: Prognoz kartochkalari, to'xtash yo'li jadvali, ish varag'i
+Prognoz :: Kartochka :: Harorat, yog'in, ko'rinishni yozing. :: Ma'lumot olindi
+Xavf :: Jadval :: Tishlashish va ko'rinish xavfini belgilang. :: Ikki xavf yozildi
+Tanlov :: Ish varag'i :: Tezlik, masofa, chiroqni tanlang. :: Uch qaror
+Jihoz :: Ro'yxat :: Kerakli jihozlarni qo'shing. :: Ro'yxat to'liq
+Efir :: 30 soniya :: Maslahatni aytib bering. :: Tushunarli
+@quiz
+? Yomg'irning qaysi qismi eng sirpanchiq? | Birinchi daqiqalar | Oxiri | O'rtasi | Farqi yo'q
+? Akvaplaningda birinchi harakat? | Gazni asta qo'yib yuborish | Keskin tormoz | Keskin rul | Tezlashish
+? Tumanda qaysi chiroq yaxshi? | Yaqin va tumanga qarshi | Uzoq | Hech qaysi | Salon chirog'i
+? Muzda oldingi avtomobilgacha masofa? | 8–10 soniya | 2 soniya | 1 soniya | 3 soniya
+? Orqa tumanga qarshi chiroq qachon yoqiladi? | Ko'rinish yetarli bo'lmaganda | Doim | Quyoshda | Tungi shaharda har doim
+? Yozgi shina qaysi haroratdan yomon ishlay boshlaydi? | +7 °C dan past | +25 °C | +40 °C | +15 °C dan yuqori
+? Yon shamol ko'proq kimga ta'sir qiladi? | Baland furgonga | Past sport avtomobiliga | Piyodaga emas | Hech kimga
+? Chang bo'ronida ko'rinish yo'qoldi. | Yo'ldan chiqib to'xtash | Uzoq chiroqda tezlashish | Bo'lak o'rtasida to'xtash | Ko'z yumish
+? Qorda qo'zg'alish: | Silliq, 2-uzatmada | Keskin gaz bilan | Tormoz bosib | Neytralda
+? Ho'l yo'lda ko'rinish 40 m. Tezlik eng ko'pi: | 50 km/soat | 90 km/soat | 70 km/soat | 110 km/soat
+@gloss
+Akvaplaning :: Hydroplaning :: Shinaning suv ustida sirpanib, yo'ldan uzilishi.
+Tumanga qarshi fara :: Fog lamp :: Tumanda past va keng nur beruvchi chiroq.
+Ko'rinish masofasi :: Visibility distance :: Yo'l va to'siq aniq ko'rinadigan masofa.
+Qishki shina :: Winter tyre :: Past haroratda tishlashni saqlaydigan shina.
+Yon shamol :: Crosswind :: Harakat yo'nalishiga ko'ndalang shamol.

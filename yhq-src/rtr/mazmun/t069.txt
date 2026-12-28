@@ -1,0 +1,74 @@
+@meta
+goal: Burilish, nishablik va tor yo'llarda xavfni baholash, tezlik va uzatmani tanlash, qarama-qarshi transport bilan xavfsiz o'tishni o'rgatish.
+natija: Burilishga kirish tartibini aytadi ;; Uzun tushishda uzatma tanlaydi ;; Nishablikda kim yo'l berishini biladi ;; Tor yo'lda ajralish usulini tushuntiradi
+warm: «Dovondan tushyapsiz, qarshingizdan yuk mashinasi chiqyapti, yo'l tor. Kim yo'l beradi?» || Javobini asoslaydi.
+method: «Dovon safari» || Bosqichma-bosqich qaror || 15 daqiqa || Doskada dovon yo'li chiziladi ;; Har bekatda guruh uzatma, tezlik va masofani aytadi ;; Xato qilgan guruh bir bekat orqaga qaytadi || Guruh dovonni xatosiz bosib o'tadi
+home: Kamchiq dovoni kabi tog' yo'li uchun haydovchi eslatmasini yozing.
+task: Burilish, tushish, tor yo'l uchun uchtadan qoida yozing.
+task: Uzun nishablikda faqat tormoz bilan tushish nega xavfliligini tushuntiring.
+@maruza
+### Burilish xavfi
+[slide: Ko'rinish cheklangan ;; Markazdan qochma kuch ;; Qarshi bo'lakka chiqib ketish ;; Ichkarida piyoda bo'lishi mumkin | curve_line.svg]
+Burilishda uch xavf birlashadi: ko'rinish qisqaradi, avtomobil tashqariga tortiladi, qarshidan kelayotgan esa o'z bo'lagidan chiqib ketgan bo'lishi mumkin.
+Asosiy qoida: sekinlash burilishdan oldin tugaydi. Burilish ichida tormoz bosilsa, og'irlik old g'ildirakka o'tib, orqa qism sirpanadi.
+[fig: scene curve_line.svg :: Burilishdagi xavfsiz chiziq :: curve_line]
+### Ko'tarilish va tushish
+[slide: Ko'tarilishga oldindan past uzatma ;; Tushishda dvigatel bilan tormozlash ;; Neytral — taqiqlangan odat ;; Tormoz qizishidan saqlan | down69.svg]
+Qaysi uzatmada ko'tarilgan bo'lsangiz, o'sha yoki undan past uzatmada tushing. Shunda dvigatel avtomobilni ushlab turadi, tormoz esa sovuq qoladi.
+Neytralda tushganda butun yuk tormozga tushadi. U qiziydi, suyuqlik qaynaydi va pedal birdan yumshab qoladi.
+[fig: chain down69.svg :: Uzun tushishda harakat :: Cho'qqi | Tushishdan oldin sekinla ;; Uzatma | Ko'tarilgandagidan yuqori emas ;; Gaz | Qo'yib yubor ;; Tormoz | Qisqa, bosqichma-bosqich ;; Sovit | Kuygan hid kelsa, to'xta]
+| Belgidagi nishablik | Ma'nosi | Harakat |
+| 6 % | 100 m da 6 m | Uzatma pasaytirish |
+| 10 % | 100 m da 10 m | 2–3-uzatma |
+| 12 % dan ortiq | Juda tik | 1–2-uzatma, katta masofa |
+### Nishablikda ajralish
+[slide: To'siq bo'lsa — tushayotgan yo'l beradi ;; Ko'tarilayotganga qo'zg'alish qiyin ;; Belgi bo'lsa, belgi hal qiladi | pass69.svg]
+Nishablik belgisi qo'yilgan joyda qarama-qarshi ajralish qiyin bo'lsa, tushib kelayotgan haydovchi yo'l beradi. Chunki ko'tarilayotgan og'ir avtomobil to'xtasa, qayta qo'zg'alishi qiyin va orqaga ketishi mumkin.
+Boshqa joyda to'siq kimning bo'lagida bo'lsa, o'sha yo'l beradi.
+[fig: compare pass69.svg :: Kim yo'l beradi? :: Nishablikda | Tekis yo'lda to'siq :: Tushayotgan to'xtaydi ;; Ko'tarilayotgan o'tadi ;; Belgi bo'lsa belgi hal qiladi :: To'siq kimning tomonida ;; O'sha haydovchi kutadi ;; Ikkinchisi o'tib ketadi]
+[fig: scene slope.svg :: Nishablikda yo'l berish :: slope]
+### Tor yo'l
+[slide: Tezlikni kamaytir ;; Kengroq joyda kut ;; Ko'zgu bilan masofani o'lcha ;; Chetdagi yumshoq tuproqdan ehtiyot]
+Tor yo'lda ikki avtomobil orasida kamida yarim metr zaxira qolishi uchun sekin yuriladi. Kengroq joyni ko'rgan haydovchi oldinroq to'xtab, boshqasini o'tkazib yuborgani ma'qul.
+Yo'l cheti yumshoq bo'lsa, og'ir avtomobil g'ildiragi cho'kib ag'darilishi mumkin.
+### Cheklangan ko'rinish
+[slide: Quvib o'tish yo'q ;; Tepalik ustida to'xtama ;; Ko'rish masofasida to'xtay ol ;; Kerak bo'lsa signal | overtake_bad.svg]
+Ko'tarilish oxirida, xavfli burilishda va ko'rinish cheklangan boshqa joyda qarshi bo'lakka chiqib quvib o'tilmaydi. Tezlik ko'rinadigan masofada to'liq to'xtash imkonini berishi kerak.
+[fig: scene overtake_bad.svg :: Xavfli quvib o'tish :: overtake_bad]
+@vaziyat
+Dovonda kuygan hid :: Haydovchi 4-uzatmada, tormozni bosib tushmoqda, kuygan hid keldi. :: Tormoz qizib, kuchini yo'qotmoqda. :: Xavfsiz joyda to'xtab sovitadi, keyin 2-uzatmada tushadi.
+Tor ko'prik :: Ikki avtomobil bir vaqtda tor ko'prikka yaqinlashdi, ustunlik belgisi yo'q. :: Ikkalasi kirsa, biri orqaga yurishga majbur bo'ladi. :: Kechroq yetgan yoki kutishga joyi bor haydovchi kutadi.
+@savol
+Burilishda qachon sekinlanadi?
+Tushishda qaysi uzatma tanlanadi?
+Nega neytralda tushish xavfli?
+Nishablikda kim yo'l beradi?
+Tor yo'lda qanday ajralasiz?
+@xulosa
+Burilishdan oldin sekinla, tushishdan oldin uzatmani pasaytir, tor joydan oldin kut. Uch qoidaning ma'nosi bitta: qaror xavfli joyga kirmasdan oldin qabul qilinadi.
+@xarita
+title: Tog' yo'lida harakat rejasini tuzish
+goal: Dovon yo'lining har bo'lagi uchun tezlik, uzatma va masofa tanlash.
+tools: Yo'l sxemasi, belgilar kartochkasi, ish varag'i
+Bo'laklash :: Sxema :: Ko'tarilish, burilish, tushish, tor joyni ajrating. :: Bo'laklar belgilandi
+Uzatma :: Jadval :: Har bo'lakka uzatma yozing. :: Uzatmalar to'g'ri
+Belgilar :: Kartochkalar :: Zarur ogohlantirish belgisini qo'ying. :: Belgilar joyida
+Ajralish :: Maketlar :: Tor joyda ajralishni ko'rsating. :: Yo'l beruvchi aniq
+Himoya :: Doska :: Rejani tushuntiring. :: Reja qabul qilindi
+@quiz
+? Burilishda sekinlash qachon tugaydi? | Burilishga kirishdan oldin | Burilish o'rtasida | Chiqishda | Umuman kerak emas
+? Uzun tushishda to'g'ri usul? | Past uzatma, dvigatel bilan tormozlash | Neytral | Doim tormoz bosish | Dvigatelni o'chirish
+? Nishablikda ajralish qiyin. Kim yo'l beradi? | Tushayotgan | Ko'tarilayotgan | Yengil avtomobil | Hech kim
+? 10 % nishablik nimani bildiradi? | 100 m da 10 m balandlik farqi | 10 km tushish | 10° burchak | 10 km/soat
+? Tor yo'lda to'siq sizning tomoningizda. | Siz yo'l berasiz | Qarshidagi yo'l beradi | Birga o'tiladi | Signal bergan o'tadi
+? Tepalik oxirida quvib o'tish: | Mumkin emas | Mumkin | Tez bo'lsa mumkin | Tunda mumkin
+? Tormoz qizishining belgisi? | Pedal yumshab, kuygan hid | Rul og'irlashishi | Signal ovozi | Chiroq xiraligi
+? Burilish ichida keskin tormoz: | Avtomobilni sirpantiradi | Barqaror qiladi | Farqi yo'q | Yoqilg'ini tejaydi
+? Yumshoq yo'l chetiga og'ir avtomobil chiqsa: | Cho'kib ag'darilishi mumkin | Tezroq yuradi | Tormoz yaxshilanadi | Hech narsa bo'lmaydi
+? Ko'rinish 40 m. Tezlik qanday bo'lishi kerak? | 40 m ichida to'xtay oladigan | Belgidagi eng yuqori | 90 km/soat | Farqi yo'q
+@gloss
+Tushish :: Descent :: Yo'lning pastga nishab qismi.
+Ko'tarilish :: Ascent :: Yo'lning yuqoriga nishab qismi.
+Ajralish :: Meeting, passing :: Qarama-qarshi transportlarning yonma-yon o'tishi.
+Cheklangan ko'rinish :: Limited visibility :: Yo'l uzoqqa ko'rinmaydigan holat.
+Dovon :: Mountain pass :: Tog'dan oshib o'tadigan yo'l.

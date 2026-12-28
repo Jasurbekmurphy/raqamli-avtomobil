@@ -1,0 +1,72 @@
+@meta
+goal: Sirpanchiq, notekis va tor yo'llarda xavfsiz tezlik hamda harakat usulini tanlashni o'rgatish.
+natija: Uch yo'l turi uchun tezlikni asoslaydi ;; Notekis yo'lda osmani asraydi ;; Loy va qumda to'xtab qolmaslik usulini biladi ;; Tor yo'lda xavfsiz ajraladi
+warm: «Qumga botgan avtomobilning gazini bossangiz nima bo'ladi?» || Yana chuqur botishini aytadi.
+method: «Uch yo'l — uch uslub» || Usullarni taqqoslash || 15 daqiqa || Uch guruh: sirpanchiq, notekis, tor ;; Har guruh gaz, tormoz, rul, tezlik uchun bittadan qoida yozadi ;; Qoidalar umumiy jadvalga jamlanadi || 12 katakli jadval to'ladi
+home: Botib qolgan avtomobilni chiqarish bo'yicha 6 qadamli yo'riqnoma yozing.
+task: Uch yo'l turi uchun gaz, tormoz, rul, tezlik jadvalini to'ldiring.
+task: Shag'al yo'lda oldingi avtomobildan uchadigan toshlardan saqlanishni yozing.
+@maruza
+### Sirpanchiq yo'l
+[slide: Tezlik muzda 20–30 ;; Bir vaqtda bitta harakat ;; Dvigatel bilan sekinlash ;; Masofa 8–10 soniya | skid.svg]
+Sirpanchiq yo'lda haydovchi «tuxum bosib turgandek» yumshoq harakat qiladi. Uzatma pasaytirilganda ham ilashish keskin qo'yib yuborilmaydi, aks holda yetakchi g'ildiraklar sirpanadi.
+Ko'tarilishda to'xtamasdan, bir tekis gaz bilan chiqiladi. Oldingi avtomobil cho'qqiga yetmaguncha pastda kutgan ma'qul.
+[fig: scene skid.svg :: Sirpanish va uni tuzatish :: skid]
+### Notekis yo'l
+[slide: Chuqurdan oldin tormoz, ichida emas ;; Diagonal o'tish — qiya kirish ;; Tosh va daraxt ildizi ;; Yer osti tirqishini bil | rough89.svg]
+Notekis yo'lda tezlik 20–40 km/soat. G'ildirak chuqurga tushayotganda tormoz qo'yib yuborilsa, osma erkin ishlaydi va zarbani yutadi.
+Suv to'ldirgan chuqurning tubi ko'rinmaydi. Uni aylanib o'tib bo'lmasa, birinchi uzatmada juda sekin o'tiladi.
+[fig: compare rough89.svg :: Chuqurdan o'tish :: To'g'ri | Xato :: Oldin sekinlash ;; Chuqurda tormozni qo'yish ;; Rulni mahkam ushlash ;; Past uzatma :: Ichida tormoz bosish ;; Tezlashib uchish ;; Keskin aylanish ;; Neytral]
+### Loy va qum
+[slide: To'xtama ;; Bir tekis gaz ;; Botsang — gaz bosma ;; Tagini tozala, taxta qo'y | mud89.svg]
+Loy va qumga kirishdan oldin uzatma tanlanadi va o'rtada almashtirilmaydi. G'ildirak joyida aylana boshlasa, gaz bosish avtomobilni faqat chuqurroq botiradi.
+Bunday holda g'ildirak oldi tozalanadi, ostiga taxta, shox yoki gilamcha qo'yiladi, keyin ikkinchi uzatmada sekin qo'zg'aladi. Itarayotganlar g'ildirak ortida turmaydi.
+[fig: chain mud89.svg :: Botib qolganda :: To'xta | Gaz bosma ;; Tozala | G'ildirak oldi ;; Qo'y | Taxta, shox, gilamcha ;; Qo'zg'al | 2-uzatma, yumshoq ;; Chiq | To'xtamay qattiq joygacha]
+### Tor yo'l
+[slide: 20–40 km/soat ;; Ikkala haydovchi uchun to'xtash joyi ;; Ko'zgularni yig' ;; Burilishda signal]
+Tor yo'lda ko'rinishning yarmida to'xtay oladigan tezlik tanlanadi, chunki qarshidagi ham sizga qarab yuryapti. Ko'zgular bir-biriga tegmasligi uchun kerak bo'lsa, yig'iladi.
+Tik jarlik tomonidagi haydovchi xavfliroq holatda, tog' tomonidagi iloji boricha devorga yaqinlashib, unga joy qoldiradi.
+### Umumiy jadval
+[slide: Gaz yumshoq ;; Tormoz oldindan ;; Rul silliq ;; Tezlik ko'rinishga mos]
+| Harakat | Sirpanchiq | Notekis | Tor |
+| Gaz | Juda yumshoq | Bir tekis, past | Past |
+| Tormoz | Oldindan, dvigatel bilan | Chuqurdan oldin | To'xtashga tayyor |
+| Rul | Kam va silliq | Mahkam | Aniq |
+| Tezlik | 20–40 | 20–40 | 20–40 |
+| Masofa | 8–10 s | 4 s | 4 s |
+@vaziyat
+Muzli ko'tarilish :: Oldingi avtomobil ko'tarilish o'rtasida to'xtab, orqaga sirpanmoqda. :: Yaqin turgan avtomobilni urib ketadi. :: Pastda katta masofa saqlab, u chiqqach ko'tariladi.
+Qumda botish :: Haydovchi gazni qattiq bosib, o'qqacha botdi. :: G'ildirak aylanishi qumni ostidan chiqaradi. :: To'xtab, tozalab, shina bosimi biroz pasaytiriladi, chiqqach qayta damlanadi.
+@savol
+Notekis yo'lda tormoz qachon bosiladi?
+Botib qolganda birinchi harakat nima?
+Muzli ko'tarilishga qanday chiqiladi?
+Tor yo'lda tezlik nimaga moslanadi?
+@xulosa
+Sirpanchiq yo'lda yumshoqlik, notekis yo'lda oldindan sekinlash, tor yo'lda to'xtashga tayyorlik muhim. Uchalasida ham tezlik past, harakatlar oldindan bajariladi.
+@xarita
+title: Uch yo'l turi uchun usul tanlash
+goal: Sirpanchiq, notekis, tor yo'lda gaz, tormoz, rul va tezlikni belgilash.
+tools: Yo'l rasmlari, maket, jadval, ish varag'i
+Tanish :: Rasm :: Yo'l turini va xavfini ayting. :: Tur aniqlandi
+Tezlik :: Jadval :: Xavfsiz tezlikni tanlang. :: Asoslandi
+Usul :: Maket :: Gaz, tormoz, rulni ko'rsating. :: Tartib to'g'ri
+Botish :: Sxema :: Chiqarish qadamlarini joylang. :: 5 qadam
+Xulosa :: Jadval :: 15 katakni to'ldiring. :: Jadval to'liq
+@quiz
+? Chuqurdan o'tishda tormoz: | Oldin bosiladi, ichida qo'yib yuboriladi | Ichida keskin bosiladi | Bosilmaydi va tezlashiladi | Faqat qo'l tormozi
+? Qumga botdingiz. Gaz bosilsa: | Yana chuqur botadi | Chiqib ketadi | Farqi yo'q | Shina soviydi
+? Loyda uzatma: | Oldindan tanlanib, almashtirilmaydi | Tez-tez almashtiriladi | Neytral | Eng yuqori
+? Tor yo'lda qanday tezlik? | Ko'rinishning yarmida to'xtaladigan | Eng yuqori | 90 km/soat | Farqi yo'q
+? Muzli ko'tarilishda oldingi avtomobil chiqayapti. | Pastda kutaman | Yopishib chiqaman | Quvib o'taman | Signal chalaman
+? Muzda oldingi avtomobilgacha masofa? | 8–10 s | 1 s | 2 s | 3 s
+? Botgan avtomobilni itarayotganlar qayerda turmaydi? | G'ildirak ortida | Yo'l yoqasida | Daraxt yonida | Turgan joyida
+? Suv to'lgan chuqurdan: | Aylanib yoki juda sekin | Tezlashib | Ko'z yumib | Neytralda
+? Shag'alda oldingi avtomobildan tosh uchmoqda. | Masofani oshiraman | Yaqinlashaman | Quvib o'taman tez | Oynani ochaman
+? Sirpanchiqda uzatma pasaytirilsa ilashish: | Silliq qo'yib yuboriladi | Keskin qo'yib yuboriladi | Ishlatilmaydi | Yarmida ushlab turiladi
+@gloss
+Notekis yo'l :: Rough road :: Chuqur va do'ngliklari ko'p yo'l.
+Yer osti tirqishi :: Ground clearance :: Avtomobil ostidan yo'lgacha bo'lgan masofa.
+Botib qolish :: Getting stuck :: G'ildirak yumshoq yerda aylana olmay qolishi.
+Ilashish muftasi :: Clutch :: Dvigatel va uzatmalar qutisini ulab-ajratuvchi mexanizm.
+Yetakchi g'ildirak :: Drive wheel :: Dvigatel kuchini yo'lga uzatuvchi g'ildirak.

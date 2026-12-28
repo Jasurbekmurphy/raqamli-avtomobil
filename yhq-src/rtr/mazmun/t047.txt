@@ -1,0 +1,70 @@
+@meta
+goal: Ishorani o'z vaqtida berish, ko'zgu va ko'r zonani tekshirish bilan bog'lash hamda boshqa ishtirokchilarni aniq xabardor qilish ko'nikmasini shakllantirish.
+natija: «Ko'zgu — ishora — manevr» tartibini tushuntiradi ;; Ishora berish vaqtini tezlikka qarab hisoblaydi ;; Ko'r zonani tekshirish usulini biladi ;; Chalg'ituvchi ishora oqibatini aytadi
+warm: «Ishora berib shu zahoti burildi — bu ishora hisobmi?» degan bahsni boshlaydi. || Fikrini misol bilan asoslaydi.
+method: «Uch soniya» || Ishora berish vaqtini his qilish || 10 daqiqa || O'quvchi bo'lak almashtirishni so'z bilan aytadi ;; Juftligi ishoradan manevrgacha vaqtni o'lchaydi ;; 3 soniyadan kam bo'lsa takrorlaydi || Ishora va manevr orasida doim vaqt qoladi
+home: Yo'lovchi sifatida 10 ta bo'lak almashtirishni kuzating, nechtasida ishora o'z vaqtida berilganini yozing.
+task: 40, 60 va 90 km/soatda 3 soniyada bosiladigan yo'lni hisoblang.
+task: «Kech ishora» sabab bo'lgan YTH zanjirini chizing.
+@maruza
+### Oldindan berilgan ishora
+[slide: Manevrdan oldin ;; Boshqalar tushunishi uchun vaqt ;; Juda erta ham bo'lmasin | time47.svg]
+Ishora manevrni boshlashdan oldin, boshqalar uni ko'rib tushunishiga yetarli vaqt bilan beriladi. Rul bilan bir vaqtda yoqilgan ishora hech kimni ogohlantirmaydi.
+Amaliyotda shaharda burilishdan taxminan 30–50 metr, trassada 100–150 metr oldin, vaqt hisobida kamida uch-besh soniya oldin berish tavsiya etiladi.
+Juda erta berilsa ham chalg'itadi: orada boshqa ko'cha bo'lsa, boshqalar sizni o'sha yerga buriladi deb o'ylaydi.
+[fig: bars time47.svg :: 3 soniyada bosiladigan yo'l :: 40 km/soat|33|m ;; 60 km/soat|50|m ;; 90 km/soat|75|m ;; 100 km/soat|83|m]
+### Ko'zgu — ishora — manevr
+[slide: Ko'zgularga qara ;; Ishora ber ;; Yelka osha tekshir ;; Silliq bajar ;; Ishorani o'chir | msm47.svg]
+Xavfsiz manevr doim bir xil tartibda bajariladi. Avval ko'zgularda bo'shliq izlanadi, keyin ishora beriladi, so'ng ko'r zona boshni burib tekshiriladi va shundan keyingina rul buriladi.
+Ishorani ko'zguga qaramasdan yoqish orqadagini keskin tormozga majbur qilishi mumkin.
+[fig: chain msm47.svg :: Ko'zgu — ishora — manevr :: Ko'zgu | Ichki va yon ;; Ishora | 3–5 soniya oldin ;; Yelka | Ko'r zona ;; Manevr | Silliq rul ;; O'chir | Ishora qolmasin]
+### Ko'r zona
+[slide: Oynada ko'rinmaydigan joy ;; Mototsikl to'liq yashirinadi ;; Boshni burish — 1 soniya ;; Yuk avtomobilida zona katta | blind_spot.svg]
+Yon ko'zgu avtomobil orqa qanoti yonidagi hududni to'liq ko'rsatmaydi. Mototsikl yoki kichik avtomobil shu yerda butunlay ko'rinmay qolishi mumkin.
+Yuk avtomobili va avtobusda ko'r zona ancha katta: uning oldi, orqasi va o'ng tomoni. Haydovchining ko'zgusi sizga ko'rinmasa, u ham sizni ko'rmayapti.
+[fig: scene blind_spot.svg :: Yon ko'zguning ko'r zonasi :: blind_spot]
+### Boshqalarni xabardor qilishning qo'shimcha usullari
+[slide: Tormozga yengil bosish ;; Bo'lakdagi o'rni ;; Yaqin chiroqni miltillatish ;; Ko'z bilan aloqa]
+Tirbandlik oxiriga yaqinlashganda stop-chiroqni bir necha marta yoqib-o'chirish orqadagini ogohlantiradi, ayrim haydovchilar avariya chirog'ini ham qisqa yoqadi.
+Bo'lak ichidagi o'rin ham gapiradi: o'ngga burilishdan oldin o'ng tomonga yaqinlashish niyatni tasdiqlaydi.
+### Chalg'ituvchi ishora
+[slide: O'chirilmagan ishora ;; Noto'g'ri tomon ;; Miltillagan chiroqni «o't» deb tushunish | shot-crash.webp]
+Asosiy yo'ldagi avtomobilning o'ng ishorasi yonib tursa, yon ko'chadagi haydovchi «u buriladi» deb chiqib ketishi mumkin. Aslida esa ishora oldingi manevrdan qolib ketgan.
+Shuning uchun boshqaning ishorasiga to'liq ishonmang: u haqiqatan sekinlashganini va burila boshlaganini kuting.
+@vaziyat
+Unutilgan ishora :: Asosiy yo'ldagi avtomobil o'ng ishorasini yoqib kelmoqda, lekin sekinlashmayapti. :: Ishora avvalgi bo'lak almashtirishdan qolgan bo'lishi mumkin. :: U burila boshlaguncha chiqilmaydi.
+Yuk avtomobili yonida :: Siz yuk avtomobilining o'ng tomonida, kabinasi orqasida ketmoqdasiz. :: Haydovchi sizni ko'zguda ko'rmaydi va o'ngga burilishi mumkin. :: Orqada qoling yoki tez va xavfsiz o'tib keting, yonida turmang.
+@savol
+Ishora manevrdan qancha oldin beriladi?
+«Ko'zgu — ishora — manevr» tartibini ayting.
+Ko'r zona qanday tekshiriladi?
+Juda erta berilgan ishora nega xavfli?
+Boshqaning ishorasiga nega to'liq ishonmaymiz?
+@xulosa
+Foydali ishora manevrdan 3–5 soniya oldin, ko'zgu tekshirilgandan keyin beriladi. Ko'r zona boshni burish bilan tekshiriladi. Manevr tugagach ishora o'chiriladi.
+@xarita
+title: Ko'zgu va ko'r zonani tekshirish
+goal: Ko'zgularni sozlash, ko'r zonani aniqlash va ishora vaqtini hisoblash.
+tools: O'quv avtomobili, konuslar, ruletka, sekundomer
+safety: Avtomobil dvigateli o'chirilgan, qo'l tormozida. O'quvchi avtomobil orqasida turganda dvigatel ishga tushirilmaydi.
+Ko'zguni sozlash :: Avtomobil :: O'z avtomobilingizning cheti ozgina ko'rinadigan qilib sozlang. :: Uch ko'zgu sozlandi
+Ko'r zona :: Konuslar :: Yordamchi yurib, ko'rinmaydigan joylarni konus bilan belgilasin. :: Zona belgilandi
+O'lchash :: Ruletka :: Zona o'lchamini yozing. :: O'lcham yozildi
+Vaqt :: Sekundomer :: Ko'zgu, ishora, yelka, manevrni ovoz chiqarib bajaring. :: Kamida 3 soniya
+Hisob :: Kalkulyator :: 60 km/soat uchun yo'lni toping. :: 50 metr
+@quiz
+? To'g'ri ketma-ketlik qaysi? | Ko'zgu, ishora, yelka, manevr | Manevr, ishora, ko'zgu | Ishora, manevr, ko'zgu | Manevr, ko'zgu, ishora
+? 60 km/soatda 3 soniyada taxminan necha metr yuriladi? | 50 m | 10 m | 20 m | 180 m
+? Ko'r zona qanday tekshiriladi? | Boshni burib qarab | Radio orqali | Signal bilan | Faqat ichki ko'zguda
+? Ishora rul bilan bir vaqtda yoqildi. Bu: | Kech ishora | To'g'ri ishora | Erta ishora | Zarur emas
+? Asosiy yo'ldagi avtomobil o'ng ishorada, lekin sekinlashmayapti. | Kutaman | Oldidan chiqaman | Signal chalaman | Tezlashib chiqaman
+? Yuk avtomobili haydovchisining ko'zgusini ko'rmayapsiz. Demak: | U ham sizni ko'rmayapti | U sizni ko'radi | Ko'zgu iflos | Xavf yo'q
+? Burilishgacha orada yana bir ko'cha bor. Ishorani qachon berasiz? | O'sha ko'chadan o'tgach | 500 m oldin | Umuman bermayman | Burilgandan keyin
+? Qaysi transport ko'r zonada eng oson yashirinadi? | Mototsikl | Avtobus | Yuk poyezdi | Traktor
+? Tirbandlik oxiriga yetganda orqadagini qanday ogohlantirasiz? | Stop-chiroqni bir necha bor yoqib | Chiroqlarni o'chirib | Chapga chiqib | Hech qanday
+? Manevrdan keyin o'chirilmagan ishora: | Boshqalarni chalg'itadi | Foydali | Ustuvorlik beradi | Zararsiz
+@gloss
+Ko'r zona :: Blind spot :: Ko'zguda ko'rinmaydigan, avtomobil yonidagi hudud.
+Yelka osha qarash :: Shoulder check :: Boshni burib ko'r zonani tekshirish.
+Yon ko'zgu :: Side mirror :: Avtomobil yon-orqasini ko'rsatuvchi ko'zgu.
+Chalg'ituvchi ishora :: Misleading signal :: Haydovchining haqiqiy niyatiga mos kelmaydigan ishora.

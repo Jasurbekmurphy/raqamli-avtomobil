@@ -1,0 +1,69 @@
+@meta
+goal: Burilish ko'rsatkichlari, stop-chiroq, avariya va tovush ishoralaridan foydalanish vaziyatlarini tahlil qilish va to'g'ri ishorani tanlash ko'nikmasini mustahkamlash.
+natija: Vaziyatga mos ishorani tanlaydi ;; Ishora berish vaqtini to'g'ri belgilaydi ;; Ishora xatolarini topib tuzatadi ;; Avtomobil ishoralarini amalda tekshiradi
+warm: Panel rasmini ko'rsatib, uchta nazorat chirog'ining ma'nosini so'raydi. || Belgilarni taniydi.
+method: «Xatoni tuzat» || Noto'g'ri ishorani aniqlash || 20 daqiqa || Har kartochkada bitta ishora xatosi tasvirlangan ;; Guruh xatoni, oqibatni va to'g'ri ishorani yozadi ;; Javoblar ko'rgazma qilib ilinadi || Guruh o'nta xatodan kamida sakkiztasini tuzatadi
+home: O'z yo'nalishingiz bo'yicha (uydan texnikumgacha) kerak bo'ladigan barcha ishoralar ro'yxatini tuzing.
+task: Turargohdan chiqib, chapga burilib, bo'lak almashtirib, to'xtaydigan yo'lda ishoralar ketma-ketligini yozing.
+task: O'nta vaziyat uchun «ishora — vaqti — o'chirish» jadvalini to'ldiring.
+@maruza
+### Vaziyatlar jadvali
+[slide: Vaziyatni o'qi ;; Ishorani tanla ;; Vaqtini belgila ;; O'chirishni unutma | signs45.svg]
+| Vaziyat | To'g'ri ishora |
+| Yo'l chetidan qo'zg'alish | Chap burilish |
+| Yo'l chetiga to'xtash | O'ng burilish |
+| Chapga qayrilish | Chap burilish |
+| Aylanma chorrahadan chiqish | O'ng burilish |
+| Relsda majburiy to'xtash | Avariya, tovush: 1 uzun 3 qisqa |
+| Trassada kunduzi quvib o'tish | Chap burilish, zarur bo'lsa qisqa tovush |
+| Dvigatel bo'lakda o'chdi | Avariya ishorasi va belgi |
+Guruh jadvalni kamida uchta yangi vaziyat bilan to'ldiradi.
+### 1-topshiriq: yo'nalish bo'yicha ishoralar
+[slide: Turargohdan chiqish — chap ;; Chorrahada chapga — chap ;; O'ng bo'lakka — o'ng ;; To'xtash — o'ng | route48.svg]
+O'quvchi yo'nalishni xaritada qalam bilan yurib, har bir nuqtada ishorani ovoz chiqarib aytadi. Ishoradan oldin «ko'zgu» so'zini, keyin «o'chirdim» so'zini aytish shart.
+[fig: chain route48.svg :: Yo'nalishdagi ishoralar :: Chiqish | Chap ishora ;; Chapga burilish | Chap ishora ;; Bo'lak almashtirish | O'ng ishora ;; To'xtash | O'ng ishora]
+### 2-topshiriq: xatolarni tuzatish
+[slide: Kech ishora ;; O'chirilmagan ishora ;; Avariya chirog'i bilan noto'g'ri to'xtash ;; Zebrada signal | blind_spot.svg]
+Kartochkalarda eng ko'p uchraydigan xatolar beriladi: rul bilan birga ishora, ko'r zonani tekshirmaslik, zebradagi piyodaga signal chalish, taqiqlangan joyda avariya chirog'i bilan turish.
+Har xato uchun kimga xavf tug'ilishi yoziladi.
+[fig: scene blind_spot.svg :: Ko'r zona tekshirilmagan holat :: blind_spot]
+### 3-topshiriq: avtomobilda tekshirish
+[slide: Juft bo'lib ishlash ;; 8 ta chiroq ;; Qo'l ishorasi bilan muloqot ;; Varaqani to'ldirish | lane_change.svg]
+Bir o'quvchi salonda, ikkinchisi tashqarida turadi. Tashqaridagi o'quvchi bosh barmog'ini ko'tarsa ishora ishlayapti, qo'lini kessa ishlamayapti degani.
+Bo'lak almashtirish sxemasida esa ishora va yelka osha qarash nuqtalari belgilanadi.
+[fig: scene lane_change.svg :: Bo'lak almashtirishda ishora :: lane_change]
+@vaziyat
+Aylanma chorrahadan chiqish :: Haydovchi aylanma chorrahadan ishorasiz chiqdi, kirayotgan avtomobil uni davom etadi deb kutdi. :: Ishora bo'lsa, u kutmasdan kirar, oqim tezlashar edi. :: Chiqishdan oldin o'ng ishora beriladi.
+Dvigatel tunda o'chdi :: Trassada, qorong'ida dvigatel o'chdi, avtomobil qisman bo'lakda qoldi. :: Orqadan kelayotganlar uni kech ko'radi. :: Avariya ishorasi, nimcha, belgi kamida 30 metrga, yo'lovchilar yo'l chetidan tashqariga.
+@savol
+Turargohdan chiqishda qaysi ishora beriladi?
+Aylanma chorrahadan chiqishda-chi?
+Ishoradan oldin va keyin qanday harakat shart?
+Trassada dvigatel o'chsa qaysi ishoralar kerak?
+@xulosa
+Har bir manevrning o'z ishorasi, vaqti va o'chirish nuqtasi bor. Ishora ko'zgu va ko'r zonani tekshirish bilan birga beriladi. Avtomobil ishoralari har safar oldidan tekshiriladi.
+@xarita
+title: Ishoralardan foydalanish bo'yicha amaliy ish
+goal: Yo'nalish bo'ylab ishoralarni to'g'ri tanlash va avtomobilda tekshirish.
+tools: Yo'nalish xaritasi, vaziyat kartochkalari, o'quv avtomobili, tekshirish varaqasi
+Yo'nalish :: Xarita :: Kamida to'rt manevrli yo'l chizing. :: Yo'l tayyor
+Ishoralar :: Ish varag'i :: Har manevrga ishora va vaqt yozing. :: Ishoralar to'g'ri
+Xatolar :: Kartochkalar :: Xatoni topib, tuzating. :: 8 tasi tuzatildi
+Avtomobil :: O'quv avtomobili :: Juft bo'lib barcha ishoralarni tekshiring. :: Varaqa to'ldirildi
+Tahlil :: Suhbat :: Eng xavfli xatoni tanlab izohlang. :: Xulosa aytildi
+@quiz
+? Yo'l chetidan qo'zg'alishda qaysi ishora? | Chap burilish | O'ng burilish | Avariya | Ishora kerak emas
+? Yo'l chetiga to'xtashda? | O'ng burilish | Chap burilish | Tovush | Uzoq chiroq
+? Aylanma chorrahadan chiqishda? | O'ng ishora | Chap ishora | Avariya | Ishorasiz
+? Zebradagi piyodaga signal chalish: | Noto'g'ri, kutish kerak | To'g'ri | Shart | Faqat tunda mumkin
+? Trassada, qorong'ida avtomobil bo'lakda qoldi. Birinchi ishora? | Avariya | O'ng burilish | Salon chirog'i | Hech narsa
+? Qayrilishda qaysi ishora beriladi? | Chap | O'ng | Avariya | Tovush
+? Avariya belgisi trassada kamida qayerga qo'yiladi? | 30 m | 2 m | 5 m | 10 m
+? Bo'lak almashtirishda ishoradan keyin darhol nima qilinadi? | Ko'r zona tekshiriladi | Rul keskin buriladi | Tormoz bosiladi | Ishora o'chiriladi
+? Relsda majburiy to'xtaganda tovush signali? | 1 uzun 3 qisqa | 2 uzun | 1 qisqa | Berilmaydi
+? Ishorani tekshirishda nechta odam qulay? | Ikki kishi | O'n kishi | Faqat haydovchi | Hech kim
+@gloss
+Manevr nuqtasi :: Manoeuvre point :: Yo'nalishda harakat o'zgaradigan joy.
+Tekshirish varaqasi :: Inspection sheet :: Texnik ko'rik natijalari yoziladigan varaq.
+Tirbandlik :: Traffic jam :: Transport oqimining juda sekinlashishi yoki to'xtashi.
+Yo'l cheti :: Roadside, shoulder :: Qatnov qismiga tutash yo'l qismi.

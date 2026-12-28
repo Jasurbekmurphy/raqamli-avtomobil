@@ -1,0 +1,48 @@
+@meta
+form: Ko'rgazmali ma'ruza, ishoralarni ko'rsatib berish, 3D missiya
+methods: «Men — tartibga soluvchi» rolli mashqi, sxema bilan ishlash, 3D missiya «Tartibga soluvchi»
+tools: Taqdimot, RTR (sxemalar, 3D missiya), tayoqcha (jezl) maketi, chorraha sxemasi
+result: O'quvchi tartibga soluvchining asosiy va qo'shimcha ishoralarini taniydi, ularga muvofiq haydovchi va piyoda harakatini aniqlaydi.
+warm: «Svetofor yashil, lekin tartibga soluvchi «to'xta» demoqda. Kimga bo'ysunasiz?» savoli. || Javob beradi, asoslaydi.
+main: Tartibga soluvchi shaxs va vakolati, asosiy ishoralar (qo'llar yonga, o'ng qo'l yuqoriga, o'ng qo'l oldinga), qo'shimcha ishoralar (hushtak, qo'l harakati), svetofordan ustunligi va piyodalar harakatini tushuntiradi.
+fix: «Men — tartibga soluvchi»: o'quvchi navbat bilan ishora ko'rsatadi, qolganlar sxemada qaysi yo'nalishga ruxsat ekanini aytadi; 3D missiyada tartibga soluvchi bilan chorraha. || Ishora ko'rsatadi, yo'nalishlarni aytadi.
+home: Uchta asosiy ishora uchun to'rt tomondan kelayotgan haydovchi harakatini jadvalga yozing.
+method: «Men — tartibga soluvchi» || Ishoralarni amaliy o'zlashtirish || 15 daqiqa || Sinf o'rtasiga «chorraha» belgilanadi ;; Bir o'quvchi tartibga soluvchi bo'lib ishora ko'rsatadi ;; To'rt tomondagi «haydovchilar» harakat qiladi yoki to'xtaydi ;; Xatolar muhokama qilinadi || O'quvchi ishoraga muvofiq to'g'ri harakatni tanlaydi
+task: Uchta asosiy ishora jadvalini to'rt tomon uchun to'ldiring.
+task: 3D missiya «Tartibga soluvchi»ni bajaring.
+
+@slides
+Tartibga soluvchi shaxs ishoralari va svetofor ishoralariga muvofiq harakatlanish :: 23-mavzu · Nazariy mashg'ulot :: :: Yigirma uchinchi mavzuda tartibga soluvchi shaxs ishoralarini va ularga muvofiq harakatlanishni o'rganamiz.
+Dars rejasi :: Tartibga soluvchi kim? ;; Asosiy ishoralar ;; Qo'shimcha ishoralar ;; Svetofordan ustunlik ;; Piyodalar :: :: Tartibga soluvchi kimligini, asosiy va qo'shimcha ishoralarni, uning svetofordan ustunligini va piyodalar harakatini ko'rib chiqamiz.
+Tartibga soluvchi :: YPX xodimi ;; Belgili kiyim, tayoqcha ;; Svetofor va belgilardan ustun :: shot-regulator.webp :: Tartibga soluvchi — maxsus kiyimdagi vakolatli shaxs. Uning ishoralari svetofor, belgi va chiziqlardan ustun turadi.
+Qo'llar yonga uzatilgan :: Chap va o'ng yonidan — to'g'riga va o'ngga ;; Piyodalar — ko'kragi va orqasi bo'ylab ;; Ko'krak va orqa tomondan — to'xta :: regulator.svg :: Qo'llar yonga uzatilgan bo'lsa, chap va o'ng yon tomondan to'g'riga va o'ngga harakatlanish mumkin. Ko'krak va orqa tomondan esa harakat taqiqlanadi.
+O'ng qo'l yuqoriga :: Barcha yo'nalishlarda harakat taqiqlanadi ;; Sariq ishora ma'nosida :: :: O'ng qo'l yuqoriga ko'tarilsa, barcha yo'nalishlarda harakat taqiqlanadi. Bu ishora sariq svetofor ma'nosiga ega.
+O'ng qo'l oldinga :: Chap yon tomondan — barcha yo'nalishga ;; Ko'krak tomondan — faqat o'ngga ;; Orqa va o'ng tomondan — to'xta :: :: O'ng qo'l oldinga uzatilsa, chap yon tomondan barcha yo'nalishga, ko'krak tomondan faqat o'ngga harakatlanish mumkin. Orqa va o'ng yon tomondan harakat taqiqlanadi.
+Qo'shimcha ishoralar :: Hushtak — diqqat ;; Qo'l bilan to'xtash ishorasi ;; Ovoz kuchaytirgich :: :: Tartibga soluvchi hushtak, qo'l harakati va ovoz kuchaytirgich bilan qo'shimcha ishoralar berishi mumkin. Ularga darhol amal qiling.
+Ishorani noto'g'ri tushunish — oqibat :: Ko'krak tomondan harakat — to'qnashuv ;; 2 BHM jarima :: shot-crash.webp :: 3D missiyada tartibga soluvchi ishorasini noto'g'ri tushunsangiz, kesishuvchi oqimga duch kelasiz.
+Mustahkamlash :: «Men — tartibga soluvchi» ;; 3D missiya :: :: Endi ishoralarni o'zimiz ko'rsatib mashq qilamiz va 3D missiyani bajaramiz.
+
+@figs
+scene regulator.svg :: Tartibga soluvchining asosiy ishoralari :: regulator
+shot-regulator.webp :: Chorrahada tartibga soluvchi (3D sahna)
+grid reg23.svg :: Ishoralarni eslab qolish :: ↔ | Qo'llar yonga | «Ko'krak va orqa — devor, yonlar — yo'l» ;; ↑ | O'ng qo'l yuqoriga | «Hamma to'xtaydi» ;; → | O'ng qo'l oldinga | «Chap yon — hammasi, ko'krak — faqat o'ngga»
+scene intersection_equal.svg :: Chorraha sxemasi (mashq uchun) :: intersection_equal
+
+@xarita
+title: Amaliy topshiriq: tartibga soluvchi ishoralari jadvali
+goal: Uchta asosiy ishorada to'rt tomondan kelayotgan haydovchilar harakatini aniqlash.
+tools: Chorraha sxemasi, jezl maketi, RTR, ish varag'i
+safety: Sinfdagi rolli mashqda yugurmang, tartib bilan harakatlaning.
+Ishorani ko'rsatish :: Jezl maketi :: Tartibga soluvchi rolidagi o'quvchi ishora ko'rsatadi. :: Ishora ko'rsatildi
+Tomonlarni aniqlash :: Sxema :: Ko'krak, orqa, chap va o'ng yon tomonlarini sxemada belgilang. :: Tomonlar belgilandi
+Harakatni aniqlash :: Ish varag'i :: Har tomon uchun ruxsat etilgan yo'nalishni yozing. :: Jadval to'ldirildi
+Rolli mashq :: Sinf :: «Haydovchilar» ishoraga muvofiq harakat qiladi. :: Xatolar aniqlandi
+3D missiya :: RTR :: «Tartibga soluvchi» missiyasini bajaring. :: Xatosiz
+check: Ishoralar to'g'ri ko'rsatildi ;; Tomonlar to'g'ri ;; Jadval to'liq ;; Rolli mashq bajarildi ;; 3D missiya bajarildi
+
+@gloss
+Tartibga soluvchi :: Traffic controller :: Harakatni ishoralar bilan boshqaruvchi vakolatli shaxs.
+Jezl (tayoqcha) :: Traffic baton :: Tartibga soluvchi ishoralarni ko'rsatishda ishlatadigan oq-qora tayoqcha.
+Asosiy ishora :: Basic signal :: Qo'llar holati bilan beriladigan asosiy ishoralar.
+Qo'shimcha ishora :: Additional signal :: Hushtak, qo'l harakati yoki ovoz bilan beriladigan ishora.
+Ko'krak tomoni :: Front side :: Tartibga soluvchining yuzi qaragan tomon.

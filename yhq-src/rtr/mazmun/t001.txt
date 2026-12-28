@@ -1,0 +1,72 @@
+@meta
+form: Kirish-axborotli ma'ruza, taqdimot va 3D missiya bilan namoyish, juftlikda ishlash
+methods: Aqliy hujum, «Nima bo'ladi, agar...?» savollari, klaster, 3D missiya tahlili
+tools: Taqdimot, RTR, 3D missiya «Shahar bo'ylab birinchi safar», YHQ matni (lex.uz), kartochkalar
+result: O'quvchi YHQ tushunchasi va maqsadlarini izohlaydi, ishtirokchilar mas'uliyatini farqlaydi, YTH omillarini sanaydi.
+warm: «Agar yo'llarda qoidalar bo'lmasa nima bo'lardi?» savoli bilan aqliy hujum o'tkazadi, javoblarni doskaga yozadi. || Fikr bildiradi, hayotiy misollar keltiradi.
+main: YHQ tushunchasi, maqsadlari, ishtirokchilar va tartibga solish vositalarini taqdimot orqali tushuntiradi; 3D missiyada qizil chiroqdan o'tish oqibatini namoyish qiladi.
+fix: «YHQ maqsadlari» klasterini tuzdiradi; 3D missiyani bitta o'quvchi o'ynaydi, guruh xatolarni tahlil qiladi. || Klaster tuzadi, missiyadagi xatolar va oqibatlarini izohlaydi.
+home: YHQ ning 6 ta maqsadini yozing va har biriga o'z hayotingizdan bittadan misol keltiring.
+method: Klaster «YHQ maqsadlari» || YHQ maqsadlarini tizimlashtirish || 10 daqiqa || Doska markaziga «YHQ» yoziladi ;; Juftliklar maqsadlarni kartochkalarga yozib, atrofga yopishtiradi ;; Har maqsadga bittadan misol qo'shiladi || O'quvchi 6 ta maqsadni misollar bilan izohlaydi
+method: «Nima bo'ladi, agar...?» || Qoida buzilishi oqibatini anglash || 10 daqiqa || O'qituvchi 3D missiyada qizil chiroqdan o'tadi ;; O'quvchilar oqibatni (urilish, jarima) kuzatadi ;; Juftliklar qaysi qoida buzilganini va to'g'ri harakatni yozadi || O'quvchi xato va oqibat o'rtasidagi bog'liqlikni tushuntiradi
+task: YHQ maqsadlari bo'yicha klaster tuzing.
+task: Yo'l belgilari, svetofor va yo'l chiziqlari vazifalarini taqqoslovchi jadval tuzing.
+task: 3D missiyani 3 yulduz bilan bajaring va natija skrinshotini yuboring.
+
+@slides
+Yo'l harakati qoidalarining mazmuni va asosiy maqsadlari :: 1-mavzu · Nazariy mashg'ulot :: :: Assalomu alaykum. Bugun yo'l harakati qoidalarining mazmuni va asosiy maqsadlari bilan tanishamiz.
+Dars rejasi :: YHQ haqida tushuncha ;; Asosiy maqsadlar ;; Ishtirokchilar va mas'uliyat ;; Tartibga solish vositalari ;; YTH omillari :: :: Darsimiz besh qismdan iborat: qoidalar tushunchasi, ularning maqsadlari, ishtirokchilar, tartibga solish vositalari va yo'l-transport hodisalari omillari.
+YHQ nima? :: Harakat tartibini belgilaydi ;; Barcha ishtirokchilar uchun majburiy ;; VMQ 2022-yil 12-aprel, 172-son :: img/image2.webp :: Yo'l harakati qoidalari — yo'llarda harakatlanish tartibini, ishtirokchilarning majburiyatlari va xavfsizlik talablarini belgilovchi qoidalar majmui. Amaldagi qoidalar Vazirlar Mahkamasining 2022-yil 12-apreldagi 172-son qarori bilan tasdiqlangan.
+Asosiy maqsadlar :: Hayot va sog'liqni himoya qilish ;; Harakat tartibi ;; YTH ning oldini olish ;; Mol-mulkni asrash ;; Oqim samaradorligi :: goals1.svg :: Qoidalarning eng muhim maqsadi — inson hayoti va sog'lig'ini himoya qilish. Shuningdek, ular harakat tartibini ta'minlaydi, hodisalarning oldini oladi va mol-mulkni asraydi.
+Ishtirokchilar :: Haydovchi ;; Piyoda ;; Yo'lovchi ;; Servis mutaxassisi — texnik sozlik :: :: Yo'lda haydovchi, piyoda va yo'lovchi ishtirok etadi. Avtomobillar servisi mutaxassisi esa transport vositasining texnik sozligi orqali xavfsizlikka hissa qo'shadi.
+Tartibga solish vositalari :: Yo'l belgilari ;; Svetoforlar ;; Yo'l chiziqlari ;; Tartibga soluvchi ishoralari :: shot-light.webp :: Harakat yo'l belgilari, svetoforlar, yo'l chiziqlari va tartibga soluvchining ishoralari bilan boshqariladi. Tartibga soluvchi ishorasi svetofor va belgilardan ustun turadi.
+YTH omillari :: Inson omili ;; Texnik nosozlik ;; Yo'l va ob-havo ;; Boshqalarning kutilmagan harakati :: factors1.svg :: Yo'l-transport hodisalari ko'pincha inson xatosidan kelib chiqadi. Texnik nosozlik, yo'l va ob-havo sharoiti ham xavfni oshiradi.
+Xatoning oqibati :: Qizil chiroqda o'tish — 2 BHM jarima ;; Yon tomondan urilish xavfi ;; Har bir xato — kimningdir hayoti :: shot-crash.webp :: 3D missiyada qizil chiroqdan o'tsangiz, yon tomondan kelayotgan avtomobil sizga uriladi. Real hayotda bunday xato jarima bilan emas, inson hayoti bilan o'lchanadi.
+Mustahkamlash :: Klaster «YHQ maqsadlari» ;; 3D missiya «Shahar bo'ylab birinchi safar» :: :: Endi mavzuni mustahkamlaymiz: maqsadlar klasterini tuzamiz va 3D missiyani bajaramiz.
+
+@figs
+grid goals1.svg :: Yo'l harakati qoidalarining maqsadlari :: 1 | Hayot va sog'liq | Insonlarni jarohat va o'limdan himoya qilish ;; 2 | Harakat tartibi | Kim, qayerda, qachon harakatlanishini belgilash ;; 3 | YTH oldini olish | Xavfli vaziyatlarni kamaytirish ;; 4 | Mol-mulk | Transport va yo'l inshootlarini asrash ;; 5 | Samaradorlik | Tirbandlik va keskin to'xtashlarni kamaytirish ;; 6 | Mas'uliyat | Ishtirokchilarning o'zaro hurmati
+grid factors1.svg :: Yo'l-transport hodisalari omillari :: I | Inson omili | Tezlik, masofa, charchoq, chalg'ish ;; T | Texnik holat | Tormoz, rul, shina, chiroqlar ;; Y | Yo'l va ob-havo | Yomg'ir, muz, tuman, chuqurlar ;; B | Boshqalar | Kutilmagan piyoda va manevrlar
+img/image2.webp :: Chorrahada svetofor, belgilar va piyodalar
+shot-light.webp :: Svetofor bilan boshqariladigan chorraha (3D sahna)
+img/image28.webp :: Svetofor va belgilar birgalikda
+sign-pedestrians.png :: «Piyodalar o'tish joyi» ogohlantiruvchi belgisi
+
+@xarita
+title: Amaliy topshiriq: YHQ maqsadlarini 3D missiyada tahlil qilish
+goal: 3D missiyada qoidalarga rioya qilish va har bir xato oqibatini YHQ maqsadi bilan bog'lash.
+tools: Kompyuter yoki smartfon, RTR (3D missiya), ish varag'i
+safety: Kompyuter bilan ishlashda ko'z uchun har 20 daqiqada tanaffus qiling; qurilma zaryadlagichlarini ehtiyotkorlik bilan ulang.
+Missiya bilan tanishish :: RTR, 3D missiya :: Missiya brifingini o'qing, maqsadlarni ish varag'iga yozing. :: Maqsadlar yozildi
+Xavfsizlik kamari :: 3D missiya :: Harakatdan oldin kamarni taqing (B tugmasi). :: Kamar taqildi, ball kamaymadi
+Piyodalar o'tish joyi :: 3D missiya :: O'tish joyiga yaqinlashganda tezlikni pasaytiring va piyodani o'tkazing. :: Piyoda xavfsiz o'tdi
+Svetofor :: 3D missiya :: Sariq yoki qizilda to'xtash chizig'i oldida to'xtang, yashilda harakatlaning. :: Qoidabuzarlik yo'q
+Tahlil :: Ish varag'i :: Har bir bosqichni YHQ maqsadlaridan biri bilan bog'lab yozing. :: 3 ta bog'liqlik yozildi
+check: Missiya maqsadlari yozildi ;; Kamar taqildi ;; Piyodaga yo'l berildi ;; Svetoforda to'g'ri to'xtaldi ;; Har bir harakat YHQ maqsadi bilan bog'landi
+
+@quiz
+? Amaldagi Yo'l harakati qoidalari qaysi hujjat bilan tasdiqlangan?
+- Prezident farmoni, 2013-yil
++ Vazirlar Mahkamasining 2022-yil 12-apreldagi 172-son qarori
+- Ma'muriy javobgarlik kodeksi
+- Avtoservis ichki tartibi
+? YHQ ning eng muhim maqsadi qaysi?
+- Jarima undirish
++ Inson hayoti va sog'lig'ini himoya qilish
+- Avtomobillar sonini kamaytirish
+- Yo'llarni tez qurish
+? Tartibga soluvchining ishorasi svetofor ishorasiga zid bo'lsa, qaysi biriga amal qilinadi?
+- Svetoforga
++ Tartibga soluvchining ishorasiga
+- Yo'l belgisiga
+- Haydovchi o'zi tanlaydi
+
+@gloss
+Yo'l harakati :: Road traffic :: Yo'llarda odamlar va yuklarning transport vositalari yordamida yoki ularsiz harakatlanishi.
+Yo'l harakati qoidalari (YHQ) :: Traffic rules :: Yo'llarda harakatlanish tartibi, ishtirokchilar majburiyatlari va xavfsizlik talablarini belgilovchi qoidalar majmui.
+Yo'l harakati ishtirokchisi :: Road user :: Harakat jarayonida bevosita qatnashayotgan shaxs: haydovchi, piyoda, yo'lovchi.
+Haydovchi :: Driver :: Transport vositasini boshqarayotgan shaxs.
+Piyoda :: Pedestrian :: Yo'lda transport vositasidan tashqarida bo'lgan va harakatlanayotgan shaxs.
+Svetofor :: Traffic light :: Yorug'lik ishoralari bilan transport va piyodalar harakatini tartibga soluvchi qurilma.
+Yo'l-transport hodisasi (YTH) :: Road traffic accident :: Transport vositasining harakati bilan bog'liq holda odamlar jarohatlanishi, halok bo'lishi yoki mulkka zarar yetishi.
+Harakat xavfsizligi :: Road safety :: Yo'l harakatida hayot, sog'liq va mulkka zarar yetish xavfini kamaytiruvchi choralar majmui.

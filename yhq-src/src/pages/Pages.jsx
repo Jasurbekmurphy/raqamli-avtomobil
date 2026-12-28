@@ -7,10 +7,10 @@ import { signDataURL, SIGN_NAMES, SIGN_GROUP } from "../game/textures.js";
 
 const BASE = import.meta.env.BASE_URL;
 
-function Page({ children, wide }) {
+export function Page({ children, wide }) {
   return <main className={`mx-auto ${wide ? "max-w-7xl" : "max-w-5xl"} px-4 pb-20 pt-24`}>{children}</main>;
 }
-function Title({ kicker, children, sub }) {
+export function Title({ kicker, children, sub }) {
   return (
     <div className="mb-8">
       <span className="lane-stripe" />
@@ -21,7 +21,7 @@ function Title({ kicker, children, sub }) {
   );
 }
 const Stars = ({ n = 0 }) => <span className="tracking-tight">{[1, 2, 3].map(i => <span key={i} className={i <= n ? "text-amber-400" : "text-fg3/30"}>★</span>)}</span>;
-const TurBadge = ({ tur }) => <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider ${tur === "Amaliy" ? "bg-green-500/15 text-green-500" : "bg-sky-500/15 text-sky-500"}`}>{tur}</span>;
+export const TurBadge = ({ tur }) => <span className={`rounded-full px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider ${tur === "Amaliy" ? "bg-green-500/15 text-green-500" : "bg-sky-500/15 text-sky-500"}`}>{tur}</span>;
 
 /* ========== Mavzular ========== */
 export function Lessons() {
@@ -46,17 +46,20 @@ export function Lessons() {
   );
 }
 
-function md(s) {
+export function md(s) {
   return s.split(/(\*\*[^*]+\*\*)/g).map((x, i) => x.startsWith("**") ? <strong key={i}>{x.slice(2, -2)}</strong> : x);
 }
 
-function Block({ b }) {
+export function Block({ b }) {
   if (b.k === "p") return <p>{md(b.t)}</p>;
   if (b.k === "h3") return <h3>{b.t}</h3>;
   if (b.k === "ul") return <ul>{b.items.map((x, i) => <li key={i}>{md(x)}</li>)}</ul>;
   if (b.k === "ol") return <ol>{b.items.map((x, i) => <li key={i}>{md(x)}</li>)}</ol>;
   if (b.k === "img") return <img src={BASE + b.src} loading="lazy" alt="" />;
-  if (b.k === "table") return <div className="table-wrap"><table><tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody></table></div>;
+  if (b.k === "h4") return <h4 className="mt-5 font-bold text-acc">{b.t}</h4>;
+  if (b.k === "note") return <div className="my-4 rounded-2xl border-l-4 border-amber-400 bg-amber-400/10 p-4">{md(b.t)}</div>;
+  if (b.k === "fig") return b.src ? <figure className="my-6"><img src={BASE + (b.src.includes("/") ? b.src : "rtr/fig/" + b.src)} loading="lazy" alt={b.cap} className="mx-auto max-h-[460px] rounded-2xl bg-white/95 p-2" /><figcaption className="mt-2 text-center text-sm text-fg3">{b.cap}</figcaption></figure> : null;
+  if (b.k === "table") return <div className="table-wrap"><table><tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{md(c)}</td>)}</tr>)}</tbody></table></div>;
   return null;
 }
 
@@ -101,10 +104,10 @@ export function Lesson({ n, tab }) {
     </Page>
   );
 }
-const Loading = () => <div className="card p-10 text-center text-fg3">Yuklanmoqda…</div>;
+export const Loading = () => <div className="card p-10 text-center text-fg3">Yuklanmoqda…</div>;
 
 /* ========== Test ========== */
-function Quiz({ qs, title, exam }) {
+export function Quiz({ qs, title, exam }) {
   const [ans, setAns] = useState({});
   const [done, setDone] = useState(false);
   const valid = qs.filter(q => q.a != null);

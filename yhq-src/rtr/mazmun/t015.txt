@@ -1,0 +1,63 @@
+@meta
+form: Ko'rgazmali ma'ruza, belgilar bilan ishlash, 3D missiya
+methods: «Uchta savat» (buyuruvchi — axborot — servis), «Marshrut tuz» topshirig'i, 3D missiya
+tools: Taqdimot, RTR (belgilar galereyasi, 3D missiya «Buyuruvchi va servis belgilari»), kartochkalar
+result: O'quvchi buyuruvchi, axborot-ko'rsatkich va servis belgilarini farqlaydi va ularni to'g'ri talqin qiladi.
+warm: «Ko'k doira va ko'k kvadrat belgining farqi nima?» savolini beradi. || Taxmin qiladi, misol keltiradi.
+main: Buyuruvchi belgilar (yo'nalish, aylanma harakat, maxsus bo'laklar), axborot-ko'rsatkich belgilari (bir tomonlama yo'l, piyodalar o'tish joyi, aholi punkti, bo'laklar), servis belgilari (yoqilg'i, texnik xizmat, tibbiy yordam) va talqin tartibini tushuntiradi.
+fix: «Uchta savat»: belgilarni uch guruhga ajratish; «Marshrut tuz»: servis belgilari bo'yicha avtomobil ta'miri uchun yo'l topish. || Guruhda ishlaydi.
+home: Shahringizdagi bitta marshrutda uchragan buyuruvchi, axborot va servis belgilarini ro'yxat qiling.
+method: «Uchta savat» || Uch guruh belgilarini farqlash || 10 daqiqa || Uchta savat: buyuruvchi, axborot, servis ;; Har o'quvchi kartochka olib, mos savatga soladi va ma'nosini aytadi ;; Xato bo'lsa guruh tuzatadi || O'quvchi belgining guruhi va ma'nosini to'g'ri aytadi
+task: Har guruhdan 4 tadan belgining ma'nosini yozing.
+task: «Avtoservisga yo'l» sxemasini servis belgilari bilan chizing.
+
+@slides
+Buyuruvchi, axborot-ko'rsatkich va servis belgilarini talqin qilish :: 15-mavzu · Nazariy mashg'ulot :: :: O'n beshinchi mavzuda buyuruvchi, axborot-ko'rsatkich va servis belgilarini talqin qilishni o'rganamiz.
+Dars rejasi :: Buyuruvchi belgilar ;; Axborot-ko'rsatkich belgilari ;; Servis belgilari ;; Farqlari ;; Talqin tartibi :: :: Uch guruh belgilarini, ularning farqlarini va to'g'ri talqin qilish tartibini ko'rib chiqamiz.
+Buyuruvchi belgilar :: Ko'k doira ;; Majburiy yo'nalish ;; Aylanma harakat ;; Velosiped, piyoda yo'lkasi :: img/image34.webp :: Buyuruvchi belgi talabni majburiy qiladi: ko'rsatilgan yo'nalishda harakatlanish yoki aylanma harakat yo'nalishiga amal qilish.
+Axborot-ko'rsatkich :: Ko'k yoki yashil to'rtburchak ;; Bir tomonlama yo'l ;; Piyodalar o'tish joyi ;; Aholi punkti :: info15.svg :: Axborot-ko'rsatkich belgilari harakat tartibi va yo'nalishlar haqida ma'lumot beradi. Masalan, bir tomonlama yo'l yoki aholi punktining boshlanishi.
+Servis belgilari :: Yoqilg'i quyish ;; Texnik xizmat ;; Tibbiy yordam ;; Ovqatlanish, mehmonxona :: sign-service.png :: Servis belgilari yo'l bo'yidagi xizmat obyektlarini ko'rsatadi. Avtoservis mutaxassisi uchun texnik xizmat belgisi ayniqsa muhim.
+Farqi qanday? :: Buyuruvchi — «qil» ;; Axborot — «bil» ;; Servis — «bu yerda bor» :: diff15.svg :: Oddiy qilib aytganda: buyuruvchi belgi — «qil», axborot belgisi — «bil», servis belgisi — «bu yerda xizmat bor» degani.
+Talqin tartibi :: Shaklga qara ;; Rangga qara ;; Tasvirni o'qi ;; Tablichkani tekshir :: :: Belgini talqin qilishda avval shakliga, so'ng rangiga, keyin tasviriga va oxirida qo'shimcha tablichkaga qarang.
+Mustahkamlash :: «Uchta savat» ;; «Marshrut tuz» ;; 3D missiya :: :: Endi belgilarni savatlarga ajratamiz va 3D missiyada ularni yo'lda o'qiymiz.
+
+@figs
+img/image34.webp :: «Aylanma harakat» — buyuruvchi belgi
+grid info15.svg :: Axborot-ko'rsatkich belgilari :: ↑ | Bir tomonlama yo'l | Qarama-qarshi harakat yo'q ;; P | Avtomobil to'xtash joyi | Ruxsat etilgan to'xtab turish ;; ⇆ | Piyodalar o'tish joyi | O'tish joyi chegarasi ;; ⌂ | Aholi punkti | Shahar tezlik rejimi boshlanadi
+compare diff15.svg :: Buyuruvchi va axborot belgilari :: Buyuruvchi | Axborot-ko'rsatkich :: Ko'k doira ;; Talabni majburiy qiladi ;; Buzish — jarima :: Ko'k to'rtburchak ;; Ma'lumot beradi ;; Rejalashtirishga yordam
+sign-oneWay.png :: «Bir tomonlama yo'l»
+sign-busLane.png :: «Yo'nalishli transport vositalari uchun bo'lak»
+sign-fuel.png :: «Yoqilg'i quyish shoxobchasi»
+sign-service.png :: «Texnik xizmat ko'rsatish»
+
+@xarita
+title: Amaliy topshiriq: «Avtoservisga yo'l» marshrutini tuzish
+goal: Axborot va servis belgilari yordamida marshrut tuzish, buyuruvchi belgilar talablarini hisobga olish.
+tools: Shahar sxemasi (o'quv), belgi kartochkalari, RTR, ish varag'i
+safety: Real marshrutni kuzatishda faqat piyoda yo'lkalaridan foydalaning.
+Sxema bilan tanishish :: Sxema :: Sxemadagi yo'llar va belgilarni o'rganing. :: Belgilar topildi
+Buyuruvchi belgilar :: Kartochkalar :: Marshrutdagi majburiy yo'nalishlarni belgilang. :: Cheklovlar yozildi
+Servis belgisi :: Sxema :: «Texnik xizmat» belgisini toping. :: Manzil aniqlandi
+Marshrut :: Ish varag'i :: Barcha talablarni buzmasdan marshrut chizing. :: Marshrut tayyor
+Taqdimot :: Ish varag'i :: Marshrutni izohlab bering. :: Baholandi
+check: Belgilar topildi ;; Buyuruvchi talablar hisobga olindi ;; Servis belgisi topildi ;; Marshrut to'g'ri ;; Taqdimot qilindi
+
+@quiz
+? Ko'k doira shaklidagi belgi qaysi guruhga kiradi?
+- Ogohlantiruvchi
++ Buyuruvchi
+- Taqiqlovchi
+- Servis
+? Servis belgilari nimani ko'rsatadi?
+- Tezlik cheklovini
++ Yoqilg'i quyish, texnik xizmat kabi xizmat obyektlarini
+- Quvib o'tish taqiqini
+- Asosiy yo'lni
+
+@gloss
+Buyuruvchi belgi :: Mandatory sign :: Majburiy harakat yo'nalishi yoki talabni bildiruvchi ko'k doira belgi.
+Aylanma harakat :: Roundabout :: Markaziy orolcha atrofida bir yo'nalishda harakatlanish tartibi.
+Bir tomonlama yo'l :: One-way road :: Butun kengligi bo'yicha faqat bir yo'nalishda harakatlaniladigan yo'l.
+Aholi punkti :: Built-up area :: Shahar yoki qishloq hududi; unda maxsus tezlik rejimi amal qiladi.
+Texnik xizmat belgisi :: Vehicle service sign :: Avtomobilga texnik xizmat ko'rsatish joyini bildiruvchi servis belgisi.
+Yo'nalishli transport bo'lagi :: Bus lane :: Avtobus va boshqa yo'nalishli transport uchun ajratilgan bo'lak.

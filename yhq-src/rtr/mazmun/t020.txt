@@ -1,0 +1,49 @@
+@meta
+form: Amaliy mashg'ulot: chiziqlar tasvirlari bo'yicha mashqlar, 3D missiya
+methods: «Chiziq diktanti», sxemada marshrut chizish, 3D missiya «Chiziqlar bo'yicha harakat», o'zaro baholash
+tools: RTR (sxemalar, 3D missiya), chiziqlar tasvirlari, ish varag'i, rangli qalamlar
+result: O'quvchi chiziqlar tasvirini ko'rib, harakatlanish talabini aniqlaydi va marshrutni chiziqlarni buzmasdan tuzadi.
+warm: «Chiziq diktanti»: 8 ta chiziq tasviri, o'quvchilar nomi va talabini yozadi. || Diktant yozadi.
+main: Joriy yo'riqnoma: guruhlar uzluksiz, uzlukli, qo'sh chiziq, strelkalar, to'xtash chizig'i va zebra tasvirlari bo'yicha topshiriqlar bajaradi; sxemada marshrut chizadi; 3D missiya bajariladi.
+fix: Guruhlar marshrutlarini taqdim etadi, xato chiziq kesishlari tahlil qilinadi. || Marshrutni himoya qiladi.
+home: Strelkalar bilan belgilangan 3 bo'lakli yo'lda chapga burilish uchun qaysi bo'lakni tanlash kerakligini chizing.
+method: «Marshrut chiz» || Chiziqlarni buzmasdan harakat yo'lini rejalash || 20 daqiqa || Guruhga chorraha sxemasi va topshiriq beriladi (masalan, chapga burilish) ;; Marshrut rangli qalam bilan chiziladi ;; Har chiziq kesishi tekshiriladi ;; Boshqa guruh marshrutni baholaydi || O'quvchi chiziqlar talabiga mos marshrut tuzadi
+task: «Chiziq diktanti»ni yozing.
+task: Sxemada 3 xil manevr uchun marshrut chizing.
+
+@slides
+Yo'l chiziqlari tasvirlari bo'yicha harakatlanish talablarini aniqlash :: 20-mavzu · Amaliy mashg'ulot :: :: Yigirmanchi mashg'ulot amaliy: yo'l chiziqlari tasvirlari bo'yicha harakatlanish talablarini aniqlaymiz.
+Ish tartibi :: Chiziq diktanti ;; Tasvirlar bo'yicha topshiriq ;; Marshrut chizish ;; 3D missiya :: :: Chiziq diktanti, tasvirlar bo'yicha topshiriq, marshrut chizish va 3D missiyani bajaramiz.
+Uzluksiz va uzlukli :: Uzluksiz — chiqmang ;; Uzlukli — ishora va xavfsizlik bilan :: line_solid.svg :: Uzluksiz chiziq oldida bo'lakda qoling. Uzlukli chiziqda esa ishora berib, xavfsiz bo'lganda o'ting.
+Qo'sh chiziqlar :: Qo'sh uzluksiz — hech qachon ;; Aralash — faqat uzlukli tomondan :: line_mixed.svg :: Qo'sh uzluksiz chiziqni hech qachon kesmang. Aralash chiziqda uzlukli chiziq sizga yaqin tomonda bo'lsagina kesish mumkin.
+Strelkalar :: Bo'lakdagi strelka — yo'nalish majburiy ;; Chapga — chap bo'lakdan ;; Oldindan bo'lakni tanlang :: arrows20.svg :: Bo'lakdagi strelka shu bo'lakdan qaysi yo'nalishga harakatlanish mumkinligini ko'rsatadi. Burilish uchun bo'lakni oldindan tanlang.
+To'xtash chizig'i va zebra :: Qizilda — to'xtash chizig'i oldida ;; Zebraga kirib to'xtamang :: crosswalk_top.svg :: Taqiqlovchi ishorada to'xtash chizig'i oldida to'xtang. Zebra ustida to'xtash piyodalarga xalaqit beradi.
+3D missiya :: Chiziqlarni o'qing ;; Bo'lakni o'z vaqtida tanlang ;; Xato — oqibat :: shot-solid.webp :: 3D missiyada chiziqlarni o'qib, bo'lakni o'z vaqtida tanlang. Uzluksiz chiziqni kesish oqibatini ko'rasiz.
+Baholash :: Diktant ;; Marshrut ;; Missiya :: :: Baholashda diktant, marshrutning to'g'riligi va 3D missiya natijasi hisobga olinadi.
+
+@figs
+scene line_solid.svg :: Uzluksiz chiziq :: line_solid
+scene line_mixed.svg :: Qo'sh aralash chiziq :: line_mixed
+scene crosswalk_top.svg :: To'xtash chizig'i va zebra :: crosswalk_top
+grid arrows20.svg :: Bo'lakdagi yo'nalish strelkalari :: ← | Chapga | Faqat chapga burilish ;; ↑ | To'g'riga | Faqat to'g'riga ;; ↱ | To'g'riga va o'ngga | Ikkala yo'nalish mumkin ;; → | O'ngga | Faqat o'ngga burilish
+shot-solid.webp :: Chiziqlar bo'ylab harakat (3D sahna)
+
+@xarita
+title: Amaliy ish: chiziqlar bo'yicha marshrut chizish
+goal: Chorraha sxemasida chiziqlar talablarini buzmasdan uch xil manevr marshrutini chizish.
+tools: Chorraha sxemasi, rangli qalamlar, RTR, ish varag'i
+safety: Kompyuter va qog'oz bilan tartibli ishlang.
+Chiziq diktanti :: Ish varag'i :: 8 ta chiziq tasvirining nomi va talabini yozing. :: Diktant yozildi
+Sxemani o'qish :: Sxema :: Bo'laklar, strelkalar va chiziqlarni aniqlang. :: Chiziqlar belgilandi
+1-manevr: to'g'riga :: Qalam :: To'g'riga harakatlanish marshrutini chizing. :: Marshrut to'g'ri
+2-manevr: chapga :: Qalam :: Chapga burilish uchun to'g'ri bo'lakni tanlab chizing. :: Bo'lak to'g'ri
+3-manevr: qayta tizilish :: Qalam :: Uzlukli chiziq orqali qayta tizilishni chizing. :: Chiziq buzilmadi
+3D missiya :: RTR :: «Chiziqlar bo'yicha harakat» missiyasini bajaring. :: Xatosiz
+check: Diktant yozildi ;; Sxema o'qildi ;; 3 manevr to'g'ri chizildi ;; Chiziqlar buzilmadi ;; 3D missiya bajarildi
+
+@gloss
+Yo'nalish strelkasi :: Lane direction arrow :: Bo'lakdan qaysi yo'nalishga harakatlanish mumkinligini ko'rsatuvchi chiziq.
+Bo'lak :: Lane :: Qatnov qismining bir qator transport harakati uchun mo'ljallangan bo'ylama qismi.
+Qayta tizilish :: Lane change :: Bir bo'lakdan qo'shni bo'lakka o'tish.
+Marshrut :: Route :: Boshlang'ich nuqtadan manzilgacha bo'lgan harakat yo'li.
+Chiziq diktanti :: Marking dictation :: Chiziq tasvirini ko'rib nomini va talabini yozish mashqi.

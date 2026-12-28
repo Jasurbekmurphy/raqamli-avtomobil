@@ -1,0 +1,67 @@
+@meta
+goal: Transport oqimida xavfsiz masofa va harakat qatorini tanlash, o'zgaruvchan vaziyatda qarorni o'z vaqtida yangilash ko'nikmasini shakllantirish.
+natija: Masofani soniyada to'g'ri o'lchaydi ;; Maqsadga mos qatorni oldindan tanlaydi ;; Oqimda besh qadamni xatosiz bajaradi ;; O'z qarorini baholaydi
+warm: Oqim suratini 5 soniya ko'rsatib, qaysi avtomobil xavfli ekanini so'raydi. || Xavfli avtomobilni ko'rsatadi.
+method: «Jonli oqim taxtasi» || Maketda real vaqtli qaror || 45 daqiqa || Uch qatorli yo'l taxtasiga 12 maket qo'yiladi ;; Har yurishda hamma avtomobil bir katak suriladi ;; Guruh o'z avtomobilini masofani buzmay chiqish joyiga yetkazadi || Maqsadga jarimasiz yetiladi
+home: Kollejga yo'lda bitta chorraha uchun qator tanlash sxemasini chizing.
+task: Uch vaziyatda masofa va qatorni tanlab, asoslang.
+task: O'z o'yiningizdagi bitta xatoni «sabab — oqibat — tuzatish» ko'rinishida yozing.
+@maruza
+### Mashq qoidalari
+[slide: Taxtada bir katak = 10 m ;; Masofa: quruqda 3 katak ;; Bir yurishda bitta qator ;; Signal bir yurish oldin | rules79.svg]
+Taxtada bir katak 10 metrga teng. 60 km/soatda ikki soniya 33 metr, ya'ni oldinda kamida uch bo'sh katak, yaxshisi to'rtta bo'lishi kerak. Yomg'ir kartochkasi ochilsa, masofa ikki barobar oshiriladi.
+[fig: chain rules79.svg :: Bir yurish tartibi :: Qara | Old, yon, orqa ;; O'lcha | Kataklarni sana ;; Signal | Bir yurish oldin ;; Sur | Masofa saqla ;; Bahola | Jarima bormi?]
+### Baholash jadvali
+[slide: Yaqin yurish: −2 ;; Signalsiz: −2 ;; Ikki qator birdan: −3 ;; To'qnashuv: qaytadan | score79.svg]
+| Harakat | Ball |
+| Masofa to'g'ri saqlandi | +1 |
+| Signal oldindan berildi | +1 |
+| Masofa buzildi | −2 |
+| Signalsiz qator o'zgartirildi | −2 |
+| Ikki qator birdan kesildi | −3 |
+| To'qnashuv | Boshidan |
+[fig: compare score79.svg :: Oqimdagi haydovchi :: Professional | Shoshqaloq :: Oldindan qator tanlaydi ;; 2–4 soniya masofa ;; Bir marta bitta qator ;; Boshqalarga joy beradi :: Oxirgi daqiqada kesadi ;; Yopishib yuradi ;; Signal bermaydi ;; Faqat o'zini o'ylaydi]
+### Vaziyat kartochkalari
+[slide: Oldingisi tormozladi ;; Yomg'ir boshlandi ;; Tez yordam yaqinlashdi ;; Qator yopilgan ;; Avtobus qo'zg'aldi | lane_change.svg]
+Har to'rtinchi yurishda kartochka ochiladi. Tez yordam kelsa, hamma o'ngga yaqinlashib yo'l ochadi, qator yopilsa, navbat bilan birlashiladi.
+[fig: scene lane_change.svg :: Qatorni to'g'ri almashtirish :: lane_change]
+### Tahlil
+[slide: Qayerda xato qildim? ;; Qaysi belgini ko'rmadim? ;; Keyingi safar nima qilaman? | follow_2s.svg]
+O'yindan keyin guruh yurishlarini qayta ko'rib chiqadi. Ko'p jarima oxirgi uch yurishda yig'iladi, chunki qator kech tanlangan bo'ladi.
+[fig: scene follow_2s.svg :: Masofani nazorat qilish :: follow_2s]
+@vaziyat
+Chiqishga 40 metr :: Siz o'rta qatordasiz, chiqishga 40 metr qoldi, o'ng qator band. :: Kesib kirish yon zarbaga olib keladi. :: Chiqish o'tkazib yuboriladi, keyingisidan foydalaniladi.
+Yomg'ir kartochkasi :: Hamma 3 katak masofa bilan ketmoqda, yomg'ir boshlandi. :: 4 soniya 60 km/soatda 67 metr, ya'ni 7 katak. :: Tezlik pasaytirilib, masofa asta oshiriladi.
+@savol
+Bir necha katakni saqlash qaysi soniyaga teng?
+Qaysi xato eng ko'p takrorlandi?
+Tez yordam yaqinlashganda nima qildingiz?
+Chiqish joyiga kech tayyorlansangiz nima bo'ladi?
+@xulosa
+Oqimda g'olib tez yurgan emas, oldindan rejalashtirgan haydovchi. Masofa vaqt beradi, oldindan tanlangan qator esa keskin manevrdan saqlaydi.
+@xarita
+title: Oqimda masofa va qator tanlash
+goal: Maketli oqimda chiqish joyiga jarimasiz yetish.
+tools: Yo'l taxtasi, 12 avtomobil maketi, vaziyat kartochkalari, ball varag'i
+Reja :: Taxta :: Chiqish joyi uchun qatorni oldindan tanlang. :: Reja yozildi
+Masofa :: Kataklar :: Har yurishda oldingi kataklarni sanang. :: ≥3 katak
+Qator :: Signal kartochkasi :: Besh qadam bilan almashtiring. :: Jarimasiz
+Vaziyat :: Kartochka :: Qarorni yangilang. :: To'g'ri javob
+Tahlil :: Ball varag'i :: Ball va xatoni hisoblang. :: Xulosa yozildi
+@quiz
+? 60 km/soatda ho'l yo'lda 4 soniya taxminan? | 67 m | 33 m | 17 m | 120 m
+? Chiqishga 40 m qoldi, o'ng qator band. | Keyingi chiqishdan foydalanaman | Kesib kiraman | To'xtab orqaga yuraman | Signal chalib kiraman
+? Tez yordam sirena va chiroq bilan yaqinlashdi. | O'ngga yaqinlashib yo'l beraman | Tezlashaman | Orqasidan ergashaman | E'tibor bermayman
+? Qatorni qachon tanlash kerak? | Oldindan | Burilish ustida | Chorraha ichida | Oxirgi soniyada
+? Yomg'ir boshlandi. Masofa: | Ikki barobar oshiriladi | Kamaytiriladi | O'zgarmaydi | 5 m qilinadi
+? Signal qachon beriladi? | Harakatdan oldin | Harakatdan keyin | Harakat vaqtida | Berilmaydi
+? Qator yopilgan. Yaxshi usul? | Navbat bilan birlashish | Yo'l yoqasidan o'tish | Kesib o'tish | To'xtab qolish
+? O'yindagi ko'p jarimaning sababi? | Kech qaror | Past tezlik | Katta masofa | Yaxshi reja
+? Oldingisi birdan tormozladi, masofa 2 soniya. | Tormozlab to'xtashga vaqt bor | To'qnashuv muqarrar | Qarshi bo'lakka chiqaman | Tezlashaman
+? Aholi punktida avtobus bekatdan chiqmoqda. | Yo'l beraman | O'tib ketaman | Signal chalaman | Chapdan kesaman
+@gloss
+Oqimda harakatlanish :: Driving in traffic :: Boshqa transportlar orasida muvofiqlashib yurish.
+Maketli mashq :: Tabletop exercise :: Vaziyatni modelda o'ynab o'rganish.
+Chiqish joyi :: Exit :: Yo'ldan chiqib ketish nuqtasi.
+Maxsus transport :: Emergency vehicle :: Tovushli va yoritqichli ishora beruvchi xizmat transporti.
+Jarima balli :: Penalty point :: Mashqdagi xato uchun ayiriladigan ball.

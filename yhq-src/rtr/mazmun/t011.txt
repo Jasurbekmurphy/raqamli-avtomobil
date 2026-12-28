@@ -1,0 +1,77 @@
+@meta
+form: Muammoli ma'ruza, jarimalar kalkulyatori bilan ishlash, keys-stadi
+methods: «Javobgarlik zinapoyasi», jarimalar kalkulyatori, keys-stadi, 3D missiya «Qoidabuzarlik narxi»
+tools: Taqdimot, RTR (jarimalar kalkulyatori, 3D missiya), MJtK (lex.uz), ish varag'i
+result: O'quvchi ma'muriy, fuqaroviy va jinoiy javobgarlikni farqlaydi, BHM asosida jarimani hisoblaydi, jarima ballari tizimini tushuntiradi.
+warm: «Qoidabuzarlikning eng qimmat narxi nima — pulmi yoki boshqa narsami?» savoli bilan munozara. || Fikr bildiradi.
+main: Javobgarlik turlari, BHM va jarimalar, chegirmalar, jarima ballari (12 ball — huquqdan mahrum), huquqdan mahrum qilish, zararni qoplash va jinoiy javobgarlikni tushuntiradi; kalkulyatorni ko'rsatadi.
+fix: Keys: «Haydovchi bir kunda tezlikni 30 km/soatga oshirdi, telefonda gaplashdi va kamar taqmadi». Guruhlar kalkulyatorda jami summani va oqibatlarni hisoblaydi. || Hisoblaydi, oqibatni izohlaydi.
+home: RTR dagi «Jarimalar» bo'limidan 5 ta qoidabuzarlikni tanlab, jarimasini 15 kun ichida to'laganda qancha bo'lishini hisoblang.
+method: «Javobgarlik zinapoyasi» || Huquqbuzarlik og'irligi va javobgarlik turini bog'lash || 10 daqiqa || Doskaga 4 pog'onali zinapoya chiziladi ;; Guruhlar 8 ta qoidabuzarlik kartochkasini pog'onalarga joylaydi ;; Har bir joylashuv asoslanadi || O'quvchi javobgarlik turini to'g'ri tanlaydi
+task: Javobgarlik turlarini taqqoslovchi jadval tuzing.
+task: Kalkulyatorda 3 ta keys bo'yicha jarima summasini hisoblang.
+
+@slides
+Yo'l harakati qoidalari buzilishining huquqiy oqibatlari :: 11-mavzu · Nazariy mashg'ulot :: :: O'n birinchi mavzuda qoidabuzarlikning huquqiy oqibatlarini o'rganamiz.
+Dars rejasi :: Javobgarlik turlari ;; BHM va jarimalar ;; Jarima ballari ;; Huquqdan mahrum qilish ;; Jinoiy javobgarlik :: :: Javobgarlik turlari, bazaviy hisoblash miqdori va jarimalar, jarima ballari, huquqdan mahrum qilish va jinoiy javobgarlikni ko'rib chiqamiz.
+Javobgarlik turlari :: Ma'muriy — jarima, ball ;; Fuqaroviy — zararni qoplash ;; Jinoiy — og'ir oqibat :: img/image25.webp :: Qoidabuzarlik uch xil javobgarlikka olib keladi: ma'muriy, fuqaroviy va jinoiy. Bitta hodisada ularning hammasi birga bo'lishi mumkin.
+BHM — jarima birligi :: 1 BHM = 440 000 so'm ;; 2026-yil 1-sentabrdan ;; Jarima BHM larda belgilanadi :: fines11.svg :: Jarimalar bazaviy hisoblash miqdorida belgilanadi. 2026-yil 1-sentabrdan bir BHM to'rt yuz qirq ming so'mga teng.
+Ba'zi jarimalar :: Qizil chiroq — 2 BHM ;; Telefon — 3 BHM ;; Qarama-qarshi bo'lak — 10 BHM ;; Mast holda — 25 BHM :: :: Qizil chiroqdan o'tish ikki, telefonda gaplashish uch, qarama-qarshi bo'lakka chiqish o'n, mast holda boshqarish yigirma besh bazaviy hisoblash miqdori jarimaga sabab bo'ladi.
+Jarima ballari :: Har qoidabuzarlik — ball ;; 12 oyda 12 ball ;; Kamida 6 oy huquqdan mahrum :: points11.svg :: Har bir qoidabuzarlik uchun ball yoziladi. O'n ikki oy ichida o'n ikki ball to'plangan haydovchi kamida olti oyga huquqdan mahrum qilinadi.
+Jinoiy javobgarlik :: Og'ir jarohat yoki o'lim ;; Hodisa joyini tark etish ;; Ozodlikdan mahrum qilishgacha :: shot-crash.webp :: Qoidabuzarlik og'ir jarohat yoki o'limga sabab bo'lsa, haydovchi jinoiy javobgarlikka tortiladi. Hodisa joyini tark etish vaziyatni yanada og'irlashtiradi.
+Eng qimmat narx :: Pul qaytariladi, hayot — yo'q ;; Har jarima ortida — xavf :: :: Jarimani to'lash mumkin, lekin yo'qotilgan hayotni qaytarib bo'lmaydi. Har bir jarima ortida real xavf turadi.
+Mustahkamlash :: «Javobgarlik zinapoyasi» ;; Jarimalar kalkulyatori ;; 3D missiya :: :: Mustahkamlash uchun javobgarlik zinapoyasini tuzamiz va kalkulyatorda hisob-kitob qilamiz.
+
+@figs
+bars fines11.svg :: Ayrim qoidabuzarliklar uchun jarima (BHM) :: Kamar taqmaslik | 0,5 | BHM ;; Qizil chiroq | 2 | BHM ;; Telefon | 3 | BHM ;; Tezlik 20–40 km/s oshirish | 5 | BHM ;; Qarama-qarshi bo'lak | 10 | BHM ;; Mast holda boshqarish | 25 | BHM
+chain points11.svg :: Jarima ballari tizimi :: Qoidabuzarlik | Har biri uchun ball ;; Yig'ilish | 12 oy davomida hisoblanadi ;; 12 ball | Chegaraga yetildi ;; Mahrum qilish | Kamida 6 oy ;; Qayta tiklash | Imtihon va muddat o'tgach
+img/image25.webp :: YTH joyida inspektorlar
+img/image24.webp :: Piyodalar o'tish joyi — jarima va javobgarlik zonasi
+shot-crash.webp :: Qoidabuzarlik oqibati: to'qnashuv (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: jarimalar kalkulyatori bilan hisob-kitob
+goal: Berilgan keyslar bo'yicha jarima summasini, chegirmani va ballarni hisoblash.
+tools: RTR «Jarimalar» bo'limi (kalkulyator), keys kartochkalari, ish varag'i
+safety: Hisob-kitob o'quv maqsadida; haqiqiy summani doim rasmiy manbadan tekshiring.
+Keysni o'qish :: Keys kartochkasi :: Keysdagi barcha qoidabuzarliklarni ajratib yozing. :: Ro'yxat tuzildi
+Kalkulyatorga kiritish :: RTR :: Har bir qoidabuzarlikni kalkulyatorda belgilang. :: Jami summa chiqdi
+Chegirma :: RTR :: To'lov muddatini (10 va 20 kun) tanlab summani yozing. :: Ikki summa yozildi
+Javobgarlik turi :: Ish varag'i :: Har qoidabuzarlik qaysi javobgarlik turiga kirishini yozing. :: Turlar aniqlandi
+Xulosa :: Ish varag'i :: Keysdagi haydovchi uchun eng katta xavf nima ekanini yozing. :: Xulosa yozildi
+check: Barcha qoidabuzarliklar topildi ;; Kalkulyator to'g'ri ishlatildi ;; Chegirma hisoblandi ;; Javobgarlik turi to'g'ri ;; Xulosa asoslandi
+
+@quiz
+? 2026-yil 1-sentabrdan 1 BHM qancha?
+- 375 000 so'm
+- 412 000 so'm
++ 440 000 so'm
+- 500 000 so'm
+? Qizil chiroqdan o'tish uchun jarima qancha?
+- 0,5 BHM
++ 2 BHM
+- 10 BHM
+- 25 BHM
+? 12 oy ichida 12 jarima bali to'plagan haydovchi nima bo'ladi?
+- Ogohlantiriladi
++ Kamida 6 oyga haydovchilik huquqidan mahrum qilinadi
+- Mukofotlanadi
+- Hech narsa bo'lmaydi
+? YTHda yetkazilgan moddiy zararni qoplash qaysi javobgarlik turiga kiradi?
+- Ma'muriy
++ Fuqaroviy
+- Intizomiy
+- Hech qaysi
+? Mast holda boshqarish uchun jarimaga chegirma qo'llanadimi?
+- Ha, 50%
+- Ha, 30%
++ Yo'q
+- Faqat birinchi marta
+
+@gloss
+Javobgarlik :: Liability :: Huquqbuzarlik uchun qonunda belgilangan choralar qo'llanishi.
+Jarima :: Fine :: Pul shaklidagi ma'muriy jazo.
+Jarima bali :: Penalty point :: Har bir qoidabuzarlik uchun haydovchiga yoziladigan ball.
+Haydovchilik huquqidan mahrum qilish :: Licence suspension :: Haydovchini muayyan muddatga transport boshqarish huquqidan mahrum etish.
+Fuqaroviy javobgarlik :: Civil liability :: Yetkazilgan zararni qoplash majburiyati.
+Hodisa joyini tark etish :: Leaving the scene :: YTH ishtirokchisining qonunga zid ravishda hodisa joyidan ketishi.

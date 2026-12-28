@@ -1,0 +1,70 @@
+@meta
+goal: Chorraha tushunchasi, chorrahalarning shakl va boshqarilish bo'yicha turlari hamda ularning transport oqimini tashkil etishdagi vazifasini o'rgatish.
+natija: Chorraha tushunchasini to'g'ri ta'riflaydi ;; Chorrahalarni shakli va tartibga solinishi bo'yicha farqlaydi ;; Aylanma harakatli chorraha afzalligini tushuntiradi ;; Ziddiyat nuqtalarini sxemada ko'rsatadi
+warm: Texnikumga yaqin chorrahani doskaga chizdiradi va «Bu qanday turdagi chorraha?» deb so'raydi. || Chizadi, turini taxmin qiladi.
+method: «Chorraha pasporti» || Chorraha turini belgilariga qarab aniqlash || 15 daqiqa || Guruh bitta chorraha rasmini oladi ;; Shakli, boshqarilishi, belgi va chiziqlarini yozadi ;; Pasport doskaga ilinadi va solishtiriladi || O'quvchi chorrahani uch belgisi bo'yicha tavsiflaydi
+home: Uyingizga yaqin ikkita chorrahani chizib, turi va belgilarini yozing.
+task: To'rt tomonli chorrahada to'g'riga, o'ngga va chapga harakatlar kesishadigan nuqtalarni belgilang.
+task: Aylanma va svetoforli chorrahaning uchtadan afzalligi va kamchiligini yozing.
+@maruza
+### Chorraha nima?
+[slide: Yo'llar bir sathda kesishgan joy ;; Tutashgan va tarmoqlangan joy ham ;; Hovlidan chiqish — chorraha emas | intersection_equal.svg]
+Chorraha — yo'llar bir sathda kesishadigan, tutashadigan yoki tarmoqlanadigan joy. Uning chegarasi qatnov qismlarining egriligi boshlanadigan nuqtalarni tutashtiruvchi chiziqlar bilan aniqlanadi.
+Hovlidan, turargohdan yoki yoqilg'i shoxobchasidan chiqish joyi chorraha hisoblanmaydi. Bu yerdan chiqayotgan haydovchi har doim yo'l beradi.
+[fig: scene intersection_equal.svg :: To'rt tomonli chorraha :: intersection_equal]
+### Shakli bo'yicha turlari
+[slide: To'rt tomonli (X) ;; Uch tomonli (T va Y) ;; Aylanma ;; Ko'p tomonli maydon ;; Turli sathli yechim | types34.svg]
+Eng ko'p uchraydigani to'rt tomonli chorraha. T shaklidagi chorrahada bitta yo'l ikkinchisiga tutashadi, Y shaklida esa yo'l o'tkir burchak ostida ikkiga bo'linadi va ko'rinish yomonroq bo'ladi.
+Yo'llar turli balandlikda, ko'prik yoki tunnel orqali kesishsa, oqimlar uchrashmaydi. Bu eng xavfsiz, lekin qimmat yechimdir.
+[fig: grid types34.svg :: Chorrahalarning shakli bo'yicha turlari :: X | To'rt tomonli | Ikki yo'l kesishadi ;; T | Uch tomonli | Bir yo'l ikkinchisiga tutashadi ;; Y | Tarmoqlanish | O'tkir burchak, ko'rinish cheklangan ;; O | Aylanma | Markaziy orolcha atrofida harakat ;; K | Ko'p tomonli | Besh va undan ortiq yo'nalish ;; 2 | Turli sathli | Ko'prik, tunnel: oqimlar uchrashmaydi]
+### Tartibga solinishi bo'yicha turlari
+[slide: Tartibga solinadigan: svetofor yoki tartibga soluvchi ;; Tartibga solinmaydigan: belgi yoki o'ng qo'l qoidasi ;; Miltillovchi sariq — tartibga solinmaydigan | shot-light.webp]
+Svetofor yoki tartibga soluvchi navbatni belgilasa, chorraha tartibga solinadigan hisoblanadi. Ular bo'lmasa yoki svetofor miltillovchi sariq rejimda ishlasa, chorraha tartibga solinmaydigan bo'ladi.
+Tartibga solinmaydigan chorraha ikki xil: imtiyoz belgilari qo'yilgan yoki teng ahamiyatli yo'llar kesishgan.
+### Ziddiyat nuqtalari
+[slide: Kesishish — eng xavfli ;; Qo'shilish ;; Ajralish ;; Oddiy X chorrahada 32 ta nuqta | conf34.svg]
+Harakat yo'nalishlari uchrashadigan joylar ziddiyat nuqtasi deyiladi. Har tomondan bittadan bo'lakli oddiy to'rt tomonli chorrahada transport uchun 32 ta, uch tomonlida 9 ta, bir bo'lakli aylanma chorrahada esa 8 ta ziddiyat nuqtasi bor.
+Shuning uchun aylanma harakat to'g'ri loyihalanganda og'ir YTHlarni kamaytiradi: chapga burilish va to'g'ri burchak ostidagi zarba yo'qoladi.
+[fig: bars conf34.svg :: Ziddiyat nuqtalari soni :: To'rt tomonli (X)|32|ta ;; Uch tomonli (T)|9|ta ;; Aylanma|8|ta]
+### Aylanma chorraha
+[slide: Harakat soat miliga teskari ;; Kirishda ustuvorlikni belgi ko'rsatadi ;; Chiqishda o'ng ishora | roundabout.svg]
+Aylanma chorrahada hamma markaziy orolcha atrofida soat miliga teskari yo'nalishda harakatlanadi. Kim ustuvor ekanini kirish oldidagi imtiyoz belgilari ko'rsatadi, shuning uchun belgini har safar o'qish kerak.
+Chiqishdan oldin o'ng burilish ishorasi yoqiladi va piyodalar o'tish joyi tekshiriladi.
+[fig: scene roundabout.svg :: Aylanma harakatli chorraha :: roundabout]
+@vaziyat
+Hovlidan chiqish :: Haydovchi hovlidan chiqib, chap tomondagi avtomobildan «men o'ngdaman» deb yo'l kutdi. :: Hovli chiqishi chorraha emas, o'ng qo'l qoidasi bu yerda ishlamaydi. :: Hovlidan chiqayotgan hammaga yo'l beradi.
+Svetofor sariq miltillamoqda :: Kechasi svetofor miltillovchi sariqda ishlayapti. :: Chorraha tartibga solinmaydigan bo'ldi, endi belgilar yoki teng yo'l qoidasi amal qiladi. :: Tezlik pasaytirilib, belgi izlanadi.
+@savol
+Chorraha deb nimaga aytiladi?
+Hovlidan chiqish nega chorraha emas?
+Qaysi chorraha tartibga solinadigan deyiladi?
+Ziddiyat nuqtasi nima?
+Aylanma chorrahaning afzalligi nimada?
+@xulosa
+Chorrahalar shakli va tartibga solinishi bo'yicha farqlanadi. Ziddiyat nuqtalari qancha kam bo'lsa, chorraha shuncha xavfsiz. Haydovchi avval chorraha turini aniqlaydi, keyin o'tish tartibini tanlaydi.
+@xarita
+title: Chorraha pasportini tuzish
+goal: Tanlangan chorraha turini aniqlash va ziddiyat nuqtalarini belgilash.
+Sxema chizish :: Chizg'ich, qalam :: Chorrahani yuqoridan ko'rinishda chizing. :: Sxema tayyor
+Tur :: RTR sxemasi :: Shakli va tartibga solinishini yozing. :: Tur aniqlandi
+Belgi va chiziqlar :: Rangli qalam :: Imtiyoz belgilari, to'xtash chizig'i va zebrani qo'ying. :: Jihozlar belgilandi
+Ziddiyat nuqtalari :: Qizil qalam :: Yo'nalishlar kesishgan joylarni belgilang. :: Nuqtalar sanaldi
+Taklif :: Ish varag'i :: Chorrahani xavfsizroq qiladigan bitta taklif yozing. :: Taklif asoslandi
+@quiz
+? Chorraha nima? | Yo'llar bir sathda kesishgan yoki tutashgan joy | Faqat svetoforli joy | Har qanday burilish | Hovlidan chiqish joyi
+? Yoqilg'i shoxobchasidan yo'lga chiqish joyi chorrahami? | Yo'q | Ha | Faqat kunduzi | Faqat svetofor bo'lsa
+? Miltillovchi sariqda chorraha qanday hisoblanadi? | Tartibga solinmaydigan | Tartibga solinadigan | Yopiq | Aylanma
+? Oddiy to'rt tomonli chorrahada transport uchun nechta ziddiyat nuqtasi bor? | 32 | 8 | 4 | 100
+? Aylanma chorrahada harakat qaysi yo'nalishda? | Soat miliga teskari | Soat mili bo'yicha | Ixtiyoriy | To'g'riga
+? Aylanma chorrahada ustuvorlikni nima belgilaydi? | Imtiyoz belgilari | Avtomobil kattaligi | Tezlik | Haydovchi yoshi
+? Y shaklidagi chorrahaning kamchiligi? | O'tkir burchakda ko'rinish cheklanadi | Juda keng | Svetofor ko'p | Kamchilik yo'q
+? Turli sathli kesishishning afzalligi? | Oqimlar uchrashmaydi | Arzon | Piyodaga qulay | Tezlik cheklanadi
+? T shaklidagi chorraha necha tomonli? | Uch | Ikki | To'rt | Besh
+? Chorrahaga yaqinlashganda haydovchi avval nimani aniqlaydi? | Chorraha turi va belgilarini | Benzin narxini | Radio to'lqinini | Avtomobil rusumini
+@gloss
+Chorraha :: Intersection :: Yo'llar bir sathda kesishadigan, tutashadigan yoki tarmoqlanadigan joy.
+Aylanma chorraha :: Roundabout :: Markaziy orolcha atrofida bir tomonlama harakat tashkil etilgan chorraha.
+Ziddiyat nuqtasi :: Conflict point :: Harakat yo'nalishlari kesishadigan, qo'shiladigan yoki ajraladigan nuqta.
+Tartibga solinadigan chorraha :: Signalised intersection :: Navbat svetofor yoki tartibga soluvchi bilan belgilanadigan chorraha.
+Turli sathli kesishish :: Grade separation :: Yo'llarning ko'prik yoki tunnel orqali kesishishi.
+Tutashuv :: T-junction :: Bir yo'lning ikkinchisiga qo'shilish joyi.

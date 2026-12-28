@@ -1,0 +1,78 @@
+@meta
+form: Axborotli ma'ruza, hujjatlar bilan ishlash, rolli o'yin, 3D missiya
+methods: «Tekshiruv algoritmi», rolli o'yin, namunalar tahlili, 3D missiya «YPX postida»
+tools: Taqdimot, RTR, hujjat namunalari, bayonnoma namunasi, 3D missiya
+result: O'quvchi hujjatlarni tekshirish va rasmiylashtirish tartibini, bayonnomaning asosiy qismlarini, elektron hujjatlarni tekshirish usullarini tushuntiradi.
+warm: «YPX inspektori to'xtatsa, qanday ketma-ketlikda harakat qilasiz?» savolini beradi. || Ketma-ketlikni aytadi.
+main: Hujjatlarni tekshirish asoslari, haydovchi harakatlari ketma-ketligi, bayonnoma va qarorni rasmiylashtirish, elektron hujjatlar va jarimani to'lash/shikoyat qilish tartibini tushuntiradi.
+fix: Rolli o'yin: inspektor va haydovchi; 3D missiyada post orqali o'tish va hujjat tekshiruvi. || Rolli o'yinda qatnashadi, missiyani bajaradi.
+home: Jarimani muddatida to'lashdagi chegirmalarni hisoblang: 1 BHM jarimani 10-kunda va 20-kunda to'lasa qancha bo'ladi?
+method: «Tekshiruv algoritmi» || To'xtatilganda to'g'ri ketma-ketlik || 10 daqiqa || Aralash 7 ta qadam kartochkasi beriladi ;; Guruh ularni to'g'ri tartibga joylashtiradi ;; Har bir qadam nima uchun kerakligi aytiladi || O'quvchi to'xtatilganda harakat algoritmini biladi
+task: «To'xtatildim — nima qilaman?» algoritmini 7 qadamda yozing.
+task: Bayonnoma namunasidagi asosiy qismlarni belgilang.
+
+@slides
+Yo'l harakati bilan bog'liq hujjatlarni tekshirish va rasmiylashtirish tartibi :: 10-mavzu · Nazariy mashg'ulot :: :: O'ninchi mavzuda yo'l harakati bilan bog'liq hujjatlarni tekshirish va rasmiylashtirish tartibini o'rganamiz.
+Dars rejasi :: Tekshiruv asoslari ;; Haydovchi harakatlari ;; Bayonnoma ;; Elektron hujjatlar ;; Jarima va shikoyat :: :: Tekshiruv asoslari, haydovchining harakatlari, bayonnoma, elektron hujjatlar va jarimani to'lash yoki shikoyat qilish tartibini ko'rib chiqamiz.
+To'xtatilganda :: O'ng chetga xavfsiz to'xtash ;; Avariya ishorasi (kerak bo'lsa) ;; Salondan chiqmaslik ;; Hujjatlarni tayyorlash :: stop10.svg :: Inspektor ishorasi bilan o'ng chetga xavfsiz to'xtang, salonda qoling, qo'llaringiz ko'rinib tursin va hujjatlarni tayyorlang.
+Inspektor :: O'zini tanishtiradi ;; To'xtatish sababini aytadi ;; Hujjatlarni so'raydi :: img/image8.webp :: Inspektor o'zini tanishtirib, to'xtatish sababini aytadi va hujjatlarni so'raydi. Haydovchi bu talabni bajarishga majbur.
+Bayonnoma :: Sana, joy, vaqt ;; Huquqbuzarlik mazmuni ;; Haydovchi tushuntirishi ;; Imzolar :: :: Bayonnomada sana, joy, vaqt, huquqbuzarlik mazmuni, haydovchining tushuntirishi va imzolar bo'ladi. Rozi bo'lmasangiz, tushuntirish qismiga fikringizni yozing.
+Elektron hujjatlar va kameralar :: Foto-video qayd ;; Jarima SMS va ilova orqali ;; QR-kod bilan tekshirish :: img/image23.webp :: Ko'plab qoidabuzarliklar kameralar orqali qayd etiladi va jarima xabari elektron yuboriladi. Hujjatlarni elektron ko'rinishda ham ko'rsatish mumkin.
+Jarimani to'lash :: 15 kun ichida — 50% ;; 16–30 kun — 30% ;; Kech to'lash — to'liq va qo'shimcha choralar :: disc10.svg :: Jarimani o'n besh kun ichida to'lasangiz ellik foiz, o'n oltidan o'ttiz kungacha to'lasangiz o'ttiz foiz chegirma qo'llanadi. Mast holda boshqarish kabi og'ir huquqbuzarliklarga chegirma yo'q.
+Shikoyat :: Qarordan norozi bo'lsangiz ;; Yuqori organ yoki sud ;; Belgilangan muddatda :: :: Qarorga rozi bo'lmasangiz, belgilangan muddatda yuqori turuvchi organga yoki sudga shikoyat qilishingiz mumkin.
+Mustahkamlash :: «Tekshiruv algoritmi» ;; 3D missiya «YPX postida» :: :: Endi tekshiruv algoritmini tuzamiz va 3D missiyada postdan o'tamiz.
+
+@figs
+chain stop10.svg :: To'xtatilganda haydovchi harakatlari :: Xavfsiz to'xtash | O'ng chetga, ishora berib ;; Salonda qolish | Qo'llar ko'rinib tursin ;; Tinglash | Sabab va inspektor ismi ;; Hujjatlar | Guvohnoma, qayd, polis ;; Rasmiylashtirish | Bayonnoma, tushuntirish
+bars disc10.svg :: 1 BHM (440 000 so'm) jarima to'lash muddati bo'yicha :: 1–15 kun (50%) | 220000 | so'm ;; 16–30 kun (30%) | 308000 | so'm ;; 30 kundan keyin | 440000 | so'm
+img/image8.webp :: YPX inspektori hujjatlarni tekshirmoqda
+img/image23.webp :: Elektron hujjatlarni tekshirish
+img/image22.webp :: Sug'urta polisi namunasi
+shot-police.webp :: YPX posti (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: tekshiruv rolli o'yini va bayonnomani o'qish
+goal: Tekshiruvda to'g'ri harakatlar ketma-ketligini bajarish va bayonnoma namunasining qismlarini aniqlash.
+tools: Hujjat va bayonnoma namunalari, RTR (3D missiya), ish varag'i
+safety: Rolli o'yinda haqiqiy shaxsiy ma'lumotlardan foydalanmang.
+Rollarni taqsimlash :: Kartochkalar :: Juftlikda inspektor va haydovchi rollarini belgilang. :: Rollar tayyor
+To'xtatish :: Ssenariy :: Inspektor sababini aytadi, haydovchi xavfsiz to'xtash harakatlarini aytib beradi. :: Algoritm bajarildi
+Hujjatlarni ko'rsatish :: Namunalar :: Haydovchi kerakli hujjatlarni tartib bilan ko'rsatadi. :: Hujjatlar to'liq
+Bayonnoma :: Bayonnoma namunasi :: Bayonnomaning qismlarini belgilang va tushuntirish yozing. :: Qismlar aniqlandi
+Jarima hisob-kitobi :: Ish varag'i :: 2 BHM jarimani 10-kunda va 20-kunda to'lash summasini hisoblang. :: 440 000 va 616 000 so'm
+check: Rollar bajarildi ;; To'xtash algoritmi to'g'ri ;; Hujjatlar to'liq ko'rsatildi ;; Bayonnoma qismlari aniqlandi ;; Hisob-kitob to'g'ri
+
+@quiz
+? Inspektor to'xtatganda haydovchi qayerda qolishi tavsiya etiladi?
++ Salonda, qo'llari ko'rinib turgan holda
+- Yo'lning o'rtasida
+- Inspektor tomonga yugurib
+- Avtomobil ortida
+? 1 BHM jarima 10-kunda to'lansa qancha bo'ladi (1 BHM = 440 000 so'm)?
+- 440 000 so'm
++ 220 000 so'm
+- 308 000 so'm
+- 0 so'm
+? Bayonnomaga rozi bo'lmagan haydovchi nima qiladi?
+- Imzolamay ketib qoladi
++ Tushuntirish qismiga fikrini yozadi va belgilangan tartibda shikoyat qiladi
+- Bayonnomani yirtadi
+- Inspektor bilan janjallashadi
+? Jarimani 16–30 kun ichida to'laganda qancha chegirma beriladi?
+- 50%
++ 30%
+- 10%
+- Chegirma yo'q
+? Kamera qayd etgan qoidabuzarlik haqida haydovchi qanday xabar oladi?
+- Hech qanday
++ Elektron xabar (SMS, ilova) yoki pochta orqali
+- Faqat qo'shnisidan
+- Faqat gazetadan
+
+@gloss
+Bayonnoma :: Administrative offence report :: Huquqbuzarlik holatini qayd etuvchi rasmiy hujjat.
+Qaror :: Decision (ruling) :: Vakolatli shaxsning jazo tayinlash to'g'risidagi rasmiy hujjati.
+Bazaviy hisoblash miqdori (BHM) :: Base calculation amount :: Jarimalar hisoblanadigan asosiy birlik; 2026-yil 1-sentabrdan 440 000 so'm.
+Chegirma :: Discount :: Jarimani belgilangan muddatda to'laganda kamaytirilgan summa.
+Foto-video qayd :: Automated enforcement camera :: Qoidabuzarliklarni avtomatik qayd etuvchi kamera tizimi.
+Shikoyat :: Appeal :: Qaror ustidan yuqori organ yoki sudga murojaat.

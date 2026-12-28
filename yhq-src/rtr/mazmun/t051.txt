@@ -1,0 +1,69 @@
+@meta
+goal: Qarama-qarshi harakat bo'lagiga chiqish holatlari, yaqinlashish tezligi, peshonama-peshona to'qnashuv sabablari va ulardan saqlanish yo'llarini o'rgatish.
+natija: Qarshi bo'lakka chiqish sabablarini guruhlaydi ;; Yaqinlashish tezligini hisoblaydi ;; Peshonama-peshona to'qnashuv nega og'irligini tushuntiradi ;; Favqulodda vaziyatda to'g'ri harakatni aytadi
+warm: «Ikki avtomobil 90 km/soatdan bir-biriga kelmoqda. 300 metr necha soniyada yo'qoladi?» || Hisoblaydi, natijaga hayron bo'ladi.
+method: «6 soniya» || Yaqinlashish tezligini his qilish || 10 daqiqa || O'qituvchi sekundomerni yoqadi, 6 soniya jim turiladi ;; Shu vaqtda nimalar qilish mumkinligi yoziladi ;; Haydovchining reaksiya va tormoz vaqti ayiriladi || O'quvchi vaqt juda ozligini sezadi
+home: 60, 80 va 100 km/soat tezliklar uchun yaqinlashish tezligini m/s da hisoblang.
+task: Qarshi bo'lakka chiqish sabablarini «ongli» va «ongsiz» deb ikki guruhga ajrating.
+task: Qarshidan avtomobil chiqib kelganda bajariladigan harakatlar ketma-ketligini yozing.
+@maruza
+### Qarshi bo'lakka nega chiqiladi?
+[slide: Ongli: quvib o'tish, burilishni kesish ;; Ongsiz: uyqu, telefon, sirpanish ;; To'siqni aylanib o'tish | why51.svg]
+Haydovchi qarama-qarshi bo'lakka ongli yoki ongsiz chiqadi. Ongli holatlarga quvib o'tish, burilishni to'g'rilab kesish va chuqurni chetlash kiradi.
+Ongsiz holatlar xavfliroq, chunki haydovchi tormoz bosmaydi: uxlab qolish, telefonga qarash, sirpanish yoki shina yorilishi. Tungi va tonggi soatlarda uyqu ayniqsa ko'p uchraydi.
+[fig: compare why51.svg :: Qarshi bo'lakka chiqish sabablari :: Ongli harakat | Ongsiz chiqib ketish :: Quvib o'tish ;; Burilishni kesish ;; To'siqni aylanib o'tish ;; Tirbandlikni aylanish :: Uyqu va charchoq ;; Telefonga qarash ;; Sirpanish ;; Shina yorilishi]
+### Yaqinlashish tezligi
+[slide: Tezliklar qo'shiladi ;; 90 + 90 = 180 km/soat = 50 m/s ;; 300 m — 6 soniya | closing.svg]
+Qarama-qarshi kelayotgan transportlarning yaqinlashish tezligi ularning tezliklari yig'indisiga teng. Ikkalasi 90 km/soatda bo'lsa, har soniyada 50 metr masofa yo'qoladi.
+Odam ko'zi bunday tezlikni yomon baholaydi: avtomobil uzoqda deyarli o'zgarmaydigandek, keyin esa birdan kattalashadigandek tuyuladi.
+[fig: scene closing.svg :: Yaqinlashish tezligi :: closing]
+### Peshonama-peshona zarba
+[slide: Ikkala energiya birga yutiladi ;; Bir xil avtomobilda har biri o'z tezligidan nolga tushadi ;; Yuk avtomobili bilan ancha og'ir | shot-solid.webp]
+Bir xil ikki avtomobil 60 km/soatdan to'qnashsa, har biri taxminan qattiq devorga 60 km/soatda urilgandek zarba oladi. Kabina juda qisqa masofada to'xtaydi, kamar va yostiqcha ishlasa ham jarohat og'ir bo'ladi.
+Yengil avtomobil yuk avtomobiliga urilsa, yengili orqaga otiladi va uning tezlik o'zgarishi ancha katta bo'ladi. Shuning uchun massa farqi yengil avtomobildagilar uchun halokatli.
+### Himoya choralari
+[slide: O'z bo'lagining o'ng qismida ;; Burilishni kesmaslik ;; 2 soatda dam olish ;; Uzluksiz chiziqqa hurmat ;; Uzoqqa qarash]
+Yo'lning o'ng chetiga yaqin yurish qarshidagi xatoga zaxira qoldiradi. Ayniqsa burilish va tepalikda chiziqqa yopishib yurilmaydi.
+Charchoq belgilari sezilganda, masalan esnash, ko'z yumilishi, belgilarni eslay olmaslik, oyna ochish yoki musiqa yordam bermaydi. Xavfsiz joyda 15–20 daqiqa uxlash kerak.
+### Qarshidan avtomobil chiqsa
+[slide: Kuchli tormoz ;; O'ngga siljish ;; Chapga burilmaslik ;; Yo'l chetiga chiqish ham maqbul ;; Chiroq va tovush | act51.svg]
+Birinchi harakat kuchli tormozlash: har bir kamaygan kilometr zarba energiyasini pasaytiradi. So'ng o'ng chetga, kerak bo'lsa yo'l yoqasiga chiqiladi.
+Chapga burilish xavfli, chunki qarshidagi haydovchi ham so'nggi lahzada o'z bo'lagiga qaytishi mumkin. Dalaga chiqib ketish peshonama-peshona zarbadan yengilroqdir.
+[fig: chain act51.svg :: Qarshidan avtomobil chiqsa :: Tormoz | Kuchli, to'g'ri yo'nalishda ;; Ogohlantir | Chiroq, tovush ;; O'ngga | Yo'l chetigacha ;; Chapga emas | U qaytishi mumkin]
+@vaziyat
+Mudragan haydovchi :: Tonggi soat 4 da qarshidagi yuk avtomobili asta bo'lakni bosib kelmoqda. :: Haydovchi uxlab qolgan bo'lishi mumkin, u tormoz bosmaydi. :: Tormoz, tovush va chiroq bilan ogohlantirib, o'ngga chiqiladi.
+Burilishni kesish :: Tog' yo'lida haydovchi chap burilishni qisqartirib, qarshi bo'lakdan o'tdi. :: Burilish ortidan chiqqan avtomobilga vaqt qolmaydi. :: Burilishda faqat o'z bo'lagining o'ng qismida yuriladi.
+@savol
+Yaqinlashish tezligi qanday topiladi?
+Ongsiz chiqib ketish sabablarini ayting.
+Nega chapga burilib qochish xavfli?
+Charchoqning uch belgisini ayting.
+Yengil va yuk avtomobili to'qnashuvida kim ko'proq zarar ko'radi va nega?
+@xulosa
+Qarshi bo'lakka chiqish eng og'ir to'qnashuvlarga sabab bo'ladi, chunki tezliklar qo'shiladi va vaqt yetmaydi. O'ng chetga yaqin yurish, dam olish va diqqat xavfni kamaytiradi. Favqulodda holatda tormozlanib, o'ngga chiqiladi.
+@xarita
+title: Yaqinlashish tezligi va vaqt hisobi
+goal: Qarama-qarshi harakatda haydovchida qoladigan vaqtni hisoblash.
+tools: Kalkulyator, ish varag'i, RTR sxemasi
+Tezliklar :: Kalkulyator :: 60+60, 80+80, 90+90 ni m/s ga o'tkazing. :: 33, 44, 50 m/s
+Vaqt :: Kalkulyator :: 300 metr uchun vaqtni toping. :: 9; 6,8; 6 soniya
+Reaksiya :: Kalkulyator :: 1 soniyani ayirib, qolgan vaqtni yozing. :: Qoldiq topildi
+Harakat rejasi :: Ish varag'i :: Shu vaqtda bajariladigan harakatlarni tartiblang. :: Tormoz, o'ngga
+Xulosa :: Doska :: Eng muhim xulosani bir gapda ayting. :: Xulosa aytildi
+@quiz
+? 90 va 90 km/soatda yaqinlashish tezligi? | 50 m/s | 25 m/s | 90 m/s | 10 m/s
+? 300 m masofa shu tezlikda necha soniyada yo'qoladi? | 6 | 12 | 30 | 60
+? Qarshidan avtomobil bo'lagingizga chiqdi. | Tormoz va o'ngga | Chapga | Tezlashish | Kutish
+? Nega chapga burilmaydi? | Qarshidagi o'z bo'lagiga qaytishi mumkin | Rul og'ir | Yo'l toza | Taqiq yo'q
+? Ongsiz chiqib ketish misoli? | Uxlab qolish | Quvib o'tish | Chuqurni chetlash | Burilishni kesish
+? Charchoqda eng samarali chora? | 15–20 daqiqa uxlash | Baland musiqa | Oynani ochish | Tezroq yetib borish
+? Yengil va yuk avtomobili to'qnashsa kimning xavfi katta? | Yengil avtomobildagilarning | Yuk avtomobilidagining | Bir xil | Hech kimning
+? Burilishda qayerda yurish xavfsiz? | O'z bo'lagining o'ng qismida | O'rta chiziq ustida | Qarshi bo'lakda | Yo'l chetida doim
+? Uxlagan haydovchi nega xavfliroq? | U tormoz bosmaydi | U sekin | U ishora beradi | U ehtiyotkor
+? Tirbandlikni qarshi bo'lakdan aylanib o'tish: | Taqiqlangan va xavfli | Ruxsat etilgan | Faqat ertalab | Faqat 100 m
+@gloss
+Yaqinlashish tezligi :: Closing speed :: Qarama-qarshi kelayotgan transportlar tezliklarining yig'indisi.
+Peshonama-peshona to'qnashuv :: Head-on collision :: Transportlarning old qismlari bilan urilishi.
+Charchoq :: Fatigue :: Diqqat va reaksiyani susaytiruvchi holat.
+Yo'l yoqasi :: Road shoulder :: Qatnov qismidan tashqaridagi yo'l cheti.
+Zarba energiyasi :: Impact energy :: To'qnashuvda kuzov va odam tanasi yutadigan energiya.

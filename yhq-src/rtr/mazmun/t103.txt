@@ -1,0 +1,77 @@
+@meta
+goal: YTH holatlarida birinchi yordam ko'rsatishning asosiy tamoyillari, jabrlanuvchini tekshirish tartibi va hayot uchun xavfli holatlarda harakatni o'rgatish.
+natija: Birinchi yordam tamoyillarini aytadi ;; Jabrlanuvchini tartib bilan tekshiradi ;; Kuchli qon ketishni to'xtatadi ;; Nima qilish mumkin emasligini biladi
+warm: «Bir jabrlanuvchi baqiryapti, ikkinchisi jim yotibdi. Kimga birinchi borasiz?» || Jim yotganiga, sababini aytadi.
+method: «Ong–nafas–qon» || Tekshirish tartibini yodlash || 15 daqiqa || Juftlikda biri jabrlanuvchi, biri yordamchi ;; Yordamchi ong, nafas va qon ketishni 30 soniyada tekshiradi ;; Har harakatini ovoz chiqarib aytadi || Tartib xatosiz va 30 soniyada
+home: Avtomobil aptechkasi tarkibini tekshirib, yetishmayotganini yozing.
+task: Jabrlanuvchini tekshirish tartibini sxemada chizing.
+task: «Mumkin» va «mumkin emas» jadvalini to'ldiring.
+@maruza
+> Bu dars tibbiy ta'lim o'rnini bosmaydi. Amaliy ko'nikma sertifikatli murabbiy bilan manekenda o'zlashtiriladi. Jabrlangan bo'lsa, birinchi navbatda 103 ga qo'ng'iroq qilinadi.
+### Asosiy tamoyillar
+[slide: O'zing xavfsiz bo'l ;; 103 ni chaqir ;; Zarar yetkazma ;; Bilganingni qil ;; Yolg'iz qoldirma | base103.svg]
+Birinchi yordamning maqsadi davolash emas, tez yordam kelguncha hayotni saqlash va holat yomonlashishining oldini olishdir. Bilmagan ishni qilmaslik ham to'g'ri qaror.
+Imkon bo'lsa tibbiy qo'lqop kiyiladi: qon orqali yuqadigan kasalliklardan saqlaydi.
+[fig: chain base103.svg :: Birinchi yordam tartibi :: Xavfsizlik | O'zing va joy ;; Ong | Gapir, yelkaga teg ;; Nafas | 10 soniya tekshir ;; Chaqir | 103 ;; Yordam | Qon, nafas, holat]
+### Jabrlanuvchini tekshirish
+[slide: Ong: «Eshityapsizmi?» ;; Nafas: ko'r, eshit, sez — 10 soniya ;; Qon: kuchli oqyaptimi? ;; Jim yotgan — birinchi | check103.svg]
+Yelkasiga yengil tegib, baland ovozda savol beriladi. Javob bo'lmasa, boshi ehtiyotkorlik bilan orqaga engashtirilib, iyagi ko'tariladi va 10 soniya ichida ko'krak harakati, nafas tovushi va iliqligi tekshiriladi.
+Baqirayotgan odam nafas olyapti. Shuning uchun birinchi bo'lib jim yotgani tekshiriladi.
+[fig: grid check103.svg :: Holatga ko'ra harakat :: 1 | Ongi bor | Tinchlantir, qon ketishni tekshir, kuzat ;; 2 | Ongsiz, nafas bor | Xavfsiz yon holat, 103, kuzat ;; 3 | Ongsiz, nafas yo'q | Darhol 103 va 30:2 reanimatsiya ;; 4 | Kuchli qon ketish | To'g'ridan-to'g'ri qattiq bosim]
+### Kuchli qon ketish
+[slide: Yaraga to'g'ridan-to'g'ri bos ;; Bosib turuvchi bog'lam ;; Yetmasa — jgut, jarohatdan yuqorida ;; Vaqtini yoz | blood103.svg]
+Toza mato yoki steril bog'lam bilan yara to'g'ridan-to'g'ri, qattiq bosiladi va qo'yib yuborilmaydi. Mato qonga to'lsa, olib tashlanmaydi, ustidan yana qo'yiladi.
+Qo'l yoki oyoqdan qon favvora bo'lib otilsa va bosim yordam bermasa, jarohatdan 5–7 santimetr yuqoriga, bo'g'imga emas, jgut qo'yiladi. Vaqti yoziladi, uni shifokor yechadi.
+Yaraga sanchilgan buyum tortib olinmaydi, atrofi bog'lab mahkamlanadi.
+[fig: chain blood103.svg :: Kuchli qon ketganda :: Qo'lqop | O'zingni himoyala ;; Bos | Qattiq, uzluksiz ;; Bog'la | Bosib turuvchi bog'lam ;; Jgut | Yetmasa, 5–7 sm yuqorida ;; Yoz | Qo'yilgan vaqt]
+### Ongsiz, lekin nafas olyapti
+[slide: Xavfsiz yon holat ;; Og'iz pastga — bo'g'ilmaydi ;; Har daqiqada nafasni tekshir ;; Umurtqa shubhasi — faqat zarur bo'lsa | recovery.svg]
+Chalqancha yotgan ongsiz odamning tili yoki qusuq nafas yo'lini to'sishi mumkin. Uni yonboshlatib, boshini biroz orqaga engashtirib yotqizish nafas yo'lini ochiq saqlaydi.
+YTHda umurtqa jarohati ehtimoli bor, shuning uchun bosh, bo'yin va tana bir chiziqda ushlab buriladi.
+[fig: scene recovery.svg :: Xavfsiz yon holat :: recovery]
+### Mumkin emas
+[slide: Suv va dori berma ;; Sababsiz ko'chirma ;; Singan suyakni to'g'rilama ;; Sanchilgan buyumni olma ;; Dubulg'ani zaruratsiz yechma]
+| Mumkin | Mumkin emas |
+| Issiq yopish, tinchlantirish | Suv, ovqat, dori berish |
+| Kuyishni 20 daqiqa salqin suvda sovitish | Muz, yog', tish pastasi surtish |
+| Singan joyni qanday bo'lsa shunday qotirish | Suyakni to'g'rilash |
+| Dubulg'ani joyida qoldirish | Nafas olayotganda dubulg'ani tortib yechish |
+@vaziyat
+Ikki jabrlanuvchi :: Biri oyog'ini ushlab baqirmoqda, ikkinchisi rulga boshini qo'yib jim. :: Jim yotgani nafas olmayotgan bo'lishi mumkin. :: Avval jim yotganining ongi va nafasi tekshiriladi.
+Qonli mato :: Bog'lam qonga to'ldi, yordamchi uni yangilash uchun yechmoqchi. :: Yechilsa, hosil bo'lgan laxta ko'chib, qon yana kuchayadi. :: Ustidan yangi mato qo'yilib, qattiqroq bosiladi.
+@savol
+Birinchi yordamning maqsadi nima?
+Nafas necha soniya tekshiriladi?
+Kuchli qon ketishda birinchi harakat?
+Sanchilgan buyum nega olinmaydi?
+Jabrlanuvchiga nega suv berilmaydi?
+@xulosa
+Tartib: xavfsizlik, ong, nafas, 103, yordam. Kuchli qon ketish qattiq bosim bilan to'xtatiladi, ongsiz nafas olayotgan odam yon holatga yotqiziladi. Bilmagan ishni qilmaslik ham yordamdir.
+@xarita
+title: Jabrlanuvchini tekshirish va qon ketishni to'xtatish
+goal: Tekshirish tartibi va bosib turuvchi bog'lamni bajarish.
+tools: Maneken yoki juftlik, bog'lam, tibbiy qo'lqop, sekundomer
+safety: Haqiqiy odamda jgut tortilmaydi, bo'yin burilmaydi. Faqat o'qituvchi yoki tibbiyot xodimi nazoratida.
+Xavfsizlik :: Ssenariy :: Joyni ko'zdan kechirib, qo'lqop kiying. :: 10 soniya
+Ong :: Juftlik :: Gapiring, yelkaga yengil teging. :: Javob baholandi
+Nafas :: Maneken :: 10 soniya ko'ring, eshiting, sezing. :: Xulosa aytildi
+Qon :: Bog'lam :: Yarani bosib, bog'lam qo'ying. :: Bog'lam mahkam, barmoqlar ko'karmagan
+Xabar :: Telefon maketi :: 103 ga holatni ayting. :: To'liq xabar
+@quiz
+? Birinchi bo'lib kimga boriladi? | Jim yotganga | Baqirayotganga | Eng yaqinga har doim | Haydovchiga
+? Nafas qancha vaqt tekshiriladi? | 10 soniyagacha | 1 daqiqa | 5 daqiqa | 1 soniya
+? Kuchli qon ketishda birinchi harakat? | Yarani qattiq bosish | Yuvish | Dori ichirish | Suv berish
+? Yaraga shisha sanchilgan. | Olmay, atrofini mahkamlash | Tortib olish | Chuqurroq bosish | Yuvib olish
+? Jgut qayerga qo'yiladi? | Jarohatdan yuqoriga, qo'l-oyoqqa | Bo'yinga | Qoringa | Jarohatning ustiga
+? Jgut qo'yilganda nima yoziladi? | Vaqti | Narxi | Avtomobil raqami | Hech narsa
+? Ongsiz, nafas olyapti. | Xavfsiz yon holat | Chalqancha qoldirish | O'tirg'izish | Suv ichirish
+? Kuyishda nima qilinadi? | 20 daqiqa salqin suv | Yog' surtish | Muz qo'yish | Pufakni yorish
+? Mototsiklchi nafas olyapti, dubulg'ada. | Dubulg'ani joyida qoldiraman | Tortib yechaman | Kesaman | Boshini silkitaman
+? Bog'lam qonga to'ldi. | Ustidan yana qo'yaman | Yechib tashlayman | Yuvaman | Kutaman
+@gloss
+Birinchi yordam :: First aid :: Tibbiy xodim kelguncha ko'rsatiladigan dastlabki yordam.
+Bosib turuvchi bog'lam :: Pressure bandage :: Qon ketishni bosim bilan to'xtatuvchi bog'lam.
+Jgut :: Tourniquet :: Qo'l yoki oyoqdagi kuchli qon ketishni to'xtatuvchi tasma.
+Xavfsiz yon holat :: Recovery position :: Ongsiz, nafas olayotgan odamni yonboshlatib yotqizish.
+Nafas yo'li :: Airway :: Havo o'pkaga boradigan yo'l.
+Shok :: Shock :: Qon aylanishining keskin buzilishidan kelib chiqadigan og'ir holat.

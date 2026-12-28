@@ -1,0 +1,72 @@
+@meta
+goal: Bir va ko'p qatorli yo'lda qatorni xavfsiz o'zgartirish, qo'shilish, navbat bilan o'tish va burilish oldidan joylashish tartibini o'rgatish.
+natija: Qator o'zgartirishning besh qadamini bajaradi ;; Ko'r zonani tekshiradi ;; Kim yo'l berishini aniqlaydi ;; Burilishdan oldin to'g'ri qatorni egallaydi
+warm: «Ikki avtomobil bir vaqtda qatorini almashtirmoqda. Kim yo'l beradi?» || Javobini asoslaydi.
+method: «Ko'zgu–signal–yelka» || Ketma-ketlikni avtomatlashtirish || 15 daqiqa || O'quvchi stulda rul maketi bilan o'tiradi ;; O'qituvchi «chapga o'ting» deydi ;; O'quvchi ko'zgu, signal, yelka orqali qarash, harakatni ko'rsatadi || Besh qadam unutilmay bajariladi
+home: Yo'lovchi sifatida haydovchining o'nta qator almashtirishini kuzatib, xatosini yozing.
+task: Qator almashtirish besh qadamini sxemada ko'rsating.
+task: Uch qatorli yo'lda chapga burilishga tayyorgarlikni yozing.
+@maruza
+### Besh qadam
+[slide: Ko'zgu ;; Signal ;; Yelka ustidan qara ;; Yo'l ber ;; Silliq o't, signalni o'chir | five78.svg]
+Qatorni o'zgartirish har safar bir xil besh qadamda bajariladi. Bu tartib odatga aylansa, charchaganda ham birortasi unutilmaydi.
+Burilish chirog'i ustunlik bermaydi: u faqat niyatni bildiradi, yo'l bo'shligiga ishonch hosil qilish o'zingizning vazifangiz.
+[fig: chain five78.svg :: Qator almashtirishning besh qadami :: Ko'zgu | Salon va yon ;; Signal | 3 soniya oldin ;; Yelka | Ko'r zonaga qara ;; Yo'l ber | Yondagi o'tsin ;; O't | Silliq, signalni o'chir]
+### Kim yo'l beradi?
+[slide: Qatoridan chiqayotgan yo'l beradi ;; Bir vaqtda — o'ngdagiga yo'l beriladi ;; Bekatdan chiqayotgan avtobus — aholi punktida | lane_change.svg]
+Qatorni o'zgartirayotgan haydovchi o'sha qatorda, yo'nalishini o'zgartirmay kelayotgan transportga yo'l beradi. Ikki haydovchi bir vaqtda o'rin almashsa, chapdagi o'ngdagiga yo'l beradi.
+[fig: scene lane_change.svg :: Qatorni almashtirish :: lane_change]
+### Ko'r zona
+[slide: Ko'zgu hammasini ko'rsatmaydi ;; Yelka ustidan qisqa qarash ;; Mototsikl to'liq yashirinadi ;; Yuk mashinasida zona keng | blind_spot.svg]
+Yon ko'zgu yaxshi sozlangan bo'lsa ham, bir avtomobil sig'adigan joy ko'rinmay qoladi. Yelka ustidan yarim soniyalik qarash shu joyni ochadi.
+[fig: scene blind_spot.svg :: Ko'r zonalar :: blind_spot]
+### Bir qatorli va ko'p qatorli yo'l
+[slide: Bir qator: o'ng chetga yaqin ;; Ko'p qator: bo'sh bo'lsa o'ngda yur ;; Chap qator — quvish va burilish uchun ;; 1.1 chizig'ini kesma | lanes78.svg]
+Aholi punktidan tashqarida o'ng qatorlar bo'sh turganda chap qatorni band qilish mumkin emas. Yaxlit chiziq bilan ajratilgan qatorlarga o'tilmaydi, chiziq uzuq bo'lgan joy kutiladi.
+| Maqsad | Egallanadigan qator |
+| O'ngga burilish | Eng o'ng |
+| Chapga burilish, qayrilish | Eng chap |
+| To'g'riga | Istalgan, belgi ruxsat bergan |
+| Aylana chorrahadan chiqish | Belgi bo'lmasa, o'ng qatordan |
+[fig: compare lanes78.svg :: Ikki xil yo'lda harakat :: Bir qatorli | Ko'p qatorli :: O'z bo'lagida ;; Sekinga masofa bilan ;; Quvish qarshi bo'lakdan ;; Ko'rinish hal qiladi :: Bo'sh bo'lsa o'ngda ;; Burilishga oldindan joylash ;; Bir marta bitta qator ;; Ko'r zona muhim]
+### Qo'shilish va torayish
+[slide: Tezlanish bo'lagida tezlikni tengla ;; Navbat: bittadan ;; Qatorlar soni kamaysa — oldindan tayyorlan]
+Trassaga qo'shilishda tezlanish bo'lagida oqim tezligiga yetib olinadi, so'ng bo'sh oraliqqa kiriladi. Bo'lak oxirida to'xtab qolish xavfli, shuning uchun oraliq oldindan tanlanadi.
+Ikki qator birlashganda «tishli g'ildirak» usuli, ya'ni bittadan navbat bilan o'tish eng tinch yechimdir.
+@vaziyat
+Ko'rinmagan mototsikl :: Haydovchi ko'zguga qarab, chapga o'tdi va mototsiklni surib yubordi. :: Mototsikl ko'r zonada edi. :: Yelka ustidan qarash majburiy odat qilinadi.
+Ikki qator orqali burilish :: O'ng qatordagi haydovchi chapga burilishni eslab qoldi. :: Ikki qatorni kesish yon zarbaga olib keladi. :: To'g'riga borib, keyingi chorrahadan qaytadi.
+@savol
+Qator almashtirishning besh qadamini ayting.
+Burilish chirog'i ustunlik beradimi?
+Ko'r zonani qanday tekshirasiz?
+O'ngga burilish uchun qaysi qator egallanadi?
+Qatorlar birlashganda qanday o'tiladi?
+@xulosa
+Ko'zgu, signal, yelka, yo'l berish, silliq o'tish — besh qadam bir tartibda bajariladi. Bir marta bitta qator o'zgartiriladi va burilishga oldindan joylashiladi.
+@xarita
+title: Qatorni xavfsiz almashtirish
+goal: Besh qadamni maketda va simulyatsiyada xatosiz bajarish.
+tools: Rul maketi, uch ko'zgu, qatorli yo'l maketi, kartochkalar
+Ko'zgu :: Ko'zgular :: Salon va yon ko'zguga qarang. :: 1 soniyada
+Signal :: Maket :: Burilish chirog'ini oldindan yoqing. :: 3 soniya oldin
+Yelka :: Kuzatuvchi :: Ko'r zonadagi kartochkani ayting. :: Kartochka ko'rildi
+Yo'l berish :: Yo'l maketi :: Bo'sh oraliqni tanlang. :: Oraliq xavfsiz
+O'tish :: Maket :: Silliq o'tib, signalni o'chiring. :: Beshala qadam bajarildi
+@quiz
+? Qator almashtirishda birinchi qadam? | Ko'zguga qarash | Rulni burish | Tezlashish | Signal chalish
+? Burilish chirog'ini yoqish ustunlik beradimi? | Yo'q | Ha | Faqat trassada | Faqat tunda
+? Ikki avtomobil bir vaqtda o'rin almashmoqda. Kim yo'l beradi? | Chapdagi o'ngdagiga | O'ngdagi chapdagiga | Tezrog'i | Hech kim
+? Ko'r zona qanday tekshiriladi? | Yelka ustidan qarab | Radio bilan | Signal bilan | Tekshirilmaydi
+? Chapga burilish uchun qaysi qator? | Eng chap | Eng o'ng | O'rta | Yo'l yoqasi
+? Aholi punktidan tashqarida o'ng qator bo'sh. | O'ngda yuraman | Doim chapda yuraman | O'rtada chiziq ustida | Yo'l yoqasida
+? Bir harakatda nechta qator o'zgartiriladi? | Bitta | Ikkita | Uchta | Istalgancha
+? Yaxlit chiziq qatorlarni ajratgan. | O'tish mumkin emas | Signal bilan mumkin | Tunda mumkin | Sekin mumkin
+? Trassaga qo'shilishda tezlanish bo'lagida: | Oqim tezligiga yetiladi | To'xtab turiladi | Orqaga yuriladi | 20 km/soatda yuriladi
+? Ikki qator birlashganda yaxshi usul? | Bittadan navbat bilan | Kim kuchli bo'lsa | Hech kim o'tmaydi | Yo'l yoqasidan
+@gloss
+Qatorni o'zgartirish :: Lane change :: Harakat yo'nalishini saqlab, boshqa bo'lakka o'tish.
+Qo'shilish :: Merging :: Oqimga xavfsiz kirish.
+Tezlanish bo'lagi :: Acceleration lane :: Oqim tezligiga yetish uchun qo'shimcha bo'lak.
+Navbat bilan o'tish :: Zipper merge :: Ikki qatorning bittadan birlashishi.
+Burilish chirog'i :: Turn signal :: Yo'nalish o'zgarishi haqida ogohlantiruvchi chiroq.

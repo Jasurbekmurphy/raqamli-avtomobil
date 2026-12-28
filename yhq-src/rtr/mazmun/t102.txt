@@ -1,0 +1,72 @@
+@meta
+goal: YTH sodir bo'lgan joyda dastlabki xavfsizlik choralarini to'g'ri ketma-ketlikda, belgilangan vaqtda bajarish ko'nikmasini shakllantirish.
+natija: O'z xavfsizligini birinchi ta'minlaydi ;; Hodisa joyini to'g'ri to'sadi ;; Yordam xizmatlariga to'liq xabar beradi ;; Yordamchilarga vazifa taqsimlaydi
+warm: «Yordamga yugurgan odam nega o'zi jabrlanadi?» || Qatnov, yong'in, tok xavfini aytadi.
+method: «Hodisa joyi» || Rolli amaliyot || 50 daqiqa || Rollar: rahbar, belgi qo'yuvchi, qo'ng'iroqchi, yordamchi, jabrlanuvchi ;; Ssenariy bo'yicha 5 daqiqada harakat qilinadi ;; Kuzatuvchi vaqt va xatolarni yozadi || 3 daqiqada joy himoyalangan va xabar berilgan
+home: Oila a'zolaringizga 103 ga qanday qo'ng'iroq qilishni o'rgating.
+task: Hodisa joyi sxemasini chizib, belgi va odamlar joyini ko'rsating.
+task: Qo'ng'iroq matnini yozing va ovoz chiqarib o'qing.
+@maruza
+### Avval o'zing
+[slide: To'xta, nafas ol, qara ;; Nimcha ;; Qatnov, yong'in, tok, yoqilg'i ;; Xavfli bo'lsa — yaqinlashma | self102.svg]
+Yordamchi jabrlanuvchiga aylansa, qutqarish ikki barobar qiyinlashadi. Shuning uchun birinchi 10 soniya qarashga sarflanadi: qatnov davom etyaptimi, yoqilg'i oqyaptimi, sim uzilganmi, tutun bormi?
+Uzilgan elektr simi tekkan avtomobilga yaqinlashilmaydi, ichidagilarga joyida qolish aytiladi.
+[fig: grid self102.svg :: Yaqinlashishdan oldin tekshir :: 1 | Qatnov | Boshqa transport urib ketishi mumkin ;; 2 | Yong'in | Tutun, hid, uchqun ;; 3 | Elektr | Uzilgan sim, elektromobil batareyasi ;; 4 | Yoqilg'i va yuk | Oqish, xavfli yuk belgisi]
+### Besh daqiqalik tartib
+[slide: 0–10 s: qarash ;; 10–60 s: himoya ;; 1–2 daqiqa: tekshirish ;; 2–3 daqiqa: chaqirish ;; 3–5 daqiqa: yordam | time102.svg]
+| Vaqt | Ish | Kim |
+| 0–10 s | Xavfni baholash | Hamma |
+| 10–60 s | Avariya chirog'i, nimcha, belgi | Belgi qo'yuvchi |
+| 1–2 daq | Jabrlanganlar soni, ongi, nafasi | Yordamchi |
+| 2–3 daq | 103, 102, yong'inda 101 | Qo'ng'iroqchi |
+| 3–5 daq | Hayotni saqlovchi yordam | Yordamchi |
+| Oxirigacha | Kuzatish, kutib olish | Rahbar |
+Yordamchilar ko'p bo'lsa, qo'ng'iroq bilan tekshirish bir vaqtda bajariladi. Yolg'iz odam telefonni ovoz kuchaytirgichga qo'yib, bir yo'la yordam beradi.
+[fig: chain time102.svg :: Hodisa joyida tartib :: Qara | 10 soniya ;; Himoyala | Chiroq, belgi ;; Tekshir | Ong, nafas, qon ;; Chaqir | 103, 102, 101 ;; Yordam ber | Kelguncha]
+### Joyni to'sish
+[slide: Avtomobil — himoya qalqoni ;; Belgi 15 yoki 30 m va undan uzoq ;; Odamlar to'siq ortida ;; Tunda fonar | triangle_place.svg]
+Birinchi yetib kelgan avtomobil hodisadan oldinroq, avariya chirog'i yoqilgan holda to'xtaydi. Yo'lovchilar qatnov qismidan chiqarilib, metall to'siq ortiga o'tkaziladi.
+[fig: scene triangle_place.svg :: Belgini qo'yish masofasi :: triangle_place]
+### Dvigatel va yong'in
+[slide: Kalitni o'chir ;; Qo'l tormozi ;; Chekilmaydi ;; O't o'chirgich tayyor ;; Olov asosiga yo'nalt]
+Shikastlangan avtomobilning dvigateli o'chiriladi, qo'l tormozi tortiladi. Kukunli o't o'chirgich halqasi tortilib, 2–3 metrdan, shamolga orqa qilib, olovning asosiga purkaladi. U bor-yo'g'i 8–15 soniya ishlaydi.
+### Vazifa taqsimlash
+[slide: Ko'zga qarab, ism bilan ayt ;; «Kimdir» emas, «siz» ;; Bajardim deb javob olsin]
+Olomonga «kimdir qo'ng'iroq qilsin» deyilsa, hamma boshqasiga qaraydi. «Siz, ko'k kurtkali, 103 ga qo'ng'iroq qiling va menga ayting» desa, ish bajariladi.
+@vaziyat
+Tomoshabinlar :: Hodisa atrofiga odam to'planib, suratga olmoqda. :: Yordamga xalal beradi va o'zi xavf ostida. :: Rahbar ularga vazifa beradi: yo'lni bo'shatish, tez yordamni kutib olish.
+Oqayotgan yoqilg'i :: Avtomobil ostida benzin yoyilmoqda. :: Bitta uchqun yetarli. :: Dvigatel o'chiriladi, chekish taqiqlanadi, odamlar uzoqlashtirilib, 101 chaqiriladi.
+@savol
+Birinchi 10 soniyada nimalar tekshiriladi?
+Uzilgan sim tekkan avtomobilda nima qilinadi?
+Qo'ng'iroqda qaysi ma'lumotlar aytiladi?
+Vazifa qanday taqsimlanadi?
+@xulosa
+Hodisa joyida tartib: qara, himoyala, tekshir, chaqir, yordam ber. O'z xavfsizligini ta'minlagan va vazifani aniq taqsimlagan yordamchi eng ko'p hayot saqlaydi.
+@xarita
+title: Hodisa joyida dastlabki choralar
+goal: Rollar bo'yicha 5 daqiqada joyni himoyalash va yordam chaqirish.
+tools: Belgi, nimcha, konuslar, telefon maketi, o'quv o't o'chirgichi, sekundomer
+safety: Mashq yopiq hovlida. Haqiqiy olov yoqilmaydi, haqiqiy raqamlar terilmaydi.
+Qarash :: Ssenariy :: To'rt xavfni ovoz chiqarib ayting. :: 10 soniya
+Himoya :: Belgi, konus :: Belgini masofaga qo'ying, joyni to'sing. :: 60 soniya
+Tekshirish :: Yordamchi :: Jabrlanganlar holatini ayting. :: Soni va holati aniq
+Xabar :: Telefon maketi :: To'rt ma'lumotni ayting, go'shakni birinchi qo'ymang. :: To'liq xabar
+Tahlil :: Kuzatuv varag'i :: Vaqt va xatolarni ko'rib chiqing. :: Takroriy mashq yaxshiroq
+@quiz
+? Hodisa joyida birinchi ish? | Xavflarni ko'zdan kechirish | Suratga olish | Jabrlanuvchini tortib chiqarish | Bahslashish
+? Uzilgan sim avtomobil ustida. Ichidagilar: | Joyida qoladi, 101 chaqiriladi | Darhol tushadi | Simni ushlaydi | Dvigatelni yoqadi
+? O't o'chirgich qayerga yo'naltiriladi? | Olov asosiga | Olov uchiga | Tutunga | Osmonga
+? Yong'inda qaysi raqam? | 101 | 103 | 109 | 105
+? Olomonga vazifa qanday beriladi? | Aniq odamga qarab | «Kimdir qilsin» deb | Aytilmaydi | Baqirib hammaga
+? Kukunli o't o'chirgich taxminan qancha ishlaydi? | 8–15 soniya | 10 daqiqa | 1 soat | 3 daqiqa
+? Yo'lovchilar qayerda kutadi? | To'siq ortida, yo'ldan tashqarida | Avtomobil oldida | Bo'lak o'rtasida | Yo'l chizig'ida
+? Yolg'iz yordamchi qanday qo'ng'iroq qiladi? | Ovoz kuchaytirgichda, yordam berib | Uyga borib | Qo'ng'iroq qilmaydi | Keyin, 30 daqiqadan so'ng
+? Shikastlangan avtomobilda avval: | Dvigatel o'chiriladi | Radio yoqiladi | Yoqilg'i quyiladi | Kapot keng ochiladi
+? 103 bilan gaplashganda go'shakni: | Dispetcher birinchi qo'yadi | Siz darhol qo'yasiz | Javob kutmaysiz | Bolaga berasiz
+@gloss
+Hodisa joyini himoyalash :: Scene safety :: Yangi hodisaning oldini olish choralari.
+Kukunli o't o'chirgich :: Dry powder extinguisher :: Olovni kukun bilan o'chiruvchi vosita.
+Rahbar yordamchi :: Scene leader :: Hodisa joyida vazifalarni taqsimlovchi odam.
+Xavfli yuk :: Dangerous goods :: Yonuvchi, zaharli yoki portlovchi yuk.
+Yoqilg'i oqishi :: Fuel leak :: Bak yoki naychadan yoqilg'i to'kilishi.

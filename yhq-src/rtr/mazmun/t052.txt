@@ -1,0 +1,72 @@
+@meta
+goal: Turli yo'l vaziyatlarida quvib o'tish mumkin yoki taqiqlanganini aniqlash, qarorni shart, belgi va hisob bilan asoslash ko'nikmasini shakllantirish.
+natija: Vaziyatda taqiqlovchi omillarni topadi ;; Olti shartni ketma-ket tekshiradi ;; Quvib o'tish uchun kerakli masofani hisoblaydi ;; Qarorini himoya qiladi
+warm: Beshta sxemani tez ko'rsatadi, sinf yashil yoki qizil kartochka ko'taradi. || Kartochka bilan javob beradi.
+method: «Yashil — qizil» || Tez va asosli qaror || 20 daqiqa || Ekranda vaziyat 8 soniya ko'rsatiladi ;; Guruh yashil (mumkin) yoki qizil (mumkin emas) kartochka ko'taradi ;; Sababini bitta gapda aytadi || O'nta vaziyatdan kamida to'qqiztasi to'g'ri
+home: RTRning 17, 18 va 19-missiyalarida quvib o'tish vaziyatlarini bajarib, natijangizni yozing.
+task: O'nta vaziyat uchun «mumkin / mumkin emas — sabab» jadvalini to'ldiring.
+task: 80 km/soatda 60 km/soatdagi traktorni quvib o'tish uchun kerakli masofani hisoblang.
+@maruza
+### Qaror tartibi
+[slide: Joy taqiqlanganmi? ;; Belgi va chiziq? ;; Ko'rinish yetadimi? ;; Olti shart ;; Shubha — yo'q | alg52.svg]
+Tekshirish har doim joydan boshlanadi: chorraha, zebra, rels, tepalik yoki burilish yaqin bo'lsa, qolgan shartlarni ko'rib o'tirishga hojat yo'q.
+[fig: chain alg52.svg :: Quvib o'tish qarori :: Joy | Chorraha, zebra, rels? ;; Belgi | 3.20, uzluksiz chiziq? ;; Ko'rinish | 500 m dan ortiqmi? ;; Oqim | Old, orqa, qarshi ;; Qaror | Shubha bo'lsa — yo'q]
+### Mumkin bo'lgan vaziyatlar
+[slide: To'g'ri, ochiq yo'l ;; Uzlukli chiziq ;; Qarshi yo'l uzoqqacha bo'sh ;; Tezlik farqi yetarli | overtake_ok.svg]
+To'g'ri, quruq va uzoqqa ko'rinadigan yo'lda, uzlukli chiziqda, sekin transportni barcha shartlar bajarilganda quvib o'tish mumkin.
+[fig: scene overtake_ok.svg :: Mumkin bo'lgan vaziyat :: overtake_ok]
+### Taqiqlangan vaziyatlar
+[slide: Uzluksiz chiziq ;; Qarshi avtomobil yaqin ;; Temir yo'lga 80 m ;; Oldingi ham quvmoqda | line_solid.svg]
+Guruh quyidagi jadvaldagi har bir qatorga qizil yoki yashil kartochka tanlaydi.
+| № | Vaziyat | Javob |
+| 1 | Uzlukli chiziq, 700 m bo'sh, farq 30 km/soat | Mumkin |
+| 2 | Uzluksiz chiziq, qarshi yo'l bo'sh | Mumkin emas |
+| 3 | Rels kesishmasiga 80 m | Mumkin emas |
+| 4 | Tepalik oxiri, uzlukli chiziq | Mumkin emas |
+| 5 | Asosiy yo'l, tartibga solinmaydigan chorraha | Qoida taqiqlamaydi, lekin xavfli — tavsiya etilmaydi |
+| 6 | Oldingi avtomobil chapga ishora berdi | Mumkin emas |
+| 7 | Zebrada piyoda bor | Mumkin emas |
+| 8 | Orqadagi avtomobil sizni quvmoqda | Mumkin emas |
+[fig: scene line_solid.svg :: Taqiqlangan vaziyat: uzluksiz chiziq :: line_solid]
+### Hisob: traktor misoli
+[slide: Farq 20 km/soat = 5,6 m/s ;; Nisbiy yo'l 50 m — 9 s ;; O'zingiz 200 m, qarshidagi 200 m ;; Kamida 400 m + zaxira]
+80 km/soatdagi avtomobil 60 km/soatdagi traktorni quvmoqda. Nisbiy yo'l 50 metr bo'lsa, manevr 9 soniya davom etadi va avtomobil 200 metr yo'l bosadi.
+Qarshidagi ham 80 km/soatda kelsa, yana 200 metr yuradi. Demak kamida 400 metr, zaxira bilan 500 metr bo'sh yo'l kerak.
+### Manevrni bekor qilish
+[slide: Qarshidan transport chiqdi ;; Gazni qo'y, tormoz ;; Orqaga qayt ;; O'ng ishora | overtake_bad.svg]
+Quvib o'tishni boshlagach vaziyat o'zgarsa, manevr bekor qilinadi. Yarim yo'lda ham orqaga qaytish mumkin, agar orqadagi haydovchi joyingizni egallamagan bo'lsa.
+[fig: scene overtake_bad.svg :: Manevrni bekor qilish kerak bo'lgan holat :: overtake_bad]
+@vaziyat
+Ikki traktor ketma-ket :: Oldinda ikki traktor, orasida 10 metr bor. :: Bittasini quvsangiz, orada qaytishga joy yo'q; ikkalasini quvish uchun ikki barobar vaqt kerak. :: Yo'l juda uzoqqa ochiq bo'lmasa, kutiladi.
+Kech oqshom :: Qarshidan ikki chiroq ko'rinmoqda, masofasi noma'lum. :: Qorong'ida masofa va tezlikni aniqlab bo'lmaydi. :: Quvib o'tilmaydi.
+@savol
+Tekshirish nimadan boshlanadi?
+80 metrda rels bor, chiziq uzlukli. Quvib o'tish mumkinmi?
+Traktor misolida nega 400 metr kerak?
+Manevr qanday bekor qilinadi?
+@xulosa
+Quvib o'tish qarori joy, belgi, ko'rinish va oqimni ketma-ket tekshirish bilan qabul qilinadi. Hisob ko'rsatadiki, oddiy manevrga ham yarim kilometr bo'sh yo'l kerak. Shubha tug'ilsa, javob — yo'q.
+@xarita
+title: Quvib o'tish vaziyatlarini saralash
+goal: O'nta vaziyatni to'g'ri saralash va bittasini hisob bilan asoslash.
+tools: Yashil va qizil kartochkalar, vaziyat sxemalari, kalkulyator
+Tez saralash :: Kartochkalar :: 8 soniyada javob bering. :: Kamida 9 to'g'ri
+Sabab :: Ish varag'i :: Har javobga bitta sabab yozing. :: Sabablar to'g'ri
+Hisob :: Kalkulyator :: Traktor misolini hisoblang. :: 400 m topildi
+O'z vaziyati :: Sxema :: Bitta yangi vaziyat chizing. :: Vaziyat tayyor
+Himoya :: Doska :: Boshqa guruhga berib, javobini baholang. :: Baholandi
+@quiz
+? Uzlukli chiziq, qarshi yo'l 700 m bo'sh, farq 30 km/soat, taqiq yo'q. | Mumkin | Mumkin emas | Faqat signal bilan | Faqat o'ngdan
+? Rels kesishmasiga 80 m qoldi. | Mumkin emas | Mumkin | Tez bo'lsa mumkin | Chiziqqa bog'liq
+? Tepalik oxirida chiziq uzlukli. | Mumkin emas | Mumkin | Kunduzi mumkin | Signal bilan mumkin
+? Tekshirish nimadan boshlanadi? | Joydan | Tezlikdan | Yoqilg'idan | Yo'lovchidan
+? 80 va 60 km/soat, nisbiy yo'l 50 m. Taxminiy vaqt? | 9 s | 2 s | 30 s | 60 s
+? Oldinda ikki sekin traktor, ular orasida 10 m. | Oraga qaytib bo'lmaydi | Oraga kiraman | O'ngdan o'taman | Signal chalib yo'l ochaman
+? Qorong'ida qarshi faralargacha masofa noma'lum. | Quvib o'tmayman | O'taman | Uzoq chiroqda o'taman | Tezlashaman
+? Manevrni boshladingiz, vaziyat o'zgardi. | Tormozlab qaytaman | Tugataman | Qarshi bo'lakda to'xtayman | Yo'l o'rtasida yuraman
+? O'ng yo'l chetidan quvib o'tish: | Noto'g'ri va xavfli | Eng xavfsiz | Tavsiya etiladi | Faqat yozda
+? Oldingi avtomobil chapga burilish ishorasini berdi. | Quvib o'tmayman | Chapdan tez o'taman | Signal chalaman | Yaqinlashaman
+@gloss
+Nisbiy yo'l :: Relative distance :: Quvayotgan transport quvilayotganga nisbatan bosadigan yo'l.
+Manevrni bekor qilish :: Aborting a manoeuvre :: Boshlangan harakatni xavf tufayli to'xtatib qaytish.
+Xavf omili :: Risk factor :: Hodisa ehtimolini oshiradigan sharoit.

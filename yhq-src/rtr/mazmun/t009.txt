@@ -1,0 +1,77 @@
+@meta
+form: Vaziyatli ma'ruza, 3D missiya bilan namoyish, juftlikda ishlash
+methods: «Tamoyil — misol» juftliklari, keys-stadi, 3D missiya «Qoidalar amalda», refleksiya
+tools: Taqdimot, RTR, 3D missiya, vaziyat kartochkalari
+result: O'quvchi qoidalarni qo'llash tamoyillarini (oldindan ko'rish, ehtiyotkorlik, kutilmagan harakatni hisobga olish, ustuvorlikni hurmat) sanaydi va vaziyatlarda qo'llaydi.
+warm: «Qoidani bilish va uni qo'llash bir xilmi?» savoli atrofida munozara o'tkazadi. || Fikrini misol bilan asoslaydi.
+main: Qoidalarni amalda qo'llash tamoyillarini chorraha, piyodalar o'tish joyi, sirpanchiq yo'l, quvib o'tish va maxsus transport vaziyatlarida tushuntiradi; 3D missiyada uchta chorrahani ko'rsatadi.
+fix: «Tamoyil — misol» juftliklari: har bir tamoyilga 3D missiyadan misol topish. || Juftlikda misol topadi va izohlaydi.
+home: O'zingiz kuzatgan bitta vaziyatni tasvirlab, unda qaysi tamoyil qo'llangan yoki buzilganini yozing.
+method: «Tamoyil — misol» || Tamoyilni aniq vaziyat bilan bog'lash || 15 daqiqa || 5 ta tamoyil kartochkasi beriladi ;; Juftlik har biriga hayotdan va 3D missiyadan misol topadi ;; Eng yaxshi misollar doskaga yoziladi || O'quvchi har tamoyilni misol bilan tushuntiradi
+task: 5 ta tamoyilni misollar bilan yozing.
+task: 3D missiya «Qoidalar amalda»dagi uchta chorrahada qaysi qoida ishlashini yozing.
+
+@slides
+Yo'l harakati qoidalarini amaliy vaziyatlarda qo'llash tamoyillari :: 9-mavzu · Nazariy mashg'ulot :: :: To'qqizinchi mavzuda qoidalarni amaliy vaziyatlarda qo'llash tamoyillarini o'rganamiz.
+Dars rejasi :: Qo'llash tamoyillari ;; Chorrahada ;; Piyodalar o'tish joyida ;; Sirpanchiq yo'lda ;; Quvib o'tish va maxsus transport :: :: Avval tamoyillarni, so'ng ularning chorraha, piyodalar o'tish joyi, sirpanchiq yo'l, quvib o'tish va maxsus transport vaziyatlarida qo'llanishini ko'ramiz.
+5 ta tamoyil :: Oldindan ko'rish ;; Ehtiyotkorlik ;; Kutilmagan harakatni hisobga olish ;; Ustuvorlikni hurmat ;; Xavf bo'lsa — to'xta :: princ9.svg :: Qoidani qo'llashda besh tamoyil asosiy: oldindan ko'rish, ehtiyotkorlik, boshqalarning kutilmagan harakatini hisobga olish, ustuvorlikni hurmat qilish va xavf bo'lsa to'xtash.
+Chorrahada :: Belgi va svetoforni o'qing ;; «Yo'l bering» — to'liq ko'rib chiqing ;; Burilishda piyodaga yo'l bering :: shot-yield.webp :: Chorrahada belgi va svetofor ishorasini o'qing. «Yo'l bering» belgisi bo'lsa, asosiy yo'ldagi transportni o'tkazib yuboring.
+Piyodalar o'tish joyida :: Tezlikni oldindan pasaytiring ;; Piyodani o'tkazing ;; Qo'shni bo'lakdagi to'xtagan avtomobil — ogohlantirish :: img/image18.webp :: Qo'shni bo'lakdagi avtomobil o'tish joyi oldida to'xtagan bo'lsa, uning ortida piyoda bo'lishi mumkin. Siz ham to'xtang.
+Sirpanchiq yo'lda :: Tezlik pastroq ;; Masofa kattaroq ;; Keskin rul va tormozsiz :: img/image17.webp :: Sirpanchiq yo'lda tezlikni pasaytiring, masofani oshiring va rul hamda tormozni silliq ishlating.
+Quvib o'tish va maxsus transport :: Quvib o'tishdan oldin — ko'rinish va bo'sh masofa ;; Ko'k chiroq — yo'l bo'shating :: :: Quvib o'tishdan oldin qarama-qarshi bo'lak yetarli masofada bo'shligiga ishonch hosil qiling. Maxsus transportga yo'l bo'shatish shart.
+Xato tamoyil — oqibat :: «Ulguraman» — eng xavfli fikr ;; «Meni ko'radi» — kafolat emas :: shot-crash.webp :: «Ulguraman» va «meni ko'rib turibdi» degan fikrlar ko'p hodisalarning sababi. 3D missiyada bu fikrning oqibatini ko'rasiz.
+Mustahkamlash :: «Tamoyil — misol» ;; 3D missiya «Qoidalar amalda» :: :: Endi tamoyillarni misollar bilan bog'laymiz va 3D missiyani bajaramiz.
+
+@figs
+grid princ9.svg :: Qoidalarni qo'llash tamoyillari :: 1 | Oldindan ko'rish | 10–15 soniya oldinga qarash ;; 2 | Ehtiyotkorlik | Shubha bo'lsa — sekinlash ;; 3 | Kutilmagan harakat | Piyoda, bola, eshik ochilishi ;; 4 | Ustuvorlik | Kim birinchi o'tishini bilish ;; 5 | To'xtash | Xavf bo'lsa — to'xta ;; 6 | Muloqot | Ishoralar bilan niyatni bildirish
+img/image18.webp :: Piyodalar o'tish joyida piyodalar
+img/image17.webp :: Yomg'irli yo'lda harakatlanish
+img/image19.webp :: To'g'ri va noto'g'ri harakat sxemasi
+shot-yield.webp :: «Yo'l bering» belgisi bilan chorraha (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: 3D missiyada qoidalarni qo'llash tamoyillari
+goal: 3D missiyadagi uchta chorrahada tamoyillarni qo'llab, xatosiz o'tish.
+tools: RTR (3D missiya «Qoidalar amalda»), ish varag'i
+safety: Ekran oldida uzoq o'tirmang, har 20 daqiqada ko'zni dam oldiring.
+Brifing :: RTR :: Missiya brifingi va maqsadlarini o'qing. :: Maqsadlar yozildi
+1-chorraha :: 3D missiya :: «Yo'l bering» belgisi oldida asosiy yo'ldagi transportni o'tkazing. :: Qoidabuzarlik yo'q
+2-chorraha :: 3D missiya :: Piyodalar o'tish joyida piyodani o'tkazib yuboring. :: Piyoda xavfsiz
+3-chorraha :: 3D missiya :: Svetofor ishorasiga amal qiling. :: To'g'ri to'xtash
+Tahlil :: Ish varag'i :: Har bir chorrahada qaysi tamoyil qo'llanganini yozing. :: 3 ta bog'liqlik
+check: Brifing o'qildi ;; «Yo'l bering» bajarildi ;; Piyodaga yo'l berildi ;; Svetoforga amal qilindi ;; Tahlil yozildi
+
+@quiz
+? Qo'shni bo'lakdagi avtomobil piyodalar o'tish joyi oldida to'xtadi. Siz nima qilasiz?
+- Uni quvib o'tasiz
++ Tezlikni pasaytirib to'xtaysiz — ortida piyoda bo'lishi mumkin
+- Signal berasiz
+- Tezlikni oshirasiz
+? «Ulguraman» degan fikr nima uchun xavfli?
+- Chunki vaqt tejaladi
++ Chunki boshqalarning harakati va masofa noto'g'ri baholanadi
+- Chunki yoqilg'i ko'p sarflanadi
+- Xavfli emas
+? Sirpanchiq yo'lda qaysi harakat to'g'ri?
+- Keskin tormozlash
+- Tezlikni oshirish
++ Rul va tormozni silliq ishlatish, masofani oshirish
+- Oldingi avtomobilga yaqinlashish
+? «Yo'l bering» belgisi bo'lgan chorrahada kim ustuvor?
+- Siz
++ Asosiy yo'ldagi transport vositalari
+- Faqat piyodalar
+- Hech kim
+? Qoidalarni qo'llashning birinchi tamoyili qaysi?
++ Oldindan ko'rish va vaziyatni baholash
+- Tezlikni oshirish
+- Signal berish
+- Faqat belgiga qarash
+
+@gloss
+Tamoyil :: Principle :: Faoliyat asosida yotuvchi asosiy qoida yoki yondashuv.
+Ehtiyotkorlik :: Caution :: Xavfni kamaytirish uchun sekin va diqqat bilan harakat qilish.
+Kutilmagan harakat :: Unexpected action :: Boshqa ishtirokchining oldindan ko'rinmagan, xavfli harakati.
+Asosiy yo'l :: Main road :: Kesishuvchi yo'lga nisbatan ustuvorlikka ega yo'l.
+Ikkinchi darajali yo'l :: Secondary road :: Asosiy yo'lga chiqishda yo'l berish shart bo'lgan yo'l.
+Mudofaa haydash :: Defensive driving :: Boshqalarning xatosini oldindan hisobga olib, xavfni kamaytiruvchi haydash uslubi.

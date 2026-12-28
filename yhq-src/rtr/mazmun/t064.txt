@@ -1,0 +1,69 @@
+@meta
+goal: Transport vositasidan xavfsiz foydalanish mezonlarini: texnik holat, yuk, yo'lovchi, hujjat va haydovchi holatini baholashni o'rgatish.
+natija: Xavfsiz foydalanishning besh mezonini sanaydi ;; Yukni joylash va mahkamlash qoidalarini tushuntiradi ;; Ortiqcha yukning oqibatini hisob bilan ko'rsatadi ;; Haydovchi holatini baholaydi
+warm: «Avtomobil soz. Demak, yo'lga chiqish mumkinmi?» || Yana qanday shartlar borligini aytadi.
+method: «Beshta kalit» || Mezonlarni tizimlash || 15 daqiqa || Besh guruh bittadan mezon oladi ;; Har guruh uchta tekshiruv savoli tuzadi ;; Savollar birlashtirilib, umumiy nazorat ro'yxati hosil bo'ladi || 15 savolli tayyor ro'yxat
+home: Oilaviy sayohat uchun yuk va yo'lovchilarni joylash sxemasini chizing.
+task: Besh mezon bo'yicha 15 savolli nazorat ro'yxatini tuzing.
+task: Tom ustidagi yuk avtomobil turg'unligiga qanday ta'sir qilishini tushuntiring.
+@maruza
+### Besh mezon
+[slide: Transport soz ;; Yuk to'g'ri joylangan ;; Yo'lovchilar kamar bilan ;; Hujjatlar joyida ;; Haydovchi tetik | five64.svg]
+Xavfsiz foydalanish faqat texnik sozlik emas. Soz avtomobilda ham mahkamlanmagan yuk yoki charchagan haydovchi og'ir hodisaga olib keladi.
+[fig: grid five64.svg :: Xavfsiz foydalanishning besh mezoni :: 1 | Transport | Tormoz, rul, shina, chiroq soz ;; 2 | Yuk | Me'yorda, mahkam, ko'rinishni to'smaydi ;; 3 | Yo'lovchi | Kamar, bolalar o'rindig'i ;; 4 | Hujjat | Guvohnoma, sug'urta, ko'rik ;; 5 | Haydovchi | Hushyor, sog'lom, charchamagan]
+### Yuk
+[slide: Ruxsat etilgan massadan oshmaydi ;; Og'iri pastda va o'rtada ;; Tasma bilan mahkam ;; Chiroq va raqamni to'smaydi | cargo64.svg]
+Yuk haydovchi ko'rinishini to'smasligi, turg'unlikni buzmasligi, chiroq va raqam belgisini yopmasligi kerak. Og'ir yuk pastda va o'qlar orasida joylanadi.
+Tomga qo'yilgan yuk og'irlik markazini ko'taradi va burilishda ag'darilish xavfini oshiradi. Old yoki orqadan 1 metrdan, yondan 0,4 metrdan ortiq chiqqan yuk «Katta o'lchamli yuk» belgisi bilan belgilanadi.
+[fig: compare cargo64.svg :: Yukni joylash :: To'g'ri | Xato :: Og'iri pastda ;; O'qlar orasida ;; Tasma bilan bog'langan ;; Chiroqlar ochiq :: Og'iri tomda ;; Bir tomonda ;; Bog'lanmagan ;; Raqam yopilgan]
+### Ortiqcha yukning oqibati
+[slide: Tormoz yo'li uzayadi ;; Shina qiziydi va yoriladi ;; Orqa cho'kadi, fara ko'tariladi ;; Rul yengillashadi]
+Ortiqcha yukda kinetik energiya oshadi, tormoz qiziydi va to'xtash yo'li uzayadi. Orqa qism cho'kib, faralar qarshidagini qamashtiradi, old g'ildiraklar yengillashib, rul javobi yomonlashadi.
+Yuk mashinasida ortiqcha yuk yo'l qoplamasini ham buzadi, bu alohida javobgarlikka sabab bo'ladi.
+### Yo'lovchi va erkin buyumlar
+[slide: Hamma kamarda ;; 7 yoshgacha — bolalar o'rindig'i ;; 7–12 yosh — kamar, kerak bo'lsa buster ;; Erkin buyum — uchar toshdek | bus_child.svg]
+Yo'lovchi soni o'rindiqlar sonidan oshmaydi. 7 yoshgacha bola maxsus o'rindiqda, 7–12 yoshdagi bola kamar bilan, bo'yi yetmasa busterda olib yuriladi.
+60 km/soat tezlikda zarba bo'lsa, orqa tokchadagi bir litrli suv idishi o'sha tezlikda oldinga uchadi. Shuning uchun buyumlar yukxonada bo'ladi.
+[fig: scene bus_child.svg :: Bola bor joyda alohida ehtiyotkorlik :: bus_child]
+### Haydovchi va hujjat
+[slide: Alkogol va giyohvand modda — yo'q ;; Uyquni chalg'ituvchi dori — ehtiyot ;; 2 soatda tanaffus ;; Guvohnoma va sug'urta]
+Haydovchi o'z holatini ham tekshiradi: uyqu yetarlimi, dori qabul qilganmi, kayfiyati qanday? Yo'riqnomasida transport boshqarish taqiqlangan dori ichilgan bo'lsa, rulga o'tirilmaydi.
+Guvohnoma toifasi transportga mos, majburiy sug'urta va texnik ko'rik amal qilayotgan bo'lishi kerak.
+@vaziyat
+Tomdagi muzlatkich :: Mijoz muzlatkichni tomga ip bilan bog'lab, shaharlararo yo'lga chiqmoqchi. :: Og'irlik markazi ko'tariladi, shamol va tormozda yuk uchishi mumkin. :: Yuk furgonida, tasma bilan mahkamlab tashiladi.
+Tunda ishlab, ertalab yo'lga :: Haydovchi 20 soat uxlamay, 300 km yo'lga chiqmoqchi. :: Reaksiya mast odamnikidek sekinlashadi. :: Uxlaydi yoki boshqa haydovchi boshqaradi.
+@savol
+Xavfsiz foydalanishning besh mezoni qaysi?
+Og'ir yuk qayerga joylanadi?
+Ortiqcha yuk faraga qanday ta'sir qiladi?
+Bolalar qanday tashiladi?
+Haydovchi o'z holatini qanday baholaydi?
+@xulosa
+Xavfsiz foydalanish transport, yuk, yo'lovchi, hujjat va haydovchi holatining birligidir. Bittasi me'yorda bo'lmasa, safar boshlanmaydi.
+@xarita
+title: Yukni xavfsiz joylash rejasi
+goal: Berilgan yuklarni avtomobil sxemasida to'g'ri joylash.
+tools: Avtomobil sxemasi, yuk kartochkalari, tasma namunasi
+safety: Haqiqiy yuk bilan ishlaganda ikki kishi ko'taradi, bel to'g'ri tutiladi.
+Massa :: Kartochkalar :: Yuklar massasini qo'shib, me'yor bilan solishtiring. :: Jami massa topildi
+Joylash :: Sxema :: Og'irini pastga va o'rtaga qo'ying. :: Sxema to'ldirildi
+Mahkamlash :: Tasma :: Mahkamlash nuqtalarini belgilang. :: 4 nuqta
+Ko'rinish :: Sxema :: Chiroq, raqam, ko'zgu ochiqligini tekshiring. :: To'siq yo'q
+Himoya :: Doska :: Rejani asoslang. :: Reja qabul qilindi
+@quiz
+? Og'ir yuk qayerga qo'yiladi? | Pastga, o'qlar orasiga | Tomga | Eng orqaga, baland | Haydovchi yoniga erkin
+? Ortiqcha yukda to'xtash yo'li: | Uzayadi | Qisqaradi | O'zgarmaydi | Yo'qoladi
+? Tomdagi og'ir yuk nimani oshiradi? | Ag'darilish xavfini | Tejamkorlikni | Tormoz kuchini | Ko'rinishni
+? 5 yoshli bola avtomobilda qanday tashiladi? | Bolalar o'rindig'ida | Kattalar quchog'ida | Oldinda turib | Yukxonada
+? Yuk orqa raqam belgisini yopib qo'ydi. | Yuk qayta joylanadi | Farqi yo'q | Tezroq yuriladi | Raqam yechiladi
+? Yuk orqadan 1 metrdan ortiq chiqqan. | Maxsus belgi qo'yiladi | Belgi shart emas | Signal chalinadi | Tunda yuriladi
+? Haydovchi 20 soat uxlamagan. | Rulga o'tirmaydi | Kofe ichib ketadi | Musiqa qo'yadi | Tez yuradi
+? Orqa tokchadagi erkin buyum to'qnashuvda: | Oldinga uchadi | Joyida qoladi | Orqaga ketadi | Yo'qoladi
+? Orqa qism cho'ksa fara nuri: | Ko'tariladi va qamashtiradi | Pasayadi | O'chadi | O'zgarmaydi
+? Avtomobil soz, haydovchi mast. Safar: | Mumkin emas | Mumkin | Sekin mumkin | Faqat kunduzi
+@gloss
+Ruxsat etilgan to'la massa :: Gross vehicle weight rating :: Yuk va odamlar bilan eng katta ruxsat etilgan massa.
+Og'irlik markazi :: Centre of gravity :: Jism og'irligi jamlangan nuqta.
+Mahkamlash tasmasi :: Lashing strap :: Yukni qotiruvchi tortma tasma.
+Ortiqcha yuk :: Overloading :: Ruxsat etilgan massadan oshish.
+Buster :: Booster seat :: Bolani kamar balandligiga moslovchi o'rindiq.

@@ -1,0 +1,157 @@
+@meta
+goal: O'quvchilarga yo'l harakati ishtirokchilarining qonun bilan kafolatlangan huquqlari, ularni himoya qilish yo'llari va huquq bilan majburiyat o'rtasidagi bog'liqlik haqida bilim berish; huquqiy vaziyatlarda to'g'ri va madaniyatli harakat qilish ko'nikmasini shakllantirish.
+natija: "Yo'l harakati ishtirokchisi" tushunchasini va ishtirokchilar turlarini izohlaydi ;; Qonunda kafolatlangan asosiy huquqlarni sanab beradi ;; Haydovchi, piyoda va yo'lovchining o'ziga xos huquqlarini farqlaydi ;; Huquq buzilganda murojaat qilish tartibini tushuntiradi ;; Huquq va majburiyatning bog'liqligini misollar bilan asoslaydi
+form: Muammoli ma'ruza, vaziyatli tahlil, kichik guruhlarda ishlash
+methods: Aqliy hujum, «Huquq — majburiyat» juftliklari, keys-stadi, klaster
+tools: Taqdimot, RTR, huquq va majburiyat kartochkalari, YHQ va Qonun matni (lex.uz)
+result: O'quvchi ishtirokchilar huquqlarini sanaydi, ularni majburiyatlar bilan bog'laydi va huquq buzilgan vaziyatda qonuniy yo'lni tanlaydi.
+warm: «Yo'lda sizning qanday huquqlaringiz bor? Inspektor to'xtatsa, nimani so'rashga haqlisiz?» savollari bilan aqliy hujum o'tkazadi. || Fikr bildiradi, hayotiy misollar keltiradi.
+main: Qonundagi ishtirokchilar huquqlarini taqdimot orqali tushuntiradi, haydovchi, piyoda va yo'lovchi huquqlarini jadvalda solishtiradi, huquqni himoya qilish yo'llarini ko'rsatadi.
+fix: «Huquq — majburiyat» juftliklari metodini o'tkazadi: har bir huquq kartochkasiga mos majburiyatni topish. Keys: «Inspektor sababsiz hujjat talab qildi». || Guruhda ishlaydi, juftliklarni asoslab beradi.
+home: Oila a'zolaridan biri bilan suhbatlashib, yo'lda huquqi buzilgan (yoki buzilishi mumkin bo'lgan) bitta vaziyatni yozing va qonuniy yechimini ko'rsating.
+method: «Huquq — majburiyat» juftliklari || Har bir huquqning ortida majburiyat turishini anglash || 15 daqiqa || Guruhlarga 6 ta huquq va 6 ta majburiyat kartochkasi tarqatiladi ;; Guruh mos juftliklarni topib, jadvalga yopishtiradi ;; Har guruh bitta juftlikni misol bilan izohlaydi || O'quvchi huquqdan foydalanish majburiyatni bajarishga bog'liq ekanini tushuntiradi
+method: Keys: «Yo'l chetida to'xtatildi» || Huquqiy vaziyatda xotirjam va qonuniy harakat qilish || 10 daqiqa || Vaziyat o'qiladi: inspektor haydovchini to'xtatib, sababini aytmasdan hujjat talab qilmoqda ;; Guruh haydovchining huquq va majburiyatlarini ajratadi ;; To'g'ri xatti-harakat ketma-ketligi tuziladi || O'quvchi huquqini talab qilish va majburiyatini bajarishni birga qo'llaydi
+task: Qonundagi ishtirokchilar huquqlaridan 5 tasini yozing va har biriga hayotiy misol keltiring.
+task: Haydovchi, piyoda va yo'lovchi huquqlarini taqqoslovchi jadval tuzing.
+task: Huquqingiz buzilgan deb hisoblasangiz, murojaat qilish tartibini 4 bosqichda yozing.
+
+@maruza
+### Yo'l harakati ishtirokchisi kim?
+Yo'l harakati ishtirokchisi — yo'lda harakatlanish jarayonida bevosita qatnashayotgan shaxs. Ularga haydovchi, piyoda, yo'lovchi, velosipedchi va hayvonlarni haydab yoki yetaklab ketayotgan shaxslar kiradi. Har bir ishtirokchi bir vaqtning o'zida ham huquqlarga, ham majburiyatlarga ega.
+Bitta odam kun davomida bir necha marta rolini almashtiradi: ertalab avtobusda yo'lovchi, bekatdan tushgach piyoda, ishxonada esa avtomobil boshqaruvchi haydovchi bo'ladi. Shuning uchun har bir rolning huquqlarini bilish hammaga zarur.
+[fig:roles.svg|Yo'l harakati ishtirokchilari]
+### Huquqlarning qonuniy asosi
+Ishtirokchilarning huquqlari O'zbekiston Respublikasining «Yo'l harakati to'g'risida»gi Qonunida (2024-yil 19-yanvar, O'RQ-900) va Yo'l harakati qoidalarida (VMQ, 2022-yil 12-aprel, 172-son) belgilangan. Qonunga ko'ra davlat yo'llarda xavfsiz harakatlanishni kafolatlaydi.
+Qonunda yo'l harakati ishtirokchilarining quyidagi asosiy huquqlari ko'rsatilgan:
+- yo'llarda qoidalarga muvofiq erkin harakatlanish;
+- harakatni cheklash yoki taqiqlash sabablari haqida ma'lumot olish;
+- yo'l-transport hodisasida (YTH) jabrlanganda tibbiy va boshqa yordam olish;
+- yetkazilgan zararning belgilangan tartibda qoplanishini talab qilish;
+- mansabdor shaxslarning noqonuniy qarorlari va harakatlari ustidan shikoyat qilish;
+- yo'l harakatini yaxshilash bo'yicha takliflar kiritish.
+> Huquq bilan birga majburiyat ham keladi: ishtirokchilar yo'l harakati to'g'risidagi qonunchilikni va vakolatli shaxslarning qonuniy talablarini bajarishi shart.
+### Haydovchining huquqlari
+Haydovchi tegishli toifadagi haydovchilik guvohnomasi bo'lsa, transport vositasini boshqarish huquqiga ega. Qonun bu huquq uchun yosh chegarasini belgilaydi: mototsikl uchun 16 yosh, yengil va yuk avtomobili uchun 18 yosh, taksi, avtobus, tramvay va trolleybus uchun 21 yosh. Guvohnoma tibbiy ko'rik va malaka imtihonidan o'tgandan keyin beriladi.
+Haydovchi yo'lda to'xtatilganda to'xtatish sababini bilishga, inspektorning xizmat guvohnomasini ko'rishga, bayonnoma bilan tanishib, unga o'z tushuntirishini yozishga haqli. Ish beruvchi qo'lida ishlaydigan haydovchi esa yo'nalish va xavfli joylar haqida ishonchli ma'lumot olish, nosoz transport vositasida reysga chiqishdan bosh tortish huquqiga ega.
+### Piyoda va yo'lovchining huquqlari
+Piyoda trotuar, piyodalar yo'lkasi va piyodalar o'tish joylaridan xavfsiz foydalanish huquqiga ega. Tartibga solinmaydigan piyodalar o'tish joyida haydovchi piyodaga yo'l berishi shart — bu piyodaning ustuvorlik huquqi. Svetoforning yashil ishorasi yonganda piyoda o'tishni xavfsiz yakunlash huquqiga ega, haydovchilar uni kutishlari kerak.
+Yo'lovchi xavfsiz tashilish, xavfsizlik kamari bilan jihozlangan o'rindiqdan foydalanish, tashuvchidan sug'urta va to'lov haqida ma'lumot olish huquqiga ega. Yo'lovchi haydovchidan qoidalarni buzmaslikni talab qilishi mumkin.
+| Ishtirokchi | Asosiy huquqlari | Asosiy majburiyatlari |
+| Haydovchi | Guvohnoma toifasi bo'yicha boshqarish, to'xtatish sababini bilish, shikoyat qilish | Hujjatlarni olib yurish, belgilar va ishoralarga bo'ysunish, xavfsiz tezlik |
+| Piyoda | O'tish joyida ustuvorlik, trotuardan xavfsiz foydalanish | Belgilangan joydan o'tish, svetoforga bo'ysunish, qorong'ida ko'rinib turish |
+| Yo'lovchi | Xavfsiz tashilish, ma'lumot olish, zararni qoplatish | Kamar taqish, haydovchini chalg'itmaslik, to'xtaganda tushish |
+### Huquqni himoya qilish yo'llari
+Agar ishtirokchi huquqi buzilgan deb hisoblasa, avvalo xotirjam qolishi va vaziyatni hujjatlashtirishi kerak: vaqt, joy, inspektorning ismi va ko'krak nishoni raqami, guvohlar, video yoki fotosuratlar. Bayonnomaga rozi bo'lmasa, «tushuntirish» qismiga o'z fikrini yozadi.
+Keyingi bosqichda yuqori turuvchi organga yoki sudga shikoyat beriladi. Ma'muriy jarima to'g'risidagi qarorga belgilangan muddatda shikoyat qilish mumkin. YTHda zarar ko'rgan shaxs sug'urta kompaniyasiga (OSAGO) yoki aybdor tomonga zararni qoplash talabi bilan murojaat qiladi.
+[fig:rights-steps.svg|Huquqni himoya qilish bosqichlari]
+### Huquq va majburiyatning birligi
+Har bir huquq boshqa ishtirokchining majburiyati bilan kafolatlanadi. Piyodaning o'tish joyidagi ustuvorligi — haydovchining yo'l berish majburiyati; haydovchining erkin harakatlanish huquqi — piyodaning yo'lga kutilmaganda chiqmaslik majburiyati. O'z majburiyatini buzgan ishtirokchi boshqasining huquqini buzadi va ko'pincha xavf tug'diradi.
+Avtomobillar servisi mutaxassisi uchun bu ayniqsa muhim: mijoz sifatli va xavfsiz xizmat olish huquqiga ega, usta esa tormoz, rul va yoritish tizimlaridagi nosozliklarni yashirmaslikka majbur.
+
+@vaziyat
+Piyodalar o'tish joyi :: Piyoda tartibga solinmaydigan o'tish joyiga qadam qo'ydi, yaqinlashayotgan avtomobil tezligini pasaytirmadi. :: Piyodaning ustuvorlik huquqi buzilmoqda; haydovchi to'xtab yo'l berishi shart edi. Buzish jarimaga va YTH xavfiga olib keladi. :: Haydovchi o'tish joyiga yaqinlashganda tezlikni oldindan pasaytirib, piyodaga yo'l berishi kerak.
+Inspektor to'xtatdi :: Haydovchini YPX inspektori to'xtatdi va to'xtatish sababini aytmasdan hujjatlarni talab qildi. :: Haydovchi hujjatlarni ko'rsatishga majbur, lekin to'xtatish sababini va inspektorning xizmat guvohnomasini so'rashga haqli. :: Xotirjam muloqot, hujjatlarni ko'rsatish va savollarni hurmat bilan berish — to'g'ri yo'l.
+YTHdan keyin zarar :: Svetoforda turgan avtomobilga orqadan boshqa avtomobil urildi. :: Jabrlangan haydovchi zararni qoplatish huquqiga ega. Hodisa joyini qayd etish, YPXni chaqirish va sug'urta kompaniyasiga murojaat qilish kerak. :: Hujjatlashtirilgan hodisa huquqni himoya qilishni osonlashtiradi.
+
+@savol
+Yo'l harakati ishtirokchilariga kimlar kiradi?
+Qonunda kafolatlangan ishtirokchilarning asosiy huquqlarini sanab bering.
+Haydovchilik huquqi qaysi yoshdan beriladi (toifalar bo'yicha)?
+Piyodaning o'tish joyidagi ustuvorlik huquqi nimani anglatadi?
+Yo'lovchining qanday huquqlari bor?
+Huquq buzilganda qanday tartibda murojaat qilinadi?
+Nima uchun huquq va majburiyat bir-biridan ajralmas?
+
+@xulosa
+Yo'l harakati ishtirokchilarining huquqlari qonun bilan kafolatlangan va ular har bir ishtirokchining xavfsizligiga xizmat qiladi. Huquqdan foydalanish majburiyatlarni bajarish bilan uzviy bog'liq: kimdir majburiyatini buzsa, boshqasining huquqi buziladi. Huquqni himoya qilishning qonuniy yo'llari — hujjatlashtirish, tushuntirish yozish, shikoyat va sudga murojaat.
+
+@slides
+Yo'l harakati ishtirokchilarining huquqlari va ularni himoya qilish :: 25-mavzu · Nazariy mashg'ulot
+Dars rejasi :: Ishtirokchi kim? ;; Huquqlarning qonuniy asosi ;; Haydovchi huquqlari ;; Piyoda va yo'lovchi huquqlari ;; Huquqni himoya qilish
+Ishtirokchilar :: Haydovchi ;; Piyoda ;; Yo'lovchi ;; Velosipedchi, hayvon haydovchi :: roles.svg
+Qonun kafolatlaydi :: Erkin harakatlanish ;; Cheklov sababini bilish ;; YTHda yordam olish ;; Zararni qoplatish ;; Shikoyat va taklif
+Haydovchi :: Toifa bo'yicha boshqarish ;; 16 / 18 / 21 yosh ;; To'xtatish sababini bilish ;; Bayonnomaga tushuntirish yozish
+Piyoda va yo'lovchi :: O'tish joyida ustuvorlik ;; Trotuardan xavfsiz foydalanish ;; Xavfsiz tashilish ;; Kamar bilan jihozlangan o'rindiq
+Huquqni himoya qilish :: Xotirjamlik ;; Hujjatlashtirish ;; Tushuntirish yozish ;; Shikoyat va sud :: rights-steps.svg
+Huquq = majburiyat :: Piyoda ustuvorligi ↔ haydovchi yo'l beradi ;; Erkin harakat ↔ qoidaga bo'ysunish
+Mustahkamlash :: «Huquq — majburiyat» juftliklari ;; Keys: «Inspektor to'xtatdi»
+
+@figs
+grid roles.svg :: Yo'l harakati ishtirokchilari :: H | Haydovchi | Transport vositasini boshqaradi ;; P | Piyoda | Yo'lda transportdan tashqarida harakatlanadi ;; Y | Yo'lovchi | Transport vositasida haydovchidan tashqari bo'lgan shaxs ;; V | Velosipedchi | Velosiped boshqaradi, haydovchi talablari unga ham tegishli
+chain rights-steps.svg :: Huquqni himoya qilish bosqichlari :: Xotirjamlik | Bahslashmang, hurmat bilan gapiring ;; Hujjatlashtirish | Vaqt, joy, nishon raqami, guvohlar, video ;; Tushuntirish | Bayonnomaga fikringizni yozing ;; Shikoyat | Yuqori organ yoki sud
+sign-crosswalk.png :: «Piyodalar o'tish joyi» belgisi — piyoda ustuvorligi
+shot-crosswalk.webp :: Piyodalar o'tish joyida haydovchi yo'l bermoqda (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: ishtirokchilar huquqlarini vaziyatlarda aniqlash
+goal: Berilgan vaziyatlarda qaysi ishtirokchining qaysi huquqi buzilganini aniqlash va himoya yo'lini tanlash.
+tools: RTR, vaziyat kartochkalari, ish varag'i, Qonun va YHQ matni (lex.uz)
+safety: Vaziyatlarni muhokama qilishda boshqalar fikrini hurmat qiling; yo'lda real vaziyatni o'rganishda trotuardan chiqmang.
+Vaziyatni o'qish :: Vaziyat kartochkasi :: Kartochkadagi vaziyatni diqqat bilan o'qing, ishtirokchilarni ajratib yozing. :: Ishtirokchilar ro'yxati tuzildi
+Huquqni aniqlash :: Ish varag'i, Qonun matni :: Qaysi ishtirokchining qaysi huquqi buzilganini aniqlang va Qonundagi mos bandni toping. :: Buzilgan huquq nomlandi
+Majburiyatni aniqlash :: Ish varag'i :: Huquqni buzgan ishtirokchi qaysi majburiyatini bajarmaganini yozing. :: Huquq-majburiyat juftligi tuzildi
+Himoya yo'lini tanlash :: RTR :: Jabrlanuvchi qanday harakat qilishi kerakligini bosqichma-bosqich yozing. :: Himoya algoritmi yozildi
+Taqdimot :: Ish varag'i :: Guruh natijasini 2 daqiqada taqdim eting, boshqa guruhlar savol beradi. :: Natija himoya qilindi
+check: Ishtirokchilar to'g'ri ajratildi ;; Buzilgan huquq to'g'ri aniqlandi ;; Mos majburiyat ko'rsatildi ;; Himoya yo'li qonuniy ;; Natija asoslab taqdim etildi
+
+@quiz
+? Yo'l harakati ishtirokchilariga kimlar kiradi?
+- Faqat haydovchilar
+- Faqat haydovchi va piyodalar
++ Haydovchi, piyoda, yo'lovchi, velosipedchi va boshqalar
+- Faqat YPX inspektorlari
+? «Yo'l harakati to'g'risida»gi amaldagi Qonun qachon qabul qilingan?
+- 2013-yil
+- 2022-yil 12-aprel
++ 2024-yil 19-yanvar
+- 2026-yil 1-sentabr
+? Yengil avtomobilni boshqarish huquqi qaysi yoshdan beriladi?
+- 16 yoshdan
++ 18 yoshdan
+- 21 yoshdan
+- 17 yoshdan
+? Avtobus yoki taksi haydovchisi kamida necha yoshda bo'lishi kerak?
+- 18
+- 19
++ 21
+- 25
+? Tartibga solinmaydigan piyodalar o'tish joyida ustuvorlik kimda?
++ Yo'lni kesib o'tayotgan piyodada
+- Tezroq harakatlanayotgan avtomobilda
+- Yuk avtomobilida
+- Hech kimda
+? Ishtirokchining qonundagi huquqlaridan biri qaysi?
+- Qoidalarni o'zi tanlab bajarish
++ Harakatni cheklash sababi haqida ma'lumot olish
+- Inspektor talabini bajarmaslik
+- Belgilarga e'tibor bermaslik
+? Inspektor to'xtatganda haydovchi nimaga haqli?
+- Hujjat ko'rsatmaslikka
++ To'xtatish sababini bilishga va xizmat guvohnomasini ko'rishga
+- Joyidan ketib qolishga
+- Inspektorni suratga olishni taqiqlashga
+? Bayonnomaga rozi bo'lmagan haydovchi nima qiladi?
+- Bayonnomani yirtadi
++ Tushuntirish qismiga o'z fikrini yozadi va shikoyat qiladi
+- Jarimani to'lamaydi va hech narsa qilmaydi
+- Inspektor bilan bahslashadi
+? YTHda zarar ko'rgan ishtirokchi qayerga murojaat qilishi mumkin?
+- Faqat qo'shnilariga
++ Sug'urta kompaniyasiga, aybdor tomonga yoki sudga
+- Hech qayerga
+- Faqat avtoservisga
+? Nima uchun huquq va majburiyat ajralmas?
+- Chunki majburiyat faqat haydovchida bo'ladi
++ Chunki bir ishtirokchining huquqi boshqasining majburiyati bilan kafolatlanadi
+- Chunki huquq faqat piyodada bo'ladi
+- Ular bir-biriga bog'liq emas
+
+@gloss
+Yo'l harakati ishtirokchisi :: Road user :: Yo'l harakati jarayonida bevosita qatnashayotgan shaxs: haydovchi, piyoda, yo'lovchi va boshqalar.
+Huquq :: Right :: Qonun bilan kafolatlangan, shaxs o'z xohishiga ko'ra foydalanishi mumkin bo'lgan imkoniyat.
+Majburiyat :: Obligation :: Qonun talabiga ko'ra shaxs bajarishi shart bo'lgan xatti-harakat.
+Ustuvorlik :: Priority :: Boshqa ishtirokchilarga nisbatan birinchi bo'lib harakatlanish huquqi.
+Bayonnoma :: Report (protocol) :: Huquqbuzarlik holatini qayd etuvchi rasmiy hujjat.
+Shikoyat :: Complaint, appeal :: Noqonuniy qaror yoki harakat ustidan vakolatli organ yoki sudga murojaat.
+Zararni qoplash :: Compensation of damage :: Yetkazilgan moddiy yoki ma'naviy zararning pul yoki boshqa shaklda tiklanishi.
+OSAGO :: Compulsory motor liability insurance :: Transport vositasi egalarining fuqarolik javobgarligini majburiy sug'urta qilish.

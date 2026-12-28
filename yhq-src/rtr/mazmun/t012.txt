@@ -1,0 +1,75 @@
+@meta
+form: Amaliy mashg'ulot: vaziyatli topshiriqlar, guruhli ish, 3D missiya
+methods: «Vaziyatlar stansiyasi», keys-stadi, 3D missiya «Vaziyatli topshiriq: temir yo'l», o'zaro baholash
+tools: RTR (3D missiya, avtotest), vaziyat kartochkalari, ish varag'i, YHQ matni
+result: O'quvchi turli vaziyatli topshiriqlarda (temir yo'l, chorraha, piyoda, maxsus transport) qoidani to'g'ri qo'llaydi va qarorini asoslaydi.
+warm: «Bugungi mashg'ulotda 4 ta stansiya bor» — vazifa va baholash mezonlarini tushuntiradi, 3 ta tezkor savol beradi. || Savollarga javob beradi.
+main: «Vaziyatlar stansiyasi»: guruhlar 4 ta stansiyada (temir yo'l, chorraha, piyoda, maxsus transport) topshiriq bajaradi; har stansiyada 8 daqiqa; 3D missiyada temir yo'l vaziyati bajariladi.
+fix: Guruhlar stansiyalar natijasini taqdim etadi, eng ko'p xato qilingan vaziyat birgalikda tahlil qilinadi. || Natijani taqdim etadi, xatolarini tushuntiradi.
+home: Avtotestning mashq rejimida 20 ta savol yeching, natijangizni yozing.
+method: «Vaziyatlar stansiyasi» || Turli vaziyatlarda qoidani tez va to'g'ri qo'llash || 35 daqiqa || Sinfda 4 ta stansiya tashkil etiladi ;; Guruhlar har 8 daqiqada stansiya almashtiradi ;; Har stansiyada «vaziyat — qoida — qaror» varag'i to'ldiriladi ;; Yakunda natijalar solishtiriladi || O'quvchi 4 xil vaziyatda qaror qabul qiladi
+task: 4 stansiya bo'yicha ish varag'ini to'ldiring.
+task: 3D missiya «Vaziyatli topshiriq: temir yo'l»ni bajaring.
+
+@slides
+Yo'l harakati qoidalarini vaziyatli topshiriqlarda qo'llash :: 12-mavzu · Amaliy mashg'ulot :: :: O'n ikkinchi mashg'ulotda yo'l harakati qoidalarini vaziyatli topshiriqlarda qo'llaymiz.
+Ish tartibi :: 4 ta stansiya ;; Har birida 8 daqiqa ;; Vaziyat — qoida — qaror ;; Taqdimot :: stations12.svg :: To'rt stansiyada ishlaymiz, har birida sakkiz daqiqa. Har bir vaziyat uchun qoida va qarorni yozasiz.
+1-stansiya: temir yo'l :: Shlagbaum tusha boshladi ;; Qaror: to'xtash ;; Kesishmada to'xtab qolsa — yo'lovchilarni chiqarish :: shot-rail.webp :: Shlagbaum tushayotgan yoki qizil chiroq yonayotgan bo'lsa, kesishmaga kirish taqiqlanadi. Agar avtomobil kesishmada to'xtab qolsa, avval odamlarni xavfsiz joyga chiqaring.
+2-stansiya: chorraha :: Asosiy yo'l belgisi ;; Chapga burilish ;; Qarama-qarshi to'g'riga yuruvchiga yo'l berish :: shot-intersection.webp :: Chapga burilayotganda qarama-qarshi yo'nalishdan to'g'riga va o'ngga harakatlanayotgan transportga yo'l beriladi.
+3-stansiya: piyoda :: Bekatda avtobus ;; Avtobus ortidan bola ;; Qaror: sekinlash :: img/image18.webp :: Bekatda turgan avtobusni aylanib o'tishda juda ehtiyot bo'ling: uning ortidan bolalar yugurib chiqishi mumkin.
+4-stansiya: maxsus transport :: Tez yordam orqada ;; Qaror: o'ngga surilib yo'l berish :: :: Maxsus ishoralar yoqilgan tez yordam mashinasiga o'ngga surilib yoki to'xtab yo'l bering.
+Xato — oqibat :: Temir yo'lda xato — tuzatib bo'lmaydi ;; Poyezd tormoz yo'li — 1 km gacha :: shot-train.webp :: Poyezdning tormoz yo'li bir kilometrgacha yetishi mumkin. Temir yo'ldagi xatoni tuzatishga imkon bo'lmaydi.
+Baholash :: To'g'ri qaror ;; Qoida bilan asos ;; Vaqtga rioya ;; Guruhdagi hamkorlik :: :: Baholashda to'g'ri qaror, uni qoida bilan asoslash, vaqtga rioya va hamkorlik hisobga olinadi.
+
+@figs
+grid stations12.svg :: Vaziyatlar stansiyalari :: 1 | Temir yo'l | Shlagbaum, qizil chiroq, poyezd ;; 2 | Chorraha | Asosiy yo'l, chapga burilish ;; 3 | Piyoda | Bekat, avtobus ortidan bola ;; 4 | Maxsus transport | Ko'k chiroq va sirena
+shot-rail.webp :: Temir yo'l kesishmasi (3D sahna)
+shot-train.webp :: Kesishmadan poyezd o'tmoqda (3D sahna)
+img/image18.webp :: Piyodalar va avtomobil
+img/image9.webp :: Avariya to'xtash belgisi
+
+@xarita
+title: Amaliy ish: «Vaziyatlar stansiyasi»
+goal: To'rt xil vaziyatda qoidani to'g'ri qo'llash va qarorni asoslash.
+tools: Stansiya kartochkalari, RTR (3D missiya, avtotest), ish varag'i, sekundomer
+safety: Stansiyalar o'rtasida tartib bilan harakatlaning, kompyuterlarni ehtiyot qiling.
+1-stansiya :: Kartochka, RTR :: Temir yo'l vaziyatini tahlil qiling va 3D missiyada tekshiring. :: Qaror yozildi
+2-stansiya :: Kartochka, sxema :: Chorrahada harakat navbatini aniqlang. :: Navbat to'g'ri
+3-stansiya :: Kartochka :: Bekat yonidagi piyoda vaziyatini tahlil qiling. :: Xavf aniqlandi
+4-stansiya :: Kartochka :: Maxsus transportga yo'l berish usulini yozing. :: Usul yozildi
+Taqdimot :: Ish varag'i :: Guruh natijalarini taqdim eting. :: Baholandi
+check: 4 stansiyada ishlandi ;; Har qaror qoida bilan asoslandi ;; Vaqtga rioya qilindi ;; 3D missiya bajarildi ;; Taqdimot qilindi
+
+@quiz
+? Shlagbaum tusha boshladi. Haydovchi nima qiladi?
+- Tezlikni oshirib o'tadi
++ To'xtash chizig'i oldida to'xtaydi
+- Shlagbaum ostidan o'tadi
+- Signal beradi
+? Avtomobil temir yo'l kesishmasida to'xtab qoldi. Birinchi harakat?
+- Dvigatelni ta'mirlash
++ Odamlarni darhol xavfsiz joyga chiqarish
+- Avtomobilda kutish
+- Musiqani o'chirish
+? Chapga burilayotganda kimga yo'l beriladi?
+- Hech kimga
++ Qarama-qarshi yo'nalishdan to'g'riga va o'ngga yuruvchilarga
+- Faqat yuk avtomobillariga
+- Orqadagilarga
+? Tez yordam mashinasi sirena bilan yaqinlashmoqda. To'g'ri harakat?
+- Tezlikni oshirish
++ O'ngga surilib yoki to'xtab yo'l berish
+- E'tibor bermaslik
+- Bo'lak o'rtasida to'xtash
+? Poyezdning tormoz yo'li qancha bo'lishi mumkin?
+- 10 metr
+- 50 metr
++ 1 km gacha
+- 5 metr
+
+@gloss
+Vaziyatli topshiriq :: Situational task :: Aniq yo'l vaziyati bo'yicha qaror qabul qilishni talab qiluvchi topshiriq.
+Temir yo'l kesishmasi :: Railway crossing :: Avtomobil yo'li va temir yo'lning bir sathda kesishgan joyi.
+Shlagbaum :: Barrier :: Temir yo'l kesishmasida harakatni to'suvchi qurilma.
+Chapga burilish :: Left turn :: Chorrahada chap tomondagi yo'lga o'tish manevri.
+Bekat :: Bus stop :: Jamoat transporti yo'lovchilarni tushirib-chiqaradigan joy.

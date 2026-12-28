@@ -1,0 +1,68 @@
+@meta
+goal: YTH kelib chiqishida haydovchi xatosi, texnik nosozlik va yo'l sharoitining rolini ajratish hamda ularning o'zaro ta'sirini o'rgatish.
+natija: Uch omilni hodisadan ajratadi ;; Haydovchi xatosining uch turini biladi ;; Omillar o'zaro ta'sirini ko'rsatadi ;; Har omilga chora taklif qiladi
+warm: «Yomg'ir, eski shina, 90 km/soat. Aybdor qaysi biri?» || Uch omilni birga ko'radi.
+method: «Uch sudya» || Omillarni himoya va tahlil qilish || 20 daqiqa || Guruhlar «haydovchi», «transport», «yo'l» omilini oladi ;; Har biri hodisada o'z omilining rolini isbotlaydi ;; Sudya guruhi har omilga foiz beradi || Foizlar asosli taqsimlanadi
+home: Oiladagi haydovchi bilan uning eng xavfli vaziyati haqida suhbat qilib, uch omilni ajrating.
+task: To'rt hodisada uch omilni jadvalga ajrating.
+task: Har omil uchun ikkita oldini olish chorasini yozing.
+@maruza
+### Uch omil tizimi
+[slide: Haydovchi ;; Transport ;; Yo'l va muhit ;; Kesishgan joyda — hodisa | three93.svg]
+Haydovchi, transport va yo'l bir tizim hosil qiladi. Bittasi zaiflashsa, qolgan ikkitasi xatoni yopishi mumkin. Ikkitasi birga zaiflashsa, hodisa ehtimoli keskin oshadi.
+[fig: grid three93.svg :: Uch omil va ularning zaif joylari :: H | Haydovchi | Tezlik, chalg'ish, charchoq, tajriba ;; T | Transport | Tormoz, shina, rul, chiroq ;; Y | Yo'l va muhit | Qoplama, belgi, yoritish, ob-havo]
+### Haydovchi xatosi turlari
+[slide: Ko'rmadi — idrok ;; Noto'g'ri qaror — baholash ;; Bajara olmadi — harakat ;; Ataylab buzdi — intizom | err93.svg]
+Birinchi xil xato idrokda: haydovchi mototsiklni ko'rmadi. Ikkinchisi baholashda: quvib o'tishga ulguraman deb o'yladi. Uchinchisi harakatda: pedal o'rniga gazni bosdi.
+Alohida guruh — ataylab qilingan qoidabuzarlik, masalan qizilda o'tish. Uni bilim emas, intizom va javobgarlik kamaytiradi.
+[fig: chain err93.svg :: Xato qaysi bosqichda? :: Ko'rish | Sezmadi ;; Tushunish | Xavf demadi ;; Qaror | Noto'g'ri tanladi ;; Harakat | Kech yoki xato bajardi]
+### Texnik nosozlikning ta'siri
+[slide: Tormoz, shina, chiroq ;; Ko'pincha oldindan belgi bergan ;; Egasining e'tiborsizligi — inson omili | tyre.svg]
+Nosozlik kamdan-kam «birdan» paydo bo'ladi. Yeyilgan shina haftalab, g'ijirlagan kolodka oylab ogohlantirgan bo'ladi. Shuning uchun texnik sabab ortida ko'pincha ko'rikni o'tkazmagan odam turadi.
+[fig: scene tyre.svg :: Yeyilgan shina ogohlantirishi :: tyre]
+### Yo'l sharoitining ta'siri
+[slide: Yetishmaydigan belgi ;; Chuqur, sirpanchiq joy ;; Yoritilmagan o'tish joyi ;; Haydovchi moslashishi shart]
+Yo'lning kamchiligi haydovchini aybdan ozod qilmaydi: tezlik yo'l va ob-havo holatini hisobga olib tanlanishi kerak. Lekin yo'l egasi ham javobgar: chuqur, yopilgan belgi yoki o'chgan chiroq haqida xabar berish har birimizning vazifamiz.
+### Omillar jadvali
+[slide: Bitta hodisa — uch omil ;; Dalil bilan taqsimla ;; Har omilga chora]
+| Hodisa | Haydovchi | Transport | Yo'l |
+| Yomg'irda orqadan urilish | Masofa 1 s | Shina 1,2 mm | Ho'l asfalt |
+| Tunda piyoda urilishi | 90 km/soat | Fara iflos | Yoritilmagan |
+| Burilishda ag'darilish | Tezlik | Tomda yuk | Belgi yo'q |
+| Chorrahada yon zarba | Telefon | Soz | Butalar belgini to'sgan |
+@vaziyat
+Pedalni adashtirish :: Turargohda haydovchi tormoz o'rniga gazni bosdi. :: Harakat xatosi: shoshilish va noqulay poyabzal sabab bo'lgan. :: Yengil taglikli poyabzal, shoshilmay joylashish, oyoq holatini mashq qilish.
+Butalar ortidagi belgi :: Haydovchi «Yo'l bering» belgisini ko'rmadi, uni shox to'sgan. :: Yo'l omili bor, lekin notanish chorrahaga sekin yaqinlashish kerak edi. :: Belgi haqida mas'ul tashkilotga xabar beriladi, haydovchi tezlikni oldindan pasaytiradi.
+@savol
+Uch omil tizimini tushuntiring.
+Haydovchi xatosining turlarini ayting.
+Texnik nosozlik ortida nega inson omili bor?
+Yo'l yomon bo'lsa, haydovchi javobgar bo'ladimi?
+@xulosa
+Hodisa haydovchi, transport va yo'l omillari kesishgan joyda yuz beradi. Haydovchi boshqa ikki omilning kamchiligini oldindan hisobga olishi mumkin bo'lgan yagona ishtirokchidir.
+@xarita
+title: YTHda uch omilni ajratish
+goal: To'rt hodisada omillarni dalil bilan taqsimlash.
+tools: Hodisa bayonlari, uch rangli marker, jadval
+Belgilash :: Marker :: Har omilni o'z rangi bilan chizing. :: Uch rang
+Jadval :: Blanka :: Dalillarni ustunlarga yozing. :: To'rt qator
+Xato turi :: Sxema :: Haydovchi xatosi bosqichini toping. :: Bosqich aniq
+Ulush :: Ish varag'i :: Omillarga foiz bering, asoslang. :: Jami 100 %
+Chora :: Ish varag'i :: Har omilga chora yozing. :: Uch chora
+@quiz
+? Uch omil tizimi nimalardan iborat? | Haydovchi, transport, yo'l | Rang, narx, rusum | Politsiya, sud, sug'urta | Kun, tun, tong
+? Mototsiklni ko'rmaslik qaysi xato? | Idrok | Qaror | Harakat | Texnik
+? «Ulguraman» deb quvib o'tish? | Baholash xatosi | Idrok xatosi | Texnik nosozlik | Yo'l omili
+? Tormoz o'rniga gaz bosish? | Harakat xatosi | Yo'l omili | Idrok | Ob-havo
+? Qizilda ataylab o'tish: | Intizom buzilishi | Ko'rish xatosi | Texnik sabab | Tasodif
+? Yeyilgan shina ortida ko'pincha: | Tekshirilmagan ko'rik | Yo'l egasi | Piyoda | Ob-havo
+? Yo'lda chuqur bor edi. Haydovchi: | Tezlikni moslashi shart edi | Javobgar emas doim | Yo'lni yopishi kerak | Aybsiz har doim
+? Shox to'sgan belgini ko'rdingiz. | Mas'ullarga xabar beraman | E'tibor bermayman | Belgini olib ketaman | Suratga olib o'taman xolos
+? Ikki omil birga zaiflashsa: | Xavf keskin oshadi | Xavf kamayadi | O'zgarmaydi | Yo'qoladi
+? Qaysi biri transport omili? | Iflos fara | Tuman | Telefon | Yoritilmagan ko'cha
+@gloss
+Idrok xatosi :: Perception error :: Xavfni ko'rmaslik yoki kech sezish.
+Baholash xatosi :: Judgement error :: Vaziyatni noto'g'ri baholash.
+Harakat xatosi :: Execution error :: To'g'ri qarorni noto'g'ri bajarish.
+Texnik omil :: Vehicle factor :: Transport holatining hodisaga ta'siri.
+Yo'l omili :: Road factor :: Yo'l va muhitning hodisaga ta'siri.

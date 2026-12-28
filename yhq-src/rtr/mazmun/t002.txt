@@ -1,0 +1,81 @@
+@meta
+form: Muammoli ma'ruza, video-kuzatuv tahlili, juftlikda ishlash
+methods: Aqliy hujum, «Ko'r-Tahlil qil-Qaror qabul qil» (KTQ) algoritmi, keys-stadi, 3D missiya
+tools: Taqdimot, RTR, 3D missiya «Diqqat — faqat yo'lda», sekundomer, ish varag'i
+result: O'quvchi haydovchining asosiy majburiyatlarini sanaydi, xavfli vaziyatni oldindan aniqlash algoritmini qo'llaydi, 2 soniya qoidasini tushuntiradi.
+warm: «Haydovchi rul ortida bir soniyada nimalarni kuzatishi kerak?» savoli bilan aqliy hujum o'tkazadi. || Ro'yxat tuzadi: oyna, belgilar, piyodalar, oldingi avtomobil.
+main: Haydovchi faoliyatida YHQ o'rni, huquq va majburiyatlarini, KTQ algoritmini, tezlik va masofa, chalg'ituvchi omillarni tushuntiradi; 3D missiyada telefon chalg'itishini ko'rsatadi.
+fix: Keys: «Telefon jiringladi, oldingi taksi keskin tormozladi». Juftliklar KTQ algoritmi bo'yicha qaror yozadi. || Juftlikda qaror qabul qiladi va asoslaydi.
+home: Bir kunlik yo'lda kuzatgan 3 ta chalg'ituvchi omilni va ularning xavfini yozing.
+method: «Ko'r — Tahlil qil — Qaror qabul qil» || Xavfni oldindan aniqlash ko'nikmasi || 15 daqiqa || Rasm yoki 3D sahna 5 soniya ko'rsatiladi ;; O'quvchilar ko'rgan xavf manbalarini yozadi ;; Har bir xavf uchun qaror tanlanadi (tezlikni pasaytirish, masofa, to'xtash) || O'quvchi bitta sahnada kamida 3 ta xavfni topadi
+method: «2 soniya» tajribasi || Xavfsiz masofani o'lchashni o'rganish || 5 daqiqa || Videoda oldingi avtomobil belgidan o'tgan payt belgilanadi ;; «Bir ming bir, bir ming ikki» deb sanaladi ;; Agar o'z avtomobilingiz belgiga erta yetsa — masofa kam || O'quvchi 2 soniya qoidasini amalda tushuntiradi
+task: Haydovchi majburiyatlaridan 8 tasini yozing va har birining buzilish oqibatini ko'rsating.
+task: «Chalg'ituvchi omillar» jadvali tuzing: omil — xavf — oldini olish.
+task: 3D missiya «Diqqat — faqat yo'lda»ni telefonni olmasdan bajaring.
+
+@slides
+Yo'l harakati qoidalarining haydovchi faoliyatidagi ahamiyati :: 2-mavzu · Nazariy mashg'ulot :: :: Ikkinchi mavzuda yo'l harakati qoidalarining haydovchi faoliyatidagi ahamiyatini o'rganamiz.
+Dars rejasi :: Haydovchi faoliyatida YHQ ;; Huquq va majburiyatlar ;; Xavfni oldindan aniqlash ;; Tezlik va masofa ;; Chalg'ituvchi omillar :: :: Avval haydovchining huquq va majburiyatlarini, so'ng xavfni oldindan aniqlash, tezlik, masofa va chalg'ituvchi omillarni ko'rib chiqamiz.
+Haydovchi majburiyatlari :: Hujjatlarni olib yurish ;; Kamar taqish ;; Texnik soz transport ;; Belgilar va ishoralarga bo'ysunish ;; Telefondan qo'lda foydalanmaslik :: duties2.svg :: Haydovchi hujjatlarni olib yurishi, xavfsizlik kamarini taqishi, transport vositasining sozligini tekshirishi va boshqaruv vaqtida telefonni qo'lda ushlamasligi shart.
+Ko'r — tahlil qil — qaror qabul qil :: Oldinga 10–15 soniya qarash ;; Oynalarni 5–8 soniyada tekshirish ;; «Agar ... bo'lsa?» savoli :: ktq2.svg :: Tajribali haydovchi yo'lga 10–15 soniya oldinga qaraydi, oynalarni muntazam tekshiradi va har bir vaziyatda «agar piyoda chiqib qolsa nima qilaman?» deb o'ylaydi.
+Tezlik va masofa :: 2 soniya qoidasi ;; Ho'l yo'lda — 4 soniya ;; Tezlik ikki barobar — tormoz yo'li to'rt barobar :: img/image16.webp :: Oldingi avtomobil bilan kamida ikki soniyalik masofa saqlang. Ho'l yoki sirpanchiq yo'lda bu masofani ikki barobar oshiring. Tezlik ikki barobar oshsa, tormoz yo'li taxminan to'rt barobar uzayadi.
+Chalg'ituvchi omillar :: Telefon va xabarlar ;; Ovqatlanish, sozlash ;; Yo'lovchilar bilan bahs ;; Charchoq va uyqu :: distract2.svg :: 60 kilometr tezlikda 2 soniya telefonga qarash — taxminan 33 metr ko'r yurish demakdir. Bu masofada piyoda yoki to'xtagan avtomobil paydo bo'lishi mumkin.
+Telefon — 3 BHM jarima :: Boshqaruvda qo'lda ushlab gaplashish taqiqlangan ;; Faqat «qo'l bo'sh» qurilma ;; Eng yaxshisi — to'xtab gaplashish :: shot-traffic.webp :: Boshqaruv vaqtida telefonni qo'lda ushlab gaplashish uchun uch bazaviy hisoblash miqdori jarima belgilangan. Muhim qo'ng'iroqni xavfsiz joyda to'xtab qabul qiling.
+Texnik sozlik :: Tormoz, rul, shinalar ;; Chiroqlar va ko'rsatkichlar ;; Servis ustasi — xavfsizlik zanjirining bir bo'g'ini :: img/image15.webp :: Haydovchi xavfsizligi transport vositasining texnik sozligiga bog'liq. Servis ustasi nosozlikni topib, bartaraf etish orqali bu zanjirni mustahkamlaydi.
+Mustahkamlash :: Keys: telefon + keskin tormoz ;; 3D missiya «Diqqat — faqat yo'lda» :: :: Keysni tahlil qilamiz va 3D missiyada telefonni olmasdan, masofani saqlab manzilga yetib boramiz.
+
+@figs
+grid duties2.svg :: Haydovchining asosiy majburiyatlari :: 1 | Hujjatlar | Guvohnoma, qayd guvohnomasi, sug'urta polisi ;; 2 | Kamar | Haydovchi va yo'lovchilar kamar taqadi ;; 3 | Texnik sozlik | Yo'lga chiqishdan oldin tekshirish ;; 4 | Bo'ysunish | Belgilar, svetofor, inspektor talabi ;; 5 | Hushyorlik | Mast, charchagan holda boshqarmaslik ;; 6 | Telefon | Qo'lda ushlab gaplashmaslik
+chain ktq2.svg :: Xavfni oldindan aniqlash algoritmi :: Ko'r | Yo'lga 10–15 soniya oldinga, oynalarga qarang ;; Tahlil qil | Xavf manbalari: piyoda, bola, eshik, chorraha ;; Qaror qabul qil | Tezlik, masofa, bo'lak, ishora ;; Bajar | Silliq va o'z vaqtida harakat
+bars distract2.svg :: 60 km/soatda «ko'r» yurilgan masofa :: 1 soniya | 17 | m ;; 2 soniya | 33 | m ;; 3 soniya | 50 | m ;; 5 soniya (xabar yozish) | 83 | m
+img/image16.webp :: Haydovchi ko'zi bilan: piyodalar o'tish joyi va oldingi avtomobillar
+img/image15.webp :: Texnik ko'rik — xavfsizlikning bir qismi
+shot-traffic.webp :: Transport oqimida masofa saqlash (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: xavfli vaziyatlarni oldindan aniqlash
+goal: Yo'l sahnalarida xavf manbalarini topish va KTQ algoritmi bo'yicha qaror qabul qilish.
+tools: RTR (3D missiya, vizual materiallar), sekundomer, ish varag'i
+safety: Real yo'lda kuzatuv o'tkazilsa, faqat trotuarda turing, qatnov qismiga chiqmang, guruhdan ajralmang.
+Sahnani kuzatish :: RTR vizual materiallari :: Har bir rasmni 5 soniya kuzating, so'ng yoping. :: Diqqat jamlandi
+Xavflarni yozish :: Ish varag'i :: Ko'rgan barcha xavf manbalarini yozing (piyoda, bola, eshik, belgi). :: Kamida 3 xavf topildi
+Qaror tanlash :: Ish varag'i :: Har bir xavf uchun haydovchi qarorini yozing. :: Qarorlar asoslandi
+2 soniya tajribasi :: Sekundomer, 3D missiya :: Missiyada oldingi taksi bilan masofani «bir ming bir, bir ming ikki» usulida tekshiring. :: Masofa indikatori yashil
+Natijani solishtirish :: Ish varag'i :: Juftlik bilan topilgan xavflarni solishtiring, yo'qotilganlarini muhokama qiling. :: Xulosa yozildi
+check: 5 soniyalik kuzatuv bajarildi ;; Kamida 3 ta xavf topildi ;; Har bir xavfga qaror yozildi ;; 2 soniya masofa saqlandi ;; Telefon ishlatilmadi
+
+@quiz
+? 2 soniya qoidasi nimani anglatadi?
+- Chorrahada 2 soniya kutish
++ Oldingi avtomobil bilan kamida 2 soniyalik masofa saqlash
+- Svetoforda 2 soniyada yo'lga chiqish
+- Har 2 soniyada signal berish
+? 60 km/soat tezlikda 2 soniya telefonga qaragan haydovchi taxminan qancha masofani «ko'r» o'tadi?
+- 5 metr
+- 12 metr
++ 33 metr
+- 100 metr
+? Ho'l yo'lda xavfsiz masofa qanday o'zgaradi?
+- Kamayadi
+- O'zgarmaydi
++ Taxminan ikki barobar oshiriladi
+- Nolga teng bo'ladi
+? Boshqaruv vaqtida telefondan qanday foydalanish mumkin?
+- Qo'lda ushlab gaplashish mumkin
+- Faqat xabar yozish mumkin
++ Faqat «qo'l bo'sh» qurilma orqali yoki to'xtab
+- Svetoforda istalgancha
+? Tezlik ikki barobar oshsa, tormoz yo'li taxminan qanday o'zgaradi?
+- Ikki barobar qisqaradi
+- O'zgarmaydi
+- Ikki barobar oshadi
++ To'rt barobar oshadi
+
+@gloss
+Haydovchi majburiyati :: Driver's obligation :: Haydovchi qonun va YHQ bo'yicha bajarishi shart bo'lgan talab.
+Xavfsiz masofa :: Safe following distance :: Oldingi transport keskin to'xtaganda to'qnashuvsiz to'xtash imkonini beruvchi oraliq.
+2 soniya qoidasi :: Two-second rule :: Oldingi avtomobil bilan kamida 2 soniyalik vaqt oralig'ini saqlash usuli.
+Chalg'ish :: Driver distraction :: Haydovchi diqqatining yo'ldan boshqa narsaga burilishi.
+Reaksiya vaqti :: Reaction time :: Xavfni ko'rishdan tormozni bosishgacha o'tgan vaqt (odatda 1 soniya atrofida).
+Tormoz yo'li :: Braking distance :: Tormoz bosilgandan to to'liq to'xtashgacha bosib o'tilgan masofa.
+Xavfni oldindan aniqlash :: Hazard perception :: Xavfli vaziyat yuzaga kelishidan oldin uning belgilarini payqash ko'nikmasi.

@@ -1,0 +1,67 @@
+@meta
+goal: Piyodalar o'tish joylarining turlari, jihozlanishi va piyoda hamda haydovchi uchun xavf manbalarini o'rgatish.
+natija: Piyodalar o'tish joylari turlarini sanaydi ;; Belgi va zebra vazifasini tushuntiradi ;; O'tish joyidagi asosiy xavflarni aniqlaydi ;; Piyoda uchun xavfsiz o'tish qoidalarini qo'llaydi
+warm: «Zebra chizig'i nega aynan oq va keng yo'l-yo'l qilingan?» savolini beradi. || Taxmin aytadi.
+method: «Xavf xaritasi» || O'tish joyidagi xavflarni ko'ra bilish || 15 daqiqa || Guruh zebra sxemasini oladi ;; Ko'rinishni to'suvchi va xavfli nuqtalarni qizil bilan belgilaydi ;; Har xavfga bittadan yechim yozadi || Guruh kamida beshta xavf va yechim topadi
+home: Maktab yoki bozor yonidagi piyodalar o'tish joyini trotuardan kuzatib, jihozlari va kamchiligini yozing.
+task: O'tish joylari turlarini rasm va izoh bilan jadvalga yozing.
+task: Zebradagi beshta xavfni va ularning oldini olish yo'lini yozing.
+@maruza
+### O'tish joylarining turlari
+[slide: Tartibga solinmaydigan zebra ;; Svetoforli ;; Yer osti va yer usti ;; Ko'tarilgan o'tish joyi | types38.svg]
+Piyodalar o'tish joyi — qatnov qismining piyodalar yo'lni kesib o'tishi uchun belgi va chiziq bilan ajratilgan qismi. Svetoforsiz o'tish joyi tartibga solinmaydigan deyiladi.
+Yer osti va yer usti o'tkazgichlari piyoda bilan transportni to'liq ajratadi. Ko'tarilgan zebra esa haydovchini sekinlashtiradi va piyodani yaxshi ko'rsatadi.
+[fig: grid types38.svg :: Piyodalar o'tish joylarining turlari :: Z | Zebra | Belgi va chiziq, svetofor yo'q ;; S | Svetoforli | Piyodaga alohida ishora ;; Y | Yer osti, yer usti | Oqimlar to'liq ajratilgan ;; K | Ko'tarilgan | Sun'iy notekislik bilan birga]
+### Belgi va chiziqlar
+[slide: 1.14 zebra ;; 5.16 «Piyodalar o'tish joyi» ;; Ogohlantiruvchi uchburchak oldindan ;; To'xtash chizig'i | sign-crosswalk.png]
+Ko'k kvadrat ichida piyoda tasvirlangan belgi o'tish joyining o'zini, qizil hoshiyali uchburchak esa unga yaqinlashayotganini bildiradi.
+Oq va qora yo'llar qora asfaltda uzoqdan ajralib turadi va haydovchining nigohini tortadi. Zebra o'chib ketgan bo'lsa ham belgilar orasidagi joy piyodalar o'tish joyi hisoblanadi.
+### Asosiy xavflar
+[slide: To'xtagan transport to'sgan ko'rinish ;; Ikki va undan ortiq bo'lak ;; Qorong'i, yomg'ir ;; Burilayotgan avtomobil ;; Telefonli piyoda | crosswalk_top.svg]
+Eng ko'p uchraydigan xavf ko'rinishning to'silishidir: birinchi bo'lakda turgan avtobus piyodani ikkinchi bo'lakdagi haydovchidan yashiradi.
+Shuning uchun zebraga 5 metr qolganda to'xtash taqiqlangan. Shu besh metr haydovchi va piyodaga bir-birini ko'rish imkonini beradi.
+[fig: scene crosswalk_top.svg :: Piyodalar o'tish joyi va to'xtash chizig'i :: crosswalk_top]
+### Piyoda uchun xavfsiz tartib
+[slide: To'xta, qara, ishontir, o't ;; Har bo'lak oldida qayta qara ;; Yashil miltillasa boshlama | cross29.svg]
+Ustuvorlik piyodani zarbadan himoya qilmaydi. U qatnov qismiga chiqishdan oldin haydovchilar uni ko'rgani va to'xtayotganiga ishonch hosil qiladi.
+Yo'l keng bo'lsa, har keyingi bo'lak oldida yana qaraydi. Piyodalar svetoforida yashil miltillay boshlasa, o'tishni endi boshlamaydi.
+### O'tish joyini xavfsizroq qilish
+[slide: Yoritish ;; Xavfsizlik orolchasi ;; Tezlikni pasaytiruvchi notekislik ;; Ko'rinishni ochish]
+Orolcha yo'lni ikki bosqichda kesish imkonini beradi: piyoda har safar faqat bitta tomonni kuzatadi. Yoritilgan zebrada tungi hodisalar sezilarli kamayadi.
+Kesilmagan daraxt shoxi yoki noqonuniy turgan avtomobil ham zebraning xavfsizligini yo'qqa chiqaradi.
+@vaziyat
+Orolchasiz keng yo'l :: Piyoda to'rt bo'lakli yo'lni kesmoqda, birinchi avtomobil to'xtadi. :: Ikkinchi bo'lakdagi haydovchi piyodani ko'rmasligi mumkin. :: Piyoda to'xtagan avtomobil chetida turib, keyingi bo'lakni tekshiradi.
+Eskirgan zebra :: Chiziqlar o'chib ketgan, lekin belgilar joyida. :: Belgilar o'tish joyini ko'rsatib turibdi, haydovchi yo'l berishi shart. :: Kamchilik haqida yo'l xizmatiga xabar beriladi.
+@savol
+Piyodalar o'tish joylarining turlarini ayting.
+Ko'k kvadrat va qizil uchburchak belgilari farqi nima?
+Zebra oldidagi 5 metr nega bo'sh bo'lishi kerak?
+Piyoda qanday tartibda o'tadi?
+Xavfsizlik orolchasi nima beradi?
+@xulosa
+Piyodalar o'tish joyi belgi, chiziq va ko'pincha svetofor bilan jihozlanadi. Eng katta xavf ko'rinishning to'silishi va tezlikdir. Piyoda ustuvor bo'lsa ham haydovchi to'xtaganiga ishonch hosil qiladi.
+@xarita
+title: Piyodalar o'tish joyining xavf xaritasi
+goal: Bitta o'tish joyidagi xavflarni aniqlash va yaxshilash taklifini berish.
+Sxema :: Qog'oz, chizg'ich :: O'tish joyini va 30 metr atrofni chizing. :: Sxema tayyor
+Jihozlar :: RTR :: Belgi, chiziq, yoritishni belgilang. :: Jihozlar yozildi
+Xavflar :: Qizil qalam :: Ko'rinishni to'suvchi joylarni toping. :: Kamida 5 xavf
+Yechimlar :: Yashil qalam :: Har xavfga yechim yozing. :: Yechimlar taklif qilindi
+Taqdimot :: Doska :: Eng muhim taklifni himoya qiling. :: Taklif asoslandi
+@quiz
+? Zebraga necha metr qolganda to'xtash taqiqlangan? | 5 m | 1 m | 50 m | 100 m
+? Piyodalar o'tish joyini bildiruvchi axborot belgisi qanday? | Ko'k kvadratda piyoda | Qizil doira | Sariq romb | Sakkizburchak
+? Zebra o'chgan, belgilar bor. O'tish joyi amaldami? | Ha | Yo'q | Faqat kunduzi | Faqat maktab yonida
+? Ko'p bo'lakli yo'lda asosiy xavf? | To'xtagan transport piyodani to'sadi | Yo'l toza | Belgi katta | Piyoda sekin
+? Piyodalar svetoforida yashil miltillayapti. Siz hali trotuardasiz. | Keyingi yashilni kutaman | Yugurib o'taman | Yarmigacha boraman | Avtomobilga qo'l siltayman
+? Xavfsizlik orolchasi nimaga yordam beradi? | Yo'lni ikki bosqichda kesishga | Avtomobil qo'yishga | Savdoga | Tezlikni oshirishga
+? Transport va piyodani to'liq ajratadigan tur? | Yer osti o'tkazgichi | Zebra | Svetofor | Orolcha
+? Oq va qora yo'llar nega tanlangan? | Uzoqdan yaxshi ajraladi | Arzon | Chiroyli | Sirpanmaydi
+? Piyoda ustuvor, lekin avtomobil sekinlashmayapti. | Kutadi | Oldiga chiqadi | Yugurib o'tadi | Ko'zini yumadi
+? Ko'tarilgan zebra haydovchiga qanday ta'sir qiladi? | Sekinlashtiradi | Tezlashtiradi | Ko'rishni to'sadi | Ta'sir qilmaydi
+@gloss
+Piyodalar o'tish joyi :: Pedestrian crossing :: Piyodalar yo'lni kesib o'tishi uchun belgilangan qatnov qismi bo'lagi.
+Zebra :: Zebra marking :: Piyodalar o'tish joyini bildiruvchi keng oq yo'l-yo'l chiziq.
+Xavfsizlik orolchasi :: Refuge island :: Yo'l o'rtasida piyoda to'xtab turishi uchun himoyalangan joy.
+Sun'iy notekislik :: Speed hump :: Tezlikni majburan pasaytiruvchi ko'tarma.
+Yer osti o'tkazgichi :: Underpass :: Yo'l ostidan o'tgan piyodalar yo'lagi.

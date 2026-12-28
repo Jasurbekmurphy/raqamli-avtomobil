@@ -1,0 +1,67 @@
+@meta
+goal: Xavfsiz tezlikni belgilovchi omillarni: ruxsat etilgan chegara, yo'l, ko'rinish, transport va haydovchi holatini tahlil qilishni o'rgatish.
+natija: Ruxsat etilgan va xavfsiz tezlikni farqlaydi ;; Tezlikka ta'sir etuvchi omillarni guruhlaydi ;; Tezlik chegaralarini aytadi ;; Vaziyatga mos tezlikni asoslaydi
+warm: «Belgida 60, yo'lda muz. Qaysi tezlik to'g'ri?» || Chegara va xavfsiz tezlik farqini aytadi.
+method: «Omillar zinapoyasi» || Tezlikni bosqichma-bosqich kamaytirish || 15 daqiqa || Zinaning tepasiga belgi chegarasi yoziladi ;; Har omil kartochkasi ochilganda guruh necha pog'ona tushishini aytadi ;; Oxirgi pog'ona xavfsiz tezlik bo'ladi || Tezlik omillar bilan asoslanadi
+home: Kollej yo'lidagi uch bo'lak uchun chegara va xavfsiz tezlikni yozing.
+task: Besh vaziyat uchun ruxsat etilgan va xavfsiz tezlikni yozing.
+task: «Men tajribaliman, tez haydasam bo'ladi» degan fikrga javob yozing.
+@maruza
+### Ruxsat etilgan va xavfsiz tezlik
+[slide: Chegara — eng yuqori ruxsat ;; Xavfsiz tezlik — sharoitga mos ;; Xavfsiz ≤ chegara | two80.svg]
+Belgidagi raqam «shuncha yur» degani emas, «bundan oshma» deganidir. Xavfsiz tezlik esa haydovchi ko'ringan masofada to'xtay oladigan tezlik.
+Quyoshli yakshanba tongida ikkalasi teng bo'lishi mumkin, muzli kechada xavfsiz tezlik chegaradan ikki-uch barobar past bo'ladi.
+[fig: compare two80.svg :: Ikki xil tezlik :: Ruxsat etilgan | Xavfsiz :: Belgi va qoida belgilaydi ;; Hammaga bir xil ;; Oshirilsa jarima ;; O'zgarmaydi :: Haydovchi tanlaydi ;; Sharoitga bog'liq ;; Xatosi — avariya ;; Har daqiqa yangilanadi]
+### Umumiy chegaralar
+[slide: Aholi punkti: 70 ;; Gavjum shahar ko'chalari: belgiga ko'ra 60 ;; Maktab atrofi: 30 ;; Turar joy hududi: 20 ;; Tashqarida: 100 gacha | lim80.svg]
+Aholi punktida umumiy chegara 70 km/soat, aholisi zich shahar ko'chalarida 60, maktab va bog'cha atrofidagi 300 metrlik hududda 30, turar joy hududi va hovlida 20 km/soat. Aholi punktidan tashqarida yengil avtomobil uchun 100 km/soat.
+Belgi boshqa raqamni ko'rsatsa, belgiga amal qilinadi.
+[fig: bars lim80.svg :: Tezlik chegaralari :: Hovli, turar joy|20|km/soat ;; Maktab atrofi|30|km/soat ;; Gavjum shahar|60|km/soat ;; Aholi punkti|70|km/soat ;; Tashqarida|100|km/soat]
+### Tezlikni belgilovchi beshta omil
+[slide: Ko'rinish ;; Qoplama ;; Oqim va odamlar ;; Transport holati ;; Haydovchi holati | five80.svg]
+Har omil yomonlashsa, tezlik bir pog'ona tushadi. Ikki omil birga yomonlashsa, bitta pog'ona yetmaydi.
+[fig: grid five80.svg :: Besh omil :: 1 | Ko'rinish | Tuman, tun, burilish, tepalik ;; 2 | Qoplama | Ho'l, qor, chuqur, shag'al ;; 3 | Oqim | Piyoda, bola, tirbandlik ;; 4 | Transport | Yuk, shina, tormoz holati ;; 5 | Haydovchi | Charchoq, tajriba, kayfiyat]
+### Tezlik va zarba
+[slide: Energiya tezlik kvadratiga bog'liq ;; 30 dan 60 ga — 4 barobar ;; Piyoda uchun 50 — juda xavfli | shot-crash.webp]
+Zarba energiyasi tezlikning kvadratiga proporsional. 60 km/soatdagi zarba 30 km/soatdagidan to'rt barobar kuchli.
+Shuning uchun maktab atrofida 30 km/soat belgilangan: bu tezlikda haydovchi 13 metrda to'xtaydi, urilgan taqdirda ham piyodaning tirik qolish ehtimoli ancha yuqori.
+### Juda sekin ham xavfli
+[slide: Sababsiz sekin — oqimga to'siq ;; Quvib o'tishni ko'paytiradi ;; Oqim tezligiga mos yur]
+Sababsiz juda past tezlik oqimni buzib, boshqalarni xavfli quvib o'tishga undaydi. Xavfsiz tezlik oqim bilan uyg'un, lekin chegaradan oshmaydigan tezlikdir.
+@vaziyat
+Oqim 90 da ketmoqda :: Chegara 70, hamma 90 km/soatda. :: Ko'pchilik qoidani buzgani qonuniy qilmaydi. :: O'ng qatorda 70 km/soatda yuriladi.
+Maktab oldida tushlik :: Chegara 30, bolalar yo'lak chetida o'ynamoqda. :: Bola birdan yugurib chiqishi mumkin. :: 30 dan ham past, to'xtashga tayyor holda o'tiladi.
+@savol
+Ruxsat etilgan va xavfsiz tezlik farqi?
+Maktab atrofida chegara qancha?
+Tezlikni belgilovchi besh omilni ayting.
+Tezlik ikki barobar oshsa, zarba necha barobar oshadi?
+Juda sekin yurish nega xavfli?
+@xulosa
+Belgi eng yuqori chegarani beradi, xavfsiz tezlikni esa haydovchi besh omilga qarab tanlaydi. Tezlik ikki barobar oshsa, zarba energiyasi to'rt barobar oshadi.
+@xarita
+title: Vaziyatga mos tezlikni asoslash
+goal: Besh omil bo'yicha xavfsiz tezlikni tanlash.
+tools: Vaziyat rasmlari, omillar kartochkasi, ish varag'i
+Chegara :: Rasm :: Belgi va hudud bo'yicha chegarani yozing. :: Chegara to'g'ri
+Omillar :: Kartochka :: Besh omilni belgilang. :: Yomon omillar topildi
+Pasaytirish :: Zina sxemasi :: Har omil uchun tezlikni tushiring. :: Yangi tezlik
+Tekshirish :: Jadval :: To'xtash yo'lini ko'rinish bilan solishtiring. :: Yo'l < ko'rinish
+Himoya :: Doska :: Tezlikni asoslang. :: Dalillar aytildi
+@quiz
+? Belgi 60, yo'l muzli. To'g'ri tezlik? | 60 dan ancha past | 60 | 70 | 90
+? Maktab atrofidagi chegara? | 30 km/soat | 60 km/soat | 50 km/soat | 70 km/soat
+? Turar joy hududida chegara? | 20 km/soat | 40 km/soat | 60 km/soat | 30 km/soat
+? Tezlik 30 dan 60 ga oshsa, zarba energiyasi: | 4 barobar | 2 barobar | O'zgarmaydi | 1,5 barobar
+? Aholi punktida umumiy chegara? | 70 km/soat | 100 km/soat | 90 km/soat | 40 km/soat
+? Hamma chegarani buzmoqda. Siz: | O'ngda chegarada yuraman | Ularga qo'shilaman | Yo'lni to'saman | To'xtayman
+? Xavfsiz tezlikning asosiy sharti? | Ko'ringan masofada to'xtay olish | Eng tez yetish | Yoqilg'i tejash | Musiqaga moslik
+? Qaysi biri tezlikni kamaytiruvchi omil? | Charchoq | Quruq asfalt | Yaxshi yoritish | Yangi shina
+? Sababsiz juda sekin yurish: | Oqim uchun xavfli | Eng xavfsiz | Majburiy | Mukofotlanadi
+? 30 km/soatda quruq yo'lda to'xtash yo'li? | 13 m | 37 m | 60 m | 5 m
+@gloss
+Ruxsat etilgan tezlik :: Speed limit :: Qoida yoki belgi bilan belgilangan eng yuqori tezlik.
+Xavfsiz tezlik :: Safe speed :: Mavjud sharoitga mos tezlik.
+Kinetik energiya :: Kinetic energy :: Harakatlanayotgan jism energiyasi.
+Turar joy hududi :: Residential zone :: Piyodalar ustunlikka ega past tezlikli hudud.
+Omil :: Factor :: Natijaga ta'sir etuvchi sabab.

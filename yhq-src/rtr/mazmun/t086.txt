@@ -1,0 +1,67 @@
+@meta
+goal: Ko'z qamashishining sababi, xavfi va oldini olish usullarini hamda qamashganda haydovchining to'g'ri harakatini o'rgatish.
+natija: Ko'z qamashishining davomiyligini baholaydi ;; Ko'r-ko'rona bosib o'tilgan yo'lni hisoblaydi ;; Qamashganda to'g'ri harakat qiladi ;; Boshqalarni qamashtirmaslik choralarini ko'radi
+warm: «Ko'zingiz 3 soniya hech narsa ko'rmasa, 60 km/soatda necha metr yurasiz?» || 50 metr deb hisoblaydi.
+method: «Uch soniya» || Ko'r-ko'rona masofani his qilish || 10 daqiqa || Yo'lakda 50 metrga mos kichraytirilgan masofa belgilanadi ;; O'quvchi ko'zini yumib, sherigi yo'lboshchiligida 3 soniya yuradi ;; Haqiqiy tezlikdagi yo'l bilan solishtiriladi || O'quvchi sekinlash zarurligini izohlaydi
+home: Avtomobil yoki maketda tungi ko'zgu rejimini toping va vazifasini yozing.
+task: 40, 60, 90 km/soat uchun 3 soniyada bosilgan yo'lni hisoblang.
+task: Qamashganda qilinadigan beshta harakatni tartib bilan yozing.
+@maruza
+### Ko'z nega qamashadi?
+[slide: Qorachiq qorong'ida keng ;; Yorqin nur bosib ketadi ;; Tiklanish: 2–10 soniya, yoshda uzoqroq | blind86.svg]
+Qorong'ida qorachiq kengayadi. Birdan tushgan kuchli nurdan ko'z to'r pardasi vaqtincha ko'rish qobiliyatini yo'qotadi. Tiklanish bir necha soniya, yoshi katta haydovchida undan ham uzoqroq davom etadi.
+[fig: bars blind86.svg :: 3 soniyada ko'r-ko'rona bosilgan yo'l :: 40 km/soat|33|m ;; 60 km/soat|50|m ;; 90 km/soat|75|m ;; 100 km/soat|83|m]
+### Qamashishning turlari
+[slide: Qarshi fara ;; Orqadagi fara — ko'zgu orqali ;; Past quyosh ;; Ho'l yo'ldan qaytgan nur ;; Tunneldan chiqish | types86.svg]
+Ko'z faqat tunda qamashmaydi. Ertalab va kechqurun past turgan quyosh svetofor rangini ko'rsatmay qo'yadi. Quyosh orqangizda bo'lsa, demak qarshidagi haydovchi sizni ko'rmayapti.
+[fig: grid types86.svg :: Ko'z qamashish manbalari :: 1 | Qarshi fara | Uzoq chiroq, noto'g'ri sozlangan ;; 2 | Ko'zgu | Orqadagining farasi ;; 3 | Quyosh | Tong va shom, past burchak ;; 4 | Yaltiroq yo'l | Ho'l asfalt, qor]
+### Qamashganda nima qilinadi?
+[slide: Nigohni o'ng chetga ;; Sekinla ;; Avariya chirog'i ;; Qatorni almashtirma ;; To'xta, ko'zni tikla | dazzle.svg]
+Avval nigoh yorug'lik manbaidan yo'lning o'ng chetiga olinadi, tezlik kamaytiriladi. Agar haydovchi yo'lni ko'rmay qolsa, avariya yorug'lik ishorasini yoqib, qatorini o'zgartirmasdan sekinlaydi va to'xtaydi.
+Qatorni o'zgartirmaslik muhim: ko'rmasdan chetga chiqqan haydovchi piyodani yoki turgan avtomobilni urishi mumkin.
+[fig: scene dazzle.svg :: Ko'z qamashganda harakat :: dazzle]
+### «Qasos chirog'i» — xato
+[slide: Uzoqni yoqib javob berish — ikki ko'r haydovchi ;; Bir marta qisqa miltillat ;; Keyin nigohni ol]
+Qarshidagi uzoq chiroqda kelayotgan bo'lsa, qisqa miltillatib eslatiladi. Javoban uzoq chiroqni yoqish esa bir-biriga qarab kelayotgan ikki ko'r haydovchini hosil qiladi.
+### Oldini olish
+[slide: Oyna toza ;; Ko'zguning tungi holati ;; Quyosh soyaboni ;; Qutblangan ko'zoynak — faqat kunduzi ;; Fara sozlangan]
+Ichki ko'zguning pastidagi dastakcha uni tungi holatga o'tkazadi va orqadagi nurni xiralashtiradi. Tunda «sariq ko'zoynak» yordam berishi isbotlanmagan, u umumiy yorug'likni kamaytiradi.
+Quyoshga qarshi yurilganda soyabon tushiriladi, masofa oshiriladi va svetoforga oldindan sekin yaqinlashiladi.
+@vaziyat
+Burilishda qarshi uzoq chiroq :: Tor burilishda qarshidan uzoq chiroq chiqdi, yo'l ko'rinmay qoldi. :: Tezlik 60, 3 soniyada 50 metr ko'r-ko'rona bosiladi. :: Nigoh o'ng chetga, avariya chirog'i, qatorni o'zgartirmay sekinlash.
+Shom paytidagi svetofor :: Quyosh svetofor ortida, qaysi rang yonganini ko'rib bo'lmayapti. :: Taxmin bilan o'tish to'qnashuvga olib keladi. :: Sekinlab, boshqa oqim va piyodalarni kuzatib, ishonch hosil qilgach o'tiladi.
+@savol
+Ko'z qamashish necha soniya davom etadi?
+3 soniyada 60 km/soatda necha metr bosiladi?
+Qamashganda nega qator o'zgartirilmaydi?
+Quyosh orqangizda bo'lsa, kim qamashadi?
+Ko'zguning tungi holati nima uchun?
+@xulosa
+Ko'z qamashish bir necha soniya ko'rlik demakdir. Nigoh o'ng chetga olinadi, tezlik kamaytiriladi, yo'l ko'rinmasa avariya chirog'i yoqilib, qatorni o'zgartirmasdan to'xtaladi.
+@xarita
+title: Ko'z qamashganda harakat tartibi
+goal: Qamashish holatida beshta harakatni ketma-ket bajarish.
+tools: Rul maketi, sariq kartochka (nur o'rniga), sekundomer
+safety: Ko'zga haqiqiy kuchli nur yo'naltirilmaydi, uning o'rniga kartochka ishlatiladi.
+Signal :: Kartochka :: «Qamashdi» buyrug'iga tayyor turing. :: E'tibor jamlangan
+Nigoh :: Maket :: Nigohni o'ng chetga oling. :: 1 soniyada
+Tezlik :: Pedal maketi :: Gazni qo'yib, yumshoq tormozlang. :: Silliq
+Ogohlantirish :: Tugma :: Avariya chirog'ini yoqing, qatorni saqlang. :: Tartib to'g'ri
+Hisob :: Kalkulyator :: 3 soniyalik yo'lni hisoblang. :: Metr yozildi
+@quiz
+? Ko'z qamashdi, yo'l ko'rinmayapti. | Avariya chirog'i, qatorni o'zgartirmay to'xtash | Tez o'ngga burilish | Tezlashish | Uzoq chiroqni yoqish
+? 60 km/soatda 3 soniyada bosilgan yo'l? | 50 m | 17 m | 100 m | 5 m
+? Qarshi nurda nigoh qayerga? | O'ng chetga | Faraga | Ko'zguga | Panelga
+? Qarshidagi uzoq chiroqda kelmoqda. | Qisqa miltillatib eslataman | Uzoqni yoqib javob beraman | Qarshi bo'lakka chiqaman | To'siq qo'yaman
+? Ko'zguning tungi holati: | Orqadagi nurni xiralashtiradi | Yorug'ni kuchaytiradi | Oynani isitadi | Radio yoqadi
+? Quyosh orqangizda. Kimning ko'zi qamashadi? | Qarshidagi haydovchining | Sizning | Orqadagining | Hech kimning
+? Tunda sariq ko'zoynak: | Yorug'likni kamaytiradi, tavsiya etilmaydi | Majburiy | Doim yordam beradi | Farani almashtiradi
+? Ko'z tiklanishi kimda uzoqroq? | Yoshi katta haydovchida | Yoshda | Hammada bir xil | Farqi yo'q
+? Quyosh svetoforni ko'rsatmayapti. | Sekinlab, ishonch hosil qilaman | Taxmin bilan o'taman | Tezlashaman | Signal chalib o'taman
+? Nega qamashganda qator o'zgartirilmaydi? | Yonda kimdir bo'lishi mumkin | Yoqilg'i ketadi | Rul og'ir | Qoida yo'q
+@gloss
+Ko'z qamashishi :: Glare, dazzle :: Kuchli nurdan ko'rishning vaqtincha yo'qolishi.
+Avariya yorug'lik ishorasi :: Hazard lights :: Hamma burilish chiroqlarining birga miltillashi.
+Quyosh soyaboni :: Sun visor :: Quyosh nurini to'suvchi salon moslamasi.
+Tungi ko'zgu holati :: Anti-dazzle mirror :: Nurni xiralashtiruvchi ko'zgu rejimi.
+Tiklanish vaqti :: Recovery time :: Ko'rish qaytgunicha o'tgan vaqt.

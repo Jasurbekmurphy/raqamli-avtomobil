@@ -1,0 +1,72 @@
+@meta
+goal: Yo'l-transport hodisasi tushunchasi, turlari va asosiy sabablarini tasniflashni o'rgatish.
+natija: YTH ta'rifini aytadi ;; YTH turlarini farqlaydi ;; Asosiy sabablarni guruhlaydi ;; Turga ko'ra oldini olish chorasini tanlaydi
+warm: Uch rasm ko'rsatadi: to'qnashuv, tomdan tushgan qor bosgan avtomobil, piyodani urish. «Qaysi biri YTH?» || Belgilarini aytadi.
+method: «Hodisalar arxivi» || YTHni turlash || 15 daqiqa || Guruh sakkiz qisqa xabar oladi ;; Har birining turi va asosiy sababi topiladi ;; Umumiy diagramma tuziladi || 8 xabardan 7 tasi to'g'ri turlandi
+home: Yangiliklardan bitta YTH haqida o'qib, uning turi va ehtimoliy sababini yozing.
+task: YTH turlari jadvaliga misol va oldini olish chorasini yozing.
+task: Bir hodisaning kamida uchta sababini ajrating.
+@maruza
+### YTH nima?
+[slide: Yo'lda harakat jarayonida ;; Kamida bitta transport ishtirokida ;; Odam yoki mulkka zarar | def92.svg]
+Yo'l-transport hodisasi — transport vositasi yo'lda harakatlanishi jarayonida va uning ishtirokida yuz bergan, odamlar halok bo'lgan yoki jarohatlangan, transport, yo'l, inshoot yoki boshqa mulkka zarar yetgan hodisa.
+Turgan avtomobil ustiga daraxt qulashi YTH emas, chunki unda harakat ishtiroki yo'q.
+[fig: chain def92.svg :: YTHning belgilari :: Joy | Yo'l ;; Jarayon | Harakat vaqtida ;; Ishtirok | Transport vositasi ;; Oqibat | Odam yoki mulkka zarar]
+### YTH turlari
+[slide: To'qnashuv ;; Ag'darilish ;; To'siqqa urilish ;; Turgan transportga urilish ;; Piyodani urish ;; Velosipedchini urish | shot-crash.webp]
+| Tur | Ta'rif | Ko'p uchraydigan sabab |
+| To'qnashuv | Harakatdagi transportlar urilishi | Yo'l bermaslik, qarshi bo'lak |
+| Ag'darilish | Avtomobil turg'unligini yo'qotishi | Burilishda tezlik |
+| To'siqqa urilish | Ustun, daraxt, devorga | Uyqu, sirpanish |
+| Turgan transportga urilish | Harakatsiz transportga | Chalg'ish, tun |
+| Piyodani urish | Odam jarohatlanishi | Tezlik, o'tish joyi |
+| Velosipedchini urish | Yon oraliq yetmasligi | Quvib o'tish |
+| Hayvonni urish | Uy yoki yovvoyi hayvon | Tun, qishloq |
+### To'qnashuv yo'nalishlari
+[slide: Old tomondan — eng og'ir ;; Yondan — chorrahada ;; Orqadan — masofa buzilganda ;; Sirg'alib — qatorda | dir92.svg]
+Qarama-qarshi to'qnashuvda ikki tezlikning ta'siri birga keladi, shu sabab u eng og'ir oqibatli bo'ladi. Orqadan urilish esa eng ko'p uchraydi va deyarli har doim masofa bilan bog'liq.
+[fig: grid dir92.svg :: To'qnashuv yo'nalishlari :: 1 | Old tomondan | Qarshi bo'lak, noto'g'ri quvish ;; 2 | Yondan | Chorraha, qizil chiroq ;; 3 | Orqadan | Masofa, telefon ;; 4 | Sirg'alib | Qator almashtirish, ko'r zona]
+### Sabablar guruhi
+[slide: Inson — asosiy qism ;; Yo'l va muhit ;; Transport ;; Ko'pincha birga ta'sir qiladi | cause92.svg]
+Turli mamlakatlardagi tadqiqotlar hodisalarning mutlaq ko'pchiligida inson xatosi borligini ko'rsatadi. Yo'l va transport omillari ko'pincha shu xatoni kuchaytiradi yoki oqibatini og'irlashtiradi.
+[fig: compare cause92.svg :: Inson xatosi va kuchaytiruvchi omil :: Xato | Kuchaytiruvchi :: Tezlik oshirish ;; Telefonga qarash ;; Masofani buzish ;; Qizilda o'tish :: Ho'l yo'l ;; Yomon yoritish ;; Yeyilgan shina ;; Belgi yo'qligi]
+### Statistikadan foydalanish
+[slide: Vaqt: soat, kun, oy ;; Joy: takrorlanuvchi nuqta ;; Tur: nima qilish kerak? ;; Manba rasmiy bo'lsin]
+Hodisalar soat, joy va tur bo'yicha tahlil qilinsa, xavfli nuqta ko'rinadi. Bir chorrahada yon to'qnashuv takrorlansa, u yerda svetofor, belgi yoki ko'rinishni o'zgartirish kerak bo'ladi.
+Raqam ishlatilganda manbasi va yili ko'rsatiladi, ijtimoiy tarmoqdagi xabar statistika emas.
+@vaziyat
+Chorrahadagi uch hodisa :: Bitta chorrahada bir oyda uchta yon to'qnashuv. :: Tur va joy takrorlangan, demak sabab faqat haydovchilarda emas. :: Ko'rinish, belgi va svetofor rejimi tekshirishga taqdim etiladi.
+Tungi ustun :: Avtomobil soat 4 da to'g'ri yo'lda ustunga urildi, tormoz izi yo'q. :: Tormoz izining yo'qligi uyquni ko'rsatishi mumkin. :: Uzoq yo'lda har 2 soatda tanaffus tartibi joriy qilinadi.
+@savol
+YTHning to'rt belgisini ayting.
+Ag'darilish ko'pincha nimadan kelib chiqadi?
+Qaysi to'qnashuv eng og'ir va nega?
+Nega bitta hodisaning bir necha sababi bo'ladi?
+@xulosa
+YTH yo'lda, harakat jarayonida, transport ishtirokida yuz beradi va zarar keltiradi. Turini va takrorlanishini bilish to'g'ri oldini olish chorasini tanlashga yordam beradi.
+@xarita
+title: Hodisalarni turlarga ajratish
+goal: Sakkiz xabarni turi va sababi bo'yicha tasniflash.
+tools: Hodisa kartochkalari, jadval, rangli qalam
+O'qish :: Kartochka :: Hodisa ishtirokchilari va joyini belgilang. :: Ma'lumot ajratildi
+Tur :: Jadval :: YTH turini yozing. :: Tur to'g'ri
+Sabab :: Jadval :: Asosiy va qo'shimcha sababni ajrating. :: Ikki sabab
+Diagramma :: Qog'oz :: Turlar sonini ustunlarda chizing. :: Diagramma tayyor
+Chora :: Ish varag'i :: Eng ko'p turga chora taklif qiling. :: Chora yozildi
+@quiz
+? Turgan avtomobilga daraxt quladi. Bu YTHmi? | Yo'q, harakat ishtiroki yo'q | Ha | Faqat tunda | Faqat shaharda
+? Avtomobil ustunga urildi. Turi? | To'siqqa urilish | To'qnashuv | Ag'darilish | Piyodani urish
+? Orqadan urilishning asosiy sababi? | Masofa buzilishi | Past tezlik | Yangi shina | Keng yo'l
+? Eng og'ir oqibatli to'qnashuv? | Old tomondan | Orqadan past tezlikda | Sirg'alib | Turargohda
+? Ag'darilish ko'proq qayerda? | Burilishda yuqori tezlikda | Turargohda | Tirbandlikda | Garajda
+? Ko'p hodisalarning asosiy omili? | Inson xatosi | Yo'l rangi | Avtomobil rusumi | Yil fasli
+? Tormoz izi yo'q, to'g'ri yo'l, soat 4. | Uyqu ehtimoli | Tirbandlik | Svetofor | Piyoda
+? Bir chorrahada hodisa takrorlansa: | Joyni tahlil qilish kerak | Tasodif | Yopib qo'yiladi doim | E'tiborsiz
+? Statistikada nima ko'rsatiladi? | Manba va yil | Faqat rasm | Mish-mish | Rang
+? Yon to'qnashuv ko'proq qayerda? | Chorrahada | Tunnelda | Garajda | Yo'l yoqasida
+@gloss
+Yo'l-transport hodisasi :: Road traffic accident :: Harakat jarayonida transport ishtirokida zarar yetgan hodisa.
+To'qnashuv :: Collision :: Harakatdagi transportlarning o'zaro urilishi.
+Ag'darilish :: Rollover :: Transportning turg'unligini yo'qotib yonboshlashi.
+Orqadan urilish :: Rear-end collision :: Oldingi transportning orqa qismiga urilish.
+Xavfli nuqta :: Accident blackspot :: Hodisalar takrorlanadigan joy.

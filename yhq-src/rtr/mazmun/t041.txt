@@ -1,0 +1,68 @@
+@meta
+goal: Piyodalar o'tish joylaridagi vaziyatlarni haydovchi va piyoda nuqtai nazaridan tahlil qilish, xavfsiz harakatni tanlash va hisob bilan asoslash ko'nikmasini shakllantirish.
+natija: Vaziyatda xavf manbasini aniqlaydi ;; To'xtash masofasini piyodagacha masofa bilan solishtiradi ;; Haydovchi va piyoda harakatini to'g'ri tanlaydi ;; O'tish joyini yaxshilash taklifini beradi
+warm: Uchta fotosuratda zebrani ko'rsatib, «Qaysi birida xavf eng katta?» deb so'raydi. || Tanlab, asoslaydi.
+method: «To'xtaydimi — yo'qmi?» || Hisob orqali to'g'ri tezlikni tanlash || 20 daqiqa || Kartochkada tezlik va piyodagacha masofa beriladi ;; Guruh to'xtash masofasini jadvaldan topadi ;; «Ulguradi» yoki «ulgurmaydi» deb belgilab, yechim yozadi || O'quvchi tezlik tanlovini raqam bilan asoslaydi
+home: Bir o'tish joyi uchun yaxshilash loyihasini bir sahifada tayyorlang.
+task: 6 ta kartochka bo'yicha «ulguradi / ulgurmaydi» jadvalini to'ldiring.
+task: Tungi yomg'irda 50 km/soat uchun to'xtash masofasini hisoblang va xavfsiz tezlikni taklif qiling.
+@maruza
+### Ish uchun ma'lumot
+[slide: Quruq: 30—13 m, 50—28 m, 60—37 m ;; Ho'l: 30—17 m, 50—38 m, 60—52 m ;; Reaksiya 1 soniya | dist41.svg]
+Amaliy ishda quruq va ho'l asfalt uchun taxminiy to'xtash masofalaridan foydalanamiz. Hisobda reaksiya bir soniya deb olingan.
+[fig: bars dist41.svg :: Ho'l asfaltda to'xtash masofasi (taxminan) :: 30 km/soat|17|m ;; 40 km/soat|27|m ;; 50 km/soat|38|m ;; 60 km/soat|52|m]
+### 1-blok: to'xtash hisobi
+[slide: Masofani topish ;; Piyodagacha masofa bilan solishtirish ;; Ulgurmasa — boshlang'ich tezlikni kamaytirish | crosswalk_top.svg]
+| Tezlik, yo'l | Piyodagacha | To'xtash masofasi | Xulosa |
+| 60 km/soat, quruq | 45 m | 37 m | Ulguradi, zaxira 8 m |
+| 60 km/soat, ho'l | 45 m | 52 m | Ulgurmaydi |
+| 50 km/soat, quruq | 25 m | 28 m | Ulgurmaydi |
+| 30 km/soat, ho'l | 20 m | 17 m | Ulguradi |
+Jadvalning so'nggi ustunini guruhlar mustaqil tekshiradi va yana ikkita misol qo'shadi.
+### 2-blok: ko'rinish to'silgan
+[slide: Avtobus zebra oldida ;; Yuk avtomobili 5 m ichida turibdi ;; Quyosh ko'zga tushmoqda ;; Piyoda qora kiyimda | bus_child.svg]
+Ko'rinish to'silganda hisob o'zgaradi: piyoda 30 metrdan emas, 8–10 metrdan ko'rinadi. Demak tezlik odam qadamiga yaqin bo'lishi kerak.
+Haydovchi bu holatda ko'rinmagan joyni band deb hisoblaydi.
+[fig: scene bus_child.svg :: Ko'rinish to'silgan vaziyat :: bus_child]
+### 3-blok: piyoda tomoni
+[slide: Telefon va naushnik ;; Yugurib chiqish ;; Bo'laklar orasida qayta qarash ;; Ko'z bilan aloqa | cross29.svg]
+Har guruh haydovchi yechimidan keyin shu vaziyatni piyoda nomidan qayta yozadi: u xavfni qanday kamaytira olardi?
+Yaxshi javobda ikkala tomonning ham amaliy harakati bo'ladi, faqat aybdor ko'rsatilmaydi.
+### Yaxshilash taklifi
+[slide: Yoritish ;; Orolcha ;; Notekislik ;; Turgan avtomobillarni ko'chirish ;; Bolalar belgisi]
+Guruh o'z o'tish joyi uchun uchta taklif tanlaydi va arzon-qimmatligi, samarasi bo'yicha saralaydi. Masalan to'xtashni taqiqlash chizig'i arzon, lekin ko'rinishni darhol ochadi.
+@vaziyat
+Yomg'irli kech :: 60 km/soat, ho'l asfalt, piyoda 40 metrda zebraga chiqdi. :: To'xtash masofasi 52 metr, haydovchi ulgurmaydi. :: Yomg'irda zebra oldida 40 km/soat (27 m) yoki undan past tezlik kerak edi.
+Quyosh nuri :: Botayotgan quyosh to'g'ridan tushyapti, zebra ko'rinmay qoldi. :: Ko'rish deyarli yo'q, piyoda esa sizni yaxshi ko'radi va to'xtaydi deb o'ylaydi. :: Soyabonni tushirib, keskin sekinlashish kerak.
+@savol
+Ho'l asfaltda 60 km/soatdan necha metrda to'xtaladi?
+Ko'rinish to'silganda tezlik qanday tanlanadi?
+Piyoda xavfni kamaytirish uchun nima qila oladi?
+Eng arzon yaxshilash chorasi qaysi?
+@xulosa
+To'xtash masofasini piyodagacha masofa bilan solishtirish tezlikni ongli tanlashga o'rgatadi. Ko'rinish yomonlashsa, piyoda kech ko'rinadi, shuning uchun tezlik oldindan pasaytiriladi.
+@xarita
+title: O'tish joyidagi vaziyatlarni hisob bilan tahlil qilish
+goal: To'xtash masofasi asosida xavfsiz tezlikni tanlash.
+tools: Kalkulyator, masofa jadvali, vaziyat kartochkalari, ish varag'i
+Ma'lumotni yozish :: Kartochka :: Tezlik, qoplama va masofani yozing. :: Ma'lumot to'liq
+Masofani topish :: Jadval :: To'xtash masofasini aniqlang. :: Masofa topildi
+Solishtirish :: Ish varag'i :: Ulguradimi, zaxira qancha? :: Xulosa yozildi
+Tezlikni tanlash :: Kalkulyator :: Ulgurmasa, xavfsiz tezlikni taklif qiling. :: Tezlik asoslandi
+Taklif :: Plakat :: O'tish joyini yaxshilash bo'yicha uch chora yozing. :: Uch taklif tayyor
+@quiz
+? 60 km/soat, ho'l asfalt. Taxminiy to'xtash masofasi? | 52 m | 20 m | 13 m | 120 m
+? 50 km/soat, quruq, piyoda 25 m da. | Ulgurmaydi | Ulguradi, zaxira 20 m | Joyida to'xtaydi | Hisoblab bo'lmaydi
+? Ho'l yo'lda to'xtash masofasi nima uchun uzayadi? | Shina tishlashishi kamayadi | Dvigatel sustlashadi | Avtomobil yengillashadi | Chiroq xira
+? Ko'rinish to'silgan zebrada eng to'g'ri qaror? | Tezlikni juda pasaytirish | Signal chalib o'tish | Chapdan aylanish | Uzoq chiroq yoqish
+? Quyosh ko'zni qamashtirdi, zebra yaqin. | Soyabon tushirib, sekinlayman | Ko'zni yumib o'taman | Tezlashaman | Chapga chiqaman
+? Hisobda reaksiya vaqti qancha olingan? | 1 s | 0 s | 5 s | 10 s
+? Zebra yonidagi eng arzon va tez chora? | Yaqinida turgan avtomobillarni ko'chirish | Tunnel qurish | Yo'lni kengaytirish | Ko'prik
+? 30 km/soat, ho'l, piyoda 20 m da. | Ulguradi | Ulgurmaydi | 3 marta kech | Ma'lumot yetarli emas
+? Yaxshi tahlilda nimalar yoziladi? | Ikkala tomonning xavfsiz harakati | Faqat aybdor | Faqat jarima | Avtomobil rangi
+? Yomg'irda zebra oldida 40 metrda to'xtash uchun qaysi tezlik mos? | 40 km/soat | 60 km/soat | 70 km/soat | 90 km/soat
+@gloss
+Zaxira masofa :: Safety margin :: To'xtagandan keyin to'siqgacha qoladigan masofa.
+Tishlashish :: Grip, adhesion :: Shina bilan yo'l qoplamasi orasidagi ushlab turish kuchi.
+Hisobiy tezlik :: Design (calculated) speed :: Berilgan sharoitda hisob bilan topilgan xavfsiz tezlik.
+Xavf manbasi :: Hazard source :: Hodisaga olib kelishi mumkin bo'lgan holat yoki ob'ekt.

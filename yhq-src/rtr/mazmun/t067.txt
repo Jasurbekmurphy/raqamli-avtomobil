@@ -1,0 +1,72 @@
+@meta
+goal: Turli nosozlik vaziyatlarida xavfni baholash, haydovchi harakatini to'g'ri ketma-ketlikda bajarish va qarorni himoya qilish ko'nikmasini shakllantirish.
+natija: Vaziyatni bir daqiqada tahlil qiladi ;; To'g'ri qarorni tanlaydi va asoslaydi ;; Yo'l chetida himoyalanish choralarini bajaradi ;; Dispetcherga aniq xabar beradi
+warm: «Tormoz birdan ishlamay qoldi» holatida birinchi uch soniyani so'raydi. || Harakatni aytadi.
+method: «Qaror stansiyalari» || Vaziyatli mashq || 45 daqiqa || Olti stansiyada nosozlik vaziyati yozilgan ;; Guruh 5 daqiqada qaror va harakat ketma-ketligini yozadi ;; Oxirida guruhlar bir-birini baholaydi || Olti vaziyatdan beshtasi to'g'ri hal qilinadi
+home: Bitta vaziyat bo'yicha haydovchi uchun eslatma tayyorlang.
+task: Olti stansiya varaqasini to'ldiring.
+task: Evakuator dispetcheriga aytiladigan matnni yozing.
+@maruza
+### Harakatda to'satdan nosozlik
+[slide: Vahima yo'q ;; Rulni mahkam ushla ;; Sekinla ;; Xavfsiz joyga chiq ;; Himoyalan | sudden67.svg]
+To'satdan nosozlikda haydovchining birinchi vazifasi avtomobil boshqaruvini saqlashdir. Keyin sekinlash, chetga chiqish va himoyalanish keladi.
+[fig: chain sudden67.svg :: To'satdan nosozlikda ketma-ketlik :: Ushla | Rul to'g'ri ;; Sekinla | Gazni qo'yib yubor ;; Ko'rsat | Avariya chirog'i ;; Chiq | O'ng chetga ;; Himoyalan | Nimcha, belgi, to'siq orti]
+### Tormoz ishlamay qolsa
+[slide: Pedalni tez-tez bosish ;; Pastki uzatma ;; Qo'l tormozi asta ;; Signal, chiroq ;; Qiyalik, to'siqqa ishqalash | fade67.svg]
+Pedal cho'ksa, u tez-tez bosiladi: ba'zan bosim qisman tiklanadi. Uzatma pasaytirilib dvigatel bilan tormozlanadi, qo'l tormozi esa asta-sekin, tugmasi bosilgan holda tortiladi.
+Keskin tortilgan qo'l tormozi orqa g'ildirakni bloklab, avtomobilni aylantirib yuboradi. Dvigatel harakatda o'chirilmaydi, chunki kuchaytirgichlar yo'qoladi va rul qulflanishi mumkin.
+[fig: chain fade67.svg :: Tormoz ishlamay qolsa :: Pedal | Tez-tez bos ;; Uzatma | Bittadan pasaytir ;; Qo'l tormozi | Asta, tugmasi bosilgan ;; Ogohlantir | Signal, avariya chirog'i ;; Chiq | Yuqoriga nishab yoki yumshoq joy]
+### Shina yorilsa
+[slide: Rulni ikki qo'lda ushla ;; Keskin tormoz berma ;; Gazni asta qo'yib yubor ;; To'g'ri yo'nalishni saqla | blow67.svg]
+Old shina yorilsa, avtomobil yorilgan tomonga tortadi. Rul mahkam ushlanib yo'nalish saqlanadi, tormoz bosilmaydi yoki juda yumshoq bosiladi, tezlik o'z-o'zidan pasayadi.
+[fig: chain blow67.svg :: Shina yorilganda :: Rul | Ikki qo'lda mahkam ;; Gaz | Asta qo'yib yubor ;; Yo'nalish | To'g'ri saqla ;; Tormoz | Juda yumshoq ;; To'xta | O'ng chetda]
+### Olti stansiya
+[slide: 1. Tormoz cho'kdi ;; 2. Shina yorildi ;; 3. Kapotdan tutun ;; 4. Fara o'chdi ;; 5. Rul og'irlashdi ;; 6. Dvigatel qizidi]
+| Stansiya | Birinchi harakat | Yakuniy qaror |
+| Tormoz cho'kdi | Pedalni tez-tez bosish, uzatma | Evakuator |
+| Shina yorildi | Rulni ushlash | Zaxira g'ildirak |
+| Kapotdan tutun | To'xtash, dvigatelni o'chirish | Uzoqlashish, 101 |
+| Tunda faralar o'chdi | Avariya chirog'i, sekin chetga | Saqlagich yoki evakuator |
+| Rul og'irlashdi | Kuch bilan boshqarib chetga | Servis |
+| Harorat qizilda | Isitgich, to'xtash | Sovitib, sabab izlash |
+### Yordam chaqirish
+[slide: Qayerda: yo'l, km, yo'nalish ;; Nima bo'ldi ;; Odamlar holati ;; Transport turi va massasi | call67.svg]
+Dispetcherga avval joy aytiladi: aloqa uzilib qolsa ham yordam yetib boradi. Keyin hodisa, odamlar holati va transport ma'lumoti beriladi.
+[fig: grid call67.svg :: Dispetcherga xabar :: 1 | Qayerda? | Yo'l nomi, kilometr, yo'nalish ;; 2 | Nima bo'ldi? | Nosozlik turi, yong'in bormi ;; 3 | Kim bor? | Odamlar soni, jarohat ;; 4 | Qanday transport? | Rusum, massa, g'ildirak aylanadimi]
+@vaziyat
+Dovonda tormoz qizidi :: Uzun tushishda pedal yumshab, kuygan hid keldi. :: Tormoz qizib, kuchi yo'qolgan. :: Past uzatmaga o'tilib to'xtaladi, sovitiladi, keyin past uzatmada davom etiladi.
+Tunnelda dvigatel o'chdi :: Tunnel ichida avtomobil o'chib qoldi. :: Orqadagilar ko'rmasligi mumkin. :: Inersiya bilan chetga chiqiladi, avariya chirog'i va belgi qo'yiladi, odamlar chiqish yo'lagiga o'tadi.
+@savol
+To'satdan nosozlikda birinchi vazifa nima?
+Tormoz ishlamasa nega dvigatel o'chirilmaydi?
+Shina yorilganda nima qilib bo'lmaydi?
+Dispetcherga birinchi bo'lib nima aytiladi?
+@xulosa
+Nosozlikda ketma-ketlik bir xil: boshqaruvni saqla, sekinla, chetga chiq, himoyalan, yordam chaqir. Tormoz, shina va yong'in holatlarining birinchi soniyalari oldindan mashq qilingan bo'lishi kerak.
+@xarita
+title: Nosozlik vaziyatlarida qaror qabul qilish
+goal: Olti vaziyatda to'g'ri harakat ketma-ketligini bajarish.
+tools: Stansiya varaqalari, avariya belgisi, nimcha, telefon maketi, sekundomer
+safety: Mashq haqiqiy yo'lda emas, hovli yoki sinfda o'tkaziladi. O'quv avtomobili qo'zg'almas holatda.
+Vaziyat :: Stansiya varaqasi :: Holatni o'qib, xavfni ayting. :: 1 daqiqada tahlil
+Birinchi harakat :: O'quv avtomobili :: Rul, uzatma, chiroq harakatini ko'rsating. :: Tartib to'g'ri
+Himoya :: Nimcha, belgi :: Belgini to'g'ri masofaga qo'ying. :: 15 yoki 30 m
+Xabar :: Telefon maketi :: Dispetcherga to'rt ma'lumotni ayting. :: 30 soniyada aytildi
+Baholash :: Baholash varag'i :: Boshqa guruh xatosini tushuntiring. :: Fikr yozildi
+@quiz
+? Pedal cho'kdi, avtomobil yurmoqda. Birinchi harakat? | Pedalni tez-tez bosish va past uzatma | Dvigatelni o'chirish | Eshikdan sakrash | Ko'z yumish
+? Harakatda dvigatelni o'chirish nega xavfli? | Kuchaytirgich yo'qoladi, rul qulflanishi mumkin | Yoqilg'i tugaydi | Chiroq kuchayadi | Xavfli emas
+? Old shina yorildi. | Rulni mahkam ushlab, asta sekinlash | Keskin tormoz | Keskin burilish | Tezlashish
+? Qo'l tormozi favqulodda holatda: | Asta-sekin tortiladi | Keskin tortiladi | Tortilmaydi hech qachon | Sindiriladi
+? Kapotdan tutun chiqdi. | To'xtab, dvigatelni o'chirib uzoqlashish | Suv quyish uchun kapotni ochish | Davom etish | Chiroq yoqish
+? Dispetcherga birinchi aytiladi: | Joylashuv | Avtomobil rangi | Ism | Sug'urta raqami
+? Dovonda tormoz qizib yumshadi. | Past uzatma va to'xtab sovitish | Neytral | Doim bosib turish | Tezlashish
+? Tunda faralar birdan o'chdi. | Avariya chirog'ini yoqib asta chetga chiqish | Tez davom etish | Darhol keskin tormoz | Chapga burilish
+? Tunnelda avtomobil to'xtab qoldi. Odamlar: | Chiqish yo'lagiga o'tadi | Avtomobilda uxlaydi | Yo'lni kesadi | Itaradi
+? Shahar ichida avariya belgisi kamida: | 15 m | 1 m | 3 m | 100 m
+@gloss
+Dvigatel bilan tormozlash :: Engine braking :: Past uzatmada dvigatel qarshiligi yordamida sekinlash.
+Tormoz qizishi :: Brake fade :: Harorat oshishi bilan tormoz kuchining kamayishi.
+Shina yorilishi :: Tyre blowout :: Bosimning birdan yo'qolishi.
+Dispetcher :: Dispatcher :: Qo'ng'iroqni qabul qilib, yordam yo'naltiruvchi xodim.
+Favqulodda holat :: Emergency :: Tez harakat talab qiladigan xavfli vaziyat.

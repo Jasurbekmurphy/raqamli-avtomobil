@@ -1,0 +1,71 @@
+@meta
+goal: Yo'l, ob-havo, oqim va yoritilganlikka mos tezlikni tanlash algoritmini o'rgatish.
+natija: Tezlik tanlash algoritmini qo'llaydi ;; Ko'rinish bo'yicha tezlikni hisoblaydi ;; Tezlikni oldindan kamaytirish joylarini aytadi ;; Tezlik hissining aldashini tushuntiradi
+warm: Uch yo'l rasmini ko'rsatib, «Shu yerda necha km/soatda yurardingiz?» deb so'raydi. || Raqam yozib, solishtiradi.
+method: «Tezlik kim oshdi» — teskari auksion || Eng asosli tezlikni topish || 15 daqiqa || Guruhlar vaziyat uchun tezlik taklif qiladi ;; Har taklif to'xtash yo'li jadvali bilan tekshiriladi ;; Ko'rinishga sig'gan eng asosli tezlik yutadi || To'rt vaziyatdan uchtasi to'g'ri
+home: Bir safaringizda haydovchi tezlikni necha marta va nega kamaytirganini yozing.
+task: Olti sharoitga mos tezlikni jadvalga yozing.
+task: Tezlik oldindan kamaytiriladigan sakkiz joyni sanang.
+@maruza
+### Tezlik tanlash algoritmi
+[slide: Chegara ;; Ko'rinish ;; Qoplama ;; Odamlar ;; Tanla va yangila | alg82.svg]
+Algoritm har yangi yo'l bo'lagida takrorlanadi. Haydovchi avval chegarani, so'ng ko'rinishni, qoplamani va atrofdagi odamlarni baholaydi, eng past natijani tanlaydi.
+[fig: chain alg82.svg :: Tezlikni tanlash :: Chegara | Belgi va hudud ;; Ko'rinish | Necha metr? ;; Qoplama | Quruq, ho'l, muz ;; Odamlar | Bola, piyoda, bekat ;; Tanla | Eng past natija]
+### Ko'rinish qoidasi
+[slide: To'xtash yo'li < ko'rinish ;; Ho'l yo'l: 40 m → 50 km/soat ;; Ho'l yo'l: 30 m → 40 km/soat ;; Ho'l yo'l: 20 m → 30 km/soat | see82.svg]
+Ko'rinish 40 metr bo'lsa, ho'l yo'lda 50 km/soatdan ortiq yurib bo'lmaydi, chunki to'xtash yo'li 38 metr. Tor yo'lda qarshidan ham avtomobil kelsa, ikkalangiz ko'rinishning yarmida to'xtashingiz kerak bo'ladi.
+[fig: bars see82.svg :: Ho'l yo'lda to'xtash yo'li :: 30 km/soat|17|m ;; 40 km/soat|27|m ;; 50 km/soat|38|m ;; 60 km/soat|52|m ;; 80 km/soat|85|m]
+### Oldindan sekinlanadigan joylar
+[slide: Maktab va bekat ;; Chorraha va o'tish joyi ;; Burilish va tepalik ;; Yo'l ta'miri ;; Turgan avtobus ;; Temir yo'l kesishmasi | shot-school.webp]
+| Joy | Sabab | Harakat |
+| Maktab | Bola chiqishi | 30 va undan past |
+| Bekatdagi avtobus | Oldidan piyoda | Sekin, to'xtashga tayyor |
+| Tepalik | Narigi tomoni ko'rinmaydi | Gazni qo'yib yuborish |
+| Yo'l ta'miri | Ishchi, torayish | Belgidagi tezlik |
+| Temir yo'l | Poyezd | To'xtashga tayyor |
+| Bozor yoni | Piyoda, to'xtagan avtomobil | 20–30 km/soat |
+### Tezlik hissi aldaydi
+[slide: Uzoq trassadan keyin 60 sekin tuyuladi ;; Keng yo'l tezlikni yashiradi ;; Yaxshi avtomobil — past ovoz ;; Spidometrga qara | cheat82.svg]
+Uzoq vaqt 100 km/soatda yurgan haydovchi shaharga kirganda 60 km/soatni piyodadek sekin his qiladi. Shu sabab shaharga kirishda ko'p hodisa bo'ladi.
+His-tuyg'u emas, spidometr aytadi: chiqish yo'lagida unga albatta qaraladi.
+[fig: grid cheat82.svg :: Tezlik hissini aldaydigan omillar :: 1 | Ko'nikish | Trassadan keyin shahar ;; 2 | Keng yo'l | Chetdagi buyumlar uzoq ;; 3 | Sokin salon | Shovqin eshitilmaydi ;; 4 | Tun | Atrof ko'rinmaydi]
+### Silliq kamaytirish
+[slide: Gazni erta qo'yib yubor ;; Dvigatel bilan sekinla ;; Orqaga qara ;; Yoqilg'i ham tejaladi]
+Qizil chiroq uzoqdan ko'rinsa, gaz qo'yib yuboriladi va avtomobil inersiya bilan yaqinlashadi. Bu orqadagini ogohlantiradi, kolodkani asraydi va yoqilg'ini tejaydi.
+@vaziyat
+Trassadan qishloqqa :: Haydovchi 100 dan 70 zonaga kirdi, spidometrda 92. :: Ko'nikish sabab sekinlashgandek tuyulgan. :: Belgidan oldin spidometr bo'yicha 70 ga tushiriladi.
+Bozor kuni :: Chegara 60, yo'l bo'yida bozor, avtomobillar orasidan odamlar chiqmoqda. :: Ko'rinish 10–15 metr. :: 20 km/soat, to'xtashga tayyor holda.
+@savol
+Tezlik tanlash algoritmini ayting.
+Ho'l yo'lda ko'rinish 30 m bo'lsa, tezlik?
+Tezlik hissini nima aldaydi?
+Qaysi joylarda oldindan sekinlanadi?
+Silliq kamaytirishning foydasi nima?
+@xulosa
+Tezlik har yo'l bo'lagida qayta tanlanadi: chegara, ko'rinish, qoplama, odamlar. Eng past natija to'g'ri tezlikdir va uni his emas, spidometr tasdiqlaydi.
+@xarita
+title: Sharoitga mos tezlik jadvalini tuzish
+goal: Olti sharoit uchun tezlikni hisob bilan tanlash.
+tools: Sharoit kartochkalari, to'xtash yo'li jadvali, kalkulyator
+Chegara :: Kartochka :: Hudud chegarasini yozing. :: Chegara
+Ko'rinish :: Rasm :: Metrda baholang. :: Metr
+Hisob :: Jadval :: To'xtash yo'li sig'adigan tezlikni toping. :: Tezlik
+Odamlar :: Rasm :: Bola, bekat, bozor bo'lsa pasaytiring. :: Yangi tezlik
+Himoya :: Auksion :: Taklifni asoslang. :: Qabul qilindi
+@quiz
+? Ho'l yo'lda ko'rinish 40 m. Eng ko'p tezlik? | 50 km/soat | 80 km/soat | 60 km/soat | 70 km/soat
+? Algoritmda bir necha natija chiqsa, qaysisi tanlanadi? | Eng pasti | Eng yuqorisi | O'rtachasi | Birinchisi
+? Trassadan shaharga kirganda nima aldaydi? | Tezlikka ko'nikish | Belgi | Spidometr | Shina
+? Tezlikni nima aniq ko'rsatadi? | Spidometr | Ovoz | Shamol | Yo'lovchi
+? Bekatda turgan avtobus yonidan: | Sekin, to'xtashga tayyor o'tiladi | Tez o'tiladi | Signal bilan tez | Yo'l yoqasidan
+? Uzoqda qizil chiroq ko'rindi. | Gazni erta qo'yib yuboraman | Tezlashaman | Oxirida keskin tormoz | Neytralda poyga
+? Bozor yonida mos tezlik? | 20–30 km/soat | 70 km/soat | 60 km/soat | 90 km/soat
+? Tepalikka yaqinlashganda: | Gazni qo'yib yuboraman | Quvib o'taman | Tezlashaman | Chapga o'taman
+? Keng va tekis yo'l tezlikni: | Kamroq his qildiradi | Ko'proq his qildiradi | O'zi kamaytiradi | Ta'sir qilmaydi
+? Tor yo'lda ko'rinish 60 m, qarshidan ham kelishi mumkin. To'xtash yo'li: | 30 m dan oshmasin | 60 m bo'lsin | 100 m bo'lsin | Farqi yo'q
+@gloss
+Spidometr :: Speedometer :: Tezlikni ko'rsatuvchi asbob.
+Tezlikka ko'nikish :: Speed adaptation :: Uzoq tez yurgach tezlikni past his qilish.
+Inersiya :: Inertia :: Jismning harakatini davom ettirish xossasi.
+Yo'l bo'lagi :: Road section :: Bir xil sharoitli yo'l qismi.
+Algoritm :: Algorithm :: Harakatlarning aniq ketma-ketligi.

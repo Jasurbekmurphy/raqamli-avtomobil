@@ -1,0 +1,56 @@
+@meta
+form: Ko'rgazmali ma'ruza, belgilar galereyasi bilan ishlash, guruhda ishlash
+methods: «Shakl va rang» klassifikatsiyasi, «Belgini guruhga joyla» o'yini, 3D missiya «Belgilar guruhlari»
+tools: Taqdimot, RTR (belgilar galereyasi, 3D missiya), belgi kartochkalari, magnit doska
+result: O'quvchi yo'l belgilarining 7 guruhini shakli va rangi bo'yicha farqlaydi va har guruhning vazifasini izohlaydi.
+warm: Bir nechta belgi rasmini ko'rsatib, «Bu belgining shakli nima haqida xabar beradi?» deb so'raydi. || Shakl va rang bo'yicha taxmin qiladi.
+main: Belgilarning vazifasi, 7 guruhi (ogohlantiruvchi, imtiyoz, taqiqlovchi, buyuruvchi, axborot-ko'rsatkich, servis, qo'shimcha axborot), shakl-rang qonuniyatlari va o'rnatish joylarini tushuntiradi.
+fix: «Belgini guruhga joyla» o'yini: guruhlar 20 ta kartochkani 7 ta ustunga ajratadi; 3D missiyada belgilar ketma-ketligini kuzatadi. || Belgilarni ajratadi, xatolarni tuzatadi.
+home: Uyingiz atrofidagi 10 ta belgini suratga oling (xavfsiz joydan) va guruhlarini aniqlang.
+method: «Shakl va rang» || Belgi guruhini shakl va rangdan aniqlash || 10 daqiqa || Doskada 7 ustun: guruh nomlari ;; Har bir guruh uchun shakl va rang yoziladi (uchburchak-qizil hoshiya, doira-qizil, doira-ko'k...) ;; Yangi belgi ko'rsatilganda o'quvchilar shakl bo'yicha guruhni aytadi || O'quvchi notanish belgining ham guruhini aniqlaydi
+task: 7 ta guruh uchun «shakl — rang — vazifa — misol» jadvalini tuzing.
+task: Belgilar galereyasidan har guruhga 2 tadan belgi tanlab, ma'nosini yozing.
+
+@slides
+Yo'l belgilarining guruhlari va ularning vazifalari :: 13-mavzu · Nazariy mashg'ulot :: :: O'n uchinchi mavzuda yo'l belgilarining guruhlari va ularning vazifalarini o'rganamiz.
+Dars rejasi :: Belgilarning vazifasi ;; 7 ta guruh ;; Shakl va rang qonuniyati ;; O'rnatish joyi ;; Qo'shimcha tablichkalar :: :: Belgilarning vazifasi, yetti guruhi, shakl va rang qonuniyati, o'rnatish joyi va qo'shimcha tablichkalarni ko'rib chiqamiz.
+Belgi — yo'lning tili :: Ogohlantiradi ;; Taqiqlaydi ;; Buyuradi ;; Axborot beradi :: shot-signs.webp :: Yo'l belgisi — yo'lning tili. U xavf haqida ogohlantiradi, harakatni taqiqlaydi yoki buyuradi va axborot beradi.
+Ogohlantiruvchi :: Uchburchak, qizil hoshiya ;; Xavfli joy oldidan ;; Shaharda 50–100 m, tashqarida 150–300 m :: sign-children.png :: Ogohlantiruvchi belgilar uchburchak shaklda, qizil hoshiyali bo'ladi. Ular xavfli joydan oldin o'rnatiladi.
+Imtiyoz belgilari :: «Asosiy yo'l» — sariq romb ;; «Yo'l bering» — teskari uchburchak ;; «STOP» — sakkizburchak :: sign-main.png :: Imtiyoz belgilari kim birinchi o'tishini belgilaydi. Asosiy yo'l sariq romb, yo'l bering teskari uchburchak, STOP esa sakkiz burchakli belgi.
+Taqiqlovchi :: Doira, qizil hoshiya ;; Tezlik, quvib o'tish, to'xtash cheklovlari ;; Amal qilish zonasi :: sign-noOvertake.png :: Taqiqlovchi belgilar qizil hoshiyali doira shaklida. Ular tezlikni cheklaydi, quvib o'tish yoki to'xtashni taqiqlaydi.
+Buyuruvchi :: Ko'k doira, oq strelka ;; Majburiy yo'nalish ;; Maxsus bo'laklar :: sign-straight.png :: Buyuruvchi belgilar ko'k doira shaklida bo'lib, harakat yo'nalishini yoki majburiy talabni buyuradi.
+Axborot va servis :: Axborot — ko'k to'rtburchak ;; Servis — oq maydonli ko'k belgi ;; Tablichka — qo'shimcha ma'lumot :: groups13.svg :: Axborot-ko'rsatkich belgilari ko'k to'rtburchak shaklda, servis belgilari yoqilg'i, texnik xizmat kabi joylarni ko'rsatadi. Tablichkalar asosiy belgiga aniqlik kiritadi.
+Belgiga e'tiborsizlik oqibati :: «Bolalar» belgisi — tezlikni pasaytir ;; «STOP» — to'liq to'xta ;; E'tiborsizlik — YTH :: shot-stop.webp :: Belgini ko'rmaslik yoki e'tibor bermaslik hodisaga olib keladi. 3D missiyada STOP belgisida to'xtamasangiz, yon tomondan urilish xavfini ko'rasiz.
+Mustahkamlash :: «Belgini guruhga joyla» ;; 3D missiya «Belgilar guruhlari» :: :: Endi belgilarni guruhlarga ajratamiz va 3D missiyada belgilarni o'qiymiz.
+
+@figs
+grid groups13.svg :: Yo'l belgilarining guruhlari :: 1 | Ogohlantiruvchi | Uchburchak, qizil hoshiya — xavf haqida ;; 2 | Imtiyoz | Romb, teskari uchburchak, sakkizburchak ;; 3 | Taqiqlovchi | Qizil hoshiyali doira ;; 4 | Buyuruvchi | Ko'k doira, oq strelka ;; 5 | Axborot-ko'rsatkich | Ko'k yoki yashil to'rtburchak ;; 6 | Servis | Ko'k to'rtburchakda oq maydon ;; 7 | Qo'shimcha axborot | Tablichkalar — aniqlik kiritadi
+sign-children.png :: «Bolalar» — ogohlantiruvchi belgi
+sign-main.png :: «Asosiy yo'l» — imtiyoz belgisi
+sign-stop.png :: «To'xtamasdan harakatlanish taqiqlangan» (STOP)
+sign-noOvertake.png :: «Quvib o'tish taqiqlangan» — taqiqlovchi belgi
+sign-straight.png :: «To'g'riga harakatlanish» — buyuruvchi belgi
+sign-fuel.png :: «Yoqilg'i quyish shoxobchasi» — servis belgisi
+shot-signs.webp :: Yo'l chetidagi belgilar (3D sahna)
+
+@xarita
+title: Amaliy topshiriq: belgilarni guruhlarga ajratish
+goal: Belgilarni shakli va rangi bo'yicha 7 guruhga ajratish va ma'nosini izohlash.
+tools: Belgi kartochkalari (20 ta), RTR belgilar galereyasi, ish varag'i
+safety: Ko'chada belgilarni suratga olishda trotuardan chiqmang.
+Kartochkalarni ko'rish :: Kartochkalar :: Har bir belgining shakli va rangini aniqlang. :: Belgilar ko'rib chiqildi
+Guruhlash :: Magnit doska :: Kartochkalarni 7 ta guruh ustuniga joylang. :: Guruhlash tugadi
+Tekshirish :: RTR galereyasi :: Galereyadagi filtr orqali natijani tekshiring. :: Xatolar tuzatildi
+Ma'noni yozish :: Ish varag'i :: Har guruhdan 2 ta belgining ma'nosini yozing. :: 14 ta izoh
+Taqdimot :: Doska :: Bitta guruhni boshqalarga tushuntiring. :: Taqdimot qilindi
+check: Shakl va rang aniqlandi ;; 7 guruh to'g'ri ;; Galereya bilan tekshirildi ;; Ma'nolar yozildi ;; Taqdimot qilindi
+
+@gloss
+Yo'l belgisi :: Road sign :: Harakatni tartibga solish, ogohlantirish yoki axborot berish uchun o'rnatiladigan belgi.
+Ogohlantiruvchi belgi :: Warning sign :: Xavfli joy yaqinlashayotganini bildiruvchi uchburchak belgi.
+Imtiyoz belgisi :: Priority sign :: Chorrahalar va tor joylardan o'tish navbatini belgilovchi belgi.
+Taqiqlovchi belgi :: Prohibitory sign :: Muayyan harakatni taqiqlovchi yoki cheklovchi belgi.
+Buyuruvchi belgi :: Mandatory sign :: Muayyan harakat yo'nalishi yoki talabni majburiy qiluvchi belgi.
+Axborot-ko'rsatkich belgisi :: Information sign :: Harakat tartibi, aholi punktlari va obyektlar haqida axborot beruvchi belgi.
+Servis belgisi :: Service sign :: Yoqilg'i quyish, texnik xizmat kabi obyektlarni ko'rsatuvchi belgi.
+Tablichka :: Additional panel :: Asosiy belgiga aniqlik kirituvchi qo'shimcha axborot belgisi.

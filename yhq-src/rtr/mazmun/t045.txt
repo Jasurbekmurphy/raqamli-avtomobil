@@ -1,0 +1,67 @@
+@meta
+goal: Haydovchining burilish, tovush, yorug'lik va avariya ishoralari turlari, ularni berish usullari va taqiqlarini o'rgatish.
+natija: Ogohlantiruvchi ishoralar turlarini sanaydi ;; Qo'l bilan beriladigan ishoralarni ko'rsatadi ;; Tovush ishorasi qachon ruxsat etilishini tushuntiradi ;; Avariya ishorasi yoqiladigan holatlarni aytadi
+warm: «Avtomobil siz bilan qanday gaplashadi? So'z ishlatmay uchta usulini toping.» || Chiroq, signal, stop-chiroq kabi javoblar beradi.
+method: «Ishoralar tili» || Ishorani tanish va to'g'ri berish || 15 daqiqa || Bir o'quvchi kartochkadagi niyatni qo'l yoki ovoz bilan ko'rsatadi ;; Sinf niyatni topadi ;; Qaysi vositada berilishi aytiladi || O'quvchi kamida oltita ishorani xatosiz taniydi
+home: Avtomobil panelidagi ishora va chiroqlarni boshqaruvchi tugmalar sxemasini chizing.
+task: Ishoralar turi, vositasi va qachon berilishini jadvalga yozing.
+task: Qo'l bilan beriladigan uchta ishorani rasm bilan tushuntiring.
+@maruza
+### Ishora nima uchun beriladi?
+[slide: Niyatni bildiradi ;; Xavfdan ogohlantiradi ;; Boshqalarga vaqt beradi | signs45.svg]
+Ogohlantiruvchi ishora haydovchining niyatini boshqa ishtirokchilarga oldindan bildiradi. Orqadagi haydovchi ishorani ko'rib tezligini moslaydi, piyoda esa kutish yoki o'tishni hal qiladi.
+Ishora berish haydovchiga ustuvorlik bermaydi va uni ehtiyot choralaridan ozod qilmaydi.
+[fig: grid signs45.svg :: Ogohlantiruvchi ishoralar turlari :: 1 | Burilish ko'rsatkichi | Yo'nalish yoki bo'lak o'zgarishi ;; 2 | Stop-chiroq | Tormozlanish ;; 3 | Avariya ishorasi | Barcha burilish chiroqlari birga ;; 4 | Tovush ishorasi | YTHning oldini olish ;; 5 | Chiroqni miltillatish | Uzoqdan ogohlantirish ;; 6 | Qo'l ishorasi | Chiroq ishlamasa]
+### Burilish ishorasi
+[slide: Joyidan qo'zg'alishda ;; Burilish va qayrilishda ;; Bo'lak almashtirishda ;; To'xtashda]
+Harakatni boshlash, bo'lakni o'zgartirish, burilish, qayrilish va to'xtashdan oldin tegishli tomondagi burilish chirog'i yoqiladi. Manevr tugagach ishora darhol o'chiriladi, aks holda boshqalarni chalg'itadi.
+### Qo'l bilan ishora
+[slide: Chapga: chap qo'l yonga ;; O'ngga: chap qo'l tirsakdan yuqoriga ;; Tormoz: qo'l yuqoriga | hand45.svg]
+Burilish chiroqlari ishlamasa yoki bo'lmasa, ishora qo'l bilan beriladi. Chapga burilish yon tomonga uzatilgan chap qo'l yoki tirsakdan yuqoriga bukilgan o'ng qo'l bilan bildiriladi.
+O'ngga burilish uchun o'ng qo'l yonga uzatiladi yoki chap qo'l tirsakdan yuqoriga bukiladi. Tormozlanish qo'lni yuqoriga ko'tarish bilan ko'rsatiladi. Velosipedchi uchun bu eng asosiy usul.
+[fig: grid hand45.svg :: Qo'l bilan beriladigan ishoralar :: ← | Chapga | Chap qo'l yonga uzatiladi ;; → | O'ngga | O'ng qo'l yonga yoki chap qo'l yuqoriga bukiladi ;; ↑ | To'xtash | Qo'l yuqoriga ko'tariladi]
+### Tovush ishorasi
+[slide: Aholi punktida — faqat YTH oldini olish uchun ;; Tashqarida — quvib o'tishdan ogohlantirish ;; Salomlashish uchun emas]
+Tovush ishorasi asosan yo'l-transport hodisasining oldini olish uchun ishlatiladi. Aholi punktidan tashqarida quvib o'tish niyatini bildirish uchun ham berilishi mumkin.
+Piyodani shoshiltirish, tirbandlikda norozilik bildirish yoki tanishga salom berish uchun signal chalish madaniyatsizlik va qoidabuzarlikdir. Kechasi uning o'rniga chiroqni qisqa miltillatish ma'qul.
+### Avariya ishorasi
+[slide: YTH bo'lganda ;; Taqiqlangan joyda majburiy to'xtaganda ;; Ko'z qamashganda ;; Shatakda ;; Bolalar tushayotganda | triangle_place.svg]
+Avariya ishorasi YTHda, to'xtash taqiqlangan joyda majburiy to'xtaganda, haydovchining ko'zi faradan qamashganda, avtomobil shatakka olinganda (shatakdagi transportda) va «Bolalar tashish» transportidan bolalar tushayotganda yoqiladi.
+Taqiqlangan joyda «bir daqiqaga» to'xtash uchun avariya chirog'ini yoqish qoidabuzarlikni oqlamaydi.
+[fig: scene triangle_place.svg :: Avariya belgisi va ishorasi :: triangle_place]
+@vaziyat
+Chiroq kuyib qoldi :: Yo'lda o'ng burilish chirog'i ishlamay qoldi, 5 km dan keyin servis bor. :: Boshqalar niyatingizni bilmaydi, ishorani qo'l bilan berish kerak. :: Qo'l ishorasi bilan ehtiyot bo'lib servisga borib almashtiriladi.
+Avariya chirog'i bilan non olish :: Haydovchi bekatda avariya chirog'ini yoqib do'konga kirdi. :: Bekatda to'xtash taqiqlangan, avariya chirog'i bunga ruxsat bermaydi. :: Ruxsat etilgan joyga qo'yish kerak.
+@savol
+Ishora berish ustuvorlik beradimi?
+Qo'l bilan o'ngga burilish qanday ko'rsatiladi?
+Aholi punktida signal qachon chalinadi?
+Avariya ishorasi yoqiladigan uch holatni ayting.
+Manevrdan keyin ishora bilan nima qilinadi?
+@xulosa
+Ishora niyatni bildiradi, lekin ustuvorlik bermaydi. Burilish chirog'i manevrdan oldin yoqilib, keyin o'chiriladi. Tovush va avariya ishoralari faqat qoida belgilagan holatlarda ishlatiladi.
+@xarita
+title: Ishoralarni berish mashqi
+goal: Niyatga mos ishorani tanlash va qo'l bilan ko'rsatish.
+Tanishish :: Avtomobil yoki rasm :: Ishora tugmalarini toping. :: Tugmalar ko'rsatildi
+Burilish chirog'i :: Trenajyor yoki rasm :: To'rtta manevr uchun ishorani ayting. :: Manevrlar mos
+Qo'l ishorasi :: Juftlik :: Chapga, o'ngga, to'xtashni ko'rsating. :: Uch ishora to'g'ri
+Avariya :: Kartochkalar :: Yoqiladigan va yoqilmaydigan holatlarni ajrating. :: Xatosiz ajratildi
+Tekshirish :: Yordamchi :: Avtomobil chiroqlarini tashqaridan tekshiring. :: Barcha chiroqlar tekshirildi
+@quiz
+? Burilish ishorasi haydovchiga ustuvorlik beradimi? | Yo'q | Ha | Faqat chapga | Faqat kechasi
+? Velosipedchi chapga burilishni qanday bildiradi? | Chap qo'lini yonga uzatadi | Boshini egadi | Signal chaladi | Ikkala qo'lini qo'yib yuboradi
+? Aholi punktida tovush ishorasi qachon beriladi? | YTHning oldini olish uchun | Salomlashish uchun | Tirbandlikda | Do'stini chaqirish uchun
+? Shatakka olingan avtomobilda qaysi ishora yoqiladi? | Avariya ishorasi | Uzoq chiroq | Hech qaysi | Tumanga qarshi
+? Manevr tugadi. Burilish chirog'i: | Darhol o'chiriladi | Yoniq qoladi | 1 km dan keyin o'chadi | Ahamiyatsiz
+? Burilish chiroqlari ishlamay qoldi. | Qo'l bilan ishora beraman | Ishorasiz ketaman | Signal chalaman | Tezlashaman
+? Taqiqlangan joyda avariya chirog'i yoqib do'konga kirish: | Qoidabuzarlik | Ruxsat etilgan | 10 daqiqagacha mumkin | Faqat yo'lovchi bo'lsa mumkin
+? Qo'lni yuqoriga ko'tarish nimani bildiradi? | Tormozlash, to'xtash | O'ngga burilish | Quvib o'tish | Salom
+? Ko'z fara nuridan qamashdi. Qaysi ishora? | Avariya ishorasi | Tovush | O'ng burilish | Stop
+? Harakatni boshlashdan oldin ishora kerakmi? | Ha | Yo'q | Faqat trassada | Faqat yuk avtomobiliga
+@gloss
+Burilish ko'rsatkichi :: Turn indicator :: Yo'nalish o'zgarishini bildiruvchi miltillovchi chiroq.
+Avariya ishorasi :: Hazard lights :: Barcha burilish chiroqlarining birga miltillashi.
+Tovush ishorasi :: Horn :: Xavfdan ogohlantirish uchun tovush signali.
+Qo'l ishorasi :: Hand signal :: Chiroq o'rnida qo'l bilan beriladigan ishora.
+Qayrilish :: U-turn :: Harakat yo'nalishini qarama-qarshi tomonga o'zgartirish.
