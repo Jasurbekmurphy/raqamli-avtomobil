@@ -92,8 +92,8 @@ const D = [
   ["2.3.3", "Ikkinchi darajali yo'l bilan tutashuv (chapdan)", "Siz asosiy yo'ldasiz, chapdan ikkinchi darajali yo'l tutashadi.", () => tri(minor(1, 0))],
   ["2.4", "Yo'l bering!", "Kesib o'tilayotgan (asosiy) yo'ldagi transportga yo'l bering. Ular bo'lmasa, to'xtash shart emas.", () => svg(`<path d="M6 10 L94 10 Q98 10 97 14 L51 93 Q50 95 49 93 L3 14 Q2 10 6 10Z" fill="${RED}" stroke="#fff" stroke-width="1.5"/><path d="M20 21 H80 L50 73Z" fill="#fff"/>`)],
   ["2.5", "To'xtamasdan harakatlanish taqiqlangan", "To'xtash chizig'i oldida albatta to'xtang, keyin yo'l bering.", () => svg(`<path d="M30 2 H70 L98 30 V70 L70 98 H30 L2 70 V30Z" fill="#fff"/><path d="M31.5 5.5 H68.5 L94.5 31.5 V68.5 L68.5 94.5 H31.5 L5.5 68.5 V31.500Z" fill="${RED}"/>` + T("STOP", 50, 62, 33, W))],
-  ["2.6", "Ro'para harakatlanishning ustunligi", "Tor joyda ro'paradan kelayotgan transportga yo'l bering.", () => ban(up(38, 74, 30, RED, 8, 12) + ln("M62 26 V62", 8) + head(62, 68, 180, 12, BLK))],
-  ["2.7", "Ro'paradagi harakatlanishga nisbatan imtiyoz", "Tor joydan birinchi bo'lib siz o'tasiz.", () => inf(up(36, 82, 26, W, 9, 14) + ln("M66 20 V64", 9, RED) + head(66, 72, 180, 14, RED))],
+  ["2.6", "Ro'para harakatlanishning ustunligi", "Tor joyda ro'paradan kelayotgan transportga yo'l bering.", () => ban(up(62, 74, 30, RED, 8, 12) + ln("M38 26 V62", 8) + head(38, 68, 180, 12, BLK))],
+  ["2.7", "Ro'paradagi harakatlanishga nisbatan imtiyoz", "Tor joydan birinchi bo'lib siz o'tasiz.", () => inf(up(65, 82, 26, W, 9, 14) + ln("M35 20 V64", 9, RED) + head(35, 72, 180, 14, RED))],
 
   ["3.1", "Kirish taqiqlangan", "Barcha transport vositalarining shu tomondan kirishi taqiqlanadi.", () => svg(`<circle cx="50" cy="50" r="48" fill="${RED}" stroke="#fff" stroke-width="1.5"/><rect x="16" y="41" width="68" height="18" fill="#fff"/>`)],
   ["3.2", "Harakatlanish taqiqlangan", "Barcha transport vositalarining harakatlanishi taqiqlanadi.", () => ban("")],

@@ -1,6 +1,12 @@
 // Avtotest: savollar bazasi va natijalarni saqlash (localStorage, serversiz)
 let bankP = null;
-export const loadBank = () => bankP ||= fetch(`${import.meta.env.BASE_URL}avto/bank.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(b => { b.by = Object.fromEntries(b.q.map(q => [q.id, q])); return b; }).catch(e => { bankP = null; throw e; });
+const json = f => fetch(`${import.meta.env.BASE_URL}avto/${f}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+/* rasmiy.json — imtihon biletlari (id "r…"), bank.json — qoʻshimcha savollar. main/tickets — rasmiy, more — qoʻshimcha biletlar */
+export const loadBank = () => bankP ||= Promise.all([json("rasmiy"), json("bank")]).then(([r, b]) => {
+  const q = [...r.q, ...b.q], c = {}; for (const x of q) c[x.t] = (c[x.t] || 0) + 1;
+  const themes = [...b.themes, { k: "texnika", n: "Xavfsiz boshqarish texnikasi" }].map(t => ({ ...t, c: c[t.k] || 0 })).filter(t => t.c);
+  return { q, main: r.q, themes, tickets: r.tickets, more: b.tickets, by: Object.fromEntries(q.map(x => [x.id, x])) };
+}).catch(e => { bankP = null; throw e; });
 let topicP = null;
 export const loadTopics = () => topicP ||= fetch(`${import.meta.env.BASE_URL}avto/mavzu.json`).then(r => r.json()).catch(e => { topicP = null; throw e; });
 

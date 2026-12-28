@@ -103,6 +103,7 @@ h1, h2, .font-display { font-family: var(--font-display); }
 /* Avtotest */
 .avto-svg svg { display: block; width: 100%; height: auto; }
 .avto-pic { overflow: hidden; border-radius: 14px; margin-bottom: 1rem; }
+.avto-photo { display: block; width: 100%; height: auto; background: #fff; }
 .avto-pic.sq { max-width: 440px; margin-inline: auto; }
 @media (min-width: 900px) { .avto-two { display: grid; grid-template-columns: 1.05fr 1fr; gap: 1.6rem; align-items: start; } .avto-two .avto-pic { margin: 0; } }
 .avto-opt { display: flex; align-items: flex-start; gap: .75rem; width: 100%; min-height: 48px; padding: .7rem .9rem; border-radius: 12px; border: 1.5px solid var(--line); text-align: left; transition: border-color .12s; }
@@ -124,5 +125,5 @@ h1, h2, .font-display { font-family: var(--font-display); }
 .avto-ticket:hover { border-color: var(--acc); }
 .avto-ticket.right { border-color: #16a34a; background: rgba(22,163,74,.14); } .avto-ticket.wrong { border-color: #dc2626; background: rgba(220,38,38,.12); }
 .avto-bar { height: 8px; border-radius: 99px; background: var(--soft2); overflow: hidden; } .avto-bar i { display: block; height: 100%; border-radius: 99px; background: var(--acc); }
-.avto-hero { display: grid; overflow: hidden; } .avto-hero-pic svg { height: 100%; min-height: 260px; }
-@media (min-width: 900px) { .avto-hero { grid-template-columns: 1.35fr 1fr; align-items: center; } .avto-hero-pic { height: 100%; } }
+.avto-hero { display: grid; overflow: hidden; } .avto-hero-pic { width: 100%; height: 100%; min-height: 240px; object-fit: cover; }
+@media (min-width: 900px) { .avto-hero { grid-template-columns: 1.35fr 1fr; align-items: center; } }
