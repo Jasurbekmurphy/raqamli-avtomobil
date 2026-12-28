@@ -100,14 +100,17 @@ h1, h2, .font-display { font-family: var(--font-display); }
 .hud-sign img { width: 92px; height: 92px; } .hud-sign b { font-size: 1rem; font-variant-numeric: tabular-nums; }
 .hud-msgs { position: absolute; left: 70px; right: 128px; top: 96px; display: flex; flex-direction: column; align-items: center; gap: 5px; pointer-events: none; }
 .hud-tools { position: absolute; left: 12px; top: 92px; display: flex; flex-direction: column; gap: 6px; }
-.hud-left { position: absolute; left: 14px; bottom: 26px; width: 204px; display: flex; flex-direction: column; gap: 8px; }
+.hud-row { display: flex; gap: 8px; width: 180px; }
 .hud-right { position: absolute; right: 14px; bottom: 26px; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
 .hud-sig { flex: 1; display: grid; place-items: center; height: 48px; border-radius: 14px; background: rgba(10,14,20,.55); color: #fff; }
 .hud-sig svg { width: 28px; height: 28px; }
 .hud-sig.on { background: #f59e0b; color: #111; animation: sig .66s steps(1) infinite; } @keyframes sig { 50% { background: rgba(120,72,0,.8); color: #fbbf24; } }
 .hud-belt { display: flex; align-items: center; gap: 6px; height: 46px; padding: 0 14px; border-radius: 14px; background: #dc2626; color: #fff; font-weight: 700; animation: pulseRed 1s ease-in-out infinite; }
 .hud-belt.on { background: rgba(22,163,74,.85); animation: none; }
-.steer-pad { position: relative; display: flex; align-items: center; justify-content: space-between; height: 88px; padding: 0 12px; border-radius: 26px; background: rgba(10,14,20,.5); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.22); color: rgba(255,255,255,.8); touch-action: none; cursor: grab; }
+.steer-zone { position: absolute; left: 0; bottom: 0; width: 232px; height: 122px; touch-action: none; user-select: none; -webkit-user-select: none; }
+.steer-pad { position: absolute; left: 14px; bottom: 26px; width: 204px; height: 88px; display: flex; align-items: center; justify-content: space-between; padding: 0 12px; border-radius: 26px; background: rgba(10,14,20,.5); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.22); color: rgba(255,255,255,.8); pointer-events: none; }
+.steer-pad.on { transform: translate(-50%, -50%); background: rgba(10,14,20,.34); }
+@media (pointer: coarse) { .steer-zone { width: 52%; height: 62%; } }
 .steer-pad i svg { width: 34px; height: 34px; } .steer-pad i.on { color: #fbbf24; }
 .steer-pad b { width: 74px; height: 74px; color: #fff; pointer-events: none; } .steer-pad b svg { width: 100%; height: 100%; stroke-width: 1.5; }
 .pedal { touch-action: none; width: 86px; border-radius: 20px; font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
@@ -115,13 +118,13 @@ h1, h2, .font-display { font-family: var(--font-display); }
 .hud-bar { position: absolute; left: 14px; right: 14px; bottom: 10px; height: 6px; overflow: hidden; border-radius: 99px; background: rgba(255,255,255,.2); pointer-events: none; } .hud-bar div { height: 100%; background: #4ade80; }
 @media (max-width: 640px) {
   .game-wrap { height: calc(100dvh - 84px); }
-  .hud-left { width: min(43vw, 190px); left: 10px; } .hud-right { right: 10px; } .hud-top { left: 10px; right: 10px; }
-  .pedal { width: min(21.5vw, 86px); font-size: 1rem; } .hud-msgs { left: 60px; right: 60px; top: auto; bottom: 236px; }
+  .steer-pad { width: min(43vw, 190px); left: 10px; } .hud-right { right: 10px; } .hud-top { left: 10px; right: 10px; }
+  .pedal { width: min(21.5vw, 86px); font-size: 1rem; }
 }
 @media (max-height: 480px) {
   .game-wrap { min-height: 300px; height: calc(100dvh - 20px); }
   .hud-tools { flex-direction: row; top: 84px; } .hud-msgs { left: 230px; right: 230px; top: 74px; } .hud-sign { top: 104px; padding: 6px 6px 2px; } .hud-sign img { width: 74px; height: 74px; }
-  .hud-right { flex-direction: row; align-items: flex-end; } .steer-pad { height: 78px; } .hud-sig { height: 42px; } .game-card { padding: 1rem; }
+  .hud-right { flex-direction: row; align-items: flex-end; flex-wrap: wrap; justify-content: flex-end; width: 330px; } .hud-right .flex { width: 330px; justify-content: flex-end; } .hud-belt { height: 42px; } .pedal.gas, .pedal.brake { height: 84px; width: 96px; } .steer-pad { height: 78px; } .hud-sig { height: 42px; } .game-card { padding: 1rem; }
 }
 @media (max-height: 480px) { .hud-info .hud-pill:nth-child(n+3) { display: none; } }
 .crash-vignette { background: radial-gradient(ellipse at center, transparent 40%, rgba(200,0,0,.55) 100%); animation: pulseRed 1s ease-in-out infinite; }

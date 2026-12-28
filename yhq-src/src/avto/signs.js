@@ -8,7 +8,9 @@ const ic = (n, x, y, s, f = BLK, flip) => `<path d="${IC[n]}" fill="${f}" transf
 const svg = (inner, w = 100, h = 100) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">${inner}</svg>`;
 const tri = inner => svg(`<path d="M50 6 L97 88 Q98 92 94 92 L6 92 Q2 92 3 88Z" fill="${RED}" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/><path d="M50 23 L83 81 L17 81Z" fill="#fff"/>${inner}`);
 const ban = (inner, slash) => svg(`<circle cx="50" cy="50" r="48" fill="${RED}" stroke="#fff" stroke-width="1.5"/><circle cx="50" cy="50" r="37" fill="#fff"/>${inner}${slash ? `<path d="M24 24 L76 76" stroke="${RED}" stroke-width="7"/>` : ""}`);
-const endc = inner => svg(`<circle cx="50" cy="50" r="48" fill="#fff" stroke="#777" stroke-width="1.5"/><g opacity=".45">${inner}</g>${[-9, -3, 3, 9].map(d => `<path d="M${22 + d} ${78 + d} L${78 + d} ${22 + d}" stroke="#222" stroke-width="2.6"/>`).join("")}`);
+const endc = inner => svg(`<circle cx="50" cy="50" r="48" fill="#fff"/><circle cx="50" cy="50" r="46" fill="none" stroke="#222" stroke-width="3"/><g opacity=".5">${inner}</g>${[-10, -5, 0, 5, 10].map(d => `<path d="M${18.5 + d + Math.abs(d) * .2} ${81.5 + d - Math.abs(d) * .2} L${81.5 + d - Math.abs(d) * .2} ${18.5 + d + Math.abs(d) * .2}" stroke="#222" stroke-width="2.4"/>`).join("")}`);
+// yuk avtomobili tirkama bilan (yon koʻrinish)
+const TRAIN = `<path d="M20 38 H42 V58 H20Z M16 58 H46 V62 H16Z M50 48 H82 V60 H50Z M44 58 H52 V61 H44Z" fill="${BLK}"/><path d="M22.5 41 H30 V48 H22.5Z" fill="#fff"/>${[23, 40, 57, 76].map(x => `<circle cx="${x}" cy="63" r="4.6" fill="${BLK}" stroke="#fff" stroke-width="1.5"/>`).join("")}`;
 const blu = inner => svg(`<circle cx="50" cy="50" r="48" fill="${BLU}" stroke="#fff" stroke-width="2"/>${inner}`);
 const inf = (inner, bg = BLU, w = 100, h = 100) => svg(`<rect x="2" y="2" width="${w - 4}" height="${h - 4}" rx="7" fill="${bg}" stroke="#fff" stroke-width="2.5"/>${inner}`, w, h);
 const srv = (n, k) => svg(`<rect x="8" y="2" width="84" height="106" rx="7" fill="${BLU}" stroke="#fff" stroke-width="2.5"/><rect x="18" y="14" width="64" height="64" fill="#fff"/>${typeof n === "string" && IC[n] ? ic(n, 50, 46, 52, k || BLK) : n}`, 100, 110);
@@ -31,7 +33,8 @@ const truckFront = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s
 const ped = (x, y, s, c = BLK) => ic("walk", x, y, s, c);
 const zebraW = (y = 74, c = BLK, x0 = 30, n = 5) => Array.from({ length: n }, (_, i) => `<rect x="${x0 + i * 9}" y="${y}" width="5" height="5" fill="${c}"/>`).join("");
 const railX = "M20 20 L80 80 M80 20 L20 80";
-const crossb = double => svg(`<g stroke="#fff" stroke-width="17"><path d="M6 ${double ? 14 : 24} L94 ${double ? 58 : 72}"/><path d="M94 ${double ? 14 : 24} L6 ${double ? 58 : 72}"/></g><g stroke="${RED}" stroke-width="13" stroke-dasharray="22 14"><path d="M8 ${double ? 15 : 25} L92 ${double ? 57 : 71}"/><path d="M92 ${double ? 15 : 25} L8 ${double ? 57 : 71}"/></g>${double ? `<path d="M10 90 L50 62 L90 90" fill="none" stroke="#fff" stroke-width="15"/><path d="M12 89 L50 63 L88 89" fill="none" stroke="${RED}" stroke-width="11" stroke-dasharray="17 11"/>` : ""}`);
+// 1.3.1, 1.3.2: oq X, qizil hoshiya; koʻp izlisida pastda yana bitta "uy" chizigʻi
+const crossb = double => { const y = double ? 0 : 10, P = `M50 ${36 + y} L88 ${15 + y} L95 ${27 + y} L62 ${45 + y} L95 ${63 + y} L88 ${75 + y} L50 ${54 + y} L12 ${75 + y} L5 ${63 + y} L38 ${45 + y} L5 ${27 + y} L12 ${15 + y}Z`, K = "M50 64 L95 89 L88 101 L50 80 L12 101 L5 89Z"; return svg([P, double ? K : ""].map(d => d && `<path d="${d}" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="${d}" fill="#fff" stroke="${RED}" stroke-width="5" stroke-linejoin="round"/>`).join(""), 100, double ? 106 : 100); };
 const near = (n, r) => svg(`<rect x="22" y="2" width="56" height="106" fill="#fff" stroke="#999"/>${Array.from({ length: n }, (_, i) => `<path d="M${r ? 22 : 78} ${100 - i * 32} L${r ? 78 : 22} ${72 - i * 32} v14 L${r ? 22 : 78} ${114 - i * 32}Z" fill="${RED}"/>`).join("")}`, 100, 110);
 const city = (c, end) => `<path d="M10 40 V30 H16 V22 H24 V32 H30 V16 L35 10 L40 16 V28 H48 V20 H56 V40Z" fill="${c}"/>`;
 const lanes = (arr, w) => inf(arr.map((f, i) => `<g transform="translate(${i * 50 - 25 + (w - arr.length * 50) / 2} 0)">${f}</g>`).join("") + arr.slice(1).map((_, i) => `<path d="M${(i + 1) * 50 + (w - arr.length * 50) / 2} 12 V88" stroke="#fff" stroke-width="2.5" stroke-dasharray="9 6"/>`).join(""), BLU, w, 100);
@@ -40,7 +43,7 @@ const A = {
   sl: up(56, 86, 22, W, 6, 9) + ln("M56 60 H42", 6, W) + head(38, 60, -90, 9), sr: up(44, 86, 22, W, 6, 9) + ln("M44 60 H58", 6, W) + head(62, 60, 90, 9),
   d: ln("M50 14 V72", 6, W) + head(50, 78, 180, 10), u: ln("M58 84 V40 A8 8 0 0 0 42 40 V56", 5, W) + head(42, 62, 180, 9)
 };
-const minor = (l, r) => `<path d="M50 78 V44" stroke="${BLK}" stroke-width="10"/><path d="M50 30 L60 48 H40Z" fill="${BLK}"/>${l ? `<path d="M50 63 H28" stroke="${BLK}" stroke-width="4.5"/>` : ""}${r ? `<path d="M50 63 H72" stroke="${BLK}" stroke-width="4.5"/>` : ""}`;
+const minor = (l, r) => `<path d="M50 32 L56 42 V78 H44 V42Z" fill="${BLK}"/>${l ? ln("M50 60 H27", 5) : ""}${r ? ln("M50 60 H73", 5) : ""}`;
 
 export const GROUPS = { 1: "Ogohlantiruvchi", 2: "Imtiyoz", 3: "Taqiqlovchi", 4: "Buyuruvchi", 5: "Axborot-koʻrsatkich", 6: "Servis", 7: "Qoʻshimcha axborot" };
 // [raqam, nomi, haydovchi uchun ma'nosi, chizma]
@@ -56,12 +59,12 @@ const D = [
   ["1.8", "Svetofor bilan tartibga solish", "Oldinda harakat svetofor bilan tartibga solinadigan joy bor.", () => tri(`<rect x="41" y="38" width="18" height="40" rx="3" fill="${BLK}"/><circle cx="50" cy="45" r="5" fill="#e01b24"/><circle cx="50" cy="58" r="5" fill="#f6c400"/><circle cx="50" cy="71" r="5" fill="#26a641"/>`)],
   ["1.9", "Ko'tarma ko'prik", "Oldinda ko'tarma ko'prik yoki sol bilan kesib o'tish joyi bor.", () => tri(`<path d="M24 78 V64 H40 L60 48 L63 52 L46 68 V78Z" fill="${BLK}"/><path d="M66 78 V64 H78 V78Z" fill="${BLK}"/>` + ln("M46 78 q3 -4 6 0 t6 0 t6 0", 2.5))],
   ["1.10", "Sohilga chiqish", "Yo'l daryo yoki suv havzasi qirg'og'iga chiqadi.", () => tri(`<g transform="rotate(22 48 56)">${ic("carside", 46, 54, 26)}</g><path d="M24 78 V66 H48 V78Z" fill="${BLK}"/>` + ln("M50 72 q4 -5 8 0 t8 0 t8 0 M50 78 q4 -5 8 0 t8 0 t8 0", 2.5))],
-  ["1.11.1", "Xavfli burilish (o'ngga)", "Kichik radiusli yoki ko'rinishi cheklangan o'ngga burilish.", () => tri(ln("M42 78 V62 Q42 54 52 53 L56 52", 7) + head(61, 51, 80, 10, BLK))],
-  ["1.11.2", "Xavfli burilish (chapga)", "Kichik radiusli yoki ko'rinishi cheklangan chapga burilish.", () => tri(ln("M58 78 V62 Q58 54 48 53 L44 52", 7) + head(39, 51, -80, 10, BLK))],
-  ["1.12.1", "Xavfli burilishlar (birinchisi o'ngga)", "Ketma-ket xavfli burilishlar, birinchisi o'ngga.", () => tri(ln("M42 79 V73 Q42 68 50 66 Q58 63 57 57 Q56 52 49 50", 6.5) + head(48, 45, -20, 9, BLK))],
-  ["1.12.2", "Xavfli burilishlar (birinchisi chapga)", "Ketma-ket xavfli burilishlar, birinchisi chapga.", () => tri(ln("M58 79 V73 Q58 68 50 66 Q42 63 43 57 Q44 52 51 50", 6.5) + head(52, 45, 20, 9, BLK))],
-  ["1.13", "Tik nishablik", "Oldinda tik nishablik (pastga tushish). Neytral uzatmada harakatlanish taqiqlanadi.", () => tri(`<path d="M31 61 L73 79 H31Z" fill="${BLK}"/>` + T("12%", 51, 58, 11))],
-  ["1.14", "Tik balandlik", "Oldinda tik balandlik (yuqoriga ko'tarilish) bor.", () => tri(`<path d="M69 61 L27 79 H69Z" fill="${BLK}"/>` + T("12%", 49, 58, 11))],
+  ["1.11.1", "Xavfli burilish (o'ngga)", "Kichik radiusli yoki ko'rinishi cheklangan o'ngga burilish.", () => tri(ln("M42 78 V62 Q42 55 47 50 L58 39", 9))],
+  ["1.11.2", "Xavfli burilish (chapga)", "Kichik radiusli yoki ko'rinishi cheklangan chapga burilish.", () => tri(ln("M58 78 V62 Q58 55 53 50 L42 39", 9))],
+  ["1.12.1", "Xavfli burilishlar (birinchisi o'ngga)", "Ketma-ket xavfli burilishlar, birinchisi o'ngga.", () => tri(ln("M41 79 V65 L59 58 V40", 8, BLK, `stroke-linejoin="round"`))],
+  ["1.12.2", "Xavfli burilishlar (birinchisi chapga)", "Ketma-ket xavfli burilishlar, birinchisi chapga.", () => tri(ln("M59 79 V65 L41 58 V40", 8, BLK, `stroke-linejoin="round"`))],
+  ["1.13", "Tik nishablik", "Oldinda tik nishablik (pastga tushish). Neytral uzatmada harakatlanish taqiqlanadi.", (n = 12) => tri(`<path d="M31 61 L73 79 H31Z" fill="${BLK}"/>` + T(n + "%", 52, 58, 12.5))],
+  ["1.14", "Tik balandlik", "Oldinda tik balandlik (yuqoriga ko'tarilish) bor.", (n = 12) => tri(`<path d="M69 61 L27 79 H69Z" fill="${BLK}"/>` + T(n + "%", 48, 58, 12.5))],
   ["1.15", "Sirpanchiq yo'l", "Qatnov qismi o'ta sirpanchiq: tezlikni kamaytiring, keskin manyovr qilmang.", () => tri(carFront(50, 53, .85, BLK) + ln("M43 66 q-8 6 0 12 M57 66 q-8 6 0 12", 3))],
   ["1.16", "Notekis yo'l", "Qatnov qismida o'nqir-cho'nqir joylar bor.", () => tri(`<path d="M24 78 V70 H30 Q38 54 46 70 H54 Q62 54 70 70 H76 V78Z" fill="${BLK}"/>`)],
   ["1.17", "Tosh otilishi xavfi", "G'ildirak ostidan shag'al, tosh otilib chiqishi mumkin.", () => tri(`<g>${ic("carside", 40, 66, 28)}</g><circle cx="60" cy="72" r="2.6"/><circle cx="66" cy="66" r="2.6"/><circle cx="60" cy="62" r="2.2"/><circle cx="68" cy="75" r="2.6"/><circle cx="72" cy="70" r="2"/>`)],
@@ -91,7 +94,7 @@ const D = [
   ["2.3.2", "Ikkinchi darajali yo'l bilan tutashuv (o'ngdan)", "Siz asosiy yo'ldasiz, o'ngdan ikkinchi darajali yo'l tutashadi.", () => tri(minor(0, 1))],
   ["2.3.3", "Ikkinchi darajali yo'l bilan tutashuv (chapdan)", "Siz asosiy yo'ldasiz, chapdan ikkinchi darajali yo'l tutashadi.", () => tri(minor(1, 0))],
   ["2.4", "Yo'l bering!", "Kesib o'tilayotgan (asosiy) yo'ldagi transportga yo'l bering. Ular bo'lmasa, to'xtash shart emas.", () => svg(`<path d="M6 10 L94 10 Q98 10 97 14 L51 93 Q50 95 49 93 L3 14 Q2 10 6 10Z" fill="${RED}" stroke="#fff" stroke-width="1.5"/><path d="M20 21 H80 L50 73Z" fill="#fff"/>`)],
-  ["2.5", "To'xtamasdan harakatlanish taqiqlangan", "To'xtash chizig'i oldida albatta to'xtang, keyin yo'l bering.", () => svg(`<path d="M30 2 H70 L98 30 V70 L70 98 H30 L2 70 V30Z" fill="#fff"/><path d="M31.5 5.5 H68.5 L94.5 31.5 V68.5 L68.5 94.5 H31.5 L5.5 68.5 V31.500Z" fill="${RED}"/>` + T("STOP", 50, 62, 33, W))],
+  ["2.5", "To'xtamasdan harakatlanish taqiqlangan", "To'xtash chizig'i oldida albatta to'xtang, keyin yo'l bering.", () => svg(`<path d="M30 2 H70 L98 30 V70 L70 98 H30 L2 70 V30Z" fill="#fff"/><path d="M31.5 5.5 H68.5 L94.5 31.5 V68.5 L68.5 94.5 H31.5 L5.5 68.5 V31.5Z" fill="${RED}"/>` + T("STOP", 50, 62, 33, W))],
   ["2.6", "Ro'para harakatlanishning ustunligi", "Tor joyda ro'paradan kelayotgan transportga yo'l bering.", () => ban(up(62, 74, 30, RED, 8, 12) + ln("M38 26 V62", 8) + head(38, 68, 180, 12, BLK))],
   ["2.7", "Ro'paradagi harakatlanishga nisbatan imtiyoz", "Tor joydan birinchi bo'lib siz o'tasiz.", () => inf(up(65, 82, 26, W, 9, 14) + ln("M35 20 V64", 9, RED) + head(35, 72, 180, 14, RED))],
 
@@ -101,14 +104,14 @@ const D = [
   ["3.4", "Yuk avtomobillarining harakatlanishi taqiqlangan", "To'liq vazni 3,5 t dan (yoki belgidagi vazndan) ortiq yuk avtomobillariga taqiq.", () => ban(ic("truck", 50, 50, 52, BLK, true))],
   ["3.5", "Mototsikl va elektromototsikllar harakatlanishi taqiqlangan", "Mototsikl va elektromototsikllar kirishi mumkin emas.", () => ban(ic("moto", 50, 50, 48))],
   ["3.6", "Traktorlar harakatlanishi taqiqlangan", "Traktor va o'ziyurar uskunalarga taqiq.", () => ban(ic("tractor", 50, 49, 48))],
-  ["3.7", "Tirkama bilan harakatlanish taqiqlangan", "Yuk avtomobili va traktorlarning tirkama bilan harakati hamda shatakka olish taqiqlanadi.", () => ban(ic("trailer", 50, 50, 54))],
+  ["3.7", "Tirkama bilan harakatlanish taqiqlangan", "Yuk avtomobili va traktorlarning tirkama bilan harakati hamda shatakka olish taqiqlanadi.", () => ban(TRAIN)],
   ["3.8", "Ot-arava harakatlanishi taqiqlangan", "Ot-arava, otliqlar va poda haydash taqiqlanadi.", () => ban(ic("horse", 41, 49, 32, BLK, true) + `<circle cx="68" cy="59" r="8" fill="none" stroke="#15171a" stroke-width="3"/><path d="M52 50 H78 V44 H60Z" fill="${BLK}"/>`)],
   ["3.9", "Velosipedda harakatlanish taqiqlangan", "Velosiped va mopedda harakatlanish taqiqlanadi.", () => ban(ic("bike", 50, 50, 52))],
   ["3.10", "Piyodaning harakatlanishi taqiqlangan", "Belgi qaysi tomonga o'rnatilgan bo'lsa, o'sha tomonda piyodalar yurishi taqiqlanadi.", () => ban(ped(50, 50, 50), true)],
-  ["3.11", "Vazn cheklangan", "Haqiqiy umumiy vazni belgidagidan ortiq transportga taqiq.", () => ban(T("7t", 50, 64, 40))],
+  ["3.11", "Vazn cheklangan", "Haqiqiy umumiy vazni belgidagidan ortiq transportga taqiq.", (a) => ban(T((a || 7) + "t", 50, 64, 40))],
   ["3.12", "O'qqa tushadigan og'irlik cheklangan", "Biror o'qiga tushadigan haqiqiy og'irlik belgidagidan ortiq bo'lsa, taqiq.", () => ban(T("6t", 50, 52, 32) + ln("M34 66 H66", 4) + `<rect x="28" y="57" width="7" height="18" rx="2"/><rect x="65" y="57" width="7" height="18" rx="2"/>`)],
   ["3.13", "Cheklangan balandlik", "Gabarit balandligi (yuk bilan yoki yuksiz) belgidagidan ortiq transportga taqiq.", () => ban(T("3,5m", 50, 60, 27) + `<path d="M50 32 L42 20 H58Z M50 68 L42 80 H58Z" fill="${BLK}"/>`)],
-  ["3.14", "Cheklangan kenglik", "Gabarit kengligi belgidagidan ortiq transportga taqiq.", () => ban(T("2,2m", 50, 58, 19) + `<path d="M29 50 L18 42 V58Z M71 50 L82 42 V58Z" fill="${BLK}"/>`)],
+  ["3.14", "Cheklangan kenglik", "Gabarit kengligi belgidagidan ortiq transportga taqiq.", (t = "2,2") => ban(T(t, 50, 55, 26) + T("m", 50, 71, 17) + `<path d="M29 50 L18 42 V58Z M71 50 L82 42 V58Z" fill="${BLK}"/>`)],
   ["3.15", "Cheklangan uzunlik", "Uzunligi (tarkib bilan) belgidagidan ortiq transportga taqiq.", () => ban(ic("truck", 50, 41, 34, BLK, true) + T("10m", 50, 74, 22))],
   ["3.16", "Eng kam oraliq", "Oldingi transportgacha belgidagidan kam masofada yurish taqiqlanadi.", () => ban(carFront(30, 48, .62, BLK) + carFront(70, 48, .62, BLK) + T("70m", 50, 74, 20) + ln("M42 48 H58", 2.5))],
   ["3.17.1", "Bojxona", "Bojxona (nazorat punkti) oldida to'xtamasdan o'tish taqiqlanadi.", () => ban(T("BOJXONA", 50, 44, 12.5) + ln("M16 51 H84", 4) + T("CUSTOMS", 50, 66, 12.5))],
@@ -146,7 +149,7 @@ const D = [
   ["4.5", "Velosiped yo'lkasi", "Faqat velosiped va individual harakatlanish vositalari uchun (trotuar bo'lmasa piyodalar ham).", () => blu(ic("bike", 50, 50, 62, W))],
   ["4.6", "Piyodalar yo'lkasi", "Faqat piyodalar yurishiga ruxsat.", () => blu(ped(50, 50, 64, W))],
   ["4.6.1", "Piyodalar, velosipedchilar va individual harakatlanish vositalarining birgalikdagi yo'lagi", "Piyoda va velosipedchilar bitta yo'lakda birga harakatlanadi.", () => blu(ped(50, 30, 38, W) + ln("M8 50 H92", 3, W) + ic("bike", 50, 70, 38, W))],
-  ["4.7", "Eng kam tezlik", "Faqat belgidagi yoki undan yuqori tezlikda harakatlaning.", () => blu(T("50", 50, 67, 50, W))],
+  ["4.7", "Eng kam tezlik", "Faqat belgidagi yoki undan yuqori tezlikda harakatlaning.", (a) => blu(T(a || "50", 50, 67, 50, W))],
   ["4.8", "Eng kam tezlik belgilangan yo'lning oxiri", "Eng kam tezlik talabi tugadi.", () => blu(T("50", 50, 67, 50, W) + `<path d="M20 80 L80 20" stroke="${RED}" stroke-width="8"/>`)],
   ["4.9.1", "Xavfli yuk tashiyotgan transport harakat yo'nalishi (to'g'riga)", "“Xavfli yuk” transportiga faqat ko'rsatilgan yo'nalishda ruxsat.", () => blu(`<rect x="20" y="56" width="40" height="18" fill="#f58220"/><path d="M62 60 h9 l7 7 v9 H62Z" fill="#fff"/><circle cx="32" cy="77" r="5" fill="#fff"/><circle cx="68" cy="77" r="5" fill="#fff"/>` + up(50, 50, 16, W, 7, 10))],
 
@@ -209,14 +212,14 @@ const D = [
   ["6.23", "Aeroport", "Aeroport.", () => srv("plane")],
 
   ["7.1.1", "Obyektgacha bo'lgan masofa", "Xavfli joy yoki cheklov boshlanadigan joygacha masofa.", () => pl(T("300 m", 50, 35, 27))],
-  ["7.2.1", "Ta'sir oralig'i", "Xavfli joyning yoki cheklovning uzunligi.", () => pl(up(14, 42, 14, BLK, 3.5, 6) + T("200 m", 50, 34, 21) + up(86, 42, 14, BLK, 3.5, 6))],
-  ["7.2.2", "To'xtash taqig'ining ta'sir oralig'i", "3.27–3.30 belgilari ta'sir qiladigan uzunlik (belgidan boshlab).", () => pl(up(30, 44, 10, BLK, 4, 7) + T("30 m", 64, 35, 24))],
+  ["7.2.1", "Ta'sir oralig'i", "Xavfli joyning yoki cheklovning uzunligi.", (a) => pl(up(14, 42, 14, BLK, 3.5, 6) + T(a || "200 m", 50, 34, 21) + up(86, 42, 14, BLK, 3.5, 6))],
+  ["7.2.2", "To'xtash taqig'ining ta'sir oralig'i", "3.27–3.30 belgilari ta'sir qiladigan uzunlik (belgidan boshlab).", (t = "30 m") => pl(up(30, 44, 10, BLK, 4, 7) + T(t, 64, 35, 24))],
   ["7.2.3", "To'xtash taqig'i oralig'ining oxiri", "3.27–3.30 belgilari ta'siri shu joyda tugaydi.", () => pl(ln("M50 6 V36", 4) + head(50, 40, 180, 8, BLK))],
   ["7.3.1", "Ta'sir yo'nalishi", "Belgining ta'siri ko'rsatkich tomondagi yo'lga tegishli.", () => pl(ln("M18 25 H72", 6) + head(80, 25, 90, 11, BLK))],
   ["7.4.1", "Transport vositasining turi: yuk avtomobili", "Belgi to'liq vazni 3,5 t dan ortiq yuk transportiga tegishli.", () => pl(ic("truck", 50, 25, 42, BLK, true))],
   ["7.4.3", "Transport vositasining turi: yengil avtomobil", "Belgi yengil avtomobillarga va 3,5 t gacha yuk transportiga tegishli.", () => pl(ic("carside", 50, 25, 42))],
-  ["7.5.1", "Shanba, yakshanba va bayram kunlari", "Belgi dam olish va bayram kunlari amal qiladi.", () => pl(`<path d="M50 10 L64 34 H36Z" fill="none"/><circle cx="50" cy="25" r="15" fill="${RED}"/>`)],
-  ["7.5.2", "Ish kunlari", "Belgi ish kunlari amal qiladi.", () => pl(ln("M36 11 L64 39 M64 11 L36 39", 6))],
+  ["7.5.1", "Shanba, yakshanba va bayram kunlari", "Belgi dam olish va bayram kunlari amal qiladi.", () => pl([0, 60, 120].map(a => `<path d="M50 9 V41" stroke="${RED}" stroke-width="5" transform="rotate(${a} 50 25)"/>`).join(""))],
+  ["7.5.2", "Ish kunlari", "Belgi ish kunlari amal qiladi.", () => pl([-1, 1].map(k => `<g transform="translate(50 26) scale(${k} 1) rotate(45)" fill="${BLK}"><rect x="-2.2" y="-13" width="4.4" height="32" rx="1"/><path d="M-10 -19 H6 L10 -14 V-11 H-10Z"/></g>`).join(""))],
   ["7.5.4", "Amal qilish vaqti", "Belgi kunning ko'rsatilgan soatlarida amal qiladi.", () => pl(T("8:00–17:30", 50, 32, 17))],
   ["7.7", "Dvigatelni ishlatmasdan to'xtab turish joyi", "5.15 belgisi ostida: faqat dvigatel o'chirilgan holda turish mumkin.", () => pl(ic("carside", 40, 25, 36) + ln("M62 18 q8 2 4 8 q-2 6 8 6", 2.5) + ln("M22 42 L80 8", 4, RED))],
   ["7.13", "Asosiy yo'lning yo'nalishi", "Chorrahada asosiy yo'l qaysi tomonga burilishini ko'rsatadi.", () => svg(`<rect x="1.5" y="1.5" width="97" height="97" rx="4" fill="#fff" stroke="#111" stroke-width="2"/>` + ln("M50 14 V50 H86", 4) + ln("M50 88 V50 H14", 13), 100, 100)],

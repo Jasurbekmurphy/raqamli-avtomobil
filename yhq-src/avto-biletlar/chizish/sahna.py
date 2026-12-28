@@ -437,6 +437,16 @@ def run(line,out):
             x,y,h=map(float,q[:3]); m=q[3]; r=math.radians(-h); W=lambda a,b,c:Vector((x+a*math.cos(r)-b*math.sin(r),y+a*math.sin(r)+b*math.cos(r),c)); e=W(-1.28,.12,1.02); P=[W(-.72,.08,1.0),e,{"L":W(-1.62,.12,1.04),"U":W(-1.3,.12,1.42),"D":W(-1.3,.12,.68)}[m]]
             for (p0,p1,w,mt) in ((P[0],P[1],.055,newmat("yeng",(.9,.9,.92),.8)),(P[1],P[2],.048,newmat("yeng",(.9,.9,.92),.8)),(P[2],P[2]+(P[2]-P[1]).normalized()*.17,.05,newmat("teri",(.62,.38,.25),.6))):
                 d=p1-p0; bpy.ops.mesh.primitive_cylinder_add(radius=w,depth=d.length+.05,vertices=14,location=(p0+p1)/2); o=bpy.context.object; o.rotation_mode="QUATERNION"; o.rotation_quaternion=d.to_track_quat("Z","Y"); o.data.materials.append(mt); bpy.ops.object.shade_smooth()
+        elif k=="chreling":   # to'siq yon yuzasidagi oq-qora tik chiziqlar
+            ls=LineString(smooth([xy(p) for p in q],10) if len(q)>2 else [xy(p) for p in q]); NN=max(2,int(ls.length/1.1)); VV=[[],[]]; FF=[[],[]]
+            for i in range(NN):
+                h_=i%2; b0=len(VV[h_]); e0,e1=[along(ls,ls.length*(i+u)/NN) for u in(0,1)]
+                for (px,py,h) in(e0,e1):
+                    nv=d2(h+90)
+                    for o1,zz in((-.11,.3),(.11,.3),(.11,.82),(-.11,.82)): VV[h_].append((px+nv.x*o1,py+nv.y*o1,zz))
+                FF[h_]+=[(b0,b0+4,b0+7,b0+3),(b0+1,b0+2,b0+6,b0+5),(b0+3,b0+7,b0+6,b0+2)]
+            mk("chr0",VV[0],FF[0],newmat("chr_oq",(.85,.85,.84),.6)); mk("chr1",VV[1],FF[1],newmat("chr_qora",(.012,.012,.014),.6)); s=.5
+            while s<ls.length: x,y,h=along(ls,s); cyl("chrp",.05,.05,.32,(x,y,.16),newmat("ustun",(.42,.44,.46),.4,.8),8); s+=2.2
         elif k=="reling":   # metall yo'l to'sig'i (qora chiziqli): reling x,y x,y ...
             ls=LineString(smooth([xy(p) for p in q],10) if len(q)>2 else [xy(p) for p in q]); rmt=newmat("relm",(.62,.64,.66),.38,.7); rmk=newmat("relk",(.02,.02,.02),.5)
             for (z0,z1,dd,mm) in ((.42,.56,.05,rmt),(.56,.66,.02,rmk),(.66,.80,.05,rmt)):
@@ -543,7 +553,27 @@ def run(line,out):
         e=v/R; hit,loc,*_=sc.ray_cast(dg,p+e*.4,e,distance=R-(.5 if not drv else 1.6))
         if hit and (loc-p).length>.45: continue
         GL.append((u.x,1-u.y,s/R/math.tan(math.radians(kfov)/2)/2,col))
-    post(f,GL,"yomgir" in E); print("OK",n,"tayyor %.0f chizish %.0f s"%(t1-t0,time.time()-t1),flush=True)
+    post(f,GL,"yomgir" in E)
+    yp=next((a for a in A if a[0]=="ped" and a[1]=="ypx"),None)
+    if yp and "lupasiz" not in E:   # tartibga soluvchi doira ichida yaqindan ko'rsatiladi
+        p=Vector((float(yp[2]),float(yp[3]),1.2)); v=eye-p; v.z=0
+        if v.length>7:
+            from bpy_extras.object_utils import world_to_camera_view as wv
+            sz=.235; hh=sz*1.05/RAT; best=None; band=[]
+            for a in A:   # lupa mashina, belgi va yozuvlarni yopmasin
+                if a[0] in("car","ped","b","tx","bt") and len(a)>3:
+                    try: X_,Y_=float(a[2]),float(a[3])
+                    except ValueError: continue
+                    z_=1 if a[0] in("car","ped") else 2.4 if a[0]=="b" else float(a[4]) if len(a)>4 else 1; u=wv(sc,co,Vector((X_,Y_,z_))); 
+                    if u.z>0: m_=(2.6 if a[0]=="car" else 1)/max(1,u.z)/math.tan(math.radians(kfov)/2)/2; band.append((u.x,1-u.y,m_/RAT,m_,1 if a[0]!="b" else 1.2))
+            qx=next((float(q[5:]) for q in E if q.startswith("lupa=")),None)
+            for x_ in([qx] if qx else [.012,.09,.17,.25] if drv else [.012,.741,.09,.66,.17,.58,.25,.5,.36]):
+                c_=sum(w_*max(0,min(x_+sz*1.05,X_+a_)-max(x_,X_-a_))*max(0,min(.02+hh,Y_+b_)-max(.02,Y_-b_))/max(1e-6,4*a_*b_) for X_,Y_,a_,b_,w_ in band)+.004*abs(x_-.012)
+                if best is None or c_<best[0]-1e-6: best=(c_,x_)
+            for o in list(sc.objects):
+                if o.name.startswith(("panel","kapot","rul","spitsa","shit","bur","ustunA","ustunB","oyna","t","bt","sav")): o.hide_render=o.name.split(".")[0] in("panel","kapot","rul","spitsa","shit","bur","ustunA","ustunB","oyna","oynak","t","t2","bt","sav") or o.hide_render
+            co.location=p+v.normalized()*6.5+Vector((0,0,.75)); co.rotation_euler=(p-co.location).to_track_quat("-Z","Y").to_euler(); cd.angle=math.radians(24); sc.render.resolution_x=sc.render.resolution_y=int(RX*sz); sc.render.filepath=f+".l.png"; bpy.ops.render.render(write_still=True); lupa(f,best[1])
+    print("OK",n,"tayyor %.0f chizish %.0f s"%(t1-t0,time.time()-t1),flush=True)
 def post(f,G,rain):
     from PIL import Image; import numpy as np
     im=Image.open(f).convert("RGB"); W,H=im.size; a=np.asarray(im).astype(np.float32)
@@ -552,6 +582,11 @@ def post(f,G,rain):
         if x0>=x1 or y0>=y1: continue
         Y,X=np.mgrid[y0:y1,x0:x1]; d=np.hypot(X-x,Y-y)/r; k=(np.exp(-(d*2.6)**2)+np.exp(-d*2.4)*.45)[...,None]; b=a[y0:y1,x0:x1]; a[y0:y1,x0:x1]=(b*(1-np.clip(k,0,1))+np.clip(k,0,1)*(np.array([255,140,10])+np.exp(-(d*6)**2)[...,None]*np.array([0,90,120]))) if am else 255-(255-b)*(1-np.clip(k,0,1)*np.array(col)/255)
     Image.fromarray(a.clip(0,255).astype("uint8")).save(f,compress_level=3)
+def lupa(f,xx):
+    from PIL import Image,ImageDraw
+    im=Image.open(f).convert("RGB"); l=Image.open(f+".l.png").convert("RGB"); d=l.width; m=Image.new("L",(d*3,d*3),0); ImageDraw.Draw(m).ellipse((6,6,d*3-6,d*3-6),fill=255); m=m.resize((d,d),Image.LANCZOS)
+    b=int(d*1.05); r_=Image.new("L",(b*3,b*3),0); ImageDraw.Draw(r_).ellipse((0,0,b*3-1,b*3-1),fill=255); r_=r_.resize((b,b),Image.LANCZOS); x=int(im.width*xx); y=int(im.height*.02)
+    im.paste((255,255,255),(x,y),r_); im.paste(l,(x+(b-d)//2,y+(b-d)//2),m); im.save(f,compress_level=3); os.remove(f+".l.png")
 def kabina(co,fov,cm):
     """haydovchi ko'zi bilan: panel, rul, ustunlar, kapot"""
     C=carmats(); pc=next((q for q in cm if q in CAR),"toqsariq"); dk=newmat("panel",(.012,.012,.014),1); dk2=newmat("panel2",(.02,.02,.022),.7); [P(m_).inputs["Specular IOR Level"].__setattr__("default_value",.12) for m_ in(dk,dk2)]; k=math.tan(math.radians(fov)/2); hw=k/RAT; R=[]
@@ -577,9 +612,9 @@ def kabina(co,fov,cm):
     for t in(0,math.pi,-math.pi/2): v=Vector((math.cos(t),math.sin(t),0))*rr*.55; o=loc(cub("spitsa",(rr*.95,.045,.014),c0+tilt@v,dk2,.006)); o.rotation_mode="QUATERNION"; o.rotation_quaternion=(tilt.to_quaternion()@Quaternion((0,0,1),t))
     # asboblar paneli
     for s,nm in((-1,"a"),(1,"b")): o=loc(cyl("shit",.05*k*2,.05*k*2,.004,E(cx+s*.085,-.80,.9),newmat("shkala",(.008,.008,.01),.3),28)); 
-    tn=newmat("burilish",(.02,.9,.12),.4,0,2.2); kk=k*.9
+    tn=newmat("burilish",(.02,.9,.12),.4,0,2.2); to=newmat("burilish0",(.05,.075,.06),.6); kk=k*.9
     for s,q in((-1,"L"),(1,"R")):
-        if q in cm or "H" in cm: c1=E(cx+s*.045,-.70,.8); r=.034*k*1.6; loc(mk("bur",[c1+Vector((s*x*r,y*r,.012)) for x,y in[(-1,-.35),(.1,-.35),(.1,-.9),(1.1,0),(.1,.9),(.1,.35),(-1,.35)]],[list(range(7))] ,tn))
+        if q in cm or "H" in cm: c1=E(cx+s*.045,-.70,.8); r=.034*k*1.6; loc(mk("bur",[c1+Vector((s*x*r,y*r,.012)) for x,y in[(-1,-.35),(.1,-.35),(.1,-.9),(1.1,0),(.1,.9),(.1,.35),(-1,.35)]],[list(range(7))] ,tn if q in cm else to))
     if "Q" in cm:   # panelda "?" (burilish chirog'i kerakmi savoli)
         cu=bpy.data.curves.new("sav","FONT"); cu.body="?"; cu.size=.17*k; cu.extrude=.001; cu.align_x="CENTER"; cu.align_y="CENTER"; cu.materials.append(tn); o=link(bpy.data.objects.new("sav",cu)); o.location=E(cx,-.70,.8)+Vector((0,0,.012)); loc(o)
     if "ustunsiz" not in cm:   # old ustun (chap)
