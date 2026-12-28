@@ -62,7 +62,7 @@ export default function Home() {
 
       <section className="mx-auto -mt-12 max-w-7xl px-4">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {[["105", "Mavzu", "#/mavzular"], ["24", "3D oʻyin-missiya", "#/missiyalar"], ["1550", "Avtotest savoli", "#/avtotest"], ["1 BHM", som(BHM), "#/jarimalar"]].map(([a, b, h]) => (
+          {[["105", "Mavzu", "#/mavzular"], ["105", "3D amaliy topshiriq", "#/missiyalar"], ["1550", "Avtotest savoli", "#/avtotest"], ["1 BHM", som(BHM), "#/jarimalar"]].map(([a, b, h]) => (
             <a key={b} href={h} className="card relative p-5 transition hover:-translate-y-0.5">
               <div className="font-display text-4xl font-extrabold text-acc">{a}</div>
               <div className="text-sm font-semibold text-fg2">{b}</div>
@@ -97,7 +97,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-4 py-16">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
             <div><span className="lane-stripe" /><h2 className="text-4xl font-extrabold uppercase">Missiyalar</h2></div>
-            <a href="#/missiyalar" className="btn-ghost">Hammasi (24) →</a>
+            <a href="#/missiyalar" className="btn-ghost">Hammasi (105) →</a>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {LEVELS.slice(0, 8).map((l, i) => (

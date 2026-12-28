@@ -5,6 +5,7 @@ import { makeVehicle, makePerson, preload, CARS, BIG, PEOPLE, KIDS, VEHICLE_FILE
 import { buildCity, cityFiles, setupSky, moveSun } from "./city.js";
 import { signTexture } from "./textures.js";
 import { sfx, engineSound, engineUpdate, audioCtx } from "./audio.js";
+import { applyMood, moodTick, headlights, GRIP } from "./mood.js";
 import { VIOL } from "./rules.js";
 
 const W = 3.5;               // boʻlak kengligi
@@ -63,6 +64,7 @@ export class Game {
     await preload([...VEHICLE_FILES, ...PEOPLE.map(n => "h_" + n), ...KIDS.map(n => "h_" + n), ...(cop ? ["h_ypx"] : []), ...cityFiles(this.L)], onProgress);
     if (this.disposed) return;
     await this.buildWorld();
+    applyMood(this, this.L.weather);
     await this.buildFeatures();
     this.player = await this.makePlayer();
     this.resize();
@@ -196,8 +198,7 @@ export class Game {
     const bt = new THREE.CanvasTexture(c); bt.colorSpace = THREE.SRGBColorSpace;
     const banner = new THREE.Mesh(new THREE.PlaneGeometry(this.roadHalf * 2 + 1, 1.3), new THREE.MeshBasicMaterial({ map: bt, side: THREE.DoubleSide }));
     banner.position.y = 5.4; fin.add(p1, p2, banner); fin.position.z = -len; sc.add(fin);
-    // yomgʻir
-    if (rain) {
+    if (false) {
       const n = 2500, gpos = new Float32Array(n * 6);
       for (let i = 0; i < n; i++) { const x = (Math.random() - 0.5) * 60, y = Math.random() * 25, z = (Math.random() - 0.5) * 60; gpos.set([x, y, z, x + 0.05, y - 0.6, z], i * 6); }
       const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(gpos, 3));
@@ -210,7 +211,7 @@ export class Game {
   async makePlayer() {
     const o = await makeVehicle(this.L.playerCar || "player");
     o.position.set(this.laneX(0), 0, 0);
-    this.scene.add(o);
+    this.scene.add(o); if (this.L.weather === "night") headlights(o, { beam: true });
     // burilish koʻrsatkichlari
     const sm = new THREE.MeshStandardMaterial({ color: 0x553300, emissive: 0xffa000, emissiveIntensity: 0 });
     const dims = o.userData.dims; const sig = [];
@@ -274,6 +275,7 @@ export class Game {
     n.laneOff = laneOff;
     o.position.set(n.x, 0, n.z); o.rotation.y = HEAD[dir];
     this.scene.add(o); this.npcs.push(n);
+    if (this.L.weather === "night" && !opt.off) headlights(o, { high: opt.high });
     if (opt.police) this.addPoliceLights(n);
     return n;
   }
@@ -456,9 +458,9 @@ export class Game {
   }
 
   /* qaror (vaziyatli savol) */
-  answer(i) {
+  answer(i, miss = 0) {
     const f = this.decisionF; if (!f) return;
-    const o = f.options[i];
+    const o = f.options[i]; this.score -= miss * 5;
     this.decisionF = null; this.state = "drive"; this.timeScale = 1;
     f.state.answered = true;
     if (o.ok) { sfx.ding(); this.score += 0; this.msg("Toʻgʻri! " + (o.why || ""), "good", 4); }
@@ -505,8 +507,8 @@ export class Game {
       let thr = this.keys.gas, brk = this.keys.brake;
       if (this.state === "crash") { thr = 0; brk = 1; }
       else if (this.auto) [thr, brk] = this.autopilot(dt);
-      const wet = this.features.some(f => f.type === "wet" && -p.z > f.d && -p.z < f.d + f.len) || this.L.weather === "rain";
-      const bmax = wet ? 3.6 : 7.5;
+      const wet = this.features.some(f => f.type === "wet" && -p.z > f.d && -p.z < f.d + f.len);
+      const bmax = GRIP[this.L.weather]?.[0] ?? (wet ? 3.6 : 7.5);
       const amax = p.v < 14 ? 3.2 : 2.0;
       let a = thr * amax - brk * bmax - (0.25 + 0.0012 * p.v * p.v) * (thr ? 0.4 : 1);
       p.v = clamp(p.v + a * dt, 0, (this.L.maxSpeed || 110) / KMH);
@@ -563,7 +565,7 @@ export class Game {
       if (this.demo) { this.resetDemo(); }
       else if (!this.pendingViolation) this.finish(true);
     }
-    if (this.rain) this.rain.position.set(p.x, 0, p.z - 10), this.rain.material.opacity = 0.4;
+    moodTick(this, dt, p.x, p.z);
     moveSun(this, p.x, p.z);
     this.shake = Math.max(0, this.shake - dt * 1.2);
     this.flash = Math.max(0, this.flash - dt * 1.5);
@@ -607,8 +609,9 @@ export class Game {
     if (A.mode === "smart" || A.mode === "stop" || A.mode === "slow") {
       const fake = { x: p.x, z: p.z, dx: 0, dz: -1, len: p.len, wid: p.wid, v: p.v, player: true };
       let [gap] = this.obstacleAheadP(fake);
-      if (gap < Infinity) { const safe = Math.max(0, gap - 2.2); const wet = this.L.weather === "rain" || this.features.some(f => f.type === "wet" && d > f.d - 40 && d < f.d + f.len); vt = Math.min(vt, Math.sqrt(2 * (wet ? 2.2 : 4.5) * safe)); }
+      if (gap < Infinity) { const safe = Math.max(0, gap - 2.2); const wet = this.features.some(f => f.type === "wet" && d > f.d - 40 && d < f.d + f.len); vt = Math.min(vt, Math.sqrt(2 * (GRIP[this.L.weather]?.[1] ?? (wet ? 2.2 : 4.5)) * safe)); }
     }
+    if (A.mode !== "doom" && A.mode !== "go") for (const f of this.features) if (f.slow && f.d > d - 1) vt = Math.min(vt, Math.sqrt((f.slow / KMH) ** 2 + 2.4 * Math.max(0, f.d - d - 2)));
     const e = vt - p.v;
     return e > 0.2 ? [clamp(e * 0.6, 0, 1), 0] : e < -0.2 ? [0, clamp(-e * 0.5, 0, 1)] : [0, 0];
   }
@@ -711,6 +714,9 @@ function signPost(type, o = {}, h = 2.8, size = 1.05) {
   back.position.copy(m.position); back.position.z = 0.09; g.add(back);
   return g;
 }
+
+const cone = (x, z) => { const g = new THREE.Group(), m = mat("cone", () => new THREE.MeshStandardMaterial({ color: 0xff6a13, roughness: 0.6 })); const c = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.62, 16), m), r = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.135, 0.12, 16), white()), b = box(0.44, 0.05, 0.44, m); c.position.y = 0.34; r.position.y = 0.36; b.position.y = 0.03; c.castShadow = true; g.add(c, r, b); g.position.set(x, 0, z); return g; };
+const triangle = (x, z) => { const g = new THREE.Group(), m = mat("tri", () => new THREE.MeshStandardMaterial({ color: 0xe5252a, emissive: 0xa00808, emissiveIntensity: 0.7 })); for (let i = 0; i < 3; i++) { const a = i * Math.PI * 2 / 3, b = box(0.95, 0.1, 0.05, m); b.position.set(Math.sin(a) * 0.27, 0.36 - Math.cos(a) * 0.27, 0); b.rotation.z = a; g.add(b); } g.position.set(x, 0.05, z); return g; };
 
 function stopLineMesh(g, d, side = 1) {
   const m = flat(g.nL * W - 0.2, 0.4, white(), 0.017);
@@ -1384,6 +1390,57 @@ const FEATURES = {
     }
   },
 
+  /* Qatordagi toʻsiq: buzilgan avtomobil yoki yoʻl ishlari — boshqa boʻlakdan aylanib oʻtiladi */
+  obstacle: {
+    hint: "Toʻsiq",
+    async build() {
+      const g = this.g, d = this.d, L = this.lane ?? g.nL - 1, x = g.laneX(L); this.L = L;
+      this.car = await g.spawnCar("N", 0, d, 0, { vt: 0, ignore: true, keep: true, still: true, name: this.name || "hatch" });
+      if (this.car) {
+        this.car.x = x; this.car.obj.position.x = x; const D = this.car.obj.userData.dims, m = this.blink = new THREE.MeshBasicMaterial({ color: 0xffa21a, toneMapped: false });
+        for (const s of [-1, 1]) for (const q of [-1, 1]) { const b = box(0.2, 0.12, 0.08, m); b.castShadow = false; b.position.set(s * D.x * 0.42, D.y * 0.42, q * D.z * 0.49); this.car.obj.add(b); }
+      }
+      if (this.cones !== false) for (let i = 0; i < 4; i++) g.scene.add(cone(x - W / 2 + 0.5 + i * 0.75, -d + 12 - i * 1.6));
+      g.scene.add(triangle(x, -d + (this.tri || 22)));
+      if (this.who !== false) await g.spawnPerson(g.roadHalf + 1, -d + 2, { name: this.who || "erkak1" });
+    },
+    update() { if (this.blink) this.blink.color.setHex(this.g.t % 0.8 < 0.4 ? 0xffa21a : 0x3a2200); }
+  },
+
+  /* Qoʻshni boʻlakdan keskin kesib kiradigan avtomobil */
+  cutin: {
+    async build() { this.state = {}; },
+    update(dt) {
+      const g = this.g, p = g.player, s = this.state;
+      if (!s.on && -p.z > this.d) {
+        s.on = true; const at = -p.z + 24, v = Math.max(p.v, 11);
+        g.spawnCar("N", 0, at, v, { vt: v, keep: true, name: this.name || "suv" }).then(n => { if (!n) return; s.car = n; n.x = g.laneX(p.lane === 0 ? 1 : 0); n.z = -at; s.x = p.x; g.msg("Qoʻshni boʻlakdagi avtomobil oldingizga kirmoqda", "warn", 3); });
+      }
+      const c = s.car; if (c && !c.crashed) { const dx = clamp(s.x - c.x, -1.9 * dt, 1.9 * dt); c.x += dx; c.obj.rotation.y = -dx / dt * 0.07; if (Math.abs(dx) < 1e-4) { s.k = (s.k || 0) + dt; c.vt = s.k > 3 ? 15 : 9.5; } }
+    }
+  },
+
+  /* YTH joyi: toʻqnashgan mashinalar, avariya belgisi, jabrlanuvchi */
+  incident: {
+    hint: "YTH joyi",
+    async build() {
+      const g = this.g, d = this.d, X = g.roadHalf;
+      const put = async (name, x, dd, a) => { const o = await makeVehicle(name); o.position.set(x, 0.05, -dd); o.rotation.y = a; g.scene.add(o); };
+      await put("hatch", X + 1.3, d, 0.35); await put("taxi", X + 1.5, d + 5.4, -0.9);
+      g.scene.add(triangle(X - 0.5, -d + (this.tri || 25)), cone(X - 0.4, -d + 6), cone(X - 0.4, -d));
+      if (this.hurt !== false) { const v = await g.spawnPerson(X + 3, -d + 4.5, { name: "yigit" }); if (v) { v.ud.play("die", 0, true); v.ud.mixer.setTime(1); v.still = true; } }
+      await g.spawnPerson(X + 3.4, -d - 1.5, { name: this.who || "ayol1" });
+    }
+  },
+
+  /* Sunʼiy notekislik: 25 km/soatdan tez oʻtilsa — zarba */
+  hump: {
+    hint: "Notekislik",
+    async build() { const g = this.g; for (let x = -g.nL * W; x < g.nL * W; x += 0.7) { const b = box(0.7, 0.07, 0.9, Math.round(x / 0.7) % 2 ? yellowM() : darkM()); b.position.set(x + 0.35, 0.03, -this.d); g.scene.add(b); } },
+    update() { const g = this.g, p = g.player; if (!this.state.on && -p.z > this.d) { this.state.on = true; const v = p.v * KMH; if (v > 27 && !g.demo) { g.shake = 0.9; g.score -= 6; sfx.brakes(); g.msg(`Notekislikka ${Math.round(v)} km/soatda chiqdingiz: osma va shinalar zarar koʻrdi (−6)`, "bad", 4); } else g.msg("Notekislikdan silliq oʻtdingiz ✓", "good", 2.5); } },
+    slow: 22
+  },
+
   /* Vaziyatli savol: sahna toʻxtaydi, oʻquvchi qaror qabul qiladi */
   decision: {
     async build() { this.state = {}; },
@@ -1392,10 +1449,10 @@ const FEATURES = {
       if (!this.state.asked && pd > this.d - (this.ahead || 30)) {
         this.state.asked = true;
         g.decisionF = this; g.state = "decision";
-        g.hooks.onDecision && g.hooks.onDecision({ q: this.q, options: this.options.map(o => ({ t: o.t })), img: this.img, sign: this.signImg });
+        g.hooks.onDecision && g.hooks.onDecision({ q: this.q, options: this.options.map(o => ({ t: o.t })), order: this.order, img: this.img, sign: this.signImg });
       }
     }
   }
 };
 
-export { FEATURES, W };
+export { FEATURES, W, signPost };

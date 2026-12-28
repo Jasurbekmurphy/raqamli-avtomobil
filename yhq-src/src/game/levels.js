@@ -1,9 +1,10 @@
+import { LEVELS2 } from "./levels2.js";
 // 24 ta missiya — har biri OʻMT dagi mavzuga mos. Har bir xato oʻz oqibatiga ega.
 const ON = (from = 0, to = 2000, every) => ({ type: "oncoming", from, to, every });
 const LIGHT = (d, o = {}) => ({ type: "light", d, phases: { g: 7, y: 3, r: 8 }, ...o });
 const G = 7, Y = 3;
 
-export const LEVELS = [
+const LEVELS1 = [
   {
     id: 1, name: "Shahar boʻylab birinchi safar", tag: "1-mavzu · YHQ mazmuni va maqsadi",
     brief: "Yoʻl harakati qoidalarining asosiy maqsadi — inson hayotini himoya qilish. Kamarni taqing, piyodaga yoʻl bering va svetofor ishorasiga amal qiling.",
@@ -225,4 +226,5 @@ export const LEVELS = [
   }
 ];
 
+export const LEVELS = [...LEVELS1, ...LEVELS2];
 export const levelById = id => LEVELS.find(l => l.id === +id);

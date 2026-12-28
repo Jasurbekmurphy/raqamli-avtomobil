@@ -1,0 +1,9 @@
+102.0 | O dusk | hl*0.9 | car suv 1.2 0 N H @-40 ; car taxi 0.6 5 N H @70 ; ped yigit 0.8 9.6 E die 1 ; ped ishchi 2.2 9.4 -90 pick-up 0.85 ; tri 1.75 -9 ; cone 3.4 -3 ; cone 0 -4
+102.4 | O day | h*1.1 | tri 1.75 -11 ; car van 1.6 -3 N @-50 H ; ped yigit 1.6 4 E die 1 ; ped ayol1 0.6 4.4 E pick-up 0.8 ; zone g 0,1 3.6,1 3.6,8 0,8 ; lab g 1.8 1 7 Himoyalangan joy ; arr r 1.75,-18 1.75,-7
+102.5 | O dusk | 5.4 1.6 -5 2 0.9 1 44 | car hatch 1.8 1.6 N @14 H ; smoke 2 1 3.6 1 ; smoke 2.2 1.9 3.6 1 ; ped ishchi 3.8 4.6 -80 ; box r 3.4 4.4 0.2 0.5 0.2 ; lab r 2 2.8 3.4 Kalitni o'chir
+102.6 | O day | 0.4 2 -8 1.4 0.9 1 44 | car sedan 1 6 N H @30 ; ped erkak1 1.6 0 0 signal 0.4 ; ped ayol1 3.4 2 200 ; ped yigit 0 2.4 160 ; ped ishchi 4.4 0.4 -110 ; num g 3.4 2.3 2 1 ; num g 0 2.4 2.4 2 ; num g 4.4 2.4 0.4 3 ; ped erkak2 2.2 3.4 E die 1
+103.0 | A2 day | 4.6 1.5 -3.4 2.2 0.4 0.6 40 | ped yigit 1.4 0.6 E die 1 ; ped ayol1 2.6 1.4 200 pick-up 0.85 ; car hatch 1.4 5 N H @16 ; ped erkak1 4.8 2.4 -120
+103.6 | A day | -1.4 1.7 -4 1.8 0.4 0.6 42 | ped erkak2 1 0.6 E die 1 ; ped yigit 2.8 0.2 -60 pick-up 0.8 ; ped ishchi 0.2 1.8 160 ; car sedan 2 6 N H @-12 ; lab r 1.6 1.6 0.6 Ko'chirma!
+104.0 | A3 day | 5 1.2 -2 2 0.4 0.8 38 | ped erkak1 1.2 0.6 E die 1 ; ped ishchi 2.2 1.6 190 pick-up 0.9 ; ped ayol2 4 3 -150 idle ; car ambulance 1.2 9 S sir
+104.5 | P2 day | 2.8 1.5 -3.6 4.4 0.5 0.4 40 | ped qiz 3.4 0.4 E die 1 ; ped ayol1 4.4 1.2 200 pick-up 0.85 ; ped erkak2 5.8 1.6 -140 ; car hatch 4.75 6 N H ; lab g 4 1.7 0.6 Bola: 5 sm chuqurlik
+105.0 | O dusk | 5.4 1.8 -6 2 0.7 1 46 | car ambulance 1.9 4 N sir ; ped yigit 1.2 -0.6 E die 1 ; ped ypx 3.6 -0.2 -100 pick-up 0.8 ; ped ishchi 0.6 0.8 170 pick-up 0.8 ; car sedan -1.4 8 S H @20

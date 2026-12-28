@@ -253,6 +253,17 @@ def build(n):
         g = FG.from_line(ln)
         figs.append(g if g else dict(zip(("src", "title"), split(ln, "::")[:2])))
     if auto: slides, figs = auto[0] + slides, auto[1] + figs
+    # 3D rasmlar: fig/sNNN_K.webp fayli bo'lsa, K-slaydga qo'yiladi (takroriy sxema yoki eski o'yin surati o'rniga)
+    old = {}
+    for i, s in enumerate(slides):
+        f = f"s{n:03d}_{i}.webp"
+        if not os.path.exists(f"{OUT}/fig/{f}"): continue
+        if "shot-" in s.get("fig", ""): old[s["fig"]] = f
+        s["fig"] = f; figs.append({"src": f, "title": s["t"]})
+    figs = [g for g in figs if "shot-" not in g["src"]]
+    for sec in sections:
+        for b in sec["blocks"]:
+            if b["k"] == "fig": b["src"] = old.get(b["src"], b["src"])
     X = kv([l for l in S.get("xarita", []) if "::" not in l])
     steps = [split(l, "::") for l in S.get("xarita", []) if "::" in l]
     if auto and steps:

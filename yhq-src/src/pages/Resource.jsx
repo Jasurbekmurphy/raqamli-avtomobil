@@ -104,7 +104,7 @@ export function TopicMenu({ n }) {
       {lv && (
         <a href={`#/mavzu/${n}/missiya`} className="card mt-6 flex flex-wrap items-center gap-4 p-5 transition hover:-translate-y-0.5">
           <span className="text-4xl">🎮</span>
-          <span className="min-w-0 flex-1"><span className="block text-xs font-bold uppercase tracking-widest text-acc">Qoʻshimcha: 3D missiya</span><span className="block font-bold">{lv.name}</span><span className="block text-sm text-fg3">{lv.brief}</span></span>
+          <span className="min-w-0 flex-1"><span className="block text-xs font-bold uppercase tracking-widest text-acc">Amaliy topshiriq · 3D missiya</span><span className="block font-bold">{lv.name}</span><span className="block text-sm text-fg3">{lv.brief}</span></span>
           <span className="btn-main">▶ Oʻynash</span>
         </a>
       )}
@@ -236,25 +236,28 @@ function Deck({ T }) {
   });
   const sx = useRef(null);
   const s = slides[i];
+  const wide = /^s\d{3}_/.test(s.fig || ""); // 3D rasm butun slaydni egallaydi
   return (
     <div ref={box} className="card overflow-hidden !p-0 [&:fullscreen]:flex [&:fullscreen]:flex-col [&:fullscreen]:bg-bg"
       onTouchStart={(e) => (sx.current = e.touches[0].clientX)}
       onTouchEnd={(e) => { if (sx.current == null) return; const dx = e.changedTouches[0].clientX - sx.current; sx.current = null; if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1); }}>
-      <div key={i} className="slide relative flex aspect-video flex-1 flex-col justify-center overflow-hidden p-6 sm:p-12">
+      <div key={i} className={`slide relative flex flex-1 sm:aspect-video flex-col overflow-hidden ${wide ? (i === 0 ? "min-h-[64vw] justify-center p-6 text-white sm:min-h-0 sm:justify-end sm:p-12" : "text-white sm:justify-center sm:p-12") : "min-h-[56vw] justify-center p-6 pb-8 sm:min-h-0 sm:p-12"}`}>
+        {wide && <img src={figSrc(s.fig)} alt="" className={i === 0 ? "absolute inset-0 h-full w-full object-cover" : "aspect-video w-full object-cover sm:absolute sm:inset-0 sm:h-full"} />}
+        {wide && <div className={`absolute inset-0 ${i === 0 ? "bg-gradient-to-t from-[#10141b]/95 via-[#10141b]/55 to-[#10141b]/20" : "hidden bg-gradient-to-r from-[#10141b]/95 from-25% via-[#10141b]/70 via-45% to-transparent to-70% sm:block"}`} />}
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2 bg-[repeating-linear-gradient(90deg,#f5b301_0_40px,transparent_40px_70px)] opacity-70" />
         {i === 0 ? (
-          <div className="text-center">
+          <div className="relative text-center">
             <div className="font-display text-lg font-bold uppercase tracking-[.25em] text-acc">KM.17 · {T.n}-mavzu · {T.tur}</div>
             <h2 className="mx-auto mt-4 max-w-4xl font-display text-3xl font-extrabold uppercase leading-tight sm:text-6xl">{s.t}</h2>
-            <div className="mt-6 text-fg3">{RESOURCE.author}</div>
+            <div className={`mt-6 ${wide ? "text-white/75" : "text-fg3"}`}>{RESOURCE.author}</div>
           </div>
         ) : (
-          <div className={s.fig ? "grid items-center gap-8 md:grid-cols-[1fr_1.1fr]" : ""}>
+          <div className={wide ? "relative bg-[#10141b] p-5 pb-8 sm:w-[46%] sm:bg-transparent sm:p-0" : s.fig ? "grid items-center gap-8 md:grid-cols-[1fr_1.1fr]" : ""}>
             <div>
               <h2 className="mb-5 font-display text-2xl font-extrabold uppercase text-acc sm:text-5xl">{s.t}</h2>
               <ul className="space-y-2.5 text-base sm:text-2xl">{s.b.map((b) => <li key={b} className="flex gap-3"><span className="text-acc">▸</span><span>{b}</span></li>)}</ul>
             </div>
-            {s.fig && <img src={figSrc(s.fig)} alt="" className="max-h-[38vh] w-full rounded-2xl bg-white/95 object-contain p-2 md:max-h-[420px]" />}
+            {s.fig && !wide && <img src={figSrc(s.fig)} alt="" className="max-h-[38vh] w-full rounded-2xl bg-white/95 object-contain p-2 md:max-h-[420px]" />}
           </div>
         )}
       </div>
@@ -318,6 +321,7 @@ function Xarita({ T }) {
   const x = T.xarita;
   const [ok, setOk] = useState({});
   const c = Object.values(ok).filter(Boolean).length;
+  const lv = levelById(T.n);
   if (!x.steps.length) return <div className="card p-6 text-fg3">Yoʻriqli texnologik xarita tayyorlanmoqda.</div>;
   return (
     <div className="space-y-6">
@@ -325,6 +329,11 @@ function Xarita({ T }) {
         <h2 className="text-xl font-bold text-acc">{x.title}</h2>
         <div className="mt-4 grid gap-3 sm:grid-cols-3"><Box k="Vaqt" v={x.time} /><Box k="Maqsad" v={x.goal} /><Box k="Jihoz va vositalar" v={x.tools} /></div>
         {x.safety && <div className="mt-4 rounded-2xl border-l-4 border-amber-400 bg-amber-400/10 p-4 text-sm"><b className="text-amber-600 dark:text-amber-300">Xavfsizlik: </b>{x.safety}</div>}
+        {lv && <a href={`#/mavzu/${T.n}/missiya`} className="mt-4 flex flex-wrap items-center gap-4 rounded-2xl border border-line bg-soft p-4 transition hover:border-acc">
+          <span className="text-3xl">🎮</span>
+          <span className="min-w-0 flex-1"><span className="block text-xs font-bold uppercase tracking-widest text-acc">Amaliy topshiriqni 3D da bajaring</span><span className="block font-bold">{lv.name}</span><span className="block text-sm text-fg3">{lv.goals.join(" · ")}</span></span>
+          <span className="btn-main !py-2 text-sm">Boshlash ▶</span>
+        </a>}
       </div>
       <div className="relative ml-5 space-y-4 border-l-2 border-dashed border-line pl-8">
         {x.steps.map((s, i) => (

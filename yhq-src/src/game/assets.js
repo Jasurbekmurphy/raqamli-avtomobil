@@ -137,7 +137,7 @@ export class Batch {
       const m = opt.mat ? opt.mat(s.mat) : cityMat(s.mat);
       if (m.vertexColors) g.setAttribute("color", new THREE.Float32BufferAttribute(s.C, 3));
       g.setIndex(s.I); g.computeBoundingSphere();
-      const o = new THREE.Mesh(g, m); o.receiveShadow = true; o.castShadow = !/^ground/.test(k) && !/glass|signm|frame/.test(s.mat); o.matrixAutoUpdate = false; scene.add(o);
+      const o = new THREE.Mesh(g, m); o.receiveShadow = true; o.castShadow = !/^ground/.test(k) && !/glass|signm|frame/.test(s.mat); o.matrixAutoUpdate = false; o.name = k; scene.add(o);
     }
     this.b.clear();
   }

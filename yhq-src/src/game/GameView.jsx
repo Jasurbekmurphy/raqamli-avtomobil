@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useCallback } from "react";
+import { useEffect, useRef, useState, useCallback, useMemo } from "react";
 import { Game } from "./Engine.js";
 import { VIOL } from "./rules.js";
 import { FINES, BHM, som } from "../data/fines.js";
@@ -50,6 +50,7 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
   const [check, setCheck] = useState(null);
   const [end, setEnd] = useState(null);
   const [docs, setDocs] = useState({});
+  const [task, setTask] = useState(0); // 0 — hali, 1 — ochiq
   const [muted, setMute] = useState(isMuted());
   const [run, setRun] = useState(0);
   const [full, setFull] = useState(false);
@@ -90,12 +91,14 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
     return () => { window.removeEventListener("keydown", down); window.removeEventListener("keyup", up); };
   });
 
-  const begin = useCallback(() => {
+  const begin = useCallback((miss) => {
     const g = game.current; if (!g) return;
+    if (level.task && typeof miss !== "number") { setPhase("task"); return; }
+    if (miss > 0) g.score -= Math.min(30, miss * 5);
     if (level.docs) g.opts.docs = docs;
     setPhase("play"); g.start();
     setTimeout(() => wrap.current && wrap.current.focus(), 50);
-  }, [docs, level.docs]);
+  }, [docs, level.docs, level.task]);
 
   const restart = () => setRun(r => r + 1);
   const goFull = () => {
@@ -152,9 +155,20 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
               {level.world.belt && <div className="kbd-box"><b>B</b>Kamar</div>}<div className="kbd-box"><b>C</b>Kamera</div>
             </div>
             <div className="flex flex-wrap gap-2">
-              <button onClick={begin} className="btn-go">▶ Boshlash</button>
+              <button onClick={() => begin()} className="btn-go">▶ Boshlash</button>
               {onExit && <button onClick={onExit} className="btn-ghost2">Orqaga</button>}
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* yoʻlga chiqishdan oldingi amaliy topshiriq */}
+      {phase === "task" && (
+        <div className="absolute inset-0 grid place-items-center overflow-auto bg-black/60 p-3">
+          <div className="game-card w-full max-w-xl">
+            <div className="mb-1 text-xs font-bold uppercase tracking-[.2em] text-amber-400">1-qism · yoʻlga chiqishdan oldin</div>
+            <h3 className="mb-3 text-xl font-bold text-white">{level.task.q}</h3>
+            {level.task.order ? <OrderTask steps={level.task.order} onDone={begin} /> : <PickTask items={level.task.items} onDone={begin} />}
           </div>
         </div>
       )}
@@ -235,14 +249,14 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
             <div className="mb-1 text-xs font-bold uppercase tracking-[.2em] text-amber-400">Vaziyat · qaror qabul qiling</div>
             {decision.sign && <img src={signDataURL(decision.sign.type, decision.sign.o || {})} className="mx-auto my-2 h-24 w-24" alt="" />}
             <h3 className="mb-3 text-xl font-bold text-white">{decision.q}</h3>
-            <div className="grid gap-2">
+            {decision.order ? <OrderTask steps={decision.order} onDone={(m) => { setDecision(null); game.current.answer(0, m); }} /> : <div className="grid gap-2">
               {decision.options.map((o, i) => (
                 <button key={i} className="rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-left text-white transition hover:border-amber-400 hover:bg-amber-400/10"
                   onClick={() => { setDecision(null); game.current.answer(i); }}>
                   <b className="mr-2 text-amber-400">{"ABCD"[i]}</b>{o.t}
                 </button>
               ))}
-            </div>
+            </div>}
           </div>
         </div>
       )}
@@ -299,6 +313,56 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
           )}
         </div>
       )}
+    </div>
+  );
+}
+
+const shuffle = (a) => { const r = a.map((x, i) => [x, Math.sin((i + 1) * 12.9 + x.length * 7.3) * 1e4 % 1, i]).sort((p, q) => p[1] - q[1]); return r.every((x, i) => x[2] === i) ? [...r.slice(1), r[0]] : r; };
+
+/* Bosqichlarni toʻgʻri tartibda bosish */
+function OrderTask({ steps, onDone }) {
+  const mix = useMemo(() => shuffle(steps).map((x) => x[0]), [steps]);
+  const [n, setN] = useState(0), [bad, setBad] = useState(null), [miss, setMiss] = useState(0);
+  const press = (s) => {
+    if (steps.indexOf(s) < n) return;
+    if (steps[n] === s) { sfx.ui(); setBad(null); setN(n + 1); } else { setBad(s); setMiss(miss + 1); }
+  };
+  return (
+    <div>
+      <p className="mb-2 text-sm text-white/65">Bosqichlarni birinchisidan boshlab ketma-ket bosing.</p>
+      <div className="grid gap-2">
+        {mix.map((s) => { const i = steps.indexOf(s), done = i < n; return (
+          <button key={s} disabled={done} onClick={() => press(s)} className={`flex items-center gap-3 rounded-xl border px-3 py-2.5 text-left text-white transition ${done ? "border-green-500/60 bg-green-500/15" : bad === s ? "border-red-500 bg-red-500/20" : "border-white/15 bg-white/5 hover:border-amber-400"}`}>
+            <span className={`grid h-7 w-7 flex-none place-items-center rounded-full text-sm font-bold ${done ? "bg-green-500 text-black" : "bg-white/10 text-white/60"}`}>{done ? i + 1 : "?"}</span>{s}
+          </button>); })}
+      </div>
+      <div className="mt-3 flex min-h-10 items-center justify-between gap-3 text-sm">
+        <span className={bad ? "text-red-300" : "text-white/60"}>{n === steps.length ? "Tartib toʻgʻri ✓" : bad ? "Hali emas: undan oldin boshqa bosqich bor." : ""}{miss > 0 && ` Xato: ${miss}`}</span>
+        {n === steps.length && <button className="btn-go" onClick={() => onDone(miss)}>Davom etish ▶</button>}
+      </div>
+    </div>
+  );
+}
+
+/* Bir nechta toʻgʻri javobni belgilash */
+function PickTask({ items, onDone }) {
+  const list = useMemo(() => shuffle(items).map(([x]) => ({ ok: x[0] === "*", t: x.replace("*", "") })), [items]);
+  const [on, setOn] = useState({}), [seen, setSeen] = useState(false);
+  const miss = list.filter((x, i) => !!on[i] !== x.ok).length;
+  return (
+    <div>
+      <p className="mb-2 text-sm text-white/65">Bir nechta javob toʻgʻri. Keraklilarini belgilang.</p>
+      <div className="grid gap-2 sm:grid-cols-2">
+        {list.map((x, i) => (
+          <button key={x.t} disabled={seen} onClick={() => setOn({ ...on, [i]: !on[i] })} className={`flex items-start gap-2 rounded-xl border px-3 py-2.5 text-left text-sm text-white transition ${seen ? (x.ok ? "border-green-500 bg-green-500/15" : on[i] ? "border-red-500 bg-red-500/20" : "border-white/10 bg-white/5") : on[i] ? "border-amber-400 bg-amber-400/15" : "border-white/15 bg-white/5 hover:border-white/40"}`}>
+            <b className="w-4 flex-none">{seen ? (x.ok ? "✓" : on[i] ? "✗" : "") : on[i] ? "☑" : "☐"}</b>{x.t}
+          </button>
+        ))}
+      </div>
+      <div className="mt-3 flex min-h-10 items-center justify-between gap-3 text-sm text-white/70">
+        <span>{seen && (miss ? `Xato: ${miss} ta. Yashil belgilar toʻgʻri javob.` : "Hammasi toʻgʻri ✓")}</span>
+        {seen ? <button className="btn-go" onClick={() => onDone(miss)}>Yoʻlga chiqish ▶</button> : <button className="btn-go" disabled={!Object.values(on).some(Boolean)} onClick={() => { sfx.ui(); setSeen(true); }}>Tekshirish</button>}
+      </div>
     </div>
   );
 }
