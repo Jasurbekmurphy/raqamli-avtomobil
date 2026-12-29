@@ -88,13 +88,16 @@ export function engineSound(on) {
     const { e, w } = carBuffers(c), out = c.createGain(); out.gain.value = 1; out.connect(master);
     const m = loopOf(c, e), mf = filt(c, "lowpass", 420), mg = vol(c); m.connect(mf); mf.connect(mg); mg.connect(out);
     const n = loopOf(c, w), rf = filt(c, "lowpass", 300), rg = vol(c); n.connect(rf); rf.connect(rg); rg.connect(out);
-    const pf = filt(c, "bandpass", 1900, 0.8), pg = vol(c); n.connect(pf); pf.connect(pg); pg.connect(out);
-    const s1 = filt(c, "bandpass", 820, 14), s2 = filt(c, "bandpass", 1240, 18), sg = vol(c); n.connect(s1); n.connect(s2); s1.connect(sg); s2.connect(sg); sg.connect(out);
+    const pf = filt(c, "lowpass", 130, 1.2), pg = vol(c); n.connect(pf); pf.connect(pg); pg.connect(out); // kolodka: past gʻuvillash
+    // shina chiyillashi: rezinaning titrashi — balandligi tasodifiy tebranib turadigan ikki ton, shovqin emas
+    const s1 = c.createOscillator(), s2 = c.createOscillator(), sf = filt(c, "bandpass", 900, 1.6), sg = vol(c), jf = filt(c, "lowpass", 38), jg = c.createGain(), am = c.createGain();
+    s1.type = "sawtooth"; s2.type = "triangle"; jg.gain.value = 240; n.connect(jf); jf.connect(jg); jg.connect(s1.frequency); jg.connect(s2.frequency); am.gain.value = 0.7;
+    s1.connect(am); s2.connect(am); am.connect(sf); sf.connect(sg); sg.connect(out); s1.start(); s2.start();
     m.start(); n.start(0, Math.random() * 2);
-    engine = { m, n, mf, mg, rf, rg, pg, s1, s2, sg, out, gear: 0, rpm: 780, dip: 0 };
+    engine = { m, n, mf, mg, rf, rg, pg, s1, s2, sf, sg, out, gear: 0, rpm: 780, dip: 0 };
   } else if (!on && engine) {
     const e = engine; engine = null; e.out.gain.setTargetAtTime(0, c.currentTime, 0.06);
-    try { e.m.stop(c.currentTime + 0.4); e.n.stop(c.currentTime + 0.4); } catch { /* toʻxtagan */ }
+    try { e.m.stop(c.currentTime + 0.4); e.n.stop(c.currentTime + 0.4); e.s1.stop(c.currentTime + 0.4); e.s2.stop(c.currentTime + 0.4); } catch { /* toʻxtagan */ }
   }
 }
 const RATIO = [610, 345, 232, 172, 138]; // har uzatmada 1 m/s ga toʻgʻri keladigan aylanish
@@ -106,7 +109,7 @@ export function engineUpdate(speed, throttle, brake = 0, slip = 0) {
   const rpm = Math.max(780 + throttle * (speed < 2 ? 700 : 0), speed * RATIO[E.gear]), load = t < E.dip ? 0.15 : throttle;
   set(E.m.playbackRate, Math.min(5, rpm / 750), 0.09); set(E.mf.frequency, 260 + rpm * 0.12 + load * 650); set(E.mg.gain, 0.13 + load * 0.13 + rpm / 60000);
   set(E.rf.frequency, 160 + speed * 26); set(E.rg.gain, Math.min(0.32, speed * 0.013), 0.15);
-  set(E.pg.gain, brake * Math.min(1, speed / 5) * 0.022, 0.07);
-  const q = 0.86 + Math.min(speed, 20) * 0.009 + Math.sin(t * 31) * 0.012; set(E.s1.frequency, 820 * q, 0.03); set(E.s2.frequency, 1240 * q, 0.03); set(E.sg.gain, slip * 0.55, 0.06);
+  set(E.pg.gain, brake * Math.min(1, speed / 4) * 0.3, 0.1);
+  const q = 0.86 + Math.min(speed, 20) * 0.009 ; set(E.s1.frequency, 690 * q, 0.04); set(E.s2.frequency, 1035 * q, 0.04); set(E.sf.frequency, 900 * q, 0.04); set(E.sg.gain, slip * 0.2, 0.09);
 }
 document.addEventListener("visibilitychange", () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });
