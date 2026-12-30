@@ -4,6 +4,8 @@ import { Missions, MissionPage, Rules, Page, Loading, Fines } from "./pages/Page
 import { Contents, TopicMenu, SectionPage, GlossaryAll } from "./pages/Resource.jsx";
 import Zoom from "./pages/Zoom.jsx";
 
+const Erkin = lazy(() => import("./game/ErkinView.jsx"));
+const ErkinPage = () => <Page wide><div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-fg3"><a href="#/missiyalar" className="hover:text-acc">3D missiyalar</a> / Andijonda erkin haydash</div><Erkin onExit={() => { location.hash = "#/missiyalar"; }} /></Page>;
 const Avto = lazy(() => import("./avto/Avto.jsx"));
 const FanTest = lazy(() => import("./avto/Avto.jsx").then(m => ({ default: m.FanTest })));
 
@@ -23,6 +25,7 @@ export function useHash() {
 const FAN_MENU = [
   ["Mundarija", "#/mavzular", /^mavzu/],
   ["3D missiyalar", "#/missiyalar", /^missiya/],
+  ["Erkin haydash", "#/erkin", /^erkin/],
   ["Testlar", "#/testlar", /^testlar/],
   ["Glossariy", "#/glossariy", /^glossariy/],
   ["Yoʻl belgilari va YHQ", "#/qoidalar", /^qoidalar/],
@@ -113,6 +116,7 @@ export default function App() {
   else if (head === "glossariy") page = <GlossaryAll />;
   else if (head === "missiyalar") page = <Missions />;
   else if (head === "missiya") page = <MissionPage id={+a || 1} />;
+  else if (head === "erkin") page = <ErkinPage />;
   else if (head === "avtotest") page = <Avto route={route} />;
   else if (head === "testlar") page = <FanTest route={route} />;
   else if (head === "qoidalar") page = <Rules />;

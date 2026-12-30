@@ -114,7 +114,7 @@ export function cityMat(name) {
     brick: () => surf("brick", v), concrete: () => surf("concrete", v), roof: () => surf("roof", { ...v, roughness: 0.6, metalness: 0.25 }), girih: () => surf("girih", { ...v, roughness: 0.35 }),
     glass: () => glassMat({ ...v, roughness: 0.04, ior: 2.1, envMapIntensity: 1.25 }), frame: () => std({ ...v, color: 0xe6e6e2, roughness: 0.5 }), dark: () => std({ ...v, color: 0x23272b, roughness: 0.5 }),
     metal: () => std({ ...v, color: 0xb9bcbd, roughness: 0.45, metalness: 0.4 }), awn_r: () => std({ ...v, color: 0xa8322c, roughness: 0.9, side: THREE.DoubleSide }), awn_g: () => std({ ...v, color: 0x2f6b46, roughness: 0.9, side: THREE.DoubleSide }), awn_b: () => std({ ...v, color: 0x2a5688, roughness: 0.9, side: THREE.DoubleSide }),
-    lamp: () => std({ ...v, color: 0xfff0d0, roughness: 0.4 }),
+    lamp: () => std({ ...v, color: 0xfff0d0, roughness: 0.4 }), metalx: () => std({ color: 0xb9bcbd, roughness: 0.45, metalness: 0.4 }),
     bark: () => std({ ...v, color: 0x6b5a48, roughness: 1 }), leaf: () => leafMat("leaf"), needle: () => leafMat("needle"),
     asphalt: () => roadMat(), paver: () => surf("paver", { roughness: 0.9 }), curb: () => surf("concrete", { color: 0xd9d6cf }), grass: () => surf("grass", { roughness: 1 }),
     signm: () => std({ map: shopAtlas(), roughness: 0.4, emissive: 0xffffff, emissiveMap: shopAtlas(), emissiveIntensity: 0.12 })
@@ -265,8 +265,8 @@ function blobMat() {
 }
 
 /* Avtomobil: oldi -Z ga qaragan, haqiqiy oʻlchamda (metr) */
-export async function makeVehicle(name) {
-  const spec = SPEC[name] || SPEC.sedan;
+export async function makeVehicle(name, clr) {
+  const S0 = SPEC[name] || SPEC.sedan, spec = clr == null ? S0 : { ...S0, paint: clr };
   const still = import.meta.env.DEV && window.__still, [hi, lo] = still ? await loader.loadAsync(`/stills/q_${spec.m}.glb`).then(q => [q, q]) : await Promise.all([load("r_" + spec.m), load("r_" + spec.m + "_l")]);
   const paint = paintMat(spec), brakeMat = std({ name: "car:tail", color: 0x8f0a0c, roughness: 0.12, emissive: 0xff1408, emissiveIntensity: 0.22 }), pl = getPlate();
   const wheels = [], lod = new THREE.LOD();
