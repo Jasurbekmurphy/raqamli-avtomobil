@@ -191,3 +191,5 @@ h1, h2, .font-display { font-family: var(--font-display); }
 .mini canvas { width: 100%; height: 100%; display: block; }
 @media (pointer: coarse) { .mini { left: auto; right: 10px; top: 108px; bottom: auto; width: 118px; height: 118px; border-radius: 14px; } }
 @media (pointer: coarse) and (max-height: 500px) { .mini { top: 84px; width: 96px; height: 96px; } .erk .hud-msgs { left: 264px; right: 120px; } .erk .hud-msg { font-size: .82rem; padding: 5px 11px; } }
+.no-sb { scrollbar-width: none; } .no-sb::-webkit-scrollbar { display: none; }
+button.pick-t.border { background: rgba(10,14,20,.88); color: #fff; }

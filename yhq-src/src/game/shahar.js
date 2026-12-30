@@ -1,8 +1,9 @@
 // Andijon shahri: ochiq xarita (Overture Maps, © OpenStreetMap hissadorlari) asosida, mashina atrofidagi boʻlaklar yuklanadi.
 // x — sharq, z — janub, metrda. Boʻlak tomoni 256 m.
 import * as THREE from "three";
-import { Batch, cityMat, load, loadTex, tex, MOBILE } from "./assets.js";
+import { Batch, cityMat, load, loadTex, tex, MOBILE, ROAD } from "./assets.js";
 import { signTexture } from "./textures.js";
+import { JOYLAR, OCHIQ, joyBuild, joyNight } from "./joylar.js";
 
 const BASE = import.meta.env.BASE_URL + "andijon/";
 const KY = 0.15; // bordyur balandligi
@@ -60,9 +61,10 @@ async function facades() {
   return FM;
 }
 /* Hovli va boʻsh yerlar: tuproq, oʻt va shagʻal katta dogʻlar bilan aralashadi, takror naqsh koʻrinmaydi */
+const OR = ROAD.uOr; // boshlash joyi yaqinidagi koordinata boshi
 function yerMat() {
-  const m = new THREE.MeshStandardMaterial({ map: tex("grass", true), normalMap: tex("grass_n"), roughness: 1 }), u = { tD: { value: tex("concrete", true) }, tW: { value: tex("yol_w") } };
-  m.onBeforeCompile = s => { Object.assign(s.uniforms, u); s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvWp = (modelMatrix * vec4(position, 1.0)).xyz;");
+  const m = new THREE.MeshStandardMaterial({ map: tex("grass", true), normalMap: tex("grass_n"), roughness: 1 }), u = { tD: { value: tex("concrete", true) }, tW: { value: tex("yol_w") }, uOr: OR };
+  m.onBeforeCompile = s => { Object.assign(s.uniforms, u); s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp; uniform vec2 uOr;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvWp = (modelMatrix * vec4(position, 1.0)).xyz - vec3(uOr.x, 0.0, uOr.y);");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp; uniform sampler2D tD, tW;").replace("#include <map_fragment>", `vec2 w = vWp.xz; vec3 g1 = texture2D(map, w / 5.0).rgb, g2 = texture2D(map, w.yx / 17.3).rgb, d1 = texture2D(tD, w / 3.7).rgb, d2 = texture2D(tD, w.yx / 13.1).rgb; float n = texture2D(tW, w / 83.0).x * 0.6 + texture2D(tW, w.yx / 29.0).z * 0.45 + texture2D(tW, w / 9.0).x * 0.15, k = smoothstep(0.47, 0.68, n);
       vec3 gr = mix(g1, g2, 0.4) * vec3(0.98, 0.96, 0.82), di = (d1 * 0.55 + d2 * 0.45) * mix(vec3(0.62, 0.53, 0.41), vec3(0.50, 0.47, 0.42), smoothstep(0.3, 0.7, texture2D(tW, w / 151.0).z)); diffuseColor.rgb *= mix(di, gr, k);`); };
   return m;
@@ -78,20 +80,33 @@ export const phase = (t, k) => { const q = ((t + k * CYC / 2) % CYC + CYC) % CYC
 export class Shahar {
   constructor(game) { this.g = game; this.tiles = new Map(); this.busy = 0; this.hash = new Map(); this.eh = new Map(); this.R = MOBILE ? 300 : 470; this.lights = []; }
   async init() {
-    await facades(); const m = this.m = await (await fetch(BASE + "yol.json")).json(); this.T = m.T;
-    this.N = m.n.map(([x, z], i) => ({ x: x / 10, z: z / 10, sig: m.sig[i], e: [] })); this.S = m.S.map(([x, z, a], i) => ({ x, z, a, i, off: i * 11.3 }));
-    this.E = m.e.map((q, i) => {
-      const [a, b, k, ow, lanes, hw, lim, nm, ta, tb, ca, cb, c, juft] = q, P = []; for (let j = 0; j < c.length; j += 2) P.push([c[j] / 10, c[j + 1] / 10]);
-      const D = [0]; for (let j = 1; j < P.length; j++) D.push(D[j - 1] + Math.hypot(P[j][0] - P[j - 1][0], P[j][1] - P[j - 1][1]));
-      const e = { i, a, b, k, r: [6, 6, 6, 5, 4, 3, 2, 2, 1][k], ow, lanes, hw: hw / 10, lim, name: m.nm[nm], ta: ta / 10, tb: tb / 10, ca, cb, P, D, L: D[D.length - 1], juft };
-      this.N[a].e.push(e); this.N[b].e.push(e);
-      for (let j = 1; j < P.length; j++) this.put(this.eh, P[j - 1], P[j], [e, j], 24, hw / 10 + 2);
-      return e;
-    });
-    this.byTile = new Map(); for (const e of this.E) { const p = this.at(e, e.L / 2), k = Math.floor(p.x / this.T) + "_" + Math.floor(p.z / this.T); if (!this.byTile.has(k)) this.byTile.set(k, []); this.byTile.get(k).push(e); }
+    await facades(); const m = this.m = await (await fetch(BASE + "yol.json")).json(); this.T = m.T; this.K = m.K; this.RD = m.R; this.sig = new Map(); for (let i = 0; i < m.sg.length; i += 2) this.sig.set(m.sg[i], m.sg[i + 1]);
+    this.S = m.S.map(([x, z, a], i) => ({ x, z, a, i, off: i * 11.3 })); this.N = new Map(); this.E = new Map(); this.byTile = new Map(); this.has = new Set(); for (let i = 0; i < m.bl.length; i += 2) this.has.add(m.bl[i] + "_" + m.bl[i + 1]); this.B = new Map();
+    for (const q of m.e) this.edge(q, m.nm); m.e = m.nm = null;
+    this.joy = new Map(); for (const o of JOYLAR) { const k = Math.floor(o.x / this.T) + "_" + Math.floor(o.z / this.T); if (!this.joy.has(k)) this.joy.set(k, []); this.joy.get(k).push(o); }
     this.models = {}; await Promise.all(["d_chinor", "d_terak", "d_tut", "d_archa"].map(async n => { this.models[n] = await load(n); }));
   }
-  night(k) { for (const n of ['f0', 'f1', 'f2', 'f3', 'f4', 'f5']) FM[n].emissiveIntensity = k * (n === 'f1' ? 1.1 : 0.75); }
+  /* bitta koʻcha boʻlagi; katta yoʻllar doim xotirada, kichiklari fayl bilan kelib ketadi */
+  edge(q, nm, blk) {
+    const [i, a, b, k, ow, lanes, hw, lim, n, ta, tb, ca, cb, c, juft] = q, P = []; let x = 0, z = 0; for (let j = 0; j < c.length; j += 2) { x += c[j]; z += c[j + 1]; P.push([x / 10, z / 10]); }
+    const D = [0]; for (let j = 1; j < P.length; j++) D.push(D[j - 1] + Math.hypot(P[j][0] - P[j - 1][0], P[j][1] - P[j - 1][1]));
+    const e = { i, a, b, k, r: [6, 6, 6, 5, 4, 3, 2, 2, 1][k], ow, lanes, hw: hw / 10, lim, name: nm[n], ta: ta / 10, tb: tb / 10, ca, cb, P, D, L: D[D.length - 1], juft, blk }; this.E.set(i, e);
+    for (const [id, p] of [[a, P[0]], [b, P[P.length - 1]]]) { let N = this.N.get(id); if (!N) this.N.set(id, N = { x: p[0], z: p[1], sig: this.sig.get(id) ?? -1, e: [] }); N.e.push(e); }
+    for (let j = 1; j < P.length; j++) this.put(this.eh, P[j - 1], P[j], [e, j], 24, hw / 10 + 2);
+    const m = this.at(e, e.L / 2), t = e.tk = Math.floor(m.x / this.T) + "_" + Math.floor(m.z / this.T); if (!this.byTile.has(t)) this.byTile.set(t, []); this.byTile.get(t).push(e); return e;
+  }
+  /* 1×1 km fayl: 4×4 boʻlak va ichidagi kichik koʻchalar */
+  blk(k) {
+    if (!this.has.has(k)) return null; let b = this.B.get(k); if (b) return b.p; b = { p: null }; this.B.set(k, b);
+    return b.p = fetch(BASE + k + ".json").then(r => { if (!r.ok) throw new Error(k); return r.json(); }).then(d => { if (this.B.get(k) !== b) return d; b.d = d; b.e = d.e.map(q => this.edge(q, d.nm, k)); d.e = d.nm = null; return d; }).catch(e => { if (this.B.get(k) === b) this.B.delete(k); throw e; });
+  }
+  unblk(k) {
+    const b = this.B.get(k); this.B.delete(k); if (!b?.e) return; const S = new Set(b.e), cells = new Set();
+    for (const e of b.e) { this.E.delete(e.i); for (const id of [e.a, e.b]) { const N = this.N.get(id); if (!N) continue; N.e = N.e.filter(q => q !== e); if (!N.e.length) this.N.delete(id); } const l = this.byTile.get(e.tk); if (l) { const q = l.filter(o => !S.has(o)); if (q.length) this.byTile.set(e.tk, q); else this.byTile.delete(e.tk); } for (let j = 1; j < e.P.length; j++) this.put({ has: () => true, get: c => ({ push: () => cells.add(c) }) }, e.P[j - 1], e.P[j], 0, 24, e.hw + 2); }
+    for (const c of cells) { const l = this.eh.get(c); if (!l) continue; const q = l.filter(v => !S.has(v[0])); if (q.length) this.eh.set(c, q); else this.eh.delete(c); }
+  }
+  blkAt(x, z) { const C = this.T * this.K; return Math.floor(x / C) + "_" + Math.floor(z / C); }
+  night(k) { joyNight(k); for (const n of ['f0', 'f1', 'f2', 'f3', 'f4', 'f5']) FM[n].emissiveIntensity = k * (n === 'f1' ? 1.1 : 0.75); }
   put(H, a, b, v, C, pad = 0) {
     const x0 = Math.floor((Math.min(a[0], b[0]) - pad) / C), x1 = Math.floor((Math.max(a[0], b[0]) + pad) / C), z0 = Math.floor((Math.min(a[1], b[1]) - pad) / C), z1 = Math.floor((Math.max(a[1], b[1]) + pad) / C);
     for (let x = x0; x <= x1; x++) for (let z = z0; z <= z1; z++) { const k = x * 100003 + z; if (!H.has(k)) H.set(k, []); H.get(k).push(v); }
@@ -113,6 +128,9 @@ export class Shahar {
 
   /* ---------- boʻlaklarni yuklash va olib tashlash ---------- */
   async around(x, z, all = false, onP) {
+    if (Math.hypot(x - OR.value.x, z - OR.value.y) > 6000) OR.value.set(Math.round(x), Math.round(z));
+    { const C = this.T * this.K, r = this.R + 330, D = (i, j) => Math.hypot(Math.max(i * C - x, 0, x - (i + 1) * C), Math.max(j * C - z, 0, z - (j + 1) * C)), l = []; for (let i = Math.floor((x - r) / C); i <= Math.floor((x + r) / C); i++) for (let j = Math.floor((z - r) / C); j <= Math.floor((z + r) / C); j++) if (D(i, j) < r) l.push(i + "_" + j);
+      for (const k of [...this.B.keys()]) { const [i, j] = k.split("_").map(Number); if (D(i, j) > r + 300 && k !== this.pin) this.unblk(k); } const q = l.map(k => this.blk(k)); if (all) await Promise.all(q); else q.forEach(p => p?.catch(() => {})); }
     const T = this.T, R = this.R, want = []; for (let i = Math.floor((x - R) / T); i <= Math.floor((x + R) / T); i++) for (let j = Math.floor((z - R) / T); j <= Math.floor((z + R) / T); j++) {
       const d = Math.hypot(Math.max(i * T - x, 0, x - (i + 1) * T), Math.max(j * T - z, 0, z - (j + 1) * T)); if (d < R) want.push([d, i + "_" + j, i, j]); }
     want.sort((a, b) => a[0] - b[0]);
@@ -123,21 +141,21 @@ export class Shahar {
   }
   drop(k) {
     const t = this.tiles.get(k); this.tiles.delete(k); if (!t.grp) return; this.g.scene.remove(t.grp); t.grp.traverse(o => { if (o.isInstancedMesh) o.dispose(); else if (o.geometry && !o.userData.keep) o.geometry.dispose(); });
-    for (const c of t.cells || []) { const l = this.hash.get(c); if (l) { const q = l.filter(w => w.k !== k); if (q.length) this.hash.set(c, q); else this.hash.delete(c); } } this.lights = this.lights.filter(l => l.k !== k);
+    for (const c of t.cells || []) { const l = this.hash.get(c); if (l) { const q = l.filter(w => w.k !== k); if (q.length) this.hash.set(c, q); else this.hash.delete(c); } } this.lights = this.lights.filter(l => l.k !== k); if (this.spin) this.spin = this.spin.filter(l => l.k !== k);
   }
   async tile(k, i, j) {
     const t = { i, j }; this.tiles.set(k, t); let d;
-    const inB = this.m.box, ok = i >= inB[0] && i < inB[1] && j >= inB[2] && j < inB[3];
-    if (ok) try { const r = await fetch(BASE + k + ".json"); if (r.ok) d = await r.json(); } catch { /* internet uzildi: keyin qayta uriniladi */ this.tiles.delete(k); return; }
+    try { d = (await this.blk(Math.floor(i / this.K) + "_" + Math.floor(j / this.K)))?.t[k]; } catch { /* internet uzildi: keyin qayta uriniladi */ if (this.tiles.get(k) === t) this.tiles.delete(k); return; }
     if (this.g.disposed || this.tiles.get(k) !== t) return;
-    const grp = t.grp = new THREE.Group(); grp.matrixAutoUpdate = false; t.cells = new Set(); this.build(k, i * this.T, j * this.T, d, grp, t); this.g.scene.add(grp);
+    const grp = t.grp = new THREE.Group(); grp.matrixAutoUpdate = false; t.cells = new Set(); this.build(k, i * this.T, j * this.T, d, grp, t); this.g.scene.add(grp); const ok = () => !this.g.disposed && this.tiles.get(k) === t;
+    for (const o of this.joy.get(k) || []) { const g = await joyBuild(o, this, k, t, ok); if (g && ok()) grp.add(g); }
   }
   wall(k, t, ax, az, bx, bz, r = 0) {
     const w = { k, ax, az, bx, bz, r }, C = 12, x0 = Math.floor((Math.min(ax, bx) - 2) / C), x1 = Math.floor((Math.max(ax, bx) + 2) / C), z0 = Math.floor((Math.min(az, bz) - 2) / C), z1 = Math.floor((Math.max(az, bz) + 2) / C);
     for (let x = x0; x <= x1; x++) for (let z = z0; z <= z1; z++) { const c = x * 100003 + z; if (!this.hash.has(c)) this.hash.set(c, []); this.hash.get(c).push(w); t.cells.add(c); }
   }
   build(k, ox, oz, d, grp, t) {
-    const B = new Batch(), T = this.T;
+    const B = new Batch(), T = this.T; this.fx = Math.round(ox / 8400) * 8400; this.fz = Math.round(oz / 8400) * 8400; // 5, 2,4, 7, 8 va 3 m ga karrali
     if (!d) { B.top("ground", "yer", ox, ox + T, oz, oz + T, 0.12, 6); this.flush(B, grp); return; }
     const rings = r => r.map(q => { const o = []; for (let a = 0; a < q.length; a += 2) o.push(v2(ox + q[a] / 20, oz + q[a + 1] / 20)); return o; });
     const flat = (list, key, mt, y, tile) => { const s = B.slot(key, mt); for (const p of list) this.poly(s, rings(p), y, tile); };
@@ -166,7 +184,7 @@ export class Shahar {
     // chiroq ustunlari
     if (d.l.length) { const [pg, hg] = lampG(), im = new THREE.InstancedMesh(pg, cityMat("metalx"), d.l.length), ih = new THREE.InstancedMesh(hg, cityMat("lamp"), d.l.length), m = new THREE.Matrix4(); d.l.forEach(([x, z, a], n) => { const X = ox + x / 20, Z = oz + z / 20; m.makeRotationY(-a * Math.PI / 180).setPosition(X, KY, Z); im.setMatrixAt(n, m); ih.setMatrixAt(n, m); this.wall(k, t, X, Z, X, Z, 0.12); }); im.castShadow = !MOBILE; for (const q of [im, ih]) { q.computeBoundingSphere(); grp.add(q); } }
     // daraxtlar
-    const G = [[], [], [], []]; d.t.forEach(([x, z, q]) => { const X = ox + x / 20, Z = oz + z / 20, r = h01(X, Z); if ((MOBILE && r < 0.3) || this.S.some(c => Math.abs(c.x - X) < 46 && Math.abs(c.z - Z) < 46)) return; G[q].push([X, Z, r]); this.wall(k, t, X, Z, X, Z, 0.2); });
+    const G = [[], [], [], []]; d.t.forEach(([x, z, q]) => { const X = ox + x / 20, Z = oz + z / 20, r = h01(X, Z); if ((MOBILE && r < 0.3) || this.S.some(c => Math.abs(c.x - X) < 46 && Math.abs(c.z - Z) < 46) || OCHIQ.some(c => Math.hypot(c[0] - X, c[1] - Z) < c[2])) return; G[q].push([X, Z, r]); this.wall(k, t, X, Z, X, Z, 0.2); });
     G.forEach((l, q) => { if (!l.length) return; const M = this.models[["d_chinor", "d_terak", "d_tut", "d_archa"][q]], m = new THREE.Matrix4(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0), c = new THREE.Color(); M.scene.updateMatrixWorld(true);
       M.scene.traverse(o => { if (!o.isMesh) return; const im = new THREE.InstancedMesh(o.geometry, cityMat(o.material.name), l.length); im.castShadow = im.receiveShadow = true; l.forEach(([x, z, r], n) => { const s = 0.62 + r * 0.38; m.compose(new THREE.Vector3(x, 0.1, z), Q.setFromAxisAngle(Y, r * 40), new THREE.Vector3(s, s, s)).multiply(o.matrixWorld); im.setMatrixAt(n, m); if (o.material.name !== "bark") im.setColorAt(n, c.setRGB(0.86 + 0.26 * h01(z, x), 0.96, 0.9)); }); im.computeBoundingSphere(); grp.add(im); }); });
     this.flush(B, grp);
@@ -176,7 +194,7 @@ export class Shahar {
     // yoʻnalish normalga mos kelishi uchun tekshiriladi
     const a = p[0], b = p[1], d = p[2], ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2], vx = d[0] - a[0], vy = d[1] - a[1], vz = d[2] - a[2], f = (uy * vz - uz * vy) * n[0] + (uz * vx - ux * vz) * n[1] + (ux * vy - uy * vx) * n[2], k = s.n; if (f >= 0) s.I.push(k, k + 1, k + 2, k, k + 2, k + 3); else s.I.push(k, k + 2, k + 1, k, k + 3, k + 2); s.n += 4; }
   poly(s, R, y, tile, c = [1, 1, 1]) {
-    const F = THREE.ShapeUtils.triangulateShape(R[0], R.slice(1)), A = R.flat(); for (const p of A) { s.P.push(p.x, y, p.y); s.N.push(0, 1, 0); s.U.push(p.x / tile, -p.y / tile); s.C.push(...c); }
+    const F = THREE.ShapeUtils.triangulateShape(R[0], R.slice(1)), A = R.flat(); for (const p of A) { s.P.push(p.x, y, p.y); s.N.push(0, 1, 0); s.U.push((p.x - this.fx) / tile, -(p.y - this.fz) / tile); s.C.push(...c); }
     for (const [a, b, d] of F) { const f = (A[b].x - A[a].x) * (A[d].y - A[a].y) - (A[b].y - A[a].y) * (A[d].x - A[a].x); if (f < 0) s.I.push(s.n + a, s.n + b, s.n + d); else s.I.push(s.n + a, s.n + d, s.n + b); } s.n += A.length;
   }
   /* Bino: poydevor shakli haqiqiy, balandligi va yuzasi turiga qarab */
@@ -224,7 +242,7 @@ export class Shahar {
         const lo = e.ow ? -e.hw : 0, R = (p, o) => [p.x - p.dz * o, p.z + p.dx * o];
         if (c === 2) {
           const a = pos(tr + 0.6), b = pos(tr + 4.2); for (let o = -e.hw + 0.35; o < e.hw - 0.4; o += 1) { const q = [R(a, o), R(a, o + 0.5), R(b, o + 0.5), R(b, o)]; this.quad(s, q.map(v => [v[0], 0.015, v[1]]), [0, 1, 0], [[0, 0], [1, 0], [1, 1], [0, 1]]); }
-          if (in_) { const l = pos(tr + 5.1), m = pos(tr + 5.5), q = [R(l, lo + 0.1), R(l, e.hw - 0.2), R(m, e.hw - 0.2), R(m, lo + 0.1)]; this.quad(s, q.map(v => [v[0], 0.015, v[1]]), [0, 1, 0], [[0, 0], [1, 0], [1, 1], [0, 1]]); this.lamp(k, grp, t, e, pos(tr + 4.7), this.N[end ? e.b : e.a].sig); }
+          if (in_) { const l = pos(tr + 5.1), m = pos(tr + 5.5), q = [R(l, lo + 0.1), R(l, e.hw - 0.2), R(m, e.hw - 0.2), R(m, lo + 0.1)]; this.quad(s, q.map(v => [v[0], 0.015, v[1]]), [0, 1, 0], [[0, 0], [1, 0], [1, 1], [0, 1]]); this.lamp(k, grp, t, e, pos(tr + 4.7), this.N.get(end ? e.b : e.a).sig); }
         } else if (in_ && e.r >= 2 && !(MOBILE && e.r < 4)) { const p = pos(tr + 1.6), q = R(p, e.hw + 0.55); this.sign(grp, "yield", {}, q, Math.atan2(-p.dx, -p.dz), k, t); }
       }
       if (e.r >= 4 && e.L > 130 && h01(e.i) < 0.4) { const p = this.at(e, e.L * 0.45), q = [p.x - p.dz * (e.hw + 0.6), p.z + p.dx * (e.hw + 0.6)]; this.sign(grp, "speed", { n: e.lim }, q, Math.atan2(-p.dx, -p.dz), k, t); }
@@ -241,8 +259,8 @@ export class Shahar {
     g.position.set(x, KY, z); g.rotation.y = Math.atan2(-p.dx, -p.dz); grp.add(g); this.wall(k, t, x, z, x, z, 0.1); this.lights.push({ k, S, gr, M, st: "" });
   }
   /* svetofor holati: yoʻnalish boʻyicha */
-  color(si, dx, dz, t) { const S = this.S[si]; return phase(t + S.off, Math.abs(Math.cos(Math.atan2(dz, dx) - S.a)) > 0.7 ? 0 : 1); }
-  tick(t) { for (const l of this.lights) { const c = phase(t + l.S.off, l.gr); if (c === l.st) continue; l.st = c; for (const q of ["r", "y", "g"]) for (const m of l.M[q]) m.material = c.includes(q) ? ON[q] : OFF[q]; } }
+  color(si, dx, dz, t) { const S = this.S[si]; if (!S) return "g"; return phase(t + S.off, Math.abs(Math.cos(Math.atan2(dz, dx) - S.a)) > 0.7 ? 0 : 1); }
+  tick(t) { for (const s of this.spin || []) s.f(t); for (const l of this.lights) { const c = phase(t + l.S.off, l.gr); if (c === l.st) continue; l.st = c; for (const q of ["r", "y", "g"]) for (const m of l.M[q]) m.material = c.includes(q) ? ON[q] : OFF[q]; } }
 }
 const ON = {}, OFF = {}; for (const [k, c, d] of [["r", 0xff2a1c, 0x300806], ["y", 0xffb300, 0x33240a], ["g", 0x18f080, 0x062a18]]) { ON[k] = new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 2.6 }); OFF[k] = new THREE.MeshStandardMaterial({ color: d, roughness: 0.3 }); }
 const memo = f => { let v; return () => v || (v = f()); };

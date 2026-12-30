@@ -57,12 +57,12 @@ function leafMat(name) {
 }
 
 /* Yoʻl: dogʻ, yoriq, yamoq, gʻildirak izi va hoʻl joylar dunyo koordinatasidan olinadi (takrorlanish koʻrinmaydi) */
-export const ROAD = { uHalf: { value: 7 }, uWet: { value: 0 }, uSnow: { value: 0 }, tYn: { value: null }, tYw: { value: null } };
+export const ROAD = { uOr: { value: new THREE.Vector2() }, uHalf: { value: 7 }, uWet: { value: 0 }, uSnow: { value: 0 }, tYn: { value: null }, tYw: { value: null } };
 function roadMat() {
   const m = surf("asphalt", { roughnessMap: tex("asphalt_r"), roughness: 1 }); ROAD.tYn.value = tex("yol_n"); ROAD.tYw.value = tex("yol_w");
   m.onBeforeCompile = (s) => {
     Object.assign(s.uniforms, ROAD);
-    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvWp = (modelMatrix * vec4(position, 1.0)).xyz;");
+    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp; uniform vec2 uOr;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvWp = (modelMatrix * vec4(position, 1.0)).xyz - vec3(uOr.x, 0.0, uOr.y);");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp; uniform float uHalf, uWet, uSnow; uniform sampler2D tYn, tYw; float yPud, yRut, ySm; vec3 yN;")
       .replace("#include <color_fragment>", `#include <color_fragment>
         { vec2 w = vWp.xz * vec2(1., -1.); yN = texture2D(tYn, w / 24.0).xyz; vec3 q = texture2D(tYw, w / 48.0).xyz, q2 = texture2D(tYw, w.yx / 131.0).xyz; float fr = (1.0 - smoothstep(0.38, 0.55, length(fwidth(w)) * 1.2));
