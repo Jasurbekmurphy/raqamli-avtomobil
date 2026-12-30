@@ -16,7 +16,7 @@ export function applyMood(g, m = "day") {
   sc.environmentIntensity = S[1]; sun.intensity = S[2]; sun.color.set(m === "night" ? 0x8fa8d8 : m === "dusk" ? 0xff9a50 : m === "day" ? 0xffe6c4 : 0xfff0e0);
   sc.fog.color.set(S[3]); sc.fog.near = S[4]; sc.fog.far = S[5]; g.exposure = S[6]; g.renderer.toneMappingExposure = S[6]; sc.backgroundIntensity = S[0];
   if (m === "fog" || m === "rain" || m === "snow") sc.background = new THREE.Color(S[3]);
-  ROAD.uHalf.value = g.nL * 3.5 + 0.5; ROAD.uWet.value = m === "rain" ? 1 : 0; ROAD.uSnow.value = m === "snow" ? 1 : 0; LIT.uLit.value = S[7];
+  ROAD.uOr.value.set(0, 0); ROAD.uHalf.value = g.nL * 3.5 + 0.5; ROAD.uWet.value = m === "rain" ? 1 : 0; ROAD.uSnow.value = m === "snow" ? 1 : 0; LIT.uLit.value = S[7];
   const as = cityMat("asphalt"); as.color.setScalar(m === "rain" ? 2.0 : 2.35); if (m === "fog") as.color.setRGB(3.1, 2.75, 2.45); /* tuman: moviy osmon aksi asfaltni koʻkartirmasin */
   for (const k of ["grass", "paver", "roof"]) { const q = cityMat(k); maps[k] ??= q.map; q.map = m === "snow" ? null : maps[k]; q.color.set(m === "snow" ? 0xe3e9f0 : m === "rain" && k === "paver" ? 0x8b8d94 : 0xffffff); if (k === "paver") q.roughness = m === "rain" ? 0.62 : 0.9; q.needsUpdate = true; }
   const lit = m === "night" ? 1 : m === "dusk" ? 0.7 : m === "rain" ? 0.55 : 0, sg = cityMat("signm"), lm = cityMat("lamp"); sg.emissiveIntensity = lit ? 0.9 : 0.12; lm.emissive.set(0xffc98a); lm.emissiveIntensity = lit * 9;
@@ -67,7 +67,7 @@ function beam(k) {
   const key = k.toFixed(2);
   if (!beamM.has(key)) beamM.set(key, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, uniforms: { uK: { value: k } },
     vertexShader: `varying float vL; varying vec3 vN, vV; void main(){ vL = -position.z; vec4 p = modelViewMatrix * vec4(position, 1.); vN = normalize(normalMatrix * normal); vV = normalize(-p.xyz); gl_Position = projectionMatrix * p; }`,
-    fragmentShader: `uniform float uK; varying float vL; varying vec3 vN, vV; void main(){ float f = pow(abs(dot(normalize(vN), normalize(vV))), 2.2), a = pow(1. - vL, 2.4) * smoothstep(0., .03, vL); gl_FragColor = vec4(vec3(1., .93, .78) * f * a * uK, 1.); }` }));
+    fragmentShader: `uniform float uK; varying float vL; varying vec3 vN, vV; void main(){ float f = pow(clamp(abs(dot(normalize(vN + 1e-5), normalize(vV + 1e-5))), 0., 1.), 2.2), a = pow(clamp(1. - vL, 0., 1.), 2.4) * smoothstep(0., .03, vL); gl_FragColor = vec4(vec3(1., .93, .78) * f * a * uK, 1.); }` }));
   return new THREE.Mesh(beamG, beamM.get(key));
 }
 export function headlights(o, { beam: real = false, high = false, haze = 0.32 } = {}) {

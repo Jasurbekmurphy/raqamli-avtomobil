@@ -1,12 +1,14 @@
 # Andijon xaritasi: ochiq maʼlumot (Overture Maps / OpenStreetMap) -> oʻyin boʻlaklari. x — sharq, z — janub (metr)
-# python3 xarita.py x0 x1 z0 z1 (boʻlak raqamlari) | T = 256 m
+# python3 xarita.py [x0 x1 z0 z1] (boʻlak raqamlari; berilmasa butun 25 km) | T = 256 m, fayl = 4×4 boʻlak
 import sys,os,json,math,collections,hashlib
 import numpy as np, shapely, pyarrow.parquet as pq
 from shapely import STRtree, Point, LineString, Polygon, box
 from shapely.ops import unary_union, substring
 from multiprocessing import Pool
-CX,CY=72.344,40.783; KX=111320*math.cos(math.radians(CY)); KY=111050; T=256; OUT='/tmp/w/app/public/andijon/'
-TX0,TX1,TZ0,TZ1=map(int,sys.argv[1:5]); M=80
+CX,CY=72.344,40.783; KX=111320*math.cos(math.radians(CY)); KY=111050; T=256; OUT='/tmp/w/geo/chiq/'
+A4=[int(v) for v in sys.argv[1:5]] if len(sys.argv)>4 else [-100,100,-100,100]; TX0,TX1,TZ0,TZ1=A4; M=80; RD=25000; BK=4; DAVOM=os.environ.get('DAVOM') # uzilgan joydan davom etish
+# mashhur joylar: bu nuqtalardagi binolar oʻrniga alohida modellar qoʻyiladi (joylar.js)
+JOY=[(558,2245),(172.4,-568),(109,-634),(17,-600),(17,-545),(0,-513),(-285,-580)]
 G=(TX0*T-600,TZ0*T-600,TX1*T+600,TZ1*T+600)
 def xy(g):
     a=shapely.get_coordinates(g); return shapely.set_coordinates(g.copy() if hasattr(g,'copy') else g,(a-[CX,CY])*[KX,-KY])
@@ -42,6 +44,7 @@ def graph():
             if b-a<1e-7: continue
             p=substring(L,a,b,normalized=True)
             if p.length<.5: continue
+            if max(np.hypot(*q) for q in (p.coords[0],p.coords[-1]))>RD+250: continue
             c=np.round(shapely.get_coordinates(p),2)
             if ow<0: c=c[::-1]; i,j=j,i
             for k,q in((i,c[0]),(j,c[-1])):
@@ -72,7 +75,8 @@ def inset(c,d):
         o[i]=b+(n1+n2)/k*d
     return o
 
-def tile(t):
+def tile(t,gr=0):
+    SP=(lambda g:shapely.make_valid(shapely.set_precision(g,gr))) if gr else (lambda g:g)
     ti,tj=t; ox,oz=ti*T,tj*T; bx=box(ox,oz,ox+T,oz+T); bm=bx.buffer(M,join_style=2)
     ed=[E[i] for i in eT.query(bm)]; ed=[e for e in ed if e['L'].intersects(bm)]
     if not ed and not len(bT.query(bx)): return None
@@ -82,10 +86,10 @@ def tile(t):
     main=[b for e,b in zip(ed,buf) if rk(e)>=5]
     med=unary_union(main).buffer(9,quad_segs=2).buffer(-9.05,quad_segs=2).difference(A.buffer(.02)) if main else Polygon()
     med=med.buffer(-.35).buffer(.35)
-    W=unary_union([e['L'].buffer(e['hw']+CL[e['k']][3],cap_style=2) for e in ed if CL[e['k']][3]] or [Polygon()]).difference(A).difference(med)
-    W=W.buffer(-.2).buffer(.2,join_style=2).difference(A)
+    W=unary_union([e['L'].buffer(e['hw']+CL[e['k']][3],cap_style=2) for e in ed if CL[e['k']][3]] or [Polygon()]); W=W.difference(A,grid_size=gr or None).difference(med,grid_size=gr or None)
+    W=W.buffer(-.2).buffer(.2,join_style=2).difference(A,grid_size=gr or None)
     simp=lambda g,s=.06:shapely.make_valid(g.simplify(s))
-    A=simp(A)
+    A=SP(simp(A)); W=SP(W); med=SP(med)
     # binolar
     B=[];BG=[];Ac=A.buffer(.6)
     mainL=unary_union([e['L'] for e in ed if rk(e)>=4]) if any(rk(e)>=4 for e in ed) else None
@@ -105,6 +109,7 @@ def tile(t):
         g=Polygon(g.exterior).simplify(.35)
         if g.is_empty or not g.is_valid or g.area<12: continue
         BG.append(g); c=g.centroid
+        if any(g.contains(Point(q)) for q in JOY): continue
         if not (ox<=c.x<ox+T and oz<=c.y<oz+T): continue
         rc=shapely.get_coordinates(g.minimum_rotated_rectangle)
         if len(rc)<5: continue
@@ -173,6 +178,7 @@ def tile(t):
     parks=[LU[k] for k in luT.query(bx) if LU[k]['subtype'] in('park','managed','cemetery','recreation') and LU[k]['g'].area>300]
     pk=unary_union([p['g'].buffer(0) for p in parks]).intersection(bx).difference(A).difference(W) if parks else Polygon()
     wt=unary_union([w['g'].buffer(4) if 'Line' in w['g'].geom_type else w['g'] for w in WA if w['g'].intersects(bx) and w['g'].geom_type!='Point'] or [Polygon()]).intersection(bx).difference(A).difference(W)
+    pk=SP(pk); wt=SP(wt)
     rng=np.random.default_rng(abs(ti*7919+tj*104729))
     med=med.intersection(bx);W=W.intersection(bx)
     for g,dn,kn in((pk,90,(0,0,2,3)),(med,60,(3,3,1))):
@@ -184,7 +190,7 @@ def tile(t):
     for x,z in rng.uniform([ox,oz],[ox+T,oz+T],(int(T*T/330),2)):
         p=Point(x,z)
         if not noT.intersects(p) and not W.intersects(p) and bt is not None and len(bt.query(p,predicate='dwithin',distance=9)): tr.append(R1([x-ox,z-oz])+[2 if rng.random()<.7 else 1])
-    Wb=W.difference(BU); gr=unary_union([pk,med]).difference(wt)
+    Wb=W.difference(BU); gr=SP(unary_union([pk,med])).difference(wt)
     yr=bx.difference(unary_union([A.intersection(bx),W,gr,wt])); 
     P=lambda g,mn=.4:polys(simp(g),ox,oz,mn)
     return dict(a=P(A.intersection(bx)),w=P(W),g=P(gr),e=P(yr,1),s=P(wt),b=B,d=wl,t=tr,l=lp)
@@ -194,10 +200,38 @@ def init():
     N,E=graph()
     for e in E: e['L']=LineString(e['p'])
     qosh()
-    eT=STRtree([e['L'] for e in E])
-    BL=rd('building.parquet'); bT=STRtree([b['g'] for b in BL])
+    eT=STRtree([e['L'] for e in E]); globals()['ET']=eT
+    BL=rd('building.parquet'); toldir(); bT=STRtree([b['g'] for b in BL])
     LU=[l for l in rd('land_use_t.parquet') if 'Polygon' in l['g'].geom_type]; luT=STRtree([l['g'] for l in LU]); WA=[w for w in rd('water_t.parquet') if w['subtype'] in('river','canal','lake','reservoir','stream','pond','human_made','water')]
 
+def toldir():
+    """Ochiq xaritada binolari yoʻq shaharcha va qishloqlar (gʻarbiy tomon): koʻchalar haqiqiy, uylar koʻcha boʻylab taxminiy qoʻyiladi"""
+    C=512; cn=collections.Counter(); rl=collections.Counter(); ck=lambda x,y:(math.floor(x/C),math.floor(y/C))
+    for b in BL: q=b['bbox']; cn[ck((q['xmin']-CX)*KX,-(q['ymin']-CY)*KY)]+=1
+    RS=('residential','living_street')
+    for e in E:
+        if e['k'] in RS: m=e['L'].interpolate(.5,normalized=True); rl[ck(m.x,m.y)]+=e['L'].length
+    ar=lambda D,c:sum(D.get((c[0]+a,c[1]+b),0) for a in(-1,0,1) for b in(-1,0,1))
+    empty={}; G2=collections.defaultdict(list); n=0
+    for e in E:
+        if e['link'] or e['k'] in('motorway','trunk','service'): continue
+        L=e['L']; k=e['k']; o0=e['hw']+CL[k][3]+(1.2 if k in RS else 2.4)
+        for s in(1,-1):
+            d=3+h(e['a'],e['b'],s)*6
+            while d<L.length-6:
+                w=11+h(d,e['a'],1)*6; dp=9+h(d,e['b'],2)*6; q=L.interpolate(d+w/2); c=ck(q.x,q.y)
+                if c not in empty: empty[c]=ar(cn,c)<25 and ar(rl,c)>700 and (rl.get(c,0)>150)
+                st=w+1.5+h(d,s,3)*(5 if k in RS else 9)
+                if empty[c] and h(d,s,e['a'],4)<.9 and d+w<L.length:
+                    v=L.interpolate(d+w/2+.5); u=np.array([v.x-q.x,v.y-q.y]); u/=max(1e-6,np.hypot(*u)); t=np.array([-u[1],u[0]])*s; p0=np.array([q.x,q.y])
+                    P=[p0+u*a*w/2+t*b for a,b in((-1,o0),(1,o0),(1,o0+dp),(-1,o0+dp))]
+                    if h(d,e['b'],5)<.4: m=.45; P=P[:2]+[P[1]*(1-m)+P[2]*m,(p0+u*w*.05+t*(o0+dp*m)),(p0+u*w*.05+t*(o0+dp)),P[3]] # burchakli uy
+                    g=Polygon(P); cc=g.centroid; gk=(int(cc.x//24),int(cc.y//24))
+                    if g.is_valid and not any(E[j]['L'].distance(g)<E[j]['hw']+.9 for j in ET.query(g,predicate='dwithin',distance=9)) and not any(g.distance(x)<1.2 for a in(-1,0,1) for b in(-1,0,1) for x in G2[(gk[0]+a,gk[1]+b)]):
+                        G2[gk].append(g); BL.append(dict(g=g,num_floors=None,height=None)|{'class':None}); TB.add((math.floor(cc.x/T/BK),math.floor(cc.y/T/BK))); n+=1
+                d+=st
+    print('taxminiy uylar',n,flush=True)
+TB=set()
 def qosh():
     """Ikki qatnov qismi yaqin boʻlsa, yarim kenglik oradagi masofaning yarmiga tushiriladi"""
     tr=STRtree([e['L'] for e in E])
@@ -217,30 +251,35 @@ def qosh():
         if 5<m<2*e['hw']+.4: e['hw']=max(3.4,m/2-.05); e['juft']=1
         e['lanes']=min(e['lanes'],max(1,int(e['hw']*2/3.1)))
 
-def meta():
-    """Yoʻl grafi: chekkalar, toʻxtash chizigʻi, svetoforlar, yoʻl bering"""
-    ad=collections.defaultdict(list)
-    for i,e in enumerate(E): ad[e['a']].append(i); ad[e['b']].append(i)
-    buf=[e['L'].buffer(e['hw']+.2,cap_style=2) for e in E]; rk=lambda e:CL[e['k']][4]
+def trims(ii):
+    rk=lambda e:CL[e['k']][4]; bf={}
+    def buf(j):
+        if j not in bf: bf[j]=E[j]['L'].buffer(E[j]['hw']+.2,cap_style=2)
+        return bf[j]
     def trim(i,node):
-        e=E[i]; L=e['L'] if e['a']==node else LineString(e['p'][::-1]); oth=[]; hops=[j for j in ad[node] if j!=i]
-        if len(ad[node])<3: return 0
-        me=e['p'][1]-e['p'][0] if e['a']==node else e['p'][-2]-e['p'][-1]; me=me/np.hypot(*me)
+        e=E[i]; L=e['L'] if e['a']==node else LineString(e['p'][::-1]); oth=[]; hops=[j for j in AD[node] if j!=i]
+        if len(AD[node])<3: return 0
+        me=e['p'][1]-e['p'][0] if e['a']==node else e['p'][-2]-e['p'][-1]; me=me/max(1e-6,np.hypot(*me))
         for j in hops:
             q=E[j]; v=q['p'][1]-q['p'][0] if q['a']==node else q['p'][-2]-q['p'][-1]; v=v/max(1e-6,np.hypot(*v))
-            if abs(me@v)<.93: oth.append(buf[j])
+            if abs(me@v)<.93: oth.append(buf(j))
         if not oth: return 0
-        u=unary_union(oth).buffer(1.0); d=0
+        u=unary_union(oth).buffer(1.0); shapely.prepare(u); d=0
         while d<min(L.length,26) and L.interpolate(d).intersects(u): d+=.5
         return min(d+.6,L.length*.48)
-    sg=[r['g'] for r in INF if r['class']=='traffic_signals']; cl=[]
+    return [(round(trim(i,E[i]['a'])*10),round(trim(i,E[i]['b'])*10)) for i in ii]
+def meta(pool):
+    """Yoʻl grafi: katta yoʻllar yol.json da, kichiklari boʻlak fayllarida"""
+    ad=AD; rk=lambda e:CL[e['k']][4]
+    ch=[range(i,min(len(E),i+400)) for i in range(0,len(E),400)]; TR=[t for r in pool.imap(trims,ch) for t in r]
+    sg=[r['g'] for r in INF if r['class']=='traffic_signals' and r['g'].geom_type=='Point']; cl=[]
     for p in sg:
         for c in cl:
             if np.hypot(p.x-c[0],p.y-c[1])<48: c[2].append(p); c[0]=np.mean([q.x for q in c[2]]); c[1]=np.mean([q.y for q in c[2]]); break
         else: cl.append([p.x,p.y,[p]])
-    sig=[-1]*len(N); S=[]
+    sig={}; S=[]; NA=np.array(N)
     for c in cl:
-        mem=[i for i in range(len(N)) if len(ad[i])>=3 and np.hypot(N[i][0]-c[0],N[i][1]-c[1])<34 and max(rk(E[j]) for j in ad[i])>=4]
+        mem=[int(i) for i in np.nonzero(np.hypot(NA[:,0]-c[0],NA[:,1]-c[1])<34)[0] if len(ad[int(i)])>=3 and max(rk(E[j]) for j in ad[int(i)])>=4]
         if not mem: continue
         ms=set(mem); ap=[]
         for i in mem:
@@ -253,26 +292,44 @@ def meta():
         if not any(abs(math.cos(a-a0))<.7 for _,a in ap): continue
         for i in mem: sig[i]=len(S)
         S.append([round(c[0],1),round(c[1],1),round(a0,3)])
-    nm=[];ni={}
-    out=[]
+    big=dict(e=[],nm=[],ni={}); bl={}
     for i,e in enumerate(E):
-        n=e['n'] or ''
-        if n not in ni: ni[n]=len(nm); nm.append(n)
         def ctl(node):   # shu tugunga kelayotganda: 0 yoʻq, 1 yoʻl bering, 2 svetofor (ichkarida emas)
             if len(ad[node])<3: return 0
             o=e['a'] if node==e['b'] else e['b']
-            if sig[node]>=0: return 2 if sig[o]!=sig[node] else 0
-            r=max((rk(E[j]) for j in ad[node] if j!=i),default=0); same=[j for j in ad[node] if j!=i and E[j]['n']==e['n'] and rk(E[j])==rk(e) and e['n']]
+            if node in sig: return 2 if sig.get(o)!=sig[node] else 0
+            r=max((rk(E[j]) for j in ad[node] if j!=i),default=0)
             return 1 if r>rk(e) and r>=4 else 0
-        q=LineString(e['p']).simplify(.12); c=np.round(shapely.get_coordinates(q)*10).astype(int).ravel().tolist()
-        out.append([e['a'],e['b'],CI.index(e['k']),int(e['ow']),e['lanes'],round(e['hw']*10),e['l'],ni[n],round(trim(i,e['a'])*10),round(trim(i,e['b'])*10),ctl(e['a']),ctl(e['b']),c,e.get('juft',0)])
-    return dict(T=T,box=[TX0,TX1,TZ0,TZ1],n=[[round(a*10),round(b*10)] for a,b in N],sig=sig,S=S,e=out,nm=nm)
+        q=e['L'].simplify(.12); c=np.round(shapely.get_coordinates(q)*10).astype(int); c=np.vstack([c[:1],np.diff(c,axis=0)]).ravel().tolist()
+        if rk(e)>=4: o=big
+        else: m=e['L'].interpolate(.5,normalized=True); o=bl.setdefault((math.floor(m.x/T/BK),math.floor(m.y/T/BK)),dict(e=[],nm=[],ni={}))
+        n=e['n'] or ''
+        if n not in o['ni']: o['ni'][n]=len(o['nm']); o['nm'].append(n)
+        o['e'].append([i,e['a'],e['b'],CI.index(e['k']),int(e['ow']),e['lanes'],round(e['hw']*10),e['l'],o['ni'][n],*TR[i],ctl(e['a']),ctl(e['b']),c,e.get('juft',0)])
+    return dict(T=T,K=BK,R=RD,S=S,sg=[x for kv in sig.items() for x in kv],e=big['e'],nm=big['nm']),bl
+def blok(a):
+    I,J,g=a; t={}; f=OUT+f'{I}_{J}.json'
+    if DAVOM and os.path.exists(f) and not(DAVOM=='2' and (I,J) in TB): d=json.load(open(f)); return (I,J,os.path.getsize(f),sum(len(v['b']) for v in d['t'].values()))
+    for i in range(I*BK,I*BK+BK):
+        for j in range(J*BK,J*BK+BK):
+            if not(TX0<=i<TX1 and TZ0<=j<TZ1) or math.hypot((i+.5)*T,(j+.5)*T)>RD+100: continue
+            for gr in(0,.01,.05,.2):
+                try: r=tile((i,j),gr); break
+                except shapely.errors.GEOSException as x: r=None; print('qayta',i,j,gr,str(x)[:60],flush=True)
+            if r: t[f'{i}_{j}']=r
+    if not t and not g: return None
+    s=json.dumps(dict(t=t,e=g['e'] if g else [],nm=g['nm'] if g else []),separators=(',',':'),ensure_ascii=False); open(OUT+f'{I}_{J}.json','w').write(s); return (I,J,len(s),sum(len(v['b']) for v in t.values()))
 if __name__=='__main__':
-    init(); INF=[r for r in rd('infrastructure_t.parquet')]
-    print('tugun',len(N),'chekka',len(E),'bino',len(BL),flush=True)
-    m=meta(); json.dump(m,open(OUT+'yol.json','w'),separators=(',',':'),ensure_ascii=False); print('svetofor',len(m['S']),os.path.getsize(OUT+'yol.json')//1024,'KB',flush=True)
-    ts=[(i,j) for i in range(TX0,TX1) for j in range(TZ0,TZ1)]; tot=0;k=0;bn=0
+    import time; t0=time.time(); init(); INF=rd('infrastructure_t.parquet'); AD=collections.defaultdict(list)
+    for i,e in enumerate(E): AD[e['a']].append(i); AD[e['b']].append(i)
+    print('tugun',len(N),'chekka',len(E),'bino',len(BL),round(time.time()-t0),flush=True)
+    os.makedirs(OUT,exist_ok=True)
     with Pool(4) as p:
-        for t,r in zip(ts,p.imap(tile,ts,chunksize=4)):
-            if r: s=json.dumps(r,separators=(',',':')); open(OUT+f'{t[0]}_{t[1]}.json','w').write(s); tot+=len(s);k+=1;bn+=len(r['b'])
-    print(k,'boʻlak',tot//1024,'KB bino',bn)
+        m,bl=meta(p); print('graf',round(time.time()-t0),'svetofor',len(m['S']),'katta yoʻl',len(m['e']),flush=True)
+        L=[(I,J,bl.get((I,J))) for I in range(TX0//BK,-(-TX1//BK)) for J in range(TZ0//BK,-(-TZ1//BK))]; L.sort(key=lambda a:math.hypot(a[0]+.5,a[1]+.5)); ok=[];tot=0;bn=0
+        for r in p.imap(blok,L):
+            if r:
+                ok+=r[:2]; tot+=r[2]; bn+=r[3]
+                if len(ok)%200==0: print(len(ok)//2,'fayl',tot>>20,'MB',round(time.time()-t0),flush=True)
+        m['bl']=ok; json.dump(m,open(OUT+'yol.json','w'),separators=(',',':'),ensure_ascii=False)
+    print(len(ok)//2,'fayl',tot>>20,'MB bino',bn,'yol.json',os.path.getsize(OUT+'yol.json')>>10,'KB',round(time.time()-t0))

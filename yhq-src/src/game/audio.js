@@ -9,7 +9,7 @@ export function audioCtx() {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return null;
     ctx = new AC(); master = ctx.createGain(); master.gain.value = 0.7; master.connect(ctx.destination);
-    ["impact", "hit", "coin", "confirm", "ui", "level_up", "hurt"].forEach(n =>
+    ["impact", "hit", "coin", "confirm", "ui", "level_up", "hurt", "shina", "chiyil", "zarba"].forEach(n =>
       fetch(BASE + n + ".mp3").then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b)).then(d => { buffers[n] = d; }).catch(() => {}));
   }
   if (ctx.state === "suspended") ctx.resume();
@@ -42,7 +42,7 @@ function noise(dur, vol = 0.4, freq = 900) {
 }
 
 export const sfx = {
-  crash() { noise(1.2, 0.9, 1400); sample("impact", 1); setTimeout(() => sample("hit", 0.8, 0.7), 120); setTimeout(() => noise(0.6, 0.35, 4000), 160); },
+  crash() { if (buffers.zarba) { sample("zarba", 1); sample("impact", 0.6); return; } noise(1.2, 0.9, 1400); sample("impact", 1); setTimeout(() => sample("hit", 0.8, 0.7), 120); setTimeout(() => noise(0.6, 0.35, 4000), 160); },
   horn(dur = 0.5) { tone("sawtooth", 400, 398, dur, 0.06); tone("sawtooth", 502, 500, dur, 0.05); },
   siren(dur = 3) { for (let i = 0; i < dur / 0.6; i++) { tone("sawtooth", 700, 1300, 0.3, 0.05, i * 0.6); tone("sawtooth", 1300, 700, 0.3, 0.05, i * 0.6 + 0.3); } },
   train() { tone("sawtooth", 233, 233, 1.6, 0.09); tone("sawtooth", 294, 294, 1.6, 0.07); tone("sawtooth", 349, 349, 1.6, 0.05); },
@@ -55,6 +55,7 @@ export const sfx = {
   ui() { sample("ui", 0.5); },
   bell() { for (let i = 0; i < 2; i++) { tone("sine", 880, 880, 0.22, 0.06, i * 0.45); tone("sine", 1320, 1320, 0.16, 0.025, i * 0.45); } },
   phone() { for (let i = 0; i < 4; i++) { tone("sine", 1320, 1320, 0.08, 0.1, i * 0.16); } },
+  door() { noise(0.09, 0.5, 420); setTimeout(() => noise(0.14, 0.7, 240), 60); },
   bump() { noise(0.22, 0.6, 180); setTimeout(() => noise(0.18, 0.4, 160), 130); }
 };
 
@@ -89,15 +90,13 @@ export function engineSound(on) {
     const m = loopOf(c, e), mf = filt(c, "lowpass", 420), mg = vol(c); m.connect(mf); mf.connect(mg); mg.connect(out);
     const n = loopOf(c, w), rf = filt(c, "lowpass", 300), rg = vol(c); n.connect(rf); rf.connect(rg); rg.connect(out);
     const pf = filt(c, "lowpass", 130, 1.2), pg = vol(c); n.connect(pf); pf.connect(pg); pg.connect(out); // kolodka: past gʻuvillash
-    // shina chiyillashi: rezinaning titrashi — balandligi tasodifiy tebranib turadigan ikki ton, shovqin emas
-    const s1 = c.createOscillator(), s2 = c.createOscillator(), sf = filt(c, "bandpass", 900, 1.6), sg = vol(c), jf = filt(c, "lowpass", 38), jg = c.createGain(), am = c.createGain();
-    s1.type = "sawtooth"; s2.type = "triangle"; jg.gain.value = 240; n.connect(jf); jf.connect(jg); jg.connect(s1.frequency); jg.connect(s2.frequency); am.gain.value = 0.7;
-    s1.connect(am); s2.connect(am); am.connect(sf); sf.connect(sg); sg.connect(out); s1.start(); s2.start();
+    // shina: haqiqiy yozuvlar (foydalanuvchi bergan) — "chiyil" oʻrtacha tormozda, "shina" gʻildirak sirpanganda
+    const sk = {}, tg = c.createGain(); tg.connect(out); for (const k of ["shina", "chiyil"]) { const g = vol(c); g.connect(tg); sk[k] = { g, s: null }; }
     m.start(); n.start(0, Math.random() * 2);
-    engine = { m, n, mf, mg, rf, rg, pg, s1, s2, sf, sg, out, gear: 0, rpm: 780, dip: 0 };
+    engine = { m, n, mf, mg, rf, rg, pg, sk, out, gear: 0, rpm: 780, dip: 0 };
   } else if (!on && engine) {
     const e = engine; engine = null; e.out.gain.setTargetAtTime(0, c.currentTime, 0.06);
-    try { e.m.stop(c.currentTime + 0.4); e.n.stop(c.currentTime + 0.4); e.s1.stop(c.currentTime + 0.4); e.s2.stop(c.currentTime + 0.4); } catch { /* toʻxtagan */ }
+    try { e.m.stop(c.currentTime + 0.4); e.n.stop(c.currentTime + 0.4); for (const k in e.sk) e.sk[k].s?.stop(c.currentTime + 0.4); } catch { /* toʻxtagan */ }
   }
 }
 const RATIO = [610, 345, 232, 172, 138]; // har uzatmada 1 m/s ga toʻgʻri keladigan aylanish
@@ -110,6 +109,12 @@ export function engineUpdate(speed, throttle, brake = 0, slip = 0) {
   set(E.m.playbackRate, Math.min(5, rpm / 750), 0.09); set(E.mf.frequency, 260 + rpm * 0.12 + load * 650); set(E.mg.gain, 0.13 + load * 0.13 + rpm / 60000);
   set(E.rf.frequency, 160 + speed * 26); set(E.rg.gain, Math.min(0.32, speed * 0.013), 0.15);
   set(E.pg.gain, brake * Math.min(1, speed / 4) * 0.3, 0.1);
-  const q = 0.86 + Math.min(speed, 20) * 0.009 ; set(E.s1.frequency, 690 * q, 0.04); set(E.s2.frequency, 1035 * q, 0.04); set(E.sf.frequency, 900 * q, 0.04); set(E.sg.gain, slip * 0.2, 0.09);
+  const q = 0.88 + Math.min(speed, 24) * 0.007, mv = Math.min(1, Math.max(0, speed - 0.6) / 3), hard = Math.min(1, Math.max(0, brake - 0.45) / 0.35) * Math.min(1, speed / 7);
+  skid(E, t, "shina", slip * mv * 0.62, q); skid(E, t, "chiyil", Math.max(hard * 0.34, slip * 0.2) * mv, q * 1.02);
+}
+const HALQA = { shina: 1.27, chiyil: 1.47 };
+function skid(E, t, k, v, q) {
+  const S = E.sk[k]; if (v > 0.02 && !S.s && buffers[k]) { const s = ctx.createBufferSource(); s.buffer = buffers[k]; s.loop = true; s.loopStart = 0.12; s.loopEnd = 0.12 + HALQA[k]; s.connect(S.g); s.start(0, 0.12 + Math.random() * 0.8); S.s = s; }
+  if (S.s) { S.g.gain.setTargetAtTime(v, t, v > S.v ? 0.05 : 0.07); S.s.playbackRate.setTargetAtTime(q, t, 0.08); S.v = v; if (v < 0.005) { S.z ??= t; if (t - S.z > 0.6) { S.s.stop(); S.s = null; S.z = null; } } else S.z = null; }
 }
 document.addEventListener("visibilitychange", () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });

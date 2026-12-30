@@ -57,12 +57,12 @@ function leafMat(name) {
 }
 
 /* Yoʻl: dogʻ, yoriq, yamoq, gʻildirak izi va hoʻl joylar dunyo koordinatasidan olinadi (takrorlanish koʻrinmaydi) */
-export const ROAD = { uHalf: { value: 7 }, uWet: { value: 0 }, uSnow: { value: 0 }, tYn: { value: null }, tYw: { value: null } };
+export const ROAD = { uOr: { value: new THREE.Vector2() }, uHalf: { value: 7 }, uWet: { value: 0 }, uSnow: { value: 0 }, tYn: { value: null }, tYw: { value: null } };
 function roadMat() {
   const m = surf("asphalt", { roughnessMap: tex("asphalt_r"), roughness: 1 }); ROAD.tYn.value = tex("yol_n"); ROAD.tYw.value = tex("yol_w");
   m.onBeforeCompile = (s) => {
     Object.assign(s.uniforms, ROAD);
-    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvWp = (modelMatrix * vec4(position, 1.0)).xyz;");
+    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp; uniform vec2 uOr;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvWp = (modelMatrix * vec4(position, 1.0)).xyz - vec3(uOr.x, 0.0, uOr.y);");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vWp; uniform float uHalf, uWet, uSnow; uniform sampler2D tYn, tYw; float yPud, yRut, ySm; vec3 yN;")
       .replace("#include <color_fragment>", `#include <color_fragment>
         { vec2 w = vWp.xz * vec2(1., -1.); yN = texture2D(tYn, w / 24.0).xyz; vec3 q = texture2D(tYw, w / 48.0).xyz, q2 = texture2D(tYw, w.yx / 131.0).xyz; float fr = (1.0 - smoothstep(0.38, 0.55, length(fwidth(w)) * 1.2));
@@ -213,13 +213,13 @@ export async function scatter(scene, name, items, shadow = true) {
 /* ---------- avtomobillar ---------- */
 const PAINTS = [0xf1f1ee, 0xf1f1ee, 0xf1f1ee, 0xe9e9e6, 0xb9bdc0, 0xa2a7ab, 0x15171a, 0x1b1d20, 0x5a5f64, 0x7d1016, 0x1b3a63, 0xb7a98a, 0x23422f];
 const SPEC = {
-  player: { m: "sedan", paint: 0x0d3f8f }, sedan: { m: "sedan" }, sedan_sports: { m: "sedan" }, taxi: { m: "sedan", paint: 0xf2b705, taxi: true }, suv: { m: "suv" }, suv_luxury: { m: "suv", paint: 0x101215 },
+  player: { m: "sedan", paint: 0x0d3f8f }, sedan: { m: "sedan" }, sedan_sports: { m: "gentra" }, gentra: { m: "gentra" }, taxi: { m: "sedan", paint: 0xf2b705, taxi: true }, suv: { m: "suv" }, suv_luxury: { m: "suv", paint: 0x101215 },
   van: { m: "minivan" }, delivery_van: { m: "van", paint: 0xf1f1ee }, hatchback_sports: { m: "hatch" }, hatch: { m: "hatch" }, bus: { m: "bus", paint: 0x1f7a4a }, truck: { m: "truck", paint: 0x1f4f8a }, truck_flat: { m: "truck", paint: 0xb5b8ba },
   garbage_truck: { m: "truck", paint: 0xc4581a }, police_car: { m: "sedan", paint: 0xf3f4f4, stripe: [0.50, 0.70, 0x0c3f9e] }, ambulance: { m: "van", paint: 0xf5f5f3, stripe: [0.85, 1.12, 0xc4161c] }
 };
-export const CARS = ["sedan", "sedan", "hatch", "hatch", "suv", "van", "taxi", "delivery_van", "sedan_sports", "suv_luxury"];
+export const CARS = ["sedan", "gentra", "hatch", "hatch", "suv", "van", "taxi", "delivery_van", "sedan_sports", "suv_luxury"];
 export const BIG = ["truck", "bus", "truck_flat"];
-export const VEHICLE_FILES = ["sedan", "hatch", "suv", "minivan", "van", "bus", "truck"].flatMap(n => ["r_" + n, "r_" + n + "_l"]);
+export const VEHICLE_FILES = ["sedan", "gentra", "hatch", "suv", "minivan", "van", "bus", "truck"].flatMap(n => ["r_" + n, "r_" + n + "_l"]);
 
 function plate() {
   const L = "ABCDEFHKLMNOPRSTUXYZ", r = (n) => Math.floor(Math.random() * n), c = document.createElement("canvas"); c.width = 512; c.height = 112; const g = c.getContext("2d");
@@ -276,7 +276,7 @@ export async function makeVehicle(name, clr) {
       if (/^wheel/.test(q.name) && !/^wheel/.test(q.parent?.name || "")) wheels.push(q);
       if (!q.isMesh) return;
       const n = q.material.name; q.castShadow = !/lamp|led|tail|amber|gap/.test(n); q.receiveShadow = true;
-      q.material = /^plate/.test(q.name) || /^plate/.test(q.parent?.name || "") ? pl : n === "paint" ? paint : n === "tail" ? brakeMat : cmat(n === "glass" && !i && /sedan|hatch|suv/.test(spec.m) ? "glasst" : n);
+      q.material = /^plate/.test(q.name) || /^plate/.test(q.parent?.name || "") ? pl : n === "paint" ? paint : n === "tail" ? brakeMat : cmat(n === "glass" && !i && /sedan|gentra|hatch|suv/.test(spec.m) ? "glasst" : n);
     });
     lod.addLevel(o, i ? (MOBILE ? 18 : 38) : 0);
   });
