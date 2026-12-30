@@ -263,8 +263,8 @@ export class Game {
   }
 
   /* ---------- oʻyinchi ---------- */
-  async makePlayer() {
-    const o = await makeVehicle(this.L.playerCar || "player");
+  async makePlayer(paint) {
+    const o = await makeVehicle(this.L.playerCar || "player", paint);
     o.position.set(this.laneX(0), 0, 0);
     this.scene.add(o); if (["night", "dusk", "rain", "fog", "snow"].includes(this.L.weather)) headlights(o, { beam: this.L.weather === "night", haze: { night: 0.13, fog: 0.16, rain: 0.09, dusk: 0.05, snow: 0.07 }[this.L.weather] });
     // burilish koʻrsatkichlari

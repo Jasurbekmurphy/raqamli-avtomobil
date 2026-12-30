@@ -30,14 +30,14 @@ function Stars({ n }) {
   return <div className="flex justify-center gap-1 text-4xl">{[1, 2, 3].map(i => <span key={i} className={i <= n ? "text-yellow-400 drop-shadow" : "text-white/20"}>★</span>)}</div>;
 }
 
-const Ic = ({ d, fill }) => <svg viewBox="0 0 24 24" aria-hidden="true" fill={fill ? "currentColor" : "none"} stroke="currentColor" strokeWidth={fill ? 0 : 2} strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>;
-const IC = {
+export const Ic = ({ d, fill }) => <svg viewBox="0 0 24 24" aria-hidden="true" fill={fill ? "currentColor" : "none"} stroke="currentColor" strokeWidth={fill ? 0 : 2} strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>;
+export const IC = {
   left: "M13 4 4 12l9 8v-5h7V9h-7z", right: "m11 4 9 8-9 8v-5H4V9h7z", cam: "M3 7h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H3zM16 11l5-3v8l-5-3z",
   belt: "M12 3a2.6 2.6 0 1 1 0 5.2A2.6 2.6 0 0 1 12 3M6 21v-6a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v6M8 11l9 9", full: "M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5",
   on: "M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12", off: "M4 9v6h4l5 4V5L8 9zM17 9.5l5 5M22 9.5l-5 5"
 };
 
-function Pedal({ label, onDown, onUp, cls }) {
+export function Pedal({ label, onDown, onUp, cls }) {
   return (
     <button className={`pedal ${cls}`} onPointerDown={e => { e.preventDefault(); e.currentTarget.setPointerCapture?.(e.pointerId); onDown(); }} onPointerUp={onUp} onPointerCancel={onUp} onLostPointerCapture={onUp} onContextMenu={e => e.preventDefault()}>{label}</button>
   );
@@ -45,7 +45,7 @@ function Pedal({ label, onDown, onUp, cls }) {
 
 /* Rul: barmoq qayerga qoʻyilsa, oʻsha joy markaz boʻladi, chap-oʻngga surilsa mashina shuncha buriladi.
    Telefonda ekranning butun chap yarmi rul vazifasini bajaradi */
-function SteerPad({ onSteer }) {
+export function SteerPad({ onSteer }) {
   const [v, setV] = useState(0), [pt, setPt] = useState(null), id = useRef(null), x0 = useRef(0);
   const put = x => { setV(x); onSteer(x); };
   const move = e => {
@@ -64,7 +64,7 @@ function SteerPad({ onSteer }) {
   );
 }
 
-const TOUCH = typeof matchMedia !== "undefined" && matchMedia("(pointer: coarse)").matches;
+export const TOUCH = typeof matchMedia !== "undefined" && matchMedia("(pointer: coarse)").matches;
 
 const SignCard = ({ s }) => {
   // eslint-disable-next-line react-hooks/exhaustive-deps
