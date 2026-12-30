@@ -12,11 +12,12 @@ const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; }
 
 /* Xaritacha: mashina yoʻnalishi tepaga qaragan, yoʻnalish koʻk chiziq bilan */
 function drawMini(g, cv) {
-  const W = g.W, p = g.player, c = cv.getContext("2d"), S = cv.width, z = S / (p.v > 14 ? 420 : 300), T = W.T, D = S / z * 0.75; c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = "#26303a"; c.fillRect(0, 0, S, S); c.translate(S / 2, S * 0.62); c.rotate(g._cam ?? p.yaw); c.scale(z, z); c.translate(-p.x, -p.z); c.lineCap = "round"; c.lineJoin = "round";
+  const W = g.W, p = g.player, c = cv.getContext("2d"), S = cv.width, Hh = cv.height, z = S / (p.v > 14 ? 420 : 300), T = W.T, D = S / z * 0.75; c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = "#26303a"; c.fillRect(0, 0, S, Hh); c.translate(S / 2, Hh * 0.62); c.rotate(g._cam ?? p.yaw); c.scale(z, z); c.translate(-p.x, -p.z); c.lineCap = "round"; c.lineJoin = "round";
   const L = [], ti = Math.floor(p.x / T), tj = Math.floor(p.z / T); for (let i = ti - 2; i <= ti + 2; i++) for (let j = tj - 2; j <= tj + 2; j++) for (const e of W.byTile.get(i + "_" + j) || []) { const a = e.P[0]; if (Math.hypot(a[0] - p.x, a[1] - p.z) < D + e.L) L.push(e); }
   for (let r = 1; r < 7; r++) { c.strokeStyle = RC[r]; c.lineWidth = [0, 2.6, 4.5, 5, 7, 9, 11][r]; c.beginPath(); for (const e of L) if (e.r === r) { c.moveTo(...e.P[0]); for (let i = 1; i < e.P.length; i++) c.lineTo(...e.P[i]); } c.stroke(); }
   if (g.path) { c.strokeStyle = "#2f8cff"; c.lineWidth = 7; c.beginPath(); g.path.forEach((q, i) => i ? c.lineTo(...q) : c.moveTo(...q)); c.stroke(); }
   c.fillStyle = "#f87171"; for (const n of g.npcs) { c.beginPath(); c.arc(n.x, n.z, 2.6, 0, 7); c.fill(); }
+  if (p.foot && g.mine && g.npcs.includes(g.mine)) { c.fillStyle = "#38bdf8"; c.beginPath(); c.arc(g.mine.x, g.mine.z, 5, 0, 7); c.fill(); }
   if (g.goal) { c.fillStyle = "#22c55e"; c.beginPath(); c.arc(g.goal.x, g.goal.z, 7, 0, 7); c.fill(); }
   c.save(); c.translate(p.x, p.z); c.rotate(-p.yaw); c.fillStyle = "#1d6fe0"; c.strokeStyle = "#fff"; c.lineWidth = 2; c.beginPath(); c.moveTo(0, -9); c.lineTo(6.5, 8); c.lineTo(0, 4.5); c.lineTo(-6.5, 8); c.closePath(); c.fill(); c.stroke(); c.restore();
 }
@@ -57,13 +58,13 @@ export default function ErkinView({ onExit }) {
   const cv = useRef(null), game = useRef(null), wrap = useRef(null), mini = useRef(null), held = useRef(new Set());
   const [load, setLoad] = useState(0), [phase, setPhase] = useState("loading"), [hud, setHud] = useState(null), [car, setCar] = useState(() => get("yhq_mashina", { id: "sedan", c: 0xf1f1ee })), [sky, setSky] = useState(() => get("yhq_vaqt", "day")), [bosh, setBosh] = useState(() => Math.min(BOSH.length - 1, get("yhq_joy", 0))), [map, setMap] = useState(false), [list, setList] = useState(false), [muted, setMute] = useState(isMuted()), [full, setFull] = useState(false), [err, setErr] = useState(false);
   useEffect(() => {
-    setPhase("loading"); setLoad(0); setErr(false); const g = new Erkin(cv.current, { car: car.id, paint: car.c, weather: sky, at: BOSH[bosh].slice(1) }, { onHud: setHud }); game.current = g; window.__yhq = g; g.map = () => { if (mini.current) drawMini(g, mini.current); };
+    setPhase("loading"); setLoad(0); setErr(false); const g = new Erkin(cv.current, { car: car.id, paint: car.c, weather: sky, at: BOSH[bosh].slice(1) }, { onHud: setHud }); game.current = g; window.__yhq = g; g.navDraw = c => drawMini(g, c); g.map = () => { if (mini.current) drawMini(g, mini.current); };
     g.init(setLoad).then(() => { if (!g.disposed) setPhase("pick"); }).catch(e => { console.error(e); if (!g.disposed) setErr(true); }); return () => g.dispose();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sky, bosh]);
   useEffect(() => {
     const ped = { KeyW: "gas", KeyS: "brake", Space: "brake" }, rul = { KeyA: -1, KeyD: 1 }, sig = { ArrowLeft: -1, ArrowRight: 1, KeyQ: -1, KeyE: 1 }, H = held.current;
-    const dn = e => { const g = game.current; if (!g || phase !== "play") return; if (ped[e.code]) { g.setKey(ped[e.code], 1); e.preventDefault(); } else if (rul[e.code]) { H.add(e.code); g.steer(rul[e.code]); } else if (sig[e.code]) { if (!e.repeat) g.toggleSignal(sig[e.code]); e.preventDefault(); } else if (/^Arrow/.test(e.code)) e.preventDefault(); else if (e.repeat) return; else if (e.code === "KeyC") g.view = ((g.view || 0) + 1) % 3; else if (e.code === "KeyM") toggleMap(); else if (e.code === "KeyR") g.rescue(); else if (e.code === "KeyH") sfx.horn(0.5); };
+    const dn = e => { const g = game.current; if (!g || phase !== "play") return; if (ped[e.code]) { g.setKey(ped[e.code], 1); e.preventDefault(); } else if (rul[e.code]) { H.add(e.code); g.steer(rul[e.code]); } else if (sig[e.code]) { if (!e.repeat) g.toggleSignal(sig[e.code]); e.preventDefault(); } else if (/^Arrow/.test(e.code)) e.preventDefault(); else if (e.repeat) return; else if (e.code === "KeyF") { if (!e.repeat) g.player.foot ? g.enter() : g.exit(); } else if (e.code === "KeyC") g.view = ((g.view || 0) + 1) % 3; else if (e.code === "KeyM") toggleMap(); else if (e.code === "KeyR") g.rescue(); else if (e.code === "KeyH") sfx.horn(0.5); };
     const up = e => { const g = game.current; if (!g) return; if (ped[e.code]) g.setKey(ped[e.code], 0); else if (H.delete(e.code)) { const k = [...H].pop(); g.steer(k ? rul[k] : 0); } }, bl = () => { H.clear(); const g = game.current; if (g) { g.steer(0); g.setKey("gas", 0); g.setKey("brake", 0); } };
     window.addEventListener("keydown", dn); window.addEventListener("keyup", up); window.addEventListener("blur", bl); return () => { window.removeEventListener("keydown", dn); window.removeEventListener("keyup", up); window.removeEventListener("blur", bl); };
   });
@@ -91,7 +92,7 @@ export default function ErkinView({ onExit }) {
               <div className="flex flex-wrap gap-1.5">{COLORS.map(c => <button key={c} aria-label="Rang" className={`h-8 w-8 rounded-full border-2 ${car.c === c ? "border-amber-400" : "border-white/30"}`} style={{ background: hex(c) }} onClick={() => pick(car.id, c)} />)}</div>
               <div className="flex gap-2">{onExit && <button className="btn-ghost2" onClick={onExit}>Orqaga</button>}<button className="btn-go" onClick={go}>▶ Haydash</button></div>
             </div>
-            {!TOUCH && <div className="text-xs text-white/60"><b>W</b> gaz · <b>S</b> tormoz, orqaga · <b>A / D</b> rul · <b>← →</b> burilish chirogʻi · <b>C</b> kamera · <b>M</b> xarita · <b>H</b> signal · <b>R</b> yoʻlga qaytish</div>}
+            {!TOUCH && <div className="text-xs text-white/60"><b>W</b> gaz · <b>S</b> tormoz, orqaga · <b>A / D</b> rul · <b>← →</b> burilish chirogʻi · <b>C</b> kamera · <b>M</b> xarita · <b>H</b> signal · <b>F</b> tushish, oʻtirish · <b>R</b> yoʻlga qaytish</div>}
           </div>
         </div>
       )}
@@ -119,8 +120,9 @@ export default function ErkinView({ onExit }) {
           <button className="mini" onClick={toggleMap} title="Xarita (M)" aria-label="Xaritani ochish"><canvas ref={mini} width={300} height={300} /></button>
           <SteerPad onSteer={x => g.steer(x)} />
           <div className="hud-right">
-            <div className="hud-row"><button className={`hud-sig ${hud.signal === -1 ? "on" : ""}`} onClick={() => g.toggleSignal(-1)} aria-label="Chap burilish chirogʻi"><Ic fill d={IC.left} /></button><button className={`hud-sig ${hud.signal === 1 ? "on" : ""}`} onClick={() => g.toggleSignal(1)} aria-label="Oʻng burilish chirogʻi"><Ic fill d={IC.right} /></button></div>
-            <div className="flex items-end gap-2"><Pedal label="Tormoz" cls="brake" onDown={() => g.setKey("brake", 1)} onUp={() => g.setKey("brake", 0)} /><Pedal label="Gaz" cls="gas" onDown={() => g.setKey("gas", 1)} onUp={() => g.setKey("gas", 0)} /></div>
+            {hud.can && <button className="hud-kir" onClick={() => g.player.foot ? g.enter() : g.exit()}>{hud.can === "kir" ? "Mashinaga oʻtirish" : "Mashinadan tushish"}{!TOUCH && <kbd>F</kbd>}</button>}
+            {!hud.foot && <div className="hud-row"><button className={`hud-sig ${hud.signal === -1 ? "on" : ""}`} onClick={() => g.toggleSignal(-1)} aria-label="Chap burilish chirogʻi"><Ic fill d={IC.left} /></button><button className={`hud-sig ${hud.signal === 1 ? "on" : ""}`} onClick={() => g.toggleSignal(1)} aria-label="Oʻng burilish chirogʻi"><Ic fill d={IC.right} /></button></div>}
+            <div className="flex items-end gap-2"><Pedal label={hud.foot ? "Orqaga" : "Tormoz"} cls="brake" onDown={() => g.setKey("brake", 1)} onUp={() => g.setKey("brake", 0)} /><Pedal label={hud.foot ? "Yurish" : "Gaz"} cls="gas" onDown={() => g.setKey("gas", 1)} onUp={() => g.setKey("gas", 0)} /></div>
           </div>
         </>
       )}

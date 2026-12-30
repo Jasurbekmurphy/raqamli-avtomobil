@@ -1,7 +1,7 @@
 // Erkin haydash: haqiqiy Andijon koʻchalari. Mashina istalgan joyga yuradi, urilganda mashinalar itariladi, qoidabuzarlik jarimaga yoziladi.
 import * as THREE from "three";
 import { Game, quality } from "./Engine.js";
-import { makeVehicle, preload, PEOPLE, VEHICLE_FILES, MOBILE, setCarEnv, ROAD } from "./assets.js";
+import { makePerson, makeVehicle, preload, PEOPLE, VEHICLE_FILES, MOBILE, setCarEnv, ROAD } from "./assets.js";
 import { setupSky } from "./city.js";
 import { applyMood, headlights } from "./mood.js";
 import { Shahar, h01 } from "./shahar.js";
@@ -11,8 +11,8 @@ import { sfx, engineSound, engineUpdate, audioCtx } from "./audio.js";
 const KMH = 3.6, clamp = (v, a, b) => Math.max(a, Math.min(b, v)), ang = a => Math.atan2(Math.sin(a), Math.cos(a)), rnd = (a, b) => a + Math.random() * (b - a);
 //           nomi, tezlanish, eng yuqori tezlik, tormoz, burilish, massa
 export const CARS = [
-  { id: "sedan", t: "Sedan", a: 3.4, max: 170, b: 7.8, turn: 1, m: 1.2, paint: 0xf1f1ee }, { id: "hatch", t: "Xetchbek", a: 3.1, max: 155, b: 7.6, turn: 1.12, m: 1, paint: 0x7d1016 }, { id: "suv", t: "Krossover", a: 3.7, max: 180, b: 7.4, turn: 0.95, m: 1.9, paint: 0x15171a },
-  { id: "van", t: "Miniven", a: 2.5, max: 130, b: 7, turn: 1, m: 1.3, paint: 0xe9e9e6 }, { id: "taxi", t: "Taksi", a: 3.4, max: 165, b: 7.8, turn: 1, m: 1.2, paint: 0xf2b705 }, { id: "delivery_van", t: "Furgon", a: 2.2, max: 125, b: 6.4, turn: 0.85, m: 2.4, paint: 0xf1f1ee },
+  { id: "sedan", t: "Cobalt turi", a: 3.4, max: 170, b: 7.8, turn: 1, m: 1.2, paint: 0xf1f1ee }, { id: "gentra", t: "Gentra turi", a: 3.6, max: 180, b: 7.8, turn: 1, m: 1.25, paint: 0x15171a }, { id: "hatch", t: "Spark turi", a: 3.1, max: 155, b: 7.6, turn: 1.12, m: 1, paint: 0x7d1016 }, { id: "suv", t: "Tracker turi", a: 3.7, max: 180, b: 7.4, turn: 0.95, m: 1.9, paint: 0x15171a },
+  { id: "van", t: "Damas turi", a: 2.5, max: 130, b: 7, turn: 1, m: 1.3, paint: 0xe9e9e6 }, { id: "taxi", t: "Taksi", a: 3.4, max: 165, b: 7.8, turn: 1, m: 1.2, paint: 0xf2b705 }, { id: "delivery_van", t: "Furgon", a: 2.2, max: 125, b: 6.4, turn: 0.85, m: 2.4, paint: 0xf1f1ee },
   { id: "truck", t: "Yuk mashinasi", a: 1.7, max: 100, b: 5.4, turn: 0.8, m: 7, paint: 0x1f4f8a }, { id: "bus", t: "Avtobus", a: 1.6, max: 95, b: 5.2, turn: 0.8, m: 9, paint: 0x1f7a4a }
 ];
 export const COLORS = [0xf1f1ee, 0x15171a, 0xa2a7ab, 0x0d3f8f, 0x7d1016, 0x23422f, 0xb7a98a, 0xd9680f];
@@ -50,7 +50,7 @@ export class Erkin extends Game {
   }
   sunAt() { const p = this.player, a = this._cam ?? p.yaw, f = MOBILE ? 17 : 26, q = 2, x = Math.round((p.x - Math.sin(a) * f) / q) * q, z = Math.round((p.z - Math.cos(a) * f) / q) * q; this.sun.target.position.set(x, 0, z); this.sun.position.set(x, 0, z).addScaledVector(this.sunDir, 110); }
   start() { if (this.state !== "ready") return; audioCtx(); engineSound(true); this.state = "drive"; this._near = 0; this.msg("Andijonga xush kelibsiz! Xohlagan tomonga haydang", "good", 5); }
-  pause(on) { if (on && this.state === "drive") { this.state = "pause"; engineSound(false); } else if (!on && this.state === "pause") { this.state = "drive"; engineSound(true); } }
+  pause(on) { if (on && this.state === "drive") { this.state = "pause"; engineSound(false); } else if (!on && this.state === "pause") { this.state = "drive"; if (!this.player.foot) engineSound(true); } }
 
   /* ---------- jarimalar: oʻyin toʻxtamaydi ---------- */
   rule(k, note = "", cd = 12, fk) {
@@ -61,7 +61,8 @@ export class Erkin extends Game {
   /* ---------- asosiy qadam ---------- */
   update(dt) {
     this.t += dt; const p = this.player, C = this.car, W = this.W;
-    if (this.state === "drive") {
+    if (p.foot) { if (this.state === "drive") this.foot(dt); }
+    else if (this.state === "drive") {
       const thr = this.keys.gas, brk = this.keys.brake, off = p.off ? 1 : 0;
       p.bp = brk ? Math.min(1, Math.max(p.bp || 0, 0.22) + dt * (p.bp > 0.6 ? 0.9 : 1.6)) : Math.max(0, (p.bp || 0) - dt * 6); p.gp = thr ? Math.min(1, (p.gp || 0) + dt * 2.6) : Math.max(0, (p.gp || 0) - dt * 5);
       const vm = C.max / KMH, pow = C.a * (1 - (p.v / vm) ** 1.6), stop = brk && p.v < 1.6 ? 0.45 + 0.34 * p.v : 1; let a = p.gp * pow - p.bp * C.b * stop - (thr ? 0.05 : 0.5 + 0.0012 * p.v * p.v) - off * (0.25 + p.v * 0.07);
@@ -76,13 +77,40 @@ export class Erkin extends Game {
     }
     p.obj.position.set(p.x, p.y, p.z); p.obj.rotation.y = p.yaw; p.obj.rotation.z = clamp(-p.w * p.v * 0.008, -0.05, 0.05) + (p.rl || 0); p.obj.rotation.x = p.pit || 0; p.front.forEach(w => { w.rotation.y = p.rul || 0; });
     p.wheels.forEach(w => { w.rotation.x -= (p.v - p.back) * dt / 0.33; }); p.brakeMat.emissiveIntensity = p.braking ? 5 : 0.22;
-    if (this.salon) { const on = this.view === 2 && this.state === "drive"; this.salon.group.visible = on; p.obj.userData.pivot.visible = !on; p.obj.userData.beams?.forEach(b => { b.visible = !on; }); if (on !== this._in) { this._in = on; this.resize(); } if (on) this.salon.tick(p.v * KMH, this.limit, this.signal && Math.floor(this.t * 3) % 2 === 0 ? this.signal : 0, clamp((p.rul || 0) * 4, -1.6, 1.6)); }
+    if (this.salon) { const on = this.view === 2 && this.state === "drive"; this.salon.group.visible = on; p.obj.userData.pivot.visible = !on; p.obj.userData.beams?.forEach(b => { b.visible = !on; }); if (on !== this._in) { this._in = on; this.resize(); } if (on) this.salon.tick(p.v * KMH, this.limit, this.signal && Math.floor(this.t * 3) % 2 === 0 ? this.signal : 0, clamp((p.rul || 0) * 4, -1.6, 1.6), { nav: this.navDraw, street: this.street, brake: p.braking, rev: p.back > 0.2, t: this.t, goal: this.goal && this.pathL ? (this.pathL / 1000).toFixed(1).replace('.', ',') + ' km' : null }); }
     const bl = Math.floor(this.t * 3) % 2 === 0; p.sig.forEach(s => { s.m.emissiveIntensity = this.signal && Math.sign(s.sx) === this.signal && bl ? 3 : 0; s.b.visible = s.m.emissiveIntensity > 0; }); if (this.signal && bl !== this._blk) { this._blk = bl; if (bl) sfx.tick(); }
     for (const n of [...this.npcs]) this.drive(n, dt); this.bump(); for (const q of this.peds) this.walk(q, dt);
     { const d = Math.hypot(p.x, p.z), m = W.RD; if (d > m) { p.x *= m / d; p.z *= m / d; p.v *= 0.9; if (this.t > (this._ch || 0)) { this._ch = this.t + 6; this.msg('Xarita shu yerda tugaydi, orqaga buriling', 'warn', 4); } } }
     W.tick(this.t); this.sunAt(); this._wt = (this._wt || 0) - dt; if (this._wt < 0) { this._wt = 0.25; W.around(p.x, p.z); this.traffic(); if (this.goal) { this._rq = (this._rq || 0) + 1; if (Math.hypot(this.goal.x - p.x, this.goal.z - p.z) < 18) { this.setGoal(null); sfx.win(); this.msg("Manzilga yetib keldingiz!", "good", 5); } else if (this._rq % 6 === 0) this.route(); } }
     if (this.fall) { const u = this.fall.u; u.uT.value = this.t; u.uC.value.copy(this.camera.position); u.uPx.value = this.canvas.height; }
     this.shake = Math.max(0, this.shake - dt * 1.4); this.flash = Math.max(0, this.flash - dt * 1.8); if (this.msgs.length && this.msgs[0].until < this.t) this.msgs = this.msgs.filter(m => m.until >= this.t); this.hud();
+  }
+  /* ---------- mashinadan tushish, piyoda yurish, boshqa mashinaga oʻtirish ---------- */
+  async exit() {
+    const p = this.player; if (p.foot || this._busy || this.state !== "drive") return; if (Math.max(p.v, p.back) > 1.5) { this.msg("Avval mashinani toʻxtating", "warn", 2.5); return; }
+    this._busy = true; const o = await makePerson("yigit"); this._busy = false; if (this.disposed) return; const c = Math.cos(p.yaw), s = Math.sin(p.yaw), d = p.wid / 2 + 0.6; let x = p.x - c * d, z = p.z + s * d; if (this.blocked(x, z, 0.3)) { x = p.x + c * d; z = p.z - s * d; }
+    if (this.salon) { this.salon.group.visible = false; p.obj.remove(this.salon.group); this.salon = null; } p.obj.userData.pivot.visible = true; p.obj.userData.beams?.forEach(b => { b.visible = true; }); p.sig.forEach(q => { q.m.emissiveIntensity = 0; q.b.visible = false; }); p.brakeMat.emissiveIntensity = 0.2; p.obj.rotation.x = 0;
+    this.mine = { ...p, player: false, nm: this.car.id, v: 0, back: 0, kx: 0, kz: 0, kw: 0, free: this.t, parked: true, own: true, k: 1, wait: 0, dx: -s, dz: -c, e: null }; this.npcs = this.npcs.filter(n => { if (n.own) n.own = false; return true; }); this.npcs.push(this.mine);
+    o.position.set(x, 0.14, z); this.scene.add(o); this.player = { foot: true, obj: o, ud: o.userData, x, z, y: 0.14, yaw: p.yaw, v: 0, back: 0, kx: 0, kz: 0, kw: 0, w: 0, len: 0.55, wid: 0.55, mass: 0.09, wheels: [], front: [], sig: [], brakeMat: {} }; o.userData.play("idle");
+    engineSound(false); sfx.door(); this.signal = 0; this.light = null; this.goal && this.route(); if (this._in) { this._in = false; this.resize(); } this.msg("Mashina yoniga borib, istalganiga oʻtirishingiz mumkin", "info", 4.5);
+  }
+  blocked(x, z, r) { for (const w of this.W.walls(x, z)) { const ux = w.bx - w.ax, uz = w.bz - w.az, l = ux * ux + uz * uz, t = l ? clamp(((x - w.ax) * ux + (z - w.az) * uz) / l, 0, 1) : 0; if (Math.hypot(x - w.ax - ux * t, z - w.az - uz * t) < r + w.r) return true; } return false; }
+  gap(n, x, z) { const s = Math.sin(n.yaw), c = Math.cos(n.yaw), dx = x - n.x, dz = z - n.z; return Math.hypot(Math.max(0, Math.abs(-dx * s - dz * c) - n.len / 2), Math.max(0, Math.abs(dx * c - dz * s) - n.wid / 2)); }
+  async enter() {
+    const p = this.player, n = this.nearCar; if (!p.foot || !n || this._busy || p.down || this.state !== "drive") return; this._busy = true; const own = n.parked, ds = n.obj.userData.paint?.color?.getHex?.();
+    if (!own) { const c = Math.cos(n.yaw), s = Math.sin(n.yaw), d = n.wid / 2 + 0.7, x = n.x - c * d, z = n.z + s * d, e = this.W.near(x, z), q = await this.spawnPerson(x, z, { anim: "walk", name: PEOPLE[Math.floor(Math.random() * PEOPLE.length)], y: 0.14 }); if (this.disposed) return; if (q && e) Object.assign(q, { e: e.e, s: e.s, dir: 1, sd: e.off >= 0 ? 1 : -1, o: e.e.hw + (e.e.r > 3 ? 2.1 : 0.7), vy: 0, run: 0 }); }
+    const base = CARS.find(k => k.id === n.nm) || { ...(CARS.find(k => k.id === ({ suv_luxury: "suv", truck_flat: "truck" })[n.nm]) || CARS[0]), id: n.nm }; this.car = base; if (ds != null) this.opt.paint = ds; const v = n.free ? 0 : n.v; this.removeNpc(n);
+    const q = await this.makePlayer(n.x, n.z, n.yaw); this._busy = false; if (this.disposed) return; q.v = v * 0.3; q.y = this.W.onRoad(q.x, q.z) ? 0 : 0.14; this.player = q; this.nearCar = null; this._in = false; engineSound(true); sfx.door(); this.msg(own ? "Yoʻlga chiqdik!" : "Haydovchi sizga joy berdi. Oq yoʻl!", "good", 3.5);
+  }
+  foot(dt) {
+    const p = this.player, W = this.W; let v = 0; if (p.down) { if (this.t - p.down > 3.4) { p.down = 0; p.ud.play("idle"); this.msg("Ehtiyot boʻling: yoʻlda mashinalar bor", "warn", 3); } }
+    else { p.hold = this.keys.gas ? (p.hold || 0) + dt : 0; v = this.keys.gas ? (p.hold > 0.9 ? 5 : 1.9) : this.keys.brake ? -1.4 : 0; p.yaw -= (this.rul || 0) * 2.5 * dt; }
+    p.v = Math.max(0, p.v + clamp(v - p.v, -14 * dt, 9 * dt)); p.back = v < 0 && !p.v ? 1.4 : 0; const u = p.v - p.back, k = Math.exp(-dt * 4); p.x += (-Math.sin(p.yaw) * u + p.kx) * dt; p.z += (-Math.cos(p.yaw) * u + p.kz) * dt; p.kx *= k; p.kz *= k; this.solid(p); p.kw = 0;
+    const y = W.onRoad(p.x, p.z) ? 0 : 0.14; p.y += (y - p.y) * (1 - Math.exp(-dt * 14)); const an = p.down ? "die" : p.v > 3.2 ? "sprint" : Math.abs(u) > 0.25 ? "walk" : "idle"; if (an !== p.an) { p.an = an; if (an !== "die") p.ud.play(an, 0.18); } p.ud.mixer.update(dt * (an === "walk" ? Math.abs(u) / 1.35 : 1));
+    this.nearCar = null; let bd = 1.7; for (const n of this.npcs) { const g = this.gap(n, p.x, p.z); if (g < bd && n.v < 7) { bd = g; this.nearCar = n; } if (g > 0.28) continue; // kuzovga tegsa surilib chiqadi, tez kelayotgan mashina yiqitadi
+      const s = Math.sin(n.yaw), c = Math.cos(n.yaw), dx = p.x - n.x, dz = p.z - n.z, f = -dx * s - dz * c, l = dx * c - dz * s, pf = n.len / 2 + 0.28 - Math.abs(f), pl = n.wid / 2 + 0.28 - Math.abs(l), sp = n.free ? Math.hypot(n.kx, n.kz) : n.v; if (pl < pf) { const q = pl * Math.sign(l || 1); p.x += c * q; p.z -= s * q; } else { const q = pf * Math.sign(f || 1); p.x -= s * q; p.z -= c * q; }
+      if (sp > 3.5 && !p.down) { p.down = this.t; p.v = 0; p.kx = -s * sp * 0.7; p.kz = -c * sp * 0.7; p.ud.play("die", 0.05, true); sfx.bump(); this.shake = 0.4; this.flash = 0.3; } }
+    const q = this._nr = W.near(p.x, p.z); if (q?.e.name && q.d < q.e.hw + 12) this.street = q.e.name; this.km += 0;
   }
   /* Velosiped modeli: oldingi gʻildirak buriladi, tezlikda burilish yoyi kengayadi */
   move(dt) {
@@ -113,8 +141,8 @@ export class Erkin extends Game {
   bang(v, k) { const now = this.t; if (now - (this._bg ?? -9) < 0.45) return; this._bg = now; this.shake = Math.max(this.shake, Math.min(1, v * 0.09)); if (v > 6) { sfx.crash(); this.hits++; if (k) this.rule(k, "", 5); } else { sfx.bump(); } this.dent = Math.min(100, (this.dent || 0) + v * v * 0.12); }
   /* Mashinalar toʻqnashuvi: impuls va burilish */
   bump() {
-    const all = [this.player, ...this.npcs]; for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) {
-      const a = all[i], b = all[j], dx = b.x - a.x, dz = b.z - a.z; if (dx * dx + dz * dz > ((a.len + b.len) / 2 + 1) ** 2) continue; if (i && !a.free && !b.free) continue;
+    const all = this.player.foot ? [...this.npcs] : [this.player, ...this.npcs]; for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) {
+      const a = all[i], b = all[j], dx = b.x - a.x, dz = b.z - a.z; if (dx * dx + dz * dz > ((a.len + b.len) / 2 + 1) ** 2) continue; if (!a.player && !a.free && !b.free) continue;
       const A = [-Math.sin(a.yaw), -Math.cos(a.yaw)], D = [-Math.sin(b.yaw), -Math.cos(b.yaw)]; let mn = 1e9, N = null; for (const [ux, uz] of [A, [-A[1], A[0]], D, [-D[1], D[0]]]) { const ex = (o, q) => Math.abs(q[0] * ux + q[1] * uz) * o.len / 2 + Math.abs(-q[1] * ux + q[0] * uz) * o.wid / 2, d = dx * ux + dz * uz, pen = ex(a, A) + ex(b, D) - Math.abs(d); if (pen <= 0) { N = null; mn = -1; break; } if (pen < mn) { mn = pen; N = d >= 0 ? [ux, uz] : [-ux, -uz]; } } if (mn < 0 || !N) continue;
       const V = (o, q) => { const v = (o.v || 0) - (o.back || 0); return [q[0] * v + (o.kx || 0), q[1] * v + (o.kz || 0)]; }, va = V(a, A), vb = V(b, D), rel = (va[0] - vb[0]) * N[0] + (va[1] - vb[1]) * N[1], ma = a.mass || 1.2, mb = b.mass || 1.2, sh = mb / (ma + mb);
       a.x -= N[0] * mn * sh; a.z -= N[1] * mn * sh; b.x += N[0] * mn * (1 - sh); b.z += N[1] * mn * (1 - sh); if (rel <= 0) continue; const J = 1.3 * rel / (1 / ma + 1 / mb), cx = (a.x + b.x) / 2, cz = (a.z + b.z) / 2;
@@ -128,11 +156,11 @@ export class Erkin extends Game {
 
   /* ---------- boshqa mashinalar ---------- */
   async traffic(init) {
-    const p = this.player, W = this.W, R = Math.min(W.R - 40, MOBILE ? 190 : 270), max = MOBILE ? 9 : 22; for (const n of [...this.npcs]) if (Math.hypot(n.x - p.x, n.z - p.z) > R + 60) this.removeNpc(n); if (this.npcs.length >= max || this._sp) return;
+    const p = this.player, W = this.W, R = Math.min(W.R - 40, MOBILE ? 190 : 270), max = MOBILE ? 9 : 22; for (const n of [...this.npcs]) if (!n.own && Math.hypot(n.x - p.x, n.z - p.z) > R + 60) this.removeNpc(n); if (this.npcs.length >= max || this._sp) return;
     const f = [-Math.sin(p.yaw), -Math.cos(p.yaw)]; let q = null; for (let k = 0; k < 14 && !q; k++) { const a = Math.random() * 6.283, d = init ? rnd(25, R) : rnd(R * 0.62, R), x = p.x + Math.cos(a) * d, z = p.z + Math.sin(a) * d, c = W.near(x, z); if (!c || c.d > 30 || c.e.L < 18 || c.e.r < 2 || (c.e.r < 4 && Math.random() < 0.75)) continue;
       const dir = c.e.ow || Math.random() < 0.5 ? 1 : -1, s = clamp(c.s, c.e.ta + 3, c.e.L - c.e.tb - 3), l = Math.floor(Math.random() * c.e.lanes), P = this.lane(c.e, s, dir, l); if (Math.hypot(P.x - p.x, P.z - p.z) < 22 || this.npcs.some(n => Math.hypot(n.x - P.x, n.z - P.z) < 12)) continue; if (!init && Math.hypot(P.x - p.x, P.z - p.z) < 110 && (P.x - p.x) * f[0] + (P.z - p.z) * f[1] > 0) continue; q = { e: c.e, s, dir, l, P }; }
-    if (!q) return; this._sp = true; const big = q.e.r >= 5 && Math.random() < 0.12, nm = big ? ["bus", "truck", "truck_flat"][Math.floor(Math.random() * 3)] : ["sedan", "sedan", "hatch", "hatch", "suv", "van", "taxi", "sedan", "delivery_van", "suv_luxury"][Math.floor(Math.random() * 10)], o = await makeVehicle(nm); this._sp = false; if (this.disposed) return;
-    const D = o.userData.dims, n = { obj: o, e: q.e, s: q.s, dir: q.dir, l: q.l, x: q.P.x, z: q.P.z, yaw: Math.atan2(-q.P.dx, -q.P.dz), dx: q.P.dx, dz: q.P.dz, v: 6, k: rnd(0.8, 1.05), len: D.z, wid: D.x, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, mass: big ? 7 : 1.25, kx: 0, kz: 0, kw: 0, wait: 0 }; o.position.set(n.x, 0, n.z); o.rotation.order = "YXZ"; o.rotation.y = n.yaw; if (this.L.weather !== "day") headlights(o, { haze: 0.12 }); this.scene.add(o); this.npcs.push(n);
+    if (!q) return; this._sp = true; const big = q.e.r >= 5 && Math.random() < 0.12, nm = big ? ["bus", "truck", "truck_flat"][Math.floor(Math.random() * 3)] : ["sedan", "sedan", "gentra", "gentra", "hatch", "hatch", "suv", "van", "taxi", "sedan", "delivery_van", "suv_luxury"][Math.floor(Math.random() * 12)], o = await makeVehicle(nm); this._sp = false; if (this.disposed) return;
+    const D = o.userData.dims, n = { obj: o, nm, e: q.e, s: q.s, dir: q.dir, l: q.l, x: q.P.x, z: q.P.z, yaw: Math.atan2(-q.P.dx, -q.P.dz), dx: q.P.dx, dz: q.P.dz, v: 6, k: rnd(0.8, 1.05), len: D.z, wid: D.x, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, mass: big ? 7 : 1.25, kx: 0, kz: 0, kw: 0, wait: 0 }; o.position.set(n.x, 0, n.z); o.rotation.order = "YXZ"; o.rotation.y = n.yaw; if (this.L.weather !== "day") headlights(o, { haze: 0.12 }); this.scene.add(o); this.npcs.push(n);
   }
   /* boʻlak oʻrtasi: s — chekka boshidan masofa, dir — yurish tomoni */
   lane(e, s, dir, l) { const q = this.W.at(e, s), i = Math.min(l, e.lanes - 1), o = e.ow ? -e.hw + (i + 0.5) * 2 * e.hw / e.lanes : e.hw * (i + 0.5) / e.lanes, dx = q.dx * dir, dz = q.dz * dir; return { x: q.x - dz * o, z: q.z + dx * o, dx, dz }; }
@@ -143,7 +171,7 @@ export class Erkin extends Game {
   drive(n, dt) {
     const W = this.W, p = this.player;
     if (n.free) { // zarba yegan mashina
-      const f = Math.exp(-dt * 1.7); n.x += n.kx * dt; n.z += n.kz * dt; n.kx *= f; n.kz *= f; n.yaw += n.kw * dt; n.kw *= Math.exp(-dt * 2.1); this.solid(n); if (this.t - n.free > 9 && Math.hypot(n.x - p.x, n.z - p.z) > 45) { this.removeNpc(n); return; } n.obj.position.set(n.x, W.onRoad(n.x, n.z) ? 0 : 0.14, n.z); n.obj.rotation.y = n.yaw; n.brakeMat.emissiveIntensity = Math.floor(this.t * 2) % 2 ? 2.5 : 0.2; return; }
+      const f = Math.exp(-dt * 1.7); n.x += n.kx * dt; n.z += n.kz * dt; n.kx *= f; n.kz *= f; n.yaw += n.kw * dt; n.kw *= Math.exp(-dt * 2.1); this.solid(n); if (!n.own && this.t - n.free > (n.parked ? 60 : 9) && Math.hypot(n.x - p.x, n.z - p.z) > 45) { this.removeNpc(n); return; } n.obj.position.set(n.x, W.onRoad(n.x, n.z) ? 0 : 0.14, n.z); n.obj.rotation.y = n.yaw; n.brakeMat.emissiveIntensity = !n.parked && Math.floor(this.t * 2) % 2 ? 2.5 : 0.2; return; }
     if (!W.E.has(n.e.i) || (n.nx && !W.E.has(n.nx[0].i))) { this.removeNpc(n); return; } // koʻchasi xotiradan olingan
     const e = n.e; let vt = (n.cur ? 5.5 : Math.min(e.lim / KMH, [3.5, 5, 6, 8, 12, 14.5, 16][e.r]) * n.k), rem = 1e9;
     if (!n.cur) { const end = n.dir > 0 ? e.L - e.tb : e.ta, ctl = n.dir > 0 ? e.cb : e.ca; rem = (end - n.s) * n.dir; if (!n.nx) n.nx = this.next(n) || 0; if (!n.nx) { if (rem < 3) { this.removeNpc(n); return; } } else { const q = W.at(n.nx[0], n.nx[1] > 0 ? 0 : n.nx[0].L), c = q.dx * n.nx[1] * n.dx + q.dz * n.nx[1] * n.dz, tv = c > 0.85 ? 13 : 4.6; vt = Math.min(vt, Math.sqrt(tv * tv + 2 * 2.2 * Math.max(0, rem))); }
@@ -171,8 +199,8 @@ export class Erkin extends Game {
     if (q.dead) { q.vy -= 9.8 * dt; q.obj.position.y = Math.max(0.05, q.obj.position.y + q.vy * dt); if (q.obj.position.y <= 0.05) { q.vy = 0; q.vx *= 0.86; q.vz *= 0.86; } q.x += q.vx * dt; q.z += q.vz * dt; q.obj.position.x = q.x; q.obj.position.z = q.z; if (this.t - q.dead > 8 && d > 40) this.place(q); return; }
     if (d > 110) { this.place(q); return; }
     const s = Math.sin(p.yaw), c = Math.cos(p.yaw), f = -dx * s - dz * c, l = dx * c - dz * s; // mashinaga nisbatan old va yon
-    if (p.v > 3 && f > 0 && f < p.v * 1.3 + 3 && Math.abs(l) < p.wid / 2 + 0.9 && !q.run) { q.run = this.t + 1.3; const g = l >= 0 ? 1 : -1; q.vx = c * g * 4.4; q.vz = -s * g * 4.4; q.ud.play("sprint", 0.08); }
-    if (Math.abs(l) < p.wid / 2 + 0.2 && Math.abs(f) < p.len / 2 + 0.2 && Math.max(p.v, p.back) > 1.5) { q.dead = this.t; q.ud.play("die", 0.05, true); q.vx = -s * p.v * 0.6 + c * Math.sign(l) * 1.5; q.vz = -c * p.v * 0.6 - s * Math.sign(l) * 1.5; q.vy = 2.6; p.v *= 0.8; sfx.crash(); this.shake = 0.5; this.hits++; this.rule("ped", "hushyor boʻling", 3); return; }
+    if (!p.foot && p.v > 3 && f > 0 && f < p.v * 1.3 + 3 && Math.abs(l) < p.wid / 2 + 0.9 && !q.run) { q.run = this.t + 1.3; const g = l >= 0 ? 1 : -1; q.vx = c * g * 4.4; q.vz = -s * g * 4.4; q.ud.play("sprint", 0.08); }
+    if (!p.foot && Math.abs(l) < p.wid / 2 + 0.2 && Math.abs(f) < p.len / 2 + 0.2 && Math.max(p.v, p.back) > 1.5) { q.dead = this.t; q.ud.play("die", 0.05, true); q.vx = -s * p.v * 0.6 + c * Math.sign(l) * 1.5; q.vz = -c * p.v * 0.6 - s * Math.sign(l) * 1.5; q.vy = 2.6; p.v *= 0.8; sfx.crash(); this.shake = 0.5; this.hits++; this.rule("ped", "hushyor boʻling", 3); return; }
     if (q.run) { q.x += q.vx * dt; q.z += q.vz * dt; if (this.t > q.run) { q.run = 0; q.back = 1; q.ud.play("walk"); } }
     else { q.s += q.dir * 1.15 * dt; if (q.s < q.e.ta + 1 || q.s > q.e.L - q.e.tb - 1) { q.dir *= -1; q.s = clamp(q.s, q.e.ta + 1.1, Math.max(q.e.ta + 1.2, q.e.L - q.e.tb - 1.1)); } const P = this.W.at(q.e, q.s), X = P.x - P.dz * q.o * q.sd, Z = P.z + P.dx * q.o * q.sd, m = Math.hypot(X - q.x, Z - q.z); const k = Math.min(1, 1.5 * dt / Math.max(m, 1e-3)); q.vx = (X - q.x) * k / dt || 0; q.vz = (Z - q.z) * k / dt || 0; q.x += (X - q.x) * k; q.z += (Z - q.z) * k; }
     q.road = this.W.onRoad(q.x, q.z); q.obj.position.set(q.x, q.road ? 0 : 0.14, q.z); if (Math.abs(q.vx) + Math.abs(q.vz) > 0.05) { const h = Math.atan2(-q.vx, -q.vz); q.obj.rotation.y += ang(h - q.obj.rotation.y) * (1 - Math.exp(-dt * 10)); }
@@ -193,14 +221,26 @@ export class Erkin extends Game {
     // burilish chirogʻi
     if (on && Math.abs(al) > 0.9 && mid) { const h = Math.atan2(hz, hx); if (this._le && this._le !== e && this._lh != null) { const t = ang(h - this._lh); if (Math.abs(t) > 0.9 && Math.abs(t) < 2.3 && e.r >= 3) { const dr = Math.sign(t); if (!(this.signal === dr || (this.t - (p.signalUsed ?? -9) < 9 && p.lastSignal === dr))) this.rule("sig", "", 10); this.signal = 0; } } this._le = e; this._lh = h; }
   }
+  /* salon koʻzgusi: orqa tomon har uch kadrda bir marta kichik oʻlchamda chiziladi */
+  render(dt) {
+    if (this._in && this.salon && !MOBILE && (this._mk = (this._mk || 0) + 1) % 3 === 1) {
+      const r = this.renderer, p = this.player; this.mrt ??= new THREE.WebGLRenderTarget(448, 118, { type: THREE.HalfFloatType, samples: 0 }); this.mcam ??= new THREE.PerspectiveCamera(17, 448 / 118, 0.5, 320); if (this.salon.mt !== this.mrt) { this.salon.mt = this.mrt; const t = this.mrt.texture; t.wrapS = THREE.RepeatWrapping; t.repeat.x = -1; t.offset.x = 1; this.salon.setMirror(t); }
+      const s = Math.sin(p.yaw), c = Math.cos(p.yaw), k = p.len / 2 + 0.1; this.mcam.position.set(p.x + s * k, 1.25, p.z + c * k); this.mcam.lookAt(p.x + s * 40, 0.9, p.z + c * 40); const o = p.obj.visible, tm = r.toneMapping, sh = r.shadowMap.autoUpdate; p.obj.visible = false; r.toneMapping = THREE.NoToneMapping; r.shadowMap.autoUpdate = false; r.setRenderTarget(this.mrt); r.render(this.scene, this.mcam); r.setRenderTarget(null); r.toneMapping = tm; r.shadowMap.autoUpdate = sh; p.obj.visible = o;
+    }
+    super.render(dt);
+  }
+  footCam(dt) {
+    const p = this.player, c = this.camera.position; this._cam = p.yaw + ang((this._cam ?? p.yaw) - p.yaw) * Math.exp(-dt * 6); const S = Math.sin(this._cam), C = Math.cos(this._cam), v = this.view || 0; if (v === 1) { c.set(p.x + S * 6, 14, p.z + C * 6); this.camera.lookAt(p.x, 1, p.z); this._look = null; return; }
+    let R = v === 2 ? 2.2 : 4; for (let r = 0.4; r <= R; r += 0.3) if (this.blocked(p.x + S * r, p.z + C * r, 0.12)) { R = Math.max(0.7, r - 0.35); break; } this._fr = Math.min(R, (this._fr ?? R) + dt * 3); c.set(p.x + S * this._fr + C * 0.45, p.y + 1.95 + this._fr * 0.08, p.z + C * this._fr - S * 0.45); this.camera.lookAt(p.x - S * 5 + C * 0.3, p.y + 1.15, p.z - C * 5 - S * 0.3); this._look = null; this._near = 0; this._ck = 1;
+  }
   updateCamera(dt, snap) {
     if (this.state === "ready" && !this.debugCam) { const p = this.player, a = performance.now() / 9000 + 0.7, R = Math.max(6, p.len * 1.25), c = this.camera; c.position.set(p.x + Math.sin(p.yaw + a) * R, 1.9 + p.len * 0.12, p.z + Math.cos(p.yaw + a) * R); c.lookAt(p.x, 0.85, p.z); this._look = null; return; }
-    if (this.state === "pause") return; if (this.view === 2 && !this.salon) this.view = 0; const p = this.player; if (this.debugCam) return; this._cam = p.yaw + ang((this._cam ?? p.yaw) - p.yaw); super.updateCamera(dt, snap);
+    if (this.state === "pause") return; if (this.player.foot && !this.debugCam) { this.footCam(dt, snap); return; } if (this.view === 2 && !this.salon) this.view = 0; const p = this.player; if (this.debugCam) return; this._cam = p.yaw + ang((this._cam ?? p.yaw) - p.yaw); super.updateCamera(dt, snap);
     // uzun mashinada kamera uzoqroq, devor orqasiga oʻtib ketmasin
     if (!this.view) { const c = this.camera.position; if (p.len > 6) { const s = Math.sin(this._cam), k = Math.cos(this._cam); c.x += s * 5; c.z += k * 5; c.y += 1.6; this.camera.lookAt(this._look); } const dx = c.x - p.x, dz = c.z - p.z; let t = 1; for (let i = 2; i <= 12; i++) { const X = p.x + dx * i / 12, Z = p.z + dz * i / 12; for (const w of this.W.walls(X, Z)) { if (w.r) continue; const ux = w.bx - w.ax, uz = w.bz - w.az, den = dx * uz - dz * ux; if (Math.abs(den) < 1e-6) continue; const a = ((w.ax - p.x) * uz - (w.az - p.z) * ux) / den, b = ((w.ax - p.x) * dz - (w.az - p.z) * dx) / den; if (a > 0.05 && a < t && b >= 0 && b <= 1) t = a; } } if (t < 1) { const k = Math.max(0.25, t - 0.06); this._ck = Math.min(this._ck ?? 1, k); } this._ck = Math.min(1, (this._ck ?? 1) + dt * 0.7); if (this._ck < 1) { c.x = p.x + dx * this._ck; c.z = p.z + dz * this._ck; c.y += (1 - this._ck) * 1.4; this.camera.lookAt(this._look); } }
   }
   hud(force) {
-    if (!this.hooks.onHud || (!force && this.t - (this._hudT || 0) < 0.08)) return; this._hudT = this.t; const p = this.player; this.hooks.onHud({ speed: Math.round((p.v || p.back) * KMH), limit: this.limit, street: this.street, light: this.light, signal: this.signal, msgs: this.msgs.map(m => ({ t: m.t, kind: m.kind })), sum: this.sum, n: this.log.length, flash: this.flash, state: this.state, dent: this.dent || 0, goal: this.goal ? Math.round(Math.hypot(this.goal.x - p.x, this.goal.z - p.z)) : null }); this.map?.();
+    if (!this.hooks.onHud || (!force && this.t - (this._hudT || 0) < 0.08)) return; this._hudT = this.t; const p = this.player; this.hooks.onHud({ speed: Math.round((p.v || p.back) * KMH), limit: this.limit, street: this.street, light: this.light, signal: this.signal, msgs: this.msgs.map(m => ({ t: m.t, kind: m.kind })), sum: this.sum, n: this.log.length, flash: this.flash, state: this.state, dent: this.dent || 0, foot: !!p.foot, can: p.foot ? (this.nearCar && !p.down ? "kir" : null) : Math.max(p.v, p.back) < 1.5 ? "chiq" : null, goal: this.goal ? Math.round(Math.hypot(this.goal.x - p.x, this.goal.z - p.z)) : null }); this.map?.();
   }
   /* Navigator: xaritada bosilgan joygacha eng qisqa ruxsat etilgan yoʻl */
   async setGoal(x, z) {

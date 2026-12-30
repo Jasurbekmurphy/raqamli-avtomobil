@@ -55,6 +55,7 @@ export const sfx = {
   ui() { sample("ui", 0.5); },
   bell() { for (let i = 0; i < 2; i++) { tone("sine", 880, 880, 0.22, 0.06, i * 0.45); tone("sine", 1320, 1320, 0.16, 0.025, i * 0.45); } },
   phone() { for (let i = 0; i < 4; i++) { tone("sine", 1320, 1320, 0.08, 0.1, i * 0.16); } },
+  door() { noise(0.09, 0.5, 420); setTimeout(() => noise(0.14, 0.7, 240), 60); },
   bump() { noise(0.22, 0.6, 180); setTimeout(() => noise(0.18, 0.4, 160), 130); }
 };
 

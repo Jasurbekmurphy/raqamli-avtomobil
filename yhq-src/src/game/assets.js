@@ -213,13 +213,13 @@ export async function scatter(scene, name, items, shadow = true) {
 /* ---------- avtomobillar ---------- */
 const PAINTS = [0xf1f1ee, 0xf1f1ee, 0xf1f1ee, 0xe9e9e6, 0xb9bdc0, 0xa2a7ab, 0x15171a, 0x1b1d20, 0x5a5f64, 0x7d1016, 0x1b3a63, 0xb7a98a, 0x23422f];
 const SPEC = {
-  player: { m: "sedan", paint: 0x0d3f8f }, sedan: { m: "sedan" }, sedan_sports: { m: "sedan" }, taxi: { m: "sedan", paint: 0xf2b705, taxi: true }, suv: { m: "suv" }, suv_luxury: { m: "suv", paint: 0x101215 },
+  player: { m: "sedan", paint: 0x0d3f8f }, sedan: { m: "sedan" }, sedan_sports: { m: "gentra" }, gentra: { m: "gentra" }, taxi: { m: "sedan", paint: 0xf2b705, taxi: true }, suv: { m: "suv" }, suv_luxury: { m: "suv", paint: 0x101215 },
   van: { m: "minivan" }, delivery_van: { m: "van", paint: 0xf1f1ee }, hatchback_sports: { m: "hatch" }, hatch: { m: "hatch" }, bus: { m: "bus", paint: 0x1f7a4a }, truck: { m: "truck", paint: 0x1f4f8a }, truck_flat: { m: "truck", paint: 0xb5b8ba },
   garbage_truck: { m: "truck", paint: 0xc4581a }, police_car: { m: "sedan", paint: 0xf3f4f4, stripe: [0.50, 0.70, 0x0c3f9e] }, ambulance: { m: "van", paint: 0xf5f5f3, stripe: [0.85, 1.12, 0xc4161c] }
 };
-export const CARS = ["sedan", "sedan", "hatch", "hatch", "suv", "van", "taxi", "delivery_van", "sedan_sports", "suv_luxury"];
+export const CARS = ["sedan", "gentra", "hatch", "hatch", "suv", "van", "taxi", "delivery_van", "sedan_sports", "suv_luxury"];
 export const BIG = ["truck", "bus", "truck_flat"];
-export const VEHICLE_FILES = ["sedan", "hatch", "suv", "minivan", "van", "bus", "truck"].flatMap(n => ["r_" + n, "r_" + n + "_l"]);
+export const VEHICLE_FILES = ["sedan", "gentra", "hatch", "suv", "minivan", "van", "bus", "truck"].flatMap(n => ["r_" + n, "r_" + n + "_l"]);
 
 function plate() {
   const L = "ABCDEFHKLMNOPRSTUXYZ", r = (n) => Math.floor(Math.random() * n), c = document.createElement("canvas"); c.width = 512; c.height = 112; const g = c.getContext("2d");
@@ -276,7 +276,7 @@ export async function makeVehicle(name, clr) {
       if (/^wheel/.test(q.name) && !/^wheel/.test(q.parent?.name || "")) wheels.push(q);
       if (!q.isMesh) return;
       const n = q.material.name; q.castShadow = !/lamp|led|tail|amber|gap/.test(n); q.receiveShadow = true;
-      q.material = /^plate/.test(q.name) || /^plate/.test(q.parent?.name || "") ? pl : n === "paint" ? paint : n === "tail" ? brakeMat : cmat(n === "glass" && !i && /sedan|hatch|suv/.test(spec.m) ? "glasst" : n);
+      q.material = /^plate/.test(q.name) || /^plate/.test(q.parent?.name || "") ? pl : n === "paint" ? paint : n === "tail" ? brakeMat : cmat(n === "glass" && !i && /sedan|gentra|hatch|suv/.test(spec.m) ? "glasst" : n);
     });
     lod.addLevel(o, i ? (MOBILE ? 18 : 38) : 0);
   });
