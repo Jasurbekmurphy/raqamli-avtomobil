@@ -266,7 +266,9 @@ def belgi(codes,x,y,h=0,*a):
     top=float(next((q[1:] for q in a if q[0]=="t"),2.0+yy)); z=top; M=Matrix.Translation((x,y,0))@R_(h); ob=[]
     for c,W,Hh in H:
         m=texmat("b_"+c,"/tmp/w/belgi/"+c.replace(":","_")+".png",.22,.4,True,True); o=mk("belgi",[(-W/2,-.06,z-Hh),(W/2,-.06,z-Hh),(W/2,-.06,z),(-W/2,-.06,z)],[(0,1,2,3)],m,uv=[(0,0),(1,0),(1,1),(0,1)]); ob.append(o); z-=Hh+.04
-    ob.append(cyl("ustun",.036,.036,top-.05,(0,0,(top-.05)/2),newmat("ustun",(.42,.44,.46),.4,.8)))
+    of=float(next((q[1:] for q in a if q[0]=="o"),0))   # o5: belgi yo'l ustida, tirgak 5 m o'ngda
+    if of: [ob.append(x) for x in (cub("ustun",(.2,.2,top+.25),(of,.1,(top+.25)/2),newmat("ustunk",(.62,.64,.66),.4,.6),.02),cub("ustun",(of+.3,.16,.16),(of/2-.05,.1,top+.16),newmat("ustunk",(.62,.64,.66),.4,.6),.02))]
+    else: ob.append(cyl("ustun",.036,.036,top-.05,(0,0,(top-.05)/2),newmat("ustun",(.42,.44,.46),.4,.8)))
     for o in ob: o.matrix_world=M@o.matrix_basis
 ARW={"L":180,"T":90,"R":0,"U":None}
 def arrowmesh(n,d,r,M,m):

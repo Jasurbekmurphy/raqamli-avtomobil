@@ -1,7 +1,7 @@
 // KM.17 3D yoʻl simulyatori: har bir xatoning oqibati koʻrsatiladi.
 // Koordinatalar: oʻyinchi -Z yoʻnalishida harakatlanadi, d = -z (start chizigʻidan masofa). Oʻng tomonlama harakat.
 import * as THREE from "three";
-import { makeVehicle, makePerson, preload, CARS, BIG, PEOPLE, KIDS, VEHICLE_FILES, MOBILE, tex, setCarEnv } from "./assets.js";
+import { AVTO_FILES, makeVehicle, makePerson, preload, CARS, BIG, PEOPLE, KIDS, VEHICLE_FILES, MOBILE, tex, setCarEnv } from "./assets.js";
 import { buildCity, cityFiles, setupSky, moveSun } from "./city.js";
 import { signTexture } from "./textures.js";
 import { sfx, engineSound, engineUpdate, audioCtx } from "./audio.js";
@@ -70,13 +70,15 @@ export class Game {
     this.camera = new THREE.PerspectiveCamera(55, 1, 0.15, 1600);
     await setupSky(this);
     const feats = (this.L.features || []).map(f => f.type), cop = feats.some(t => t === "post" || t === "regulator");
-    await preload([...VEHICLE_FILES, ...PEOPLE.map(n => "h_" + n), ...KIDS.map(n => "h_" + n), ...(cop ? ["h_ypx"] : []), ...cityFiles(this.L)], onProgress);
+    await preload([...(/^(malibu|tracker|traverse)/.test(this.L.playerCar || "") ? AVTO_FILES : []), ...VEHICLE_FILES, ...PEOPLE.map(n => "h_" + n), ...KIDS.map(n => "h_" + n), ...(cop ? ["h_ypx"] : []), ...cityFiles(this.L)], onProgress);
     if (this.disposed) return;
     await this.buildWorld();
     applyMood(this, this.L.weather); this.setQuality(quality.get());
     await this.buildFeatures();
     this.signs = []; this.scene.children.forEach(o => { const q = o.userData.sign; if (q && o.position.x > 0 && Math.abs(o.rotation.y) < 0.1) this.signs.push({ ...q, id: q.type + (q.o.n || ""), z: o.position.z }); });
-    this.player = await this.makePlayer();
+    this.player = await this.makePlayer(this.L.paint);
+    // saqlangan joydan davom etish: orqada qolgan vaziyatlar qayta ishlamaydi
+    if (this.L.from) { const p = this.player; p.z = -this.L.from; p.obj.position.z = p.z; for (const f of this.features) if (f.d < this.L.from && f.type !== "belgi") { if (f.type === "limit") this.limit = f.n || this.L.limit || 70; f.update = null; f.stopLine = null; f.slow = 0; f.lane = null; } }
     this.resize();
     this._onResize = () => this.resize();
     window.addEventListener("resize", this._onResize); this._ro = new ResizeObserver(this._onResize); this._ro.observe(this.canvas);
@@ -187,7 +189,7 @@ export class Game {
     const sc = this.scene, len = this.length, R = rng(this.L.seed || 7);
     const rain = this.L.weather === "rain";
     // kesishmalar (koʻndalang yoʻllar)
-    this.cross = (this.L.features || []).filter(f => ["light", "stop", "yield", "regulator", "junction"].includes(f.type)).map(f => f.d);
+    this.cross = (this.L.features || []).filter(f => ["light", "stop", "yield", "regulator", "junction", "yon", "teng", "burilma"].includes(f.type)).map(f => f.d);
     this.rails = (this.L.features || []).filter(f => f.type === "rail").map(f => f.d);
     const crossHalf = W + 0.6;
     this.crossHalf = crossHalf;
@@ -264,7 +266,7 @@ export class Game {
 
   /* ---------- oʻyinchi ---------- */
   async makePlayer(paint) {
-    const o = await makeVehicle(this.L.playerCar || "player", paint);
+    const o = await makeVehicle(this.L.playerCar || "player", paint, true);
     o.position.set(this.laneX(0), 0, 0);
     this.scene.add(o); if (["night", "dusk", "rain", "fog", "snow"].includes(this.L.weather)) headlights(o, { beam: this.L.weather === "night", haze: { night: 0.13, fog: 0.16, rain: 0.09, dusk: 0.05, snow: 0.07 }[this.L.weather] });
     // burilish koʻrsatkichlari
@@ -717,7 +719,7 @@ export class Game {
     const p = this.player, A = this.auto;
     const d = -p.z;
     if (A.until && d > A.until && A.mode !== "doom") { this.auto = this.demo ? { mode: "smart" } : null; return [0, 0]; }
-    let vt = (this.limit - 8) / KMH;
+    let vt = (this.limit - (this.limit <= 30 ? 3 : 8)) / KMH; const ln = A.mode === "smart" && this.features.find(f => f.lane?.(d)); if (A.mode === "smart" && !this.demo) this.p_lane(ln ? -1 : 0);
     if (A.mode === "doom") vt = A.v;
     else if (A.mode === "go") vt = Math.max(13, p.v);
     else if (A.mode === "slow") vt = 5;
@@ -730,6 +732,7 @@ export class Game {
     const e = vt - p.v;
     return e > 0.2 ? [clamp(e * 0.6, 0, 1), 0] : e < -0.2 ? [0, clamp(-e * 0.5, 0, 1)] : [0, 0];
   }
+  p_lane(l) { const p = this.player; if (p.lane === l) return; this.signal = l < 0 ? -1 : 1; p.signalUsed = this.t; p.lastSignal = this.signal; p.lane = l; this._sig = this.t + 1.6; }
   obstacleAheadP(fake) {
     let best = Infinity;
     const s = -fake.z;
@@ -1157,7 +1160,7 @@ const FEATURES = {
   limit: {
     async build() {
       const g = this.g;
-      for (const side of [1, -1]) {
+      if (this.post !== false) for (const side of [1, -1]) {
         const s = signPost(this.n ? "speed" : "speedEnd", { n: this.n || this.prev || 40 });
         s.position.set(side * (g.roadHalf + 0.7), 0.16, -this.d); g.scene.add(s);
         if (this.extra) { const s2 = signPost(this.extra, {}, 3.6); s2.position.set(side * (g.roadHalf + 0.7), 0.16, -this.d - 0.05); g.scene.add(s2); }
@@ -1282,7 +1285,7 @@ const FEATURES = {
   noOvertake: {
     hint: "Quvib oʻtish taqiqlangan",
     async build() {
-      const g = this.g; const s = signPost("noOvertake"); s.position.set(g.roadHalf + 0.7, 0.16, -this.d); g.scene.add(s);
+      const g = this.g; if (this.post === false) return; const s = signPost("noOvertake"); s.position.set(g.roadHalf + 0.7, 0.16, -this.d); g.scene.add(s);
       const s2 = signPost("noOvertake"); s2.position.set(-g.roadHalf - 0.7, 0.16, -this.d); g.scene.add(s2);
     }
   },
@@ -1581,4 +1584,4 @@ const FEATURES = {
   }
 };
 
-export { FEATURES, W, signPost };
+export { FEATURES, W, signPost, cone, crossSpawn, box, white, poleM, darkM, mat };

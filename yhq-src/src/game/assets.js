@@ -217,6 +217,9 @@ const SPEC = {
   van: { m: "minivan" }, delivery_van: { m: "van", paint: 0xf1f1ee }, hatchback_sports: { m: "hatch" }, hatch: { m: "hatch" }, bus: { m: "bus", paint: 0x1f7a4a }, truck: { m: "truck", paint: 0x1f4f8a }, truck_flat: { m: "truck", paint: 0xb5b8ba },
   garbage_truck: { m: "truck", paint: 0xc4581a }, police_car: { m: "sedan", paint: 0xf3f4f4, stripe: [0.50, 0.70, 0x0c3f9e] }, ambulance: { m: "van", paint: 0xf5f5f3, stripe: [0.85, 1.12, 0xc4161c] }
 };
+/* haqiqiy modellar (Sketchfab, mualliflari saytda koʻrsatilgan): top — salonli, m — yaqindagi, l — uzoqdagi */
+for (const n of ["malibu", "malibu_ls", "tracker", "traverse"]) SPEC[n] = { a: n };
+export const AVTO_FILES = ["malibu", "malibu_ls", "tracker", "traverse"].flatMap(n => [`a_${n}_m`, `a_${n}_l`]);
 export const CARS = ["sedan", "gentra", "hatch", "hatch", "suv", "van", "taxi", "delivery_van", "sedan_sports", "suv_luxury"];
 export const BIG = ["truck", "bus", "truck_flat"];
 export const VEHICLE_FILES = ["sedan", "gentra", "hatch", "suv", "minivan", "van", "bus", "truck"].flatMap(n => ["r_" + n, "r_" + n + "_l"]);
@@ -233,6 +236,8 @@ const getPlate = () => { if (plates.length < 10) { plates.push(plate()); return 
 
 const CM = {
   glasst: () => phy({ color: 0x0c1114, roughness: 0.03, ior: 1.9, envMapIntensity: 1.25, transparent: true, opacity: 0.5, side: THREE.DoubleSide }), jacket: () => std({ color: 0x27324a, roughness: 0.9 }), skin: () => std({ color: 0xc08a68, roughness: 0.65 }), hair: () => std({ color: 0x17120f, roughness: 0.85 }),
+  vmatte: () => std({ vertexColors: true, roughness: 0.78 }), vgloss: () => std({ vertexColors: true, roughness: 0.2, envMapIntensity: 0.8 }), vmetal: () => std({ vertexColors: true, metalness: 0.85, roughness: 0.34 }), vchrome: () => std({ vertexColors: true, metalness: 1, roughness: 0.14, envMapIntensity: 1.3 }),
+  lampg: () => phy({ color: 0xe8eef2, roughness: 0.03, transparent: true, opacity: 0.16, envMapIntensity: 1.4, depthWrite: false }), glassh: () => phy({ color: 0x0a0f12, roughness: 0.02, ior: 1.9, envMapIntensity: 1.3, transparent: true, opacity: 0.38, side: THREE.DoubleSide, depthWrite: false }),
   glass: () => phy({ color: 0x07090b, roughness: 0.03, ior: 2.0, envMapIntensity: 1.2 }), black: () => std({ color: 0x0d0e10, roughness: 0.55 }), gap: () => std({ color: 0x020202, roughness: 1 }), chrome: () => std({ color: 0xd8dadb, metalness: 1, roughness: 0.16 }),
   lamp: () => phy({ color: 0xdfe5ea, roughness: 0.05, metalness: 0.5, clearcoat: 1, emissive: 0xffffff, emissiveIntensity: 0.12 }), led: () => std({ color: 0xffffff, emissive: 0xffffff, emissiveIntensity: 1.1 }), tailb: () => std({ color: 0xb0161a, roughness: 0.15, emissive: 0xff2018, emissiveIntensity: 0.25 }),
   amber: () => std({ color: 0xc96a06, roughness: 0.25 }), tyre: () => std({ color: 0x17181a, roughness: 0.95 }), rim: () => std({ color: 0xa9adb1, metalness: 0.9, roughness: 0.3 }), disc: () => std({ color: 0x3a3d40, metalness: 0.8, roughness: 0.4 }),
@@ -265,23 +270,25 @@ function blobMat() {
 }
 
 /* Avtomobil: oldi -Z ga qaragan, haqiqiy oʻlchamda (metr) */
-export async function makeVehicle(name, clr) {
+export async function makeVehicle(name, clr, top) {
   const S0 = SPEC[name] || SPEC.sedan, spec = clr == null ? S0 : { ...S0, paint: clr };
-  const still = import.meta.env.DEV && window.__still, [hi, lo] = still ? await loader.loadAsync(`/stills/q_${spec.m}.glb`).then(q => [q, q]) : await Promise.all([load("r_" + spec.m), load("r_" + spec.m + "_l")]);
+  const A = spec.a && `a_${spec.a}`, L3 = A && await Promise.all([top ? load(A).catch(() => null) : null, load(A + "_m"), load(A + "_l")]).then(q => q.filter(Boolean));
+  const still = !A && import.meta.env.DEV && window.__still, LV = A ? L3 : still ? await loader.loadAsync(`/stills/q_${spec.m}.glb`).then(q => [q, q]) : await Promise.all([load("r_" + spec.m), load("r_" + spec.m + "_l")]);
   const paint = paintMat(spec), brakeMat = std({ name: "car:tail", color: 0x8f0a0c, roughness: 0.12, emissive: 0xff1408, emissiveIntensity: 0.22 }), pl = getPlate();
   const wheels = [], lod = new THREE.LOD();
-  [hi, lo].forEach((g, i) => {
+  const HI = A && top && LV.length > 2, V = { matte: "vmatte", gloss: "vgloss", metal: "vmetal", chrome: "vchrome" };
+  LV.forEach((g, i) => {
     const o = g.scene.clone(true);
     o.traverse(q => {
       if (/^wheel/.test(q.name) && !/^wheel/.test(q.parent?.name || "")) wheels.push(q);
       if (!q.isMesh) return;
-      const n = q.material.name; q.castShadow = !/lamp|led|tail|amber|gap/.test(n); q.receiveShadow = true;
-      q.material = /^plate/.test(q.name) || /^plate/.test(q.parent?.name || "") ? pl : n === "paint" ? paint : n === "tail" ? brakeMat : cmat(n === "glass" && !i && /sedan|gentra|hatch|suv/.test(spec.m) ? "glasst" : n);
+      const n = q.material.name; q.castShadow = HI && !i ? /paint|tyre|glass/.test(n) : !/lamp|led|tail|amber|gap/.test(n); q.receiveShadow = true;
+      q.material = /^plate/.test(q.name) || /^plate/.test(q.parent?.name || "") ? pl : n === "paint" ? paint : n === "tail" ? brakeMat : A ? cmat(V[n] || (n === "glass" && HI && !i ? "glassh" : n)) : cmat(n === "glass" && !i && /sedan|gentra|hatch|suv/.test(spec.m) ? "glasst" : n);
     });
-    lod.addLevel(o, i ? (MOBILE ? 18 : 38) : 0);
+    lod.addLevel(o, HI ? [0, 14, MOBILE ? 26 : 48][i] : i ? (MOBILE ? 18 : 38) : 0);
   });
   const wrap = new THREE.Group(); wrap.add(lod);
-  const dims = new THREE.Box3().setFromObject(lod.levels[1].object).getSize(new THREE.Vector3());
+  const dims = new THREE.Box3().setFromObject(lod.levels[lod.levels.length - 1].object).getSize(new THREE.Vector3());
   const big = dims.z > 6.2; dims.x = Math.min(dims.x, big ? 2.45 : 1.84);
   const sh = new THREE.Mesh(new THREE.PlaneGeometry(dims.x * 1.45, dims.z * 1.2), blobMat()); sh.rotation.x = -Math.PI / 2; sh.position.y = 0.024; sh.renderOrder = 1; wrap.add(sh);
   if (spec.taxi) {

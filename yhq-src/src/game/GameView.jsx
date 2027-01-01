@@ -4,6 +4,8 @@ import { VIOL } from "./rules.js";
 import { FINES, BHM, som } from "../data/fines.js";
 import { sfx, setMuted, isMuted } from "./audio.js";
 import { signDataURL } from "./textures.js";
+import { voice } from "./audio.js";
+import { SafarTop, SafarBrief, SafarEnd } from "./SafarUI.jsx";
 
 export const progress = {
   get() { try { return JSON.parse(localStorage.getItem("yhq_progress") || "{}"); } catch { return {}; } },
@@ -87,21 +89,25 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
   const [muted, setMute] = useState(isMuted());
   const [run, setRun] = useState(0);
   const [full, setFull] = useState(false);
+  const S = level.safar, [avto, setAvto] = useState(false), from = useRef(0), natija = useRef(null);
 
+  // past ekranli telefonda oʻyin oynasi toʻliq koʻrinib tursin
+  useEffect(() => { if (S && innerHeight < 560) wrap.current?.scrollIntoView({ block: "end" }); }, [S]);
   useEffect(() => {
     let g;
     setPhase("loading"); setEnd(null); setHud(null); setDecision(null); setCheck(null); setPhone(null);
     const L = { ...level.world, opts: { docs: level.docs ? docs : null } };
+    if (S) { let m = {}; try { m = JSON.parse(localStorage.getItem("yhq_mashina")) || {}; } catch { /* xotira yopiq */ } Object.assign(L, { from: from.current, natija: natija.current, playerCar: /^(malibu|malibu_ls|tracker|traverse)$/.test(m.id) ? m.id : "malibu", paint: m.id ? m.c : 0xd9dde0 }); }
     g = new Game(cv.current, L, {
       onHud: h => setHud(h),
       onDecision: d => { sfx.ui(); setDecision(d); },
       onPhone: cb => { setPhone({ cb }); },
       onCheck: (res, cb) => setCheck({ res, cb }),
-      onEnd: r => { setEnd(r); setPhase("end"); if (r.ok) progress.set(level.id, r.score >= 90 ? 3 : r.score >= 70 ? 2 : 1); }
+      onEnd: r => { if (S) { if (r.ok) voice.now("tamom"); else voice.now("xato"); } setEnd(r); setPhase("end"); if (r.ok && !g._av) progress.set(level.id, r.score >= 90 ? 3 : r.score >= 70 ? 2 : 1); }
     });
     game.current = g; window.__yhq = g;
     g.init(p => setLoad(p)).then(() => { if (!g.disposed) setPhase("brief"); }).catch(e => { console.error(e); });
-    return () => g.dispose();
+    return () => { voice.stop(); g.dispose(); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [level.id, run]);
 
@@ -117,7 +123,7 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
       else if (e.code === "ArrowUp" || e.code === "ArrowDown") e.preventDefault(); // sahifa surilib ketmasin
       else if (e.code === "KeyB") g.toggleBelt();
       else if (e.code === "KeyC") g.view = ((g.view || 0) + 1) % 3;
-      else if (e.code === "Enter" && phase === "brief") begin();
+      else if (e.code === "Enter" && phase === "brief") S ? goSafar(false) : begin();
     };
     const up = e => {
       const g = game.current; if (!g) return;
@@ -139,7 +145,11 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
     setTimeout(() => wrap.current && wrap.current.focus(), 50);
   }, [docs, level.docs, level.task]);
 
-  const restart = () => setRun(r => r + 1);
+  const restart = () => { // safarda urilishdan keyin oxirgi belgidan davom etiladi
+    from.current = 0; natija.current = null; if (S && end && !end.ok) { natija.current = game.current?.saf?.res; const b = S.b[game.current?.saf?.i ?? 0]; from.current = Math.max(0, b.d - 95); } setRun(r => r + 1);
+  };
+  const setAuto = v => { const g = game.current; g.auto = v ? { mode: "smart" } : null; g._av = g._av || v; if (!v) { g.signal = 0; } setAvto(v); };
+  const goSafar = async v => { if (TOUCH) enterFull(); const g = game.current; setPhase("play"); g.start(); setAuto(v); const m = await import("./safar.js"); voice.preload(m.safarOvoz(S)); if (!from.current) voice.say(S.id + "_0"); setTimeout(() => wrap.current?.focus(), 50); };
   const enterFull = async () => {
     const el = wrap.current; if (!el || document.fullscreenElement) return;
     if (!el.requestFullscreen && !el.webkitRequestFullscreen) { setFull(true); return; } // iPhone: sahifa ustiga yoyiladi
@@ -152,7 +162,7 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
   const speedCol = hud && hud.speed > hud.limit ? "text-red-400" : "text-white";
 
   return (
-    <div ref={wrap} tabIndex={-1} className={`game-wrap relative w-full overflow-hidden bg-black outline-none ${full ? "full" : "rounded-2xl"}`}>
+    <div ref={wrap} tabIndex={-1} className={`game-wrap ${S ? "saf" : ""} relative w-full overflow-hidden bg-black outline-none ${full ? "full" : "rounded-2xl"}`}>
       <canvas ref={cv} className="absolute inset-0 h-full w-full" />
 
       {/* chaqnash (kamera / urilish) */}
@@ -170,7 +180,8 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
       )}
 
       {/* topshiriq */}
-      {phase === "brief" && (
+      {phase === "brief" && S && <SafarBrief s={S} from={from.current} onGo={goSafar} onExit={onExit} />}
+      {phase === "brief" && !S && (
         <div className="absolute inset-0 grid place-items-center overflow-auto bg-black/55 p-3 backdrop-blur-[2px]">
           <div className="game-card max-w-xl">
             <div className="mb-1 text-xs font-bold uppercase tracking-[.2em] text-amber-400">{level.tag || "Missiya"}</div>
@@ -221,12 +232,13 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
             <img src={signDataURL("speed", { n: hud.limit })} className="hud-limit" alt={`Cheklov ${hud.limit}`} />
             <div className="hud-info">
               <div className="hud-pill">Ball: <b>{Math.max(0, hud.score)}</b>{hud.fines > 0 && <span className="ml-2 text-red-300">Jarima: {hud.fines}</span>}</div>
-              {hud.next && hud.next.dist < 220 && <div className="hud-pill">{hud.next.t}: <b>{Math.max(0, hud.next.dist)} m</b></div>}
+              {!S && hud.next && hud.next.dist < 220 && <div className="hud-pill">{hud.next.t}: <b>{Math.max(0, hud.next.dist)} m</b></div>}
               {hud.lead && <div className={`hud-pill ${hud.lead.sec < 1.2 ? "!bg-red-600/85" : hud.lead.sec < 2 ? "!bg-amber-600/85" : ""}`}>Masofa: <b>{Math.max(0, Math.round(hud.lead.gap))} m</b> · {hud.lead.sec > 8 ? "—" : hud.lead.sec.toFixed(1) + " s"}</div>}
             </div>
           </div>
           {/* oldindagi yoʻl belgisi yirik koʻrinishda */}
-          {hud.sign && hud.state === "drive" && <SignCard s={hud.sign} />}
+          {S && <SafarTop s={S} saf={game.current.saf} />}
+          {!S && hud.sign && hud.state === "drive" && <SignCard s={hud.sign} />}
           <div className="hud-msgs">{hud.msgs.slice(-2).map((m, i) => <div key={i + m.t} className={`hud-msg ${m.kind}`}>{m.t}</div>)}</div>
           <div className="hud-tools">
             <button className="hud-btn" onClick={() => { const m = !muted; setMuted(m); setMute(m); }} title="Ovoz" aria-label="Ovoz"><Ic d={muted ? IC.off : IC.on} /></button>
@@ -234,6 +246,7 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
             <button className="hud-btn" onClick={() => { game.current.view = ((game.current.view || 0) + 1) % 3; }} title="Kamera (C)" aria-label="Kamera"><Ic d={IC.cam} /></button>
             <button className="hud-btn text-xs font-extrabold" onClick={() => { const Q = ["auto", "2", "1", "0"], v = Q[(Q.indexOf(quality.get()) + 1) % 4], g = game.current; quality.set(v); g.setQuality(v); g.resize(); g.msg("Grafika sifati: " + { auto: "avtomatik", 2: "yuqori", 1: "oʻrta", 0: "past (tez)" }[v], "info", 3); }} title="Grafika sifati (avto, yuqori, oʻrta, past)">HD</button>
           </div>
+          {S && <button className={`saf-avto ${avto ? "on" : ""}`} onClick={() => setAuto(!avto)}>{avto ? "Rulni olish" : "Avtopilot"}</button>}
           {/* boshqaruv */}
           <SteerPad onSteer={x => game.current.steer(x)} />
           <div className="hud-right">
@@ -294,10 +307,11 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
       {/* inspektor tekshiruvi */}
       {check && <CheckModal check={check} level={level} docs={docs} onDone={(f) => { check.cb(f); setCheck(null); }} />}
 
+      {phase === "end" && end?.ok && S && <SafarEnd s={S} end={end} saf={game.current.saf} auto={game.current._av} onRestart={restart} onNext={onNext} onExit={onExit} />}
       {/* natija */}
-      {phase === "end" && end && (
+      {phase === "end" && end && !(end.ok && S) && (
         <div className="absolute inset-0 grid place-items-center overflow-auto bg-black/60 p-3">
-          {end.ok ? (
+          {end.ok && S ? null : end.ok ? (
             <div className="game-card max-w-lg text-center">
               <div className="text-xs font-bold uppercase tracking-[.25em] text-green-400">Missiya bajarildi</div>
               <h2 className="my-2 font-display text-3xl font-extrabold uppercase text-white">Xavfsiz yetib keldingiz!</h2>
@@ -335,9 +349,9 @@ export default function GameView({ level, onExit, onNext, lessonHref }) {
                 {v.extraText && <div className="mt-2 text-white/80">{v.extraText}</div>}
               </div>
               <div className="flex flex-wrap gap-2">
-                <button onClick={restart} className="btn-go">↻ Qayta urinish</button>
+                <button onClick={restart} className="btn-go">↻ {S ? "Shu belgidan davom etish" : "Qayta urinish"}</button>
                 {lessonHref && <a href={lessonHref} className="btn-ghost2">Dars matnini oʻqish</a>}
-                {onExit && <button onClick={onExit} className="btn-ghost2">Missiyalar</button>}
+                {onExit && <button onClick={onExit} className="btn-ghost2">{S ? "Safarlar" : "Missiyalar"}</button>}
               </div>
             </div>
           )}

@@ -1,7 +1,7 @@
 // Erkin haydash: haqiqiy Andijon koʻchalari. Mashina istalgan joyga yuradi, urilganda mashinalar itariladi, qoidabuzarlik jarimaga yoziladi.
 import * as THREE from "three";
 import { Game, quality } from "./Engine.js";
-import { makePerson, makeVehicle, preload, PEOPLE, VEHICLE_FILES, MOBILE, setCarEnv, ROAD } from "./assets.js";
+import { makePerson, makeVehicle, preload, PEOPLE, VEHICLE_FILES, AVTO_FILES, MOBILE, setCarEnv, ROAD } from "./assets.js";
 import { setupSky } from "./city.js";
 import { applyMood, headlights } from "./mood.js";
 import { Shahar, h01 } from "./shahar.js";
@@ -11,10 +11,11 @@ import { sfx, engineSound, engineUpdate, audioCtx } from "./audio.js";
 const KMH = 3.6, clamp = (v, a, b) => Math.max(a, Math.min(b, v)), ang = a => Math.atan2(Math.sin(a), Math.cos(a)), rnd = (a, b) => a + Math.random() * (b - a);
 //           nomi, tezlanish, eng yuqori tezlik, tormoz, burilish, massa
 export const CARS = [
-  { id: "sedan", t: "Cobalt turi", a: 3.4, max: 170, b: 7.8, turn: 1, m: 1.2, paint: 0xf1f1ee }, { id: "gentra", t: "Gentra turi", a: 3.6, max: 180, b: 7.8, turn: 1, m: 1.25, paint: 0x15171a }, { id: "hatch", t: "Spark turi", a: 3.1, max: 155, b: 7.6, turn: 1.12, m: 1, paint: 0x7d1016 }, { id: "suv", t: "Tracker turi", a: 3.7, max: 180, b: 7.4, turn: 0.95, m: 1.9, paint: 0x15171a },
-  { id: "van", t: "Damas turi", a: 2.5, max: 130, b: 7, turn: 1, m: 1.3, paint: 0xe9e9e6 }, { id: "taxi", t: "Taksi", a: 3.4, max: 165, b: 7.8, turn: 1, m: 1.2, paint: 0xf2b705 }, { id: "delivery_van", t: "Furgon", a: 2.2, max: 125, b: 6.4, turn: 0.85, m: 2.4, paint: 0xf1f1ee },
-  { id: "truck", t: "Yuk mashinasi", a: 1.7, max: 100, b: 5.4, turn: 0.8, m: 7, paint: 0x1f4f8a }, { id: "bus", t: "Avtobus", a: 1.6, max: 95, b: 5.2, turn: 0.8, m: 9, paint: 0x1f7a4a }
+  { id: "malibu", t: "Malibu Premier", a: 4.1, max: 210, b: 8.2, turn: 1, m: 1.45, paint: 0x15171a }, { id: "malibu_ls", t: "Malibu LS", a: 3.6, max: 190, b: 8, turn: 1, m: 1.4, paint: 0xf1f1ee }, { id: "tracker", t: "Tracker RS", a: 3.8, max: 185, b: 7.9, turn: 1.06, m: 1.35, paint: 0xd9480f }, { id: "traverse", t: "Traverse", a: 3.7, max: 200, b: 7.4, turn: 0.92, m: 2.1, paint: 0x0d3f8f },
+  { id: "van", t: "Damas", a: 2.5, max: 130, b: 7, turn: 1, m: 1.3, paint: 0xe9e9e6 }, { id: "truck", t: "Yuk mashinasi", a: 1.7, max: 100, b: 5.4, turn: 0.8, m: 7, paint: 0x1f4f8a }, { id: "bus", t: "Avtobus", a: 1.6, max: 95, b: 5.2, turn: 0.8, m: 9, paint: 0x1f7a4a }
 ];
+/* koʻchadagi mashinalar: faqat shu fayllar yuklanadi */
+const KOCHA = ["malibu", "malibu", "malibu_ls", "malibu_ls", "tracker", "tracker", "tracker", "traverse", "van"], FILES = [...AVTO_FILES, ...VEHICLE_FILES.filter(f => /minivan|bus|truck/.test(f))];
 export const COLORS = [0xf1f1ee, 0x15171a, 0xa2a7ab, 0x0d3f8f, 0x7d1016, 0x23422f, 0xb7a98a, 0xd9680f];
 const RULE = {
   red: { t: "Qizil chiroqdan oʻtdingiz", f: "redLight" }, speed: { t: "Tezlik oshirildi", f: "speed20" }, onc: { t: "Qarama-qarshi boʻlakda ketyapsiz", f: "oncoming" }, ow: { t: "Bir tomonlama yoʻlda teskari ketyapsiz", f: "oncoming" },
@@ -28,7 +29,7 @@ export class Erkin extends Game {
     const r = this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, antialias: true, powerPreference: "high-performance" });
     this.setDpr(2); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.toneMapping = THREE.CustomToneMapping; r.outputColorSpace = THREE.SRGBColorSpace;
     this.scene = new THREE.Scene(); this.camera = new THREE.PerspectiveCamera(55, 1, 0.2, 2400); await setupSky(this);
-    this.W = new Shahar(this); await Promise.all([this.W.init(), preload([...VEHICLE_FILES, ...PEOPLE.map(n => "h_" + n)], k => onP?.(k * 0.6))]); if (this.disposed) return;
+    this.W = new Shahar(this); await Promise.all([this.W.init(), preload([...FILES, ...PEOPLE.map(n => "h_" + n)], k => onP?.(k * 0.6))]); if (this.disposed) return;
     let [x, z] = this.opt.at || START; let bd = 1e9, e, s; for (const f of this.W.E.values()) if (f.r > 4 && f.L > 40) for (const k of [0.3, 0.5, 0.7]) { const a = this.W.at(f, f.L * k), d = Math.hypot(a.x - x, a.z - z); if (d < bd) { bd = d; e = f; s = f.L * k; } } const p0 = this.W.at(e, s), o = e.ow ? e.hw - 1.8 : e.hw / 2; x = p0.x - p0.dz * o; z = p0.z + p0.dx * o;
     await this.W.around(x, z, true, k => onP?.(0.6 + k * 0.4)); if (this.disposed) return;
     this.lamps = []; applyMood(this, this.L.weather); ROAD.uHalf.value = 0; ROAD.uOr.value.set(Math.round(x), Math.round(z)); this.W.night({ day: 0, dusk: 0.55, night: 1 }[this.L.weather] ?? 0); const R = this.W.R; if (this.L.weather === "day") { this.scene.fog.near = R * 0.32; this.scene.fog.far = R * 1.06; } this.setQuality(quality.get()); this.signs = [];
@@ -99,7 +100,7 @@ export class Erkin extends Game {
   async enter() {
     const p = this.player, n = this.nearCar; if (!p.foot || !n || this._busy || p.down || this.state !== "drive") return; this._busy = true; const own = n.parked, ds = n.obj.userData.paint?.color?.getHex?.();
     if (!own) { const c = Math.cos(n.yaw), s = Math.sin(n.yaw), d = n.wid / 2 + 0.7, x = n.x - c * d, z = n.z + s * d, e = this.W.near(x, z), q = await this.spawnPerson(x, z, { anim: "walk", name: PEOPLE[Math.floor(Math.random() * PEOPLE.length)], y: 0.14 }); if (this.disposed) return; if (q && e) Object.assign(q, { e: e.e, s: e.s, dir: 1, sd: e.off >= 0 ? 1 : -1, o: e.e.hw + (e.e.r > 3 ? 2.1 : 0.7), vy: 0, run: 0 }); }
-    const base = CARS.find(k => k.id === n.nm) || { ...(CARS.find(k => k.id === ({ suv_luxury: "suv", truck_flat: "truck" })[n.nm]) || CARS[0]), id: n.nm }; this.car = base; if (ds != null) this.opt.paint = ds; const v = n.free ? 0 : n.v; this.removeNpc(n);
+    const base = CARS.find(k => k.id === n.nm) || { ...(CARS.find(k => k.id === ({ truck_flat: "truck" })[n.nm]) || CARS[0]), id: n.nm }; this.car = base; if (ds != null) this.opt.paint = ds; const v = n.free ? 0 : n.v; this.removeNpc(n);
     const q = await this.makePlayer(n.x, n.z, n.yaw); this._busy = false; if (this.disposed) return; q.v = v * 0.3; q.y = this.W.onRoad(q.x, q.z) ? 0 : 0.14; this.player = q; this.nearCar = null; this._in = false; engineSound(true); sfx.door(); this.msg(own ? "Yoʻlga chiqdik!" : "Haydovchi sizga joy berdi. Oq yoʻl!", "good", 3.5);
   }
   foot(dt) {
@@ -159,7 +160,7 @@ export class Erkin extends Game {
     const p = this.player, W = this.W, R = Math.min(W.R - 40, MOBILE ? 190 : 270), max = MOBILE ? 9 : 22; for (const n of [...this.npcs]) if (!n.own && Math.hypot(n.x - p.x, n.z - p.z) > R + 60) this.removeNpc(n); if (this.npcs.length >= max || this._sp) return;
     const f = [-Math.sin(p.yaw), -Math.cos(p.yaw)]; let q = null; for (let k = 0; k < 14 && !q; k++) { const a = Math.random() * 6.283, d = init ? rnd(25, R) : rnd(R * 0.62, R), x = p.x + Math.cos(a) * d, z = p.z + Math.sin(a) * d, c = W.near(x, z); if (!c || c.d > 30 || c.e.L < 18 || c.e.r < 2 || (c.e.r < 4 && Math.random() < 0.75)) continue;
       const dir = c.e.ow || Math.random() < 0.5 ? 1 : -1, s = clamp(c.s, c.e.ta + 3, c.e.L - c.e.tb - 3), l = Math.floor(Math.random() * c.e.lanes), P = this.lane(c.e, s, dir, l); if (Math.hypot(P.x - p.x, P.z - p.z) < 22 || this.npcs.some(n => Math.hypot(n.x - P.x, n.z - P.z) < 12)) continue; if (!init && Math.hypot(P.x - p.x, P.z - p.z) < 110 && (P.x - p.x) * f[0] + (P.z - p.z) * f[1] > 0) continue; q = { e: c.e, s, dir, l, P }; }
-    if (!q) return; this._sp = true; const big = q.e.r >= 5 && Math.random() < 0.12, nm = big ? ["bus", "truck", "truck_flat"][Math.floor(Math.random() * 3)] : ["sedan", "sedan", "gentra", "gentra", "hatch", "hatch", "suv", "van", "taxi", "sedan", "delivery_van", "suv_luxury"][Math.floor(Math.random() * 12)], o = await makeVehicle(nm); this._sp = false; if (this.disposed) return;
+    if (!q) return; this._sp = true; const big = q.e.r >= 5 && Math.random() < 0.12, nm = big ? ["bus", "truck", "truck_flat"][Math.floor(Math.random() * 3)] : KOCHA[Math.floor(Math.random() * KOCHA.length)], o = await makeVehicle(nm); this._sp = false; if (this.disposed) return;
     const D = o.userData.dims, n = { obj: o, nm, e: q.e, s: q.s, dir: q.dir, l: q.l, x: q.P.x, z: q.P.z, yaw: Math.atan2(-q.P.dx, -q.P.dz), dx: q.P.dx, dz: q.P.dz, v: 6, k: rnd(0.8, 1.05), len: D.z, wid: D.x, wheels: o.userData.wheels, brakeMat: o.userData.brakeMat, mass: big ? 7 : 1.25, kx: 0, kz: 0, kw: 0, wait: 0 }; o.position.set(n.x, 0, n.z); o.rotation.order = "YXZ"; o.rotation.y = n.yaw; if (this.L.weather !== "day") headlights(o, { haze: 0.12 }); this.scene.add(o); this.npcs.push(n);
   }
   /* boʻlak oʻrtasi: s — chekka boshidan masofa, dir — yurish tomoni */

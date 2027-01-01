@@ -17,6 +17,10 @@ const srv = (n, k) => svg(`<rect x="8" y="2" width="84" height="106" rx="7" fill
 const pl = (inner, w = 100, h = 50) => svg(`<rect x="1.5" y="1.5" width="${w - 3}" height="${h - 3}" rx="4" fill="#fff" stroke="#111" stroke-width="2"/>${inner}`, w, h);
 const T = (t, x, y, s, f = BLK, w = 800, a = "middle") => `<text x="${x}" y="${y}" font-family="Barlow Condensed,Arial Narrow,Arial" font-weight="${w}" font-size="${s}" fill="${f}" text-anchor="${a}">${t}</text>`;
 const ln = (d, w = 7, c = BLK, x = "") => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" ${x}/>`;
+// yon koʻrinishdagi yuk mashinasi (3.15), ikki mashina oraligʻi (3.16) va avtobus old tomoni (5.9)
+const yukYon = `<path d="M43 27 H73 V50 H43Z M25 50 V39 L30 30 H41 V50Z" fill="${BLK}"/><path d="M28.5 39 L32 33 H36 V39Z" fill="#fff"/><path d="M25 48 H73 V52 H25Z" fill="${BLK}"/>${[33, 67].map(x => `<circle cx="${x}" cy="53" r="4" fill="${BLK}" stroke="#fff" stroke-width="1.6"/>`).join("")}`;
+const oraliq = `<path d="M15.5 42 H26 L37 54 V64 H16 Q12.6 54 15.5 42Z M84.5 43 L79 43 L72 53 H54 V64 H84 Q87.4 54 84.5 43Z" fill="${BLK}"/><path d="M75.5 53 L80 46 H84.5 V53Z" fill="#fff"/>${[28, 66].map(x => `<circle cx="${x}" cy="65" r="6" fill="${BLK}" stroke="#fff" stroke-width="2"/><circle cx="${x}" cy="65" r="2" fill="#fff"/>`).join("")}`;
+const avtobusOld = (x, y, k, f = W, g = BLU) => `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-15 -19 Q-15 -22 -12 -22 H12 Q15 -22 15 -19 V15 H-15Z M-12 14 H-6 V21 H-12Z M6 14 H12 V21 H6Z M-19 -12 H-16.5 V-3 H-19Z M16.5 -12 H19 V-3 H16.5Z" fill="${f}"/><path d="M-11.5 -14 H11.5 V2 H-11.5Z M-8 -19.5 H8 V-16.5 H-8Z" fill="${g}"/><circle cx="-9.5" cy="8.5" r="2.6" fill="${g}"/><circle cx="9.5" cy="8.5" r="2.6" fill="${g}"/></g>`;
 const cross = `<path d="M24 24 L76 76" stroke="${RED}" stroke-width="7"/>`;
 // uchli yo'naltirgich: d — chiziq, (x,y,ang) — uch
 const head = (x, y, a, s = 12, c = W) => `<path d="M0 ${-s} L${s * .95} ${s * .5} L${-s * .95} ${s * .5}Z" fill="${c}" transform="translate(${x} ${y}) rotate(${a})"/>`;
@@ -112,8 +116,8 @@ const D = [
   ["3.12", "O'qqa tushadigan og'irlik cheklangan", "Biror o'qiga tushadigan haqiqiy og'irlik belgidagidan ortiq bo'lsa, taqiq.", () => ban(T("6t", 50, 52, 32) + ln("M34 66 H66", 4) + `<rect x="28" y="57" width="7" height="18" rx="2"/><rect x="65" y="57" width="7" height="18" rx="2"/>`)],
   ["3.13", "Cheklangan balandlik", "Gabarit balandligi (yuk bilan yoki yuksiz) belgidagidan ortiq transportga taqiq.", () => ban(T("3,5m", 50, 60, 27) + `<path d="M50 32 L42 20 H58Z M50 68 L42 80 H58Z" fill="${BLK}"/>`)],
   ["3.14", "Cheklangan kenglik", "Gabarit kengligi belgidagidan ortiq transportga taqiq.", (t = "2,2") => ban(T(t, 50, 55, 26) + T("m", 50, 71, 17) + `<path d="M29 50 L18 42 V58Z M71 50 L82 42 V58Z" fill="${BLK}"/>`)],
-  ["3.15", "Cheklangan uzunlik", "Uzunligi (tarkib bilan) belgidagidan ortiq transportga taqiq.", () => ban(ic("truck", 50, 41, 34, BLK, true) + T("10m", 50, 74, 22))],
-  ["3.16", "Eng kam oraliq", "Oldingi transportgacha belgidagidan kam masofada yurish taqiqlanadi.", () => ban(carFront(30, 48, .62, BLK) + carFront(70, 48, .62, BLK) + T("70m", 50, 74, 20) + ln("M42 48 H58", 2.5))],
+  ["3.15", "Cheklangan uzunlik", "Uzunligi (tarkib bilan) belgidagidan ortiq transportga taqiq.", () => ban(yukYon + T("10", 50, 72, 19) + T("m", 50, 81, 10) + `<path d="M26 66 L37 59 V73Z M74 66 L63 59 V73Z" fill="${BLK}"/>`)],
+  ["3.16", "Eng kam oraliq", "Oldingi transportgacha belgidagidan kam masofada yurish taqiqlanadi.", () => ban(oraliq + T("70", 46, 36, 18) + T("m", 62, 36, 13))],
   ["3.17.1", "Bojxona", "Bojxona (nazorat punkti) oldida to'xtamasdan o'tish taqiqlanadi.", () => ban(T("BOJXONA", 50, 44, 12.5) + ln("M16 51 H84", 4) + T("CUSTOMS", 50, 66, 12.5))],
   ["3.17.2", "Xavf-xatar", "Avariya, yong'in va shu kabilar tufayli istisnosiz hamma transportning harakati taqiqlanadi.", () => ban(T("XAVF", 50, 44, 18) + ln("M16 51 H84", 4) + T("DANGER", 50, 67, 14.5))],
   ["3.18.1", "O'ngga burilish taqiqlangan", "Shu chorrahada o'ngga burilish mumkin emas.", () => ban(ln("M36 74 V48 H58", 8) + head(64, 48, 90, 12, BLK), true)],
@@ -162,8 +166,8 @@ const D = [
   ["5.8.1", "Tasmalar bo'yicha harakat yo'nalishi", "Har bir tasmadan faqat ko'rsatilgan yo'nalishda harakatlanish mumkin.", () => lanes([A.l, A.s, A.sr], 160)],
   ["5.8.3", "Tasmaning boshlanishi", "Sekinlashish yoki balandlikdagi qo'shimcha tasma boshlanadi.", () => inf(up(36, 86, 18, W, 6, 10) + ln("M36 66 Q64 58 64 44 V28", 6, W) + head(64, 20, 0, 10))],
   ["5.8.5", "Tasma oxiri", "Qo'shimcha yoki tezlanish tasmasi tugaydi.", () => inf(up(36, 86, 18, W, 6, 10) + ln("M66 86 V62 Q66 50 40 46", 6, W))],
-  ["5.9", "Yo'nalishli transport vositalari uchun mo'ljallangan tasma", "Bu tasmada boshqa transport harakatlanishi va to'xtashi mumkin emas.", () => inf(`<rect x="22" y="14" width="56" height="42" rx="5" fill="#fff"/>` + T("A", 50, 49, 40, BLU) + up(50, 92, 62, W, 7, 11))],
-  ["5.10.1", "Yo'nalishli transport uchun alohida tasmasi bor yo'l", "Yo'nalishli transport umumiy oqimga qarshi, ajratilgan tasmada yuradi.", () => inf(T("A", 30, 34, 26) .replace(BLK, W) + ln("M30 42 V74", 6, W) + head(30, 82, 180, 11) + up(66, 88, 18, W, 8, 13) + ln("M48 10 V90", 2, W))],
+  ["5.9", "Yo'nalishli transport vositalari uchun mo'ljallangan tasma", "Bu tasmada boshqa transport harakatlanishi va to'xtashi mumkin emas.", () => inf(up(50, 47, 19, W, 9, 14) + avtobusOld(50, 72, .92))],
+  ["5.10.1", "Yo'nalishli transport uchun alohida tasmasi bor yo'l", "Yo'nalishli transport umumiy oqimga qarshi, ajratilgan tasmada yuradi.", () => inf(avtobusOld(27, 31, .8) + ln("M27 53 V74", 8, W) + head(27, 79, 180, 13) + ln("M50 6 V94", 3, W) + up(74, 90, 22, W, 9, 14))],
   ["5.11.1", "Qayrilib olish joyi", "Shu joyda qayrilib olish mumkin, chapga burilish taqiqlanadi.", () => inf(uturn(W, 9))],
   ["5.12", "Avtobus va (yoki) trolleybus to'xtash joyi", "Avtobus bekati: 15 metrdan yaqinda to'xtash taqiqlanadi (yo'lovchi olish-tushirish mustasno).", () => srv("busside")],
   ["5.13", "Tramvay to'xtash joyi", "Tramvay bekati: yo'lovchilarga yo'l bering.", () => srv("tram")],
@@ -213,7 +217,7 @@ const D = [
 
   ["7.1.1", "Obyektgacha bo'lgan masofa", "Xavfli joy yoki cheklov boshlanadigan joygacha masofa.", () => pl(T("300 m", 50, 35, 27))],
   ["7.2.1", "Ta'sir oralig'i", "Xavfli joyning yoki cheklovning uzunligi.", (a) => pl(up(14, 42, 14, BLK, 3.5, 6) + T(a || "200 m", 50, 34, 21) + up(86, 42, 14, BLK, 3.5, 6))],
-  ["7.2.2", "To'xtash taqig'ining ta'sir oralig'i", "3.27–3.30 belgilari ta'sir qiladigan uzunlik (belgidan boshlab).", (t = "30 m") => pl(up(30, 44, 10, BLK, 4, 7) + T(t, 64, 35, 24))],
+  ["7.2.2", "To'xtash taqig'ining ta'sir oralig'i", "3.27–3.30 belgilari ta'sir qiladigan uzunlik (belgidan boshlab).", (t = "30 m") => { const [n, b = ""] = t.split(/\s*(?=m|km)/); return pl(up(30, 44, 18, BLK, 7, 9) + T(n, 30, 72, n.length > 2 ? 25 : 29) + T(b, 30, 88, 17), 60, 100); }],
   ["7.2.3", "To'xtash taqig'i oralig'ining oxiri", "3.27–3.30 belgilari ta'siri shu joyda tugaydi.", () => pl(ln("M50 6 V36", 4) + head(50, 40, 180, 8, BLK))],
   ["7.3.1", "Ta'sir yo'nalishi", "Belgining ta'siri ko'rsatkich tomondagi yo'lga tegishli.", () => pl(ln("M18 25 H72", 6) + head(80, 25, 90, 11, BLK))],
   ["7.4.1", "Transport vositasining turi: yuk avtomobili", "Belgi to'liq vazni 3,5 t dan ortiq yuk transportiga tegishli.", () => pl(ic("truck", 50, 25, 42, BLK, true))],

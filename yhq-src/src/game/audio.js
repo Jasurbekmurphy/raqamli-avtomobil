@@ -15,7 +15,7 @@ export function audioCtx() {
   if (ctx.state === "suspended") ctx.resume();
   return ctx;
 }
-export function setMuted(m) { muted = m; if (master) master.gain.value = m ? 0 : 0.7; }
+export function setMuted(m) { muted = m; if (master) master.gain.value = m ? 0 : 0.7; if (vg) vg.gain.value = m ? 0 : 1.15; }
 export function isMuted() { return muted; }
 
 export function sample(n, vol = 1, rate = 1) {
@@ -118,3 +118,22 @@ function skid(E, t, k, v, q) {
   if (S.s) { S.g.gain.setTargetAtTime(v, t, v > S.v ? 0.05 : 0.07); S.s.playbackRate.setTargetAtTime(q, t, 0.08); S.v = v; if (v < 0.005) { S.z ??= t; if (t - S.z > 0.6) { S.s.stop(); S.s = null; S.z = null; } } else S.z = null; }
 }
 document.addEventListener("visibilitychange", () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });
+
+/* Suxandon: matnlar navbat bilan aytiladi, gapirayotganda dvigatel ovozi pasayadi */
+const VB = {}; let vg = null, vs = null, vq = [], vgen = 0;
+const loadVoice = n => VB[n] ||= fetch(import.meta.env.BASE_URL + "safar/" + n + ".mp3").then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); }).then(b => ctx.decodeAudioData(b)).catch(() => { delete VB[n]; return null; });
+export const voice = {
+  busy: () => !!vs || vq.length > 0,
+  preload(a) { if (audioCtx()) a.forEach(loadVoice); },
+  say(n, soft) { if (!audioCtx()) return; if (soft && vq.length) return; vq = vq.filter(x => !x.soft); vq.push({ n, soft }); if (!vs) next(); },
+  now(n) { this.stop(); this.say(n); },
+  hold(p) { if (ctx) p ? ctx.suspend() : ctx.resume(); },
+  stop() { vgen++; vq = []; if (vs && vs.stop) { vs.onended = null; try { vs.stop(); } catch { /* hali boshlanmagan */ } } vs = null; duck(0); }
+};
+function duck(on) { if (master && !muted) master.gain.setTargetAtTime(on ? 0.26 : 0.7, ctx.currentTime, 0.12); }
+async function next() {
+  const q = vq.shift(); if (!q) { vs = null; duck(0); return; }
+  const gen = vgen; vs = {}; const b = await loadVoice(q.n); if (gen !== vgen) return; if (!b) return next();
+  if (!vg) { vg = ctx.createGain(); vg.gain.value = muted ? 0 : 1.15; vg.connect(ctx.destination); }
+  vs = ctx.createBufferSource(); vs.buffer = b; vs.connect(vg); vs.onended = () => { if (gen === vgen) next(); }; duck(1); vs.start();
+}
