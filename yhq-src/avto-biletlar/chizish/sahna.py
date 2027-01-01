@@ -219,7 +219,7 @@ def car(n,x,y,h,*fl):
 
 # ---------- odam ----------
 def ped(n,x,y,h=0,anim="idle",t=0.3,*fl):
-    f=L+"h_"+n+".glb"; Q=lib(f); x,y,h,t=float(x),float(y),float(h),float(t); arm=Q["arm"][0].copy(); link(arm); arm.animation_data_clear(); act=next((a for a in bpy.data.actions if a.get("f")==f and a.name.split(".")[0]==anim),None)
+    f=L+"h_"+n+".glb"; Q=lib(f); x,y,h,t=float(x),float(y),float(h)+180,float(t); arm=Q["arm"][0].copy(); link(arm); arm.animation_data_clear(); act=next((a for a in bpy.data.actions if a.get("f")==f and a.name.split(".")[0]==anim),None)
     if not act:
         for a in bpy.data.actions:
             if "f" not in a: a["f"]=f
@@ -233,7 +233,7 @@ def ped(n,x,y,h=0,anim="idle",t=0.3,*fl):
         for pb in arm.pose.bones: pb.matrix=pose[pb.name]; bpy.context.view_layer.update()
         for s,k in(("left","l"),("right","r")):
             if k not in A: continue
-            o,fw=(A[k]+[0])[:2]; sx=-1 if s=="left" else 1; o,fw=math.radians(o),math.radians(fw); v=Vector((sx*math.sin(o),0,-math.cos(o))); v=Vector((v.x,-v.z*math.sin(fw),v.z*math.cos(fw)))  # model oldi +Y
+            o,fw=(A[k]+[0])[:2]; sx=-1 if s=="left" else 1; o,fw=math.radians(o),math.radians(fw); v=Vector((sx*math.sin(o),0,-math.cos(o))); v=Vector((-v.x,v.z*math.sin(fw),v.z*math.cos(fw)))  # model oldi -Y
             for bn in("arm-","bilak-","kaft-"):
                 pb=arm.pose.bones[bn+s]; cur=(pb.tail-pb.head).normalized() if bn!="kaft-" else None
                 if cur is None: pb.rotation_mode="QUATERNION"; pb.rotation_quaternion=(1,0,0,0)

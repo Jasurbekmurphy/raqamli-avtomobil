@@ -1,4 +1,4 @@
-# PDF savollari + izohlar -> public/avto/rasmiy.json va rasmlar. Savol va javob matni oʻzgartirilmaydi, faqat belgi (tutuq, ligatura) meʼyorlanadi.
+# PDF savollari + izohlar -> public/avto/rasmiy.json va rasmlar. Matnda faqat belgi va aniq imlo xatolari meʼyorlanadi; javob xatolari tuzatish.json da.
 import json,re,os,collections,hashlib,sys
 from PIL import Image
 P='/tmp/w/pt/';OUT='/tmp/w/app/public/avto/';IMG=OUT+'img/';os.makedirs(IMG,exist_ok=True)
@@ -9,6 +9,16 @@ def n(s):
     s=re.sub(r"[\w'`‘’ʻʼ´]*[a-zA-Z][\w'`‘’ʻʼ´]*",lambda m:m[0].translate(LOTIN),s)   # lotin soʻz ichiga tushib qolgan kirill harfi
     s=re.sub(r"([oOgG])['`‘’ʻʼ´]",r"\1ʻ",s);s=re.sub(r"(?<=\w)['`‘’ʼ´](?=\w)","ʼ",s)
     return re.sub(r'\s+',' ',s).strip()
+IMLO={k:v for k,v in (w.split('>') for w in """yenbgil>yengil engil>yengil chzigʻiga>chizigʻiga chizigi>chizigʻi toʻgriga>toʻgʻriga togʻri>toʻgʻri vositasing>vositasining vostalariga>vositalariga vositlariga>vositalariga vosntalari>vositalari ularniing>ularning yoʻlnig>yoʻlning qismiming>qismining kismining>qismining
+sharotida>sharoitida boʻlaklli>boʻlakli chorrahalada>chorrahalarda chorrahan>chorrahani buruilish>burilish tepksini>tepkisini chapva>chapga mukin>mumkin tuxsat>ruxsat yetiladi>etiladi avtomobi>avtomobil avtmobilga>avtomobilga avtmobillar>avtomobillar avtomoyillarga>avtomobillarga avtotranspor>avtotransport mototsilk>mototsikl
+yoʻlalishli>yoʻnalishli holarda>hollarda xollarda>hollarda xolda>holda xodisa>hodisa xaqida>haqida xammasi>hammasi xoʻjaligi>xoʻjaligi jixozlangan>jihozlangan vaqgda>vaqtda borshqa>boshqa svetafor>svetofor miltilovchi>miltillovchi harakatlanyotgan>harakatlanayotgan qorongi>qorongʻi qorongʻu>qorongʻi bajarishsa>bajarsa moʻljallagan>moʻljallangan olinga>olingan kerakki>kerakki
+xarakatlanish>harakatlanish xarakati>harakati havfsizlik>xavfsizlik tonnellarda>tunnellarda tonnelda>tunnelda taʼqiqlandi>taqiqlanadi""".split())}
+def imlo(s):   # faqat aniq imlo xatolari: soʻz almashtiriladi, maʼno oʻzgarmaydi
+    def f(m):
+        w=m[0];r=IMLO.get(w.lower().replace('к','k'),w.replace('к','k') if re.search('[a-z]',w) else w);r=r.replace('taʼqiq','taqiq').replace('Taʼqiq','Taqiq')
+        return r[0].upper()+r[1:] if w[0].isupper() else r
+    return re.sub(r'(\d)(tonna)',r'\1 \2',re.sub(r"[\wʻʼ]+",f,s))
+TUZ=json.load(open(P+'tuzatish.json'))   # ticket xatolari: 200 savol amaldagi qoida (lex.uz) bilan solishtirilgan
 raw=[x for x in json.load(open(P+'raw.json')) if x['b']<=MAXB]
 R={};M={};part=0
 for l in open(P+'izoh1.txt'):
@@ -40,9 +50,14 @@ def pic(path,own):
     return h
 for x in raw:
     i=f"{x['b']}.{x['n']}";t,b,e,w=M[i]
-    q={'id':'r'+i,'t':t,'q':n(x['q']),'o':[n(o) for o in x['o']],'a':JAV.get(i,x['a']) if x['a'] is None else x['a'],'e':n(e)}
+    q={'id':'r'+i,'t':t,'q':imlo(n(x['q'])),'o':[imlo(n(o)) for o in x['o']],'a':JAV.get(i,x['a']) if x['a'] is None else x['a'],'e':imlo(n(e))}
     if b:q['b']=b
     if w:q['w']=1
+    for k,v in TUZ.get(i,{}).items():
+        if k[0]=='o': q['o'][int(k[1])]=v
+        elif v=='': q.pop(k,None)
+        else: q[k]=v
+    if 'a' in TUZ.get(i,{}): q.pop('w',None)
     own=next((o for o in (f'/tmp/w/s3/o/{i}.png',f'/tmp/w/flow/out/{i}.png') if os.path.exists(o)),'')
     f=own if own else None if i in NOIMG else '/tmp/w/pdf/x/'+(src.get(i) or (x['img'][0] if x['img'] else '')) if (i in src or x['img']) else None
     if f: q['p']=pic(f,f==own);q['r']=list(done[q['p']])
