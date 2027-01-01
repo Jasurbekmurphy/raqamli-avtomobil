@@ -7,5 +7,7 @@
  "15.7": {"a": 0, "b": "6-band", "e": "Quvib oʻtish qarama-qarshi tasmaga chiqib, keyin oʻz qatoriga qaytish bilan bogʻliq (А rasm). Б rasmda sariq avtomobil qarshi tasmaga chiqmaydi, bu “oʻzib ketish” deyiladi."},
  "18.6": {"q": "Kunning qorongʻi vaqtida yoʻlning yoritilmagan qismida harakatlanayotgan mexanik transport vositasida qaysi chiroqlar yoqilgan boʻlishi kerak?", "o0": "Yaqinni yoki uzoqni yorituvchi faralar.", "a": 0, "b": "", "e": "Yoritilmagan yoʻlda uzoqni yoki yaqinni yorituvchi faralar yoqiladi. Qarshidan transport kelganda kamida 150 metr qolganda yaqinni yorituvchi faraga oʻtiladi."},
  "19.2": {"q": "Belgi ostidagi qoʻshimcha axborot belgisi nimani bildiradi?", "o2": "Yoʻlning xavfli burilishlari boʻlgan qatnov qismining uzunligini."},
- "5.7": {"q": "Aholi yashaydigan joylardan tashqarida yengil avtomobillarning qanday eng katta tezlik bilan harakatlanishiga ruxsat beriladi?"}
+ "5.7": {"q": "Aholi yashaydigan joylardan tashqarida yengil avtomobillarning qanday eng katta tezlik bilan harakatlanishiga ruxsat beriladi?"},
+ "6.2": {"q": "Bu joyda hovliga burilishga ruxsat etiladimi?", "a": 0, "b": "", "e": "Yonma-yon chizilgan uzluksiz va uzuq chiziqni uzuq chiziq tomonidan kesib oʻtish mumkin. Yuk avtomobili uzuq chiziq tomonida turibdi, shuning uchun hovliga chapga burilishi mumkin."},
+ "6.6": {"q": "Qaysi transport vositalariga harakatlanishga ruxsat etiladi?"}
 }
