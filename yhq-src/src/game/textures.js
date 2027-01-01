@@ -1,5 +1,6 @@
 // Yoʻl belgilari va sirt teksturalari — Canvas orqali chiziladi (OʻzR YHQ ilovasidagi belgilar koʻrinishiga yaqin).
 import * as THREE from "three";
+import { SIGNS, signURI } from "../avto/signs.js";
 
 const texCache = new Map();
 const RED = "#d71920", BLUE = "#1a5fb4", YEL = "#f6c400", BLK = "#111";
@@ -169,6 +170,7 @@ export const SIGN_GROUP = {
 
 export function signCanvas(type, o = {}) {
   const [c, g] = cnv(256, 256);
+  if (SIGNS[type]) return c;
   (DRAW[type] || DRAW.stop)(g, o);
   return c;
 }
@@ -180,6 +182,8 @@ export function signTexture(type, o = {}) {
   const t = new THREE.CanvasTexture(signCanvas(type, o));
   t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16;
   texCache.set(key, t);
+  // rasmiy raqam bilan berilgan belgi (masalan "2.6") ilovadagi SVG chizmadan olinadi
+  if (SIGNS[type]) { const im = new Image(); im.onload = () => { const c = t.image, g = c.getContext("2d"), k = 256 / Math.max(im.width, im.height); g.clearRect(0, 0, 256, 256); g.drawImage(im, (256 - im.width * k) / 2, (256 - im.height * k) / 2, im.width * k, im.height * k); t.needsUpdate = true; }; im.src = signURI(type, o.arg).replace(/viewBox%3D%220%200%20([\d.]+)%20([\d.]+)%22/, (m, w, h) => `width%3D%22${w * 4}%22%20height%3D%22${h * 4}%22%20${m}`); }
   return t;
 }
 

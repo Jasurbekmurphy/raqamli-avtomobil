@@ -2,7 +2,7 @@
 import json,re,os,collections,hashlib,sys
 from PIL import Image
 P='/tmp/w/pt/';OUT='/tmp/w/app/public/avto/';IMG=OUT+'img/';os.makedirs(IMG,exist_ok=True)
-MAXB=int(sys.argv[1]) if len(sys.argv)>1 else 79
+MAXB=int(sys.argv[1]) if len(sys.argv)>1 else 139
 LOTIN=str.maketrans('аеорсухАВЕКМНОРСТХ','aeopcyxABEKMHOPCTX')
 def n(s):
     s=s.replace('ﬁ','fi').replace('ﬂ','fl').replace('ﬀ','ff').replace('ﬃ','ffi').replace('ﬄ','ffl')

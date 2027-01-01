@@ -29,7 +29,7 @@ export const VIOL = {
   },
   stopSign: {
     title: "«STOP» belgisida toʻxtamadingiz",
-    rule: "YHQ 2-ilova, 2.5-belgi «Toʻxtamasdan harakatlanish taqiqlangan»; 16-bob",
+    rule: "YHQ 1-ilova, 2.5-belgi «Toʻxtamasdan harakatlanish taqiqlangan»; 16-bob",
     what: "Bu belgi oldida toʻxtash chizigʻi oldida albatta toʻxtash va asosiy yoʻldagi transportga yoʻl berish kerak. Siz toʻxtamadingiz — asosiy yoʻldagi avtomobil sizga urildi.",
     fine: "damage", fatal: true
   },
@@ -54,7 +54,7 @@ export const VIOL = {
   },
   noOvertake: {
     title: "«Quvib oʻtish taqiqlangan» belgisi talabini buzdingiz",
-    rule: "YHQ 2-ilova, 3.20-belgi; 12-bob. Quvib oʻtish",
+    rule: "YHQ 1-ilova, 3.20-belgi; 12-bob. Quvib oʻtish",
     what: "Belgi va chiziq talablari bir-biriga zid boʻlsa, belgi talabi ustun turadi. Uzlukli chiziq boʻlsa ham, bu belgi amal qiladigan hududda quvib oʻtish mumkin emas.",
     fine: "oncoming", fatal: false
   },
@@ -137,5 +137,35 @@ export const VIOL = {
     rule: "Yoʻl harakati qoidalari",
     what: "",
     fine: null, fatal: true
+  },
+  teng: {
+    title: "Oʻngdan kelayotganga yoʻl bermadingiz",
+    rule: "YHQ 16-bob. Teng ahamiyatli yoʻllar chorrahasi; 1.6-belgi",
+    what: "Teng ahamiyatli chorrahada asosiy yoʻl yoʻq. Oʻng tomondan kelayotgan mashina birinchi oʻtadi, siz esa uning yoʻliga chiqdingiz.",
+    fine: "damage", fatal: true
+  },
+  tor: {
+    title: "Tor joyda qarshidagiga yoʻl bermadingiz",
+    rule: "YHQ 1-ilova, 2.6-belgi «Roʻpara harakatlanishning ustunligi»",
+    what: "2.6-belgi tor joyda qarshidan kelayotganni oʻtkazib yuborishni buyuradi. Siz qarshi tasmaga mashina yaqinlashganda chiqdingiz.",
+    fine: "damage", fatal: true
+  },
+  burilma: {
+    title: "Belgi taqiqlagan tomonga burildingiz",
+    rule: "YHQ 1-ilova. 3.1, 3.18.1 va 4.1.1-belgilar",
+    what: "Belgi bu chorrahada faqat toʻgʻriga yurishni buyuradi.",
+    fine: null, fatal: false
+  },
+  toxtash: {
+    title: "Toʻxtash taqiqlangan joyda toʻxtadingiz",
+    rule: "YHQ 1-ilova, 3.27-belgi «Toʻxtash taqiqlangan»",
+    what: "Bu belgi hududida yoʻlovchi tushirish uchun ham toʻxtab boʻlmaydi.",
+    fine: "stopWrong", fatal: false
+  },
+  avtobus: {
+    title: "Bekatdan chiqayotgan avtobusga yoʻl bermadingiz",
+    rule: "YHQ. Yoʻnalishli transport vositalarining ustunligi; 5.12-belgi",
+    what: "Aholi punktida bekatdan qoʻzgʻalayotgan avtobusga yoʻl beriladi.",
+    fine: null, fatal: false
   }
 };

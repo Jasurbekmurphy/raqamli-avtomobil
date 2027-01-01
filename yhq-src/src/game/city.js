@@ -54,7 +54,8 @@ export async function buildCity(game, R) {
   for (let d = A; d < end + 7; d += 60) B.top("ground" + Math.floor(d / 120), "asphalt", -H, H, z(Math.min(d + 60, end + 7)), z(d), 0, 5);
   const allCross = [...cross, end + CH];
   for (const c of allCross) for (const s of [1, -1]) B.top("ground" + Math.floor(c / 120), "asphalt", s > 0 ? H : -260, s > 0 ? 260 : -H, z(c + CH), z(c - CH), 0, 5);
-  B.top("groundg", "grass", -400, 400, z(end + 420), z(A - 200), -0.05, 6);
+  // bitta ulkan uchburchakda chuqurlik aniqligi yetmay maysa asfalt ustiga chiqib qolardi — mayda boʻlaklarga boʻlingan
+  for (let d = A - 200; d < end + 420; d += 60) for (let x = -400; x < 400; x += 80) B.top("groundg", "grass", x, x + 80, z(d + 60), z(d), -0.05, 6);
   // chorraha va temir yoʻl oraligʻida uzilgan boʻlaklar
   const seg = []; let s0 = A; const cuts = [...allCross.map(c => [c - CH, c + CH]), ...rails.map(c => [c - 2.2, c + 2.2])].sort((a, b) => a[0] - b[0]);
   for (const [a, b] of cuts) { if (a > s0) seg.push([s0, a]); s0 = b; }

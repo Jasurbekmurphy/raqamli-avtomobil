@@ -4,8 +4,7 @@ import { Missions, MissionPage, Rules, Page, Loading, Fines } from "./pages/Page
 import { Contents, TopicMenu, SectionPage, GlossaryAll } from "./pages/Resource.jsx";
 import Zoom from "./pages/Zoom.jsx";
 
-const Erkin = lazy(() => import("./game/ErkinView.jsx"));
-const ErkinPage = () => <Page wide><div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-fg3"><a href="#/missiyalar" className="hover:text-acc">3D missiyalar</a> / Andijonda erkin haydash</div><Erkin onExit={() => { location.hash = "#/missiyalar"; }} /></Page>;
+const Erkin = lazy(() => import("./game/SafarView.jsx"));
 const Avto = lazy(() => import("./avto/Avto.jsx"));
 const FanTest = lazy(() => import("./avto/Avto.jsx").then(m => ({ default: m.FanTest })));
 
@@ -92,7 +91,7 @@ function Footer({ avto }) {
         </div>
         <div>
           <div className="mb-2 font-bold text-fg">3D modellar</div>
-          <p>Avtomobil, bino va daraxt modellari shu loyiha uchun Blenderda yasalgan. Odamlar tanasi MakeHuman (CC0) asosida.</p>
+          <p>Chevrolet modellari Sketchfab mualliflaridan, soddalashtirilgan: Malibu 2021 va Traverse 2025 <a className="underline hover:text-acc" href="https://sketchfab.com/twr422" target="_blank" rel="noreferrer">twr422</a> (CC BY 4.0), Malibu LS 2019 va Tracker RS 2022 <a className="underline hover:text-acc" href="https://sketchfab.com/ddiaz-design" target="_blank" rel="noreferrer">Ddiaz Design</a> (CC BY-NC-SA 4.0). Qolgan avtomobil, bino va daraxtlar shu loyiha uchun Blenderda yasalgan. Odamlar tanasi MakeHuman (CC0) asosida.</p>
           <a href="../" className="mt-2 inline-block hover:text-acc">← Barcha fanlar</a>
         </div>
       </div>
@@ -116,7 +115,7 @@ export default function App() {
   else if (head === "glossariy") page = <GlossaryAll />;
   else if (head === "missiyalar") page = <Missions />;
   else if (head === "missiya") page = <MissionPage id={+a || 1} />;
-  else if (head === "erkin") page = <ErkinPage />;
+  else if (head === "erkin") page = <Page wide><Erkin route={route} /></Page>;
   else if (head === "avtotest") page = <Avto route={route} />;
   else if (head === "testlar") page = <FanTest route={route} />;
   else if (head === "qoidalar") page = <Rules />;

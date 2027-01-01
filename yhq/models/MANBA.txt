@@ -1,2 +1,5 @@
 Avtomobillar (r_*), binolar (b_*), daraxtlar (d_*) va teksturalar (tex/) — shu loyiha uchun Blenderda yasalgan.
 Odamlar (h_*) — tana shakli MakeHuman (makehumancommunity.org, CC0) asosida; kiyim, soch, skelet va harakatlar shu loyihada yasalgan.
+Chevrolet modellari (a_*) — sketchfab.com dagi modellardan oʻyin uchun yengillashtirilgan nusxalar:
+  a_malibu (2021 Chevrolet Malibu) va a_traverse (2025 Chevrolet Traverse) — muallif twr422, litsenziya CC BY 4.0
+  a_malibu_ls (2019 Chevrolet Malibu LS) va a_tracker (2022 Chevrolet Tracker RS) — muallif Ddiaz Design, litsenziya CC BY-NC-SA 4.0 (tijorat maqsadida ishlatib boʻlmaydi)
