@@ -1,11 +1,72 @@
 {
- "2.10": {"a": 3, "b": "", "e": "Uch holatning har biri: tormoz suyuqligining oqishi, ishchi tormozning ishlamasligi va kompressor bosim bermasligi transport vositasidan foydalanishni taqiqlaydi."},
- "8.8": {"a": 0, "b": "44-band", "e": "44-bandga koʻra sutkaning yorugʻ vaqtida yaqinni yorituvchi faralarni yoqish ogohlantiruvchi ishora hisoblanadi: transport vositasi uzoqdan koʻrinadi."},
- "11.9": {"a": 0, "b": "145-band", "e": "145-bandga koʻra shatakka olgan va olingan transport vositalarining ulagich bilan birga umumiy uzunligi 20 metrdan oshsa, shatakka olish taqiqlanadi."},
- "12.4": {"o3": "Taqiqlanadi.", "a": 3, "b": "118-band", "e": "118-bandga koʻra shlagbaum yopiq yoki yopila boshlagan boʻlsa, temir yoʻl kesishmasiga kirish taqiqlanadi, shuning uchun uni aylanib oʻtib ham boʻlmaydi."},
- "15.4": {"a": 1, "e": "Tartibga soluvchi oʻng qoʻlini oldinga choʻzgan va koʻkragi bilan sizga qarab turibdi: faqat oʻngga yurish mumkin. Kesishayotgan yoʻlda ajratuvchi boʻlak bor, oʻngga harakat uchun birinchi (yaqin) qatnov qismi moʻljallangan, ikkinchisida transport qarshi tomonga yuradi."},
- "15.7": {"a": 0, "b": "6-band", "e": "Quvib oʻtish qarama-qarshi tasmaga chiqib, keyin oʻz qatoriga qaytish bilan bogʻliq (А rasm). Б rasmda sariq avtomobil qarshi tasmaga chiqmaydi, bu “oʻzib ketish” deyiladi."},
- "18.6": {"q": "Kunning qorongʻi vaqtida yoʻlning yoritilmagan qismida harakatlanayotgan mexanik transport vositasida qaysi chiroqlar yoqilgan boʻlishi kerak?", "o0": "Yaqinni yoki uzoqni yorituvchi faralar.", "a": 0, "b": "", "e": "Yoritilmagan yoʻlda uzoqni yoki yaqinni yorituvchi faralar yoqiladi. Qarshidan transport kelganda kamida 150 metr qolganda yaqinni yorituvchi faraga oʻtiladi."},
- "19.2": {"q": "Belgi ostidagi qoʻshimcha axborot belgisi nimani bildiradi?", "o2": "Yoʻlning xavfli burilishlari boʻlgan qatnov qismining uzunligini."},
- "5.7": {"q": "Aholi yashaydigan joylardan tashqarida yengil avtomobillarning qanday eng katta tezlik bilan harakatlanishiga ruxsat beriladi?"}
+ "2.10": {
+  "a": 3,
+  "b": "",
+  "e": "Uch holatning har biri: tormoz suyuqligining oqishi, ishchi tormozning ishlamasligi va kompressor bosim bermasligi transport vositasidan foydalanishni taqiqlaydi."
+ },
+ "8.8": {
+  "a": 0,
+  "b": "44-band",
+  "e": "44-bandga koʻra sutkaning yorugʻ vaqtida yaqinni yorituvchi faralarni yoqish ogohlantiruvchi ishora hisoblanadi: transport vositasi uzoqdan koʻrinadi."
+ },
+ "11.9": {
+  "a": 0,
+  "b": "145-band",
+  "e": "145-bandga koʻra shatakka olgan va olingan transport vositalarining ulagich bilan birga umumiy uzunligi 20 metrdan oshsa, shatakka olish taqiqlanadi."
+ },
+ "12.4": {
+  "o3": "Taqiqlanadi.",
+  "a": 3,
+  "b": "118-band",
+  "e": "118-bandga koʻra shlagbaum yopiq yoki yopila boshlagan boʻlsa, temir yoʻl kesishmasiga kirish taqiqlanadi, shuning uchun uni aylanib oʻtib ham boʻlmaydi."
+ },
+ "15.4": {
+  "a": 1,
+  "e": "Tartibga soluvchi oʻng qoʻlini oldinga choʻzgan va koʻkragi bilan sizga qarab turibdi: faqat oʻngga yurish mumkin. Kesishayotgan yoʻlda ajratuvchi boʻlak bor, oʻngga harakat uchun birinchi (yaqin) qatnov qismi moʻljallangan, ikkinchisida transport qarshi tomonga yuradi."
+ },
+ "15.7": {
+  "a": 0,
+  "b": "6-band",
+  "e": "Quvib oʻtish qarama-qarshi tasmaga chiqib, keyin oʻz qatoriga qaytish bilan bogʻliq (А rasm). Б rasmda sariq avtomobil qarshi tasmaga chiqmaydi, bu “oʻzib ketish” deyiladi."
+ },
+ "18.6": {
+  "q": "Kunning qorongʻi vaqtida yoʻlning yoritilmagan qismida harakatlanayotgan mexanik transport vositasida qaysi chiroqlar yoqilgan boʻlishi kerak?",
+  "o0": "Yaqinni yoki uzoqni yorituvchi faralar.",
+  "a": 0,
+  "b": "",
+  "e": "Yoritilmagan yoʻlda uzoqni yoki yaqinni yorituvchi faralar yoqiladi. Qarshidan transport kelganda kamida 150 metr qolganda yaqinni yorituvchi faraga oʻtiladi."
+ },
+ "19.2": {
+  "q": "Belgi ostidagi qoʻshimcha axborot belgisi nimani bildiradi?",
+  "o2": "Yoʻlning xavfli burilishlari boʻlgan qatnov qismining uzunligini."
+ },
+ "5.7": {
+  "q": "Aholi yashaydigan joylardan tashqarida yengil avtomobillarning qanday eng katta tezlik bilan harakatlanishiga ruxsat beriladi?"
+ },
+ "6.2": {
+  "q": "Bu joyda hovliga burilishga ruxsat etiladimi?",
+  "a": 0,
+  "b": "",
+  "e": "Yonma-yon chizilgan uzluksiz va uzuq chiziqni uzuq chiziq tomonidan kesib oʻtish mumkin. Yuk avtomobili uzuq chiziq tomonida turibdi, shuning uchun hovliga chapga burilishi mumkin."
+ },
+ "6.6": {
+  "q": "Qaysi transport vositalariga harakatlanishga ruxsat etiladi?"
+ },
+ "7.2": {
+  "b": "",
+  "e": "“Oʻngga burilish taqiqlangan” belgisi faqat oʻzi oʻrnatilgan eng yaqin chorrahaga taʼsir qiladi. Shuning uchun В yoʻnalishi taqiqlangan, toʻgʻriga (А) va keyingi yoʻlda oʻngga (Б) harakatlanish mumkin."
+ },
+ "9.2": {
+  "e": "Yoʻl ustidagi belgi har bir tasmadan ruxsat etilgan yoʻnalishni koʻrsatadi. Koʻk avtomobil chap tasmada: chapga burilish va qayrilib olish mumkin. Qizil avtomobil oʻrta tasmada: faqat toʻgʻriga."
+ },
+ "13.2": {
+  "e": "А yoʻlning chap tomonida turibdi, Б esa yoʻl yoqasi bor joyda qatnov qismida toʻxtagan. Faqat В oʻng tomondagi yoʻl yoqasida toʻgʻri toʻxtagan."
+ },
+ "43.4": {
+  "b": "",
+  "e": "Oldinda aylanma harakatli chorraha. Aylana ichida ketayotgan avtomobil ustunlikka ega, aylanaga kirayotgan mototsikl haydovchisi unga yoʻl beradi."
+ },
+ "31.8": {
+  "e": "Oʻqi uzluksiz chiziq bilan ajratilgan tor yoʻlda avtomobil va chiziq orasida 3 metrdan kam joy qolgan. Bunday joyda toʻxtash ham, toʻxtab turish ham taqiqlanadi, chunki boshqalar chiziqni kesmasdan oʻta olmaydi."
+ }
 }
